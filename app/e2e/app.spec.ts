@@ -15,6 +15,24 @@ test.describe("returning visitor", () => {
     await page.addInitScript(() => localStorage.setItem("shimshal-atlas:v1", JSON.stringify({ v: 1, welcomed: true })));
   });
 
+  for (const reducedMotion of ["no-preference", "reduce"] as const) {
+    test(`micro-animations play (${reducedMotion} motion)`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion });
+      await page.goto("./#/e/SA-MAM-0005");
+      const invite = page.getByRole("button", { name: "I've seen signs of one" });
+      const anim = (sel: string) => page.locator(sel).first().evaluate((el) => getComputedStyle(el).animationName);
+      expect(await invite.evaluate((el) => getComputedStyle(el).animationName)).toBe("pulse");
+      expect(await anim(".sheen")).toBe("sheen");
+      expect(await anim(".tdot.fill")).toBe("dotfill");
+      await invite.click();
+      await expect(page.getByText("Lucky you!")).toBeVisible();
+      await expect(page.getByText("No. 1")).toBeVisible();
+      expect(await page.getByText("No. 1").evaluate((el) => getComputedStyle(el.parentElement!).animationName)).toBe("stamp");
+      expect(await page.locator('[aria-live="polite"] span[aria-hidden="true"] span').count()).toBeGreaterThan(0); // confetti
+      expect(await anim(".tabbar a[aria-current='page'] svg")).toBe("bob");
+    });
+  }
+
   test("search by Wakhi name finds both choughs", async ({ page }) => {
     await page.goto("./#/search");
     await page.getByLabel("Search the atlas").fill("qarga");
