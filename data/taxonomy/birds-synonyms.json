@@ -1,0 +1,211 @@
+{
+  "synonyms": [
+    {
+      "name_in_source": "Chaimorrornis leucocephalus",
+      "source": "S-FAU-0001",
+      "accepted_name": "Phoenicurus leucocephalus",
+      "entry": "SA-BRD-0002",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Chaimarrornis leucocephalus",
+      "source": "S-FAU-0005",
+      "accepted_name": "Phoenicurus leucocephalus",
+      "entry": "SA-BRD-0002",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in eBird/GBIF records."
+    },
+    {
+      "name_in_source": "Chaimorrornis leucocephalus",
+      "source": "S-FAU-0002",
+      "accepted_name": "Phoenicurus leucocephalus",
+      "entry": "SA-BRD-0002",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Spelling in Table 3 of S-FAU-0002."
+    },
+    {
+      "name_in_source": "Phoenicurus erythrogaster",
+      "source": "S-FAU-0001",
+      "accepted_name": "Phoenicurus erythrogastrus",
+      "entry": "SA-BRD-0006",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Motcilla alba",
+      "source": "S-FAU-0001",
+      "accepted_name": "Motacilla alba",
+      "entry": "SA-BRD-0013",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Motacilla alba personata",
+      "source": "S-FAU-0001",
+      "accepted_name": "Motacilla alba",
+      "entry": "SA-BRD-0013",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Subspecies (Masked Wagtail) listed as a separate row (12) in Table 2 and in Table 3; IOC: subspecies of M. alba."
+    },
+    {
+      "name_in_source": "Oriolus oriolus",
+      "source": "S-FAU-0001",
+      "accepted_name": "Oriolus kundoo",
+      "entry": "SA-BRD-0017",
+      "relationship": "split",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Oriolus oriolus",
+      "source": "S-FAU-0002",
+      "accepted_name": "Oriolus kundoo",
+      "entry": "SA-BRD-0017",
+      "relationship": "split",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Golden Oriole of the 2006 KNP list (no locality)."
+    },
+    {
+      "name_in_source": "Sylvia curruca",
+      "source": "S-FAU-0001",
+      "accepted_name": "Curruca curruca",
+      "entry": "SA-BRD-0018",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Sylvia curruca",
+      "source": "S-FAU-0002",
+      "accepted_name": "Curruca curruca",
+      "entry": "SA-BRD-0018",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Genus change (IOC: Curruca)."
+    },
+    {
+      "name_in_source": "Phylloscopus collybita",
+      "source": "S-FAU-0001",
+      "accepted_name": "Phylloscopus sindianus",
+      "entry": "SA-BRD-0020",
+      "relationship": "split",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Chiffchaff reported as P. collybita ('Wintering') in July; assigned to P. sindianus (Mountain Chiffchaff, breeding form) with uncertainty."
+    },
+    {
+      "name_in_source": "Phylloscopus collybita",
+      "source": "S-FAU-0002",
+      "accepted_name": "Phylloscopus sindianus",
+      "entry": "SA-BRD-0020",
+      "relationship": "split",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Chiffchaff in Shimshal valley, May-June 2006; probably P. sindianus (breeding form)."
+    },
+    {
+      "name_in_source": "Melanocorypha maxima holdereri",
+      "source": "S-FAU-0003",
+      "accepted_name": "Melanocorypha maxima",
+      "entry": "SA-BRD-0023",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Subspecies presumed by the authors on altitude grounds only; not identified as such."
+    },
+    {
+      "name_in_source": "Accipter nisus",
+      "source": "S-FAU-0001",
+      "accepted_name": "Accipiter nisus",
+      "entry": "SA-BRD-0032",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Accipter nisus melaschistos",
+      "source": "S-FAU-0002",
+      "accepted_name": "Accipiter nisus",
+      "entry": "SA-BRD-0032",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Genus misspelt; subspecies melaschistos as given in S-FAU-0002 Table 3."
+    },
+    {
+      "name_in_source": "Tetraogallus himalayansis",
+      "source": "S-FAU-0002",
+      "accepted_name": "Tetraogallus himalayensis",
+      "entry": "SA-BRD-0035",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Spelling in Table 3 of S-FAU-0002."
+    },
+    {
+      "name_in_source": "Erithacus svecicus",
+      "source": "S-FAU-0002",
+      "accepted_name": "Luscinia svecica",
+      "entry": "SA-BRD-0045",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Old generic placement of Bluethroat."
+    },
+    {
+      "name_in_source": "Leucosticte brendti",
+      "source": "S-FAU-0001",
+      "accepted_name": "Leucosticte brandti",
+      "entry": "SA-BRD-0046",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in Table 2."
+    },
+    {
+      "name_in_source": "Anthus novaeseelandiae",
+      "source": "S-FAU-0002",
+      "accepted_name": "Anthus hodgsoni",
+      "entry": "SA-BRD-0047",
+      "relationship": "misidentification",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "'Indian Pipit' of the 2006 survey; S-FAU-0001 calls the Shimshal pipit A. hodgsoni. Identity unresolved; linked to the A. hodgsoni entry only for traceability."
+    },
+    {
+      "name_in_source": "Anas clypeata",
+      "source": "S-FAU-0001",
+      "accepted_name": "Spatula clypeata",
+      "entry": "SA-BRD-0058",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used on p. 2."
+    },
+    {
+      "name_in_source": "Marbled Teal",
+      "source": "S-FAU-0001",
+      "accepted_name": "Marmaronetta angustirostris",
+      "entry": "SA-BRD-0063",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "English name used on p. 2; IOC English name Marbled Duck."
+    },
+    {
+      "name_in_source": "Porzana pusilla",
+      "source": "S-FAU-0005",
+      "accepted_name": "Zapornia pusilla",
+      "entry": "SA-BRD-0073",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Name used in eBird/GBIF records."
+    },
+    {
+      "name_in_source": "Lanius excubitor pallidirostris",
+      "source": "S-FAU-0006",
+      "accepted_name": "Lanius excubitor",
+      "entry": "SA-BRD-0074",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Subspecies name on iNaturalist record 239940216; IOC keeps pallidirostris within L. excubitor (note in IOC suggests a possible split)."
+    }
+  ]
+}

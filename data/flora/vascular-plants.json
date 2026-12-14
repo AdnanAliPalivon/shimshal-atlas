@@ -394,15 +394,15 @@
         {
           "id": "SA-PLA-0004/C3",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615271814"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615271814 [Artemisia minor Jacquem. ex Besser]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64030; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615271814 [Artemisia minor Jacquem. ex Besser]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64030; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -1322,15 +1322,15 @@
         {
           "id": "SA-PLA-0013/C3",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615296704"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615296704 [Christolea crassifolia Cambess.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. MSB), 1991; cat. GMBA-HUP-64013; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615296704 [Christolea crassifolia Cambess.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. MSB), 1991; cat. GMBA-HUP-64013; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -1897,15 +1897,15 @@
         {
           "id": "SA-PLA-0018/C3",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615343224"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615343224 [Krascheninnikovia pungens (Pazij) Podlech]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64012; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615343224 [Krascheninnikovia pungens (Pazij) Podlech]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64012; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -2308,15 +2308,15 @@
         {
           "id": "SA-PLA-0022/C2",
           "field": "occurrence",
-          "statement": "3 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "3 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615291791, 615291792, 615291795"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615291791 [Carex stenophylla Wahlenb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64020; zone Z6 (Braldu; see SCOPE.md) | GBIF 615291792 [Carex stenophylla Wahlenb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64028; zone Z6 (Braldu; see SCOPE.md) | GBIF 615291795 [Carex stenophylla Wahlenb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64004; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615291791 [Carex stenophylla Wahlenb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64020; zone Z6 (Braldu; see SCOPE.md) | GBIF 615291792 [Carex stenophylla Wahlenb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64028; zone Z6 (Braldu; see SCOPE.md) | GBIF 615291795 [Carex stenophylla Wahlenb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64004; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -3976,15 +3976,15 @@
         {
           "id": "SA-PLA-0037/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615409966"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615409966 [Stipa caucasica subsp. glareosa (P.A.Smirn.) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64009; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615409966 [Stipa caucasica subsp. glareosa (P.A.Smirn.) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64009; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -4080,15 +4080,15 @@
         {
           "id": "SA-PLA-0038/C3",
           "field": "occurrence",
-          "statement": "3 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "3 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615410795, 615410798, 615410799"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615410795 [Stipa purpurea Griseb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64043; zone Z6 (Braldu; see SCOPE.md) | GBIF 615410798 [Stipa purpurea Griseb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64026; zone Z6 (Braldu; see SCOPE.md) | GBIF 615410799 [Stipa purpurea Griseb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4200 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64038; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615410795 [Stipa purpurea Griseb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64043; zone Z6 (Braldu; see SCOPE.md) | GBIF 615410798 [Stipa purpurea Griseb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64026; zone Z6 (Braldu; see SCOPE.md) | GBIF 615410799 [Stipa purpurea Griseb.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4200 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64038; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -5068,15 +5068,15 @@
         {
           "id": "SA-PLA-0046/C3",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615379569"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615379569 [Potentilla pamirica Th.Wolf]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64031; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615379569 [Potentilla pamirica Th.Wolf]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64031; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -5748,15 +5748,15 @@
         {
           "id": "SA-PLA-0052/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615262637"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615262637 [Allium przewalskianum Regel]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64014; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615262637 [Allium przewalskianum Regel]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64014; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -6545,15 +6545,15 @@
         {
           "id": "SA-PLA-0062/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615259792"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615259792 [Ajania fruticulosa (Ledeb.) Poljakov]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63998; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615259792 [Ajania fruticulosa (Ledeb.) Poljakov]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63998; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -7137,15 +7137,15 @@
         {
           "id": "SA-PLA-0069/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615271195"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615271195 [Artemisia macrocephala Jacquem. ex Besser]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64005; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615271195 [Artemisia macrocephala Jacquem. ex Besser]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64005; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -8353,15 +8353,15 @@
         {
           "id": "SA-PLA-0084/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615412587"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615412587 [Tanacetum pyrethroides (Kar. & Kir.) Sch.Bip.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64032; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615412587 [Tanacetum pyrethroides (Kar. & Kir.) Sch.Bip.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64032; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -9556,15 +9556,15 @@
         {
           "id": "SA-PLA-0099/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615269898"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615269898 [Arnebia guttata Bunge]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64019; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615269898 [Arnebia guttata Bunge]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64019; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -10982,15 +10982,15 @@
         {
           "id": "SA-PLA-0116/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615404550"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615404550 [Silene moorcroftiana Benth.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63999; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615404550 [Silene moorcroftiana Benth.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63999; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -12883,15 +12883,15 @@
         {
           "id": "SA-PLA-0138/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615278710"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615278710 [Astragalus tibetanus Benth. ex Bunge]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64027; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615278710 [Astragalus tibetanus Benth. ex Bunge]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64027; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -13076,15 +13076,15 @@
         {
           "id": "SA-PLA-0140/C3",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615297357"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615297357 [Cicer microphyllum Royle ex Benth.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64022; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615297357 [Cicer microphyllum Royle ex Benth.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64022; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         },
         {
           "id": "SA-PLA-0140/C4",
@@ -13425,15 +13425,15 @@
         {
           "id": "SA-PLA-0144/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615364108"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615364108 [Oxytropis microphylla (Pall.) DC.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64008; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615364108 [Oxytropis microphylla (Pall.) DC.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64008; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -13592,15 +13592,15 @@
         {
           "id": "SA-PLA-0146/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615364109"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615364109 [Oxytropis poncinsii Franch.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63997; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615364109 [Oxytropis poncinsii Franch.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63997; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -14077,15 +14077,15 @@
         {
           "id": "SA-PLA-0152/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615327223"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615327223 [Gentianella stoliczkae (C.B.Clarke) Holub]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64006; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615327223 [Gentianella stoliczkae (C.B.Clarke) Holub]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64006; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -14172,15 +14172,15 @@
         {
           "id": "SA-PLA-0153/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615327222"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615327222 [Gentianopsis vvedenskyi (Grossh.) Pissjauk.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64007; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615327222 [Gentianopsis vvedenskyi (Grossh.) Pissjauk.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64007; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -14339,15 +14339,15 @@
         {
           "id": "SA-PLA-0155/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615312200"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615312200 [Dracocephalum heterophyllum Benth.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64017; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615312200 [Dracocephalum heterophyllum Benth.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64017; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -15985,15 +15985,15 @@
         {
           "id": "SA-PLA-0174/C2",
           "field": "occurrence",
-          "statement": "2 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "2 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615314173, 615314177"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615314173 [Elymus canaliculatus (Nevski) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64024; zone Z6 (Braldu; see SCOPE.md) | GBIF 615314177 [Elymus canaliculatus (Nevski) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64015; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615314173 [Elymus canaliculatus (Nevski) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64024; zone Z6 (Braldu; see SCOPE.md) | GBIF 615314177 [Elymus canaliculatus (Nevski) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64015; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -16555,15 +16555,15 @@
         {
           "id": "SA-PLA-0181/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615350272"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615350272 [Leymus secalinus (Georgi) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64000; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615350272 [Leymus secalinus (Georgi) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64000; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -16889,15 +16889,15 @@
         {
           "id": "SA-PLA-0185/C2",
           "field": "occurrence",
-          "statement": "5 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "5 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615373505, 615373510, 615373511, 615373512, 615373517"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615373505 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64044; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373510 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64029; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373511 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64033; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373512 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64035; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373517 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64042; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615373505 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64044; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373510 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64029; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373511 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64033; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373512 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64035; zone Z6 (Braldu; see SCOPE.md) | GBIF 615373517 [Poa attenuata Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64042; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -17331,15 +17331,15 @@
         {
           "id": "SA-PLA-0190/C2",
           "field": "occurrence",
-          "statement": "3 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "3 specimen records from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615409967, 615409969, 615409970"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615409967 [Stipa caucasica subsp. caucasica]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64011; zone Z6 (Braldu; see SCOPE.md) | GBIF 615409969 [Stipa caucasica subsp. caucasica]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63995; zone Z6 (Braldu; see SCOPE.md) | GBIF 615409970 [Stipa caucasica subsp. caucasica]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-63996; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615409967 [Stipa caucasica subsp. caucasica]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3900 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64011; zone Z6 (Braldu; see SCOPE.md) | GBIF 615409969 [Stipa caucasica subsp. caucasica]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63995; zone Z6 (Braldu; see SCOPE.md) | GBIF 615409970 [Stipa caucasica subsp. caucasica]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-63996; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -17498,15 +17498,15 @@
         {
           "id": "SA-PLA-0192/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615410797"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615410797 [Stipa orientalis Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64021; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615410797 [Stipa orientalis Trin.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4100 m); G.&S.Miehe (Coll. LI), 1991; cat. GMBA-HUP-64021; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -18178,15 +18178,15 @@
         {
           "id": "SA-PLA-0199/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615381604"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615381604 [Primula pamirica Fed.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64001; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615381604 [Primula pamirica Fed.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64001; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -20486,21 +20486,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: unplaced",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0225/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615269922"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615269922 [Artemisia compacta Fisch. ex Besser]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63994; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615269922 [Artemisia compacta Fisch. ex Besser]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-63994; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -22660,21 +22660,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0245/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615277807"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615277807 [Astragalus nivalis Kar. & Kir.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64025; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615277807 [Astragalus nivalis Kar. & Kir.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64025; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -23541,21 +23541,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0253/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (undated), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (undated), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615360875"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615360875 [Nitraria schoberi L.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3850 m); G.&S.Miehe (Coll. GOET), year unknown; cat. GMBA-HUP-64039; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615360875 [Nitraria schoberi L.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3850 m); G.&S.Miehe (Coll. GOET), year unknown; cat. GMBA-HUP-64039; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -23624,21 +23624,21 @@
           }
         ]
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0254/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615317192"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615317192 [Epilobium latifolium f. latifolium]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4200 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64036; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615317192 [Epilobium latifolium f. latifolium]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4200 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64036; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -24042,21 +24042,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0258/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (undated), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (undated), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615314178"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615314178 [Elymus dentatus (Hook.f.) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. LI), year unknown; cat. GMBA-HUP-64040; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615314178 [Elymus dentatus (Hook.f.) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. LI), year unknown; cat. GMBA-HUP-64040; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -24125,21 +24125,21 @@
           }
         ]
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0259/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615333943"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615333943 [Hordeum brevisubulatum subsp. turkestanicum (Nevski) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64003; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615333943 [Hordeum brevisubulatum subsp. turkestanicum (Nevski) Tzvelev]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64003; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -24203,21 +24203,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0260/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (undated), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (undated), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615371304"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615371304 [Piptatherum gracile Mez]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), year unknown; cat. GMBA-HUP-64041; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615371304 [Piptatherum gracile Mez]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4000 m); G.&S.Miehe (Coll. GOET), year unknown; cat. GMBA-HUP-64041; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -24385,21 +24385,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0262/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0014",
               "locator": "GBIF occurrence 6193104349"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 6193104349 [Stipa roborowskyi Roshev.]: '(Karakorum) Upper Bradlu tributary, above Chikor' (36.383, 75.383); G. & S. Miehe, 1991; cat. -; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 6193104349 [Stipa roborowskyi Roshev.]: '(Karakorum) Upper Bradlu tributary, above Chikor' (36.383, 75.383); G. & S. Miehe, 1991; cat. -; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -24463,21 +24463,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0263/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615411438"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615411438 [Stipa subsessiliflora (Rupr.) Roshev.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64018; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615411438 [Stipa subsessiliflora (Rupr.) Roshev.]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64018; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -24626,8 +24626,8 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0265/C1",
@@ -24645,15 +24645,15 @@
         {
           "id": "SA-PLA-0265/C2",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615386650"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615386650 [Rheum spiciforme Royle]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64034; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615386650 [Rheum spiciforme Royle]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4410 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64034; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         },
         {
           "id": "SA-PLA-0265/C3",
@@ -25203,21 +25203,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0271/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615294631"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615294631 [Chamaerhodos sabulosa Bunge]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64016; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615294631 [Chamaerhodos sabulosa Bunge]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4050 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64016; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -25489,21 +25489,21 @@
           }
         ]
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0274/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615378229"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615378229 [Potentilla bifurca subsp. orientalis (Juz.) Soják]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64023; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615378229 [Potentilla bifurca subsp. orientalis (Juz.) Soják]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 4220 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64023; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {
@@ -25772,21 +25772,21 @@
         "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: unplaced",
         "synonyms": []
       },
-      "evidence_level": 4,
-      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed.",
+      "evidence_level": 2,
+      "occurrence_summary": "Recorded only outside the defined Shimshal zones (Khunjerab National Park and/or the Braldu side); occurrence in Shimshal is plausible but unconfirmed. (Upgraded to Level 2 on the basis of 1991 specimens from the Shimshal Braldu grazing grounds, zone Z4.)",
       "claims": [
         {
           "id": "SA-PLA-0277/C1",
           "field": "occurrence",
-          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; treated as Z6 (Braldu side) under SCOPE.md, so not counted as a Shimshal record.",
-          "level": 4,
+          "statement": "1 specimen record from the upper Braldu tributary above Chikor (1991), east of the Shimshal Pass; Shimshal Braldu grazing grounds (Chikar/Chikor), zone Z4 under the refined SCOPE.md (v2).",
+          "level": 2,
           "sources": [
             {
               "source": "S-FLO-0008",
               "locator": "GBIF occurrence 615392617"
             }
           ],
-          "notes": "Braldu is reported to be used for Shimshali grazing; if the geography research assigns it to Z4 these records would become Level 2. HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615392617 [Salix schugnanica Goerz]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64002; zone Z6 (Braldu; see SCOPE.md)"
+          "notes": "HUP coordinates (36.38 N, 75.38 E, ±10 km) appear generalised. GBIF 615392617 [Salix schugnanica Goerz]: 'Braldu tributary Upper, Chikor ; Braldu/Northern Areas' (36.38, 75.38 ±10000 m, 3800 m); G.&S.Miehe (Coll. GOET), 1991; cat. GMBA-HUP-64002; zone Z6 (Braldu; see SCOPE.md) Reclassified Z6→Z4 (Level 4→2) during integration, 2026-12-14, after SCOPE.md v2 placed the Shimshal Braldu grazing grounds in Z4."
         }
       ],
       "attributes": {

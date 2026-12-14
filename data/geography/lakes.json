@@ -68,27 +68,37 @@
         {
           "id": "SA-LAK-0001/C4",
           "field": "occurrence",
-          "statement": "The 'Shimshal Pamir Lakes' were the subject of a 2012 survey paper proposing them as a high-altitude wetland site for China-Pakistan transboundary collaboration (title and citation only seen).",
-          "level": 5,
+          "statement": "Khan et al. (2012) surveyed the 'Shimshal Pamir Lakes' as a prospective high-altitude wetland site for China–Pakistan transboundary collaboration. They state that the Shimshal-Pamir Lake, 'locally called Shuvorth', covers 32 km² at 4,755 m asl, about 40 km north-west of Shimshal village; the study area ran c. 50 km from the village, 3,078–4,731 m.",
+          "level": 1,
           "sources": [
             {
-              "source": "S-GEO-0010",
-              "locator": "title"
+              "source": "S-FAU-0500",
+              "locator": "p. 2, 'Study area' (full text verified during integration 2026-12-14)"
             }
           ],
-          "notes": "Area (32 km2 vs 29 ha), elevation (4,755 m) and the local name 'Shuvorth' attributed to this or related WWF reports were seen only in search-engine snippets and are NOT accepted; the 29 ha figure is consistent in magnitude with the largest OSM polygon (~28.5 ha), the 32 km2 figure is not."
+          "notes": "Full text read during integration. Internal and external inconsistencies preserved: (a) 32 km² is ~100× the largest OSM-mapped lake (~28.5 ha) and may refer to a wider wetland/catchment; (b) the lake is north-EAST of the village on maps, not north-west; (c) lake elevation 4,755 m exceeds the paper's own study-area maximum of 4,731 m. The '29 ha' figure seen in search snippets does not appear in this paper and is not accepted."
         }
       ],
       "attributes": {
         "feature_type": "lake",
-        "alt_names": [],
+        "alt_names": [
+          {
+            "name": "Shuvorth",
+            "note": "'locally called Shuvorth' — Khan et al. 2012 p. 2; possibly the same name as the pasture/settlement Shuwert; spelling and referent need local confirmation",
+            "claim": "SA-LAK-0001/C4"
+          }
+        ],
         "coordinates": {
           "lat": 36.4395,
           "lon": 75.6858,
           "precision": "approximate",
           "claim": "SA-LAK-0001/C2"
         },
-        "elevation_m": null,
+        "elevation_m": {
+          "value": 4755,
+          "source_claim": "SA-LAK-0001/C4",
+          "date": "2012 publication (survey 2009/2010)"
+        },
         "location_description": "Lakes in the meadow below the crest of the Shimshal Pass, Shimshal Pamir.",
         "parent_features": [],
         "adjacent_features": [
@@ -103,6 +113,13 @@
             "unit": "ha",
             "date_measured": "OSM data retrieved 2026-12-14 (imagery date unknown)",
             "claim": "SA-LAK-0001/C2"
+          },
+          {
+            "quantity": "lake area as stated by Khan et al. 2012 (conflicts with OSM; see claim notes)",
+            "value": 32,
+            "unit": "km2",
+            "date_measured": "survey 2009 or 2010 (sources disagree), published 2012",
+            "claim": "SA-LAK-0001/C4"
           }
         ],
         "drainage": "No visible surface outflow (Schomberg 1934); lies on the Pamir-i-Tang (Indus) side just below the watershed according to OSM positions. Needs verification.",
@@ -116,12 +133,12 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.elevation_m",
         "names.wakhi"
       ],
       "needs_local_confirmation": [
-        "Local (Wakhi) name(s) of the lakes - 'Shuvorth' seen only in an unverified snippet",
-        "Surface outflow direction"
+        "Local name 'Shuvorth' (Khan et al. 2012) — is it the lakes' own name or the nearby pasture Shuwert?",
+        "Surface outflow direction",
+        "True lake area: 32 km² (Khan et al. 2012) vs ~28.5 ha largest mapped water body (OSM)"
       ],
       "merged_ids": [],
       "notes": ""
