@@ -90,3 +90,24 @@ Research agents could not read these pages (bot checks, logins, paywalls or apps
 | stories | https://complete.bioone.org/journals/arctic-antarctic-and-alpine-research/volume-40/issue-1/1523-0430(07-009)[YANG]2.0.CO;2/... (Yang, Körner & Sun 2008, Saussurea medusa pubescence) | Field measurements of how woolly hairs warm Saussurea medusa flower heads (search snippet: about 5.9 K above air temperature) | Fetch returned an empty page. The Basel edoc mirror returned HTML instead of a PDF, and openpolar.no returned an Anubis bot-protection "Access Denied" page. Not used; snippet only. |
 | stories | https://edoc.unibas.ch/8573/1/... | Same Yang et al. 2008 PDF (institutional repository) | Returned an HTML page (likely a bot check) instead of the PDF. |
 | stories | https://openpolar.no/Record/ftunivbasel:oai:edoc.unibas.ch:8573 | Record or abstract for Yang et al. 2008 | Anubis bot-protection "Access Denied". |
+
+## Brave pass, 2026-12-14 (read through Claude in Chrome in the owner's Brave browser)
+| Page | Result | Notes file |
+|---|---|---|
+| Rashid et al. 2023 (Wiley csp2.12951) | Full text read | research/manual/rashid-2023-depredation.md |
+| Cook & Butz 2011 (BioOne MRD 31(1)) | Full text read (via DOI; old link was dead) | research/manual/cook-butz-2011-road.md |
+| Khattak et al. 2020 blue sheep (researcherslinks) | Full text read | research/manual/khattak-2020-blue-sheep.md |
+| Butz & Cook 2020 road book (Brock repository) | Part 1 introduction read (full book 269 MB) | research/manual/butz-cook-2020-road-book.md |
+| BMC 2023 expedition PDF | Read (direct download) | research/manual/bmc-2023-expedition.md |
+| IUCN snow leopard | Read | research/manual/iucn-snow-leopard.md |
+| BirdLife factsheets (5 threatened birds) | Read; categories confirmed, years added | research/manual/birdlife-redlist-2026-12.md |
+| Hawkes 2013 bar-headed geese (PMC) | Read; one story sentence corrected | research/manual/hawkes-2013-bar-headed-geese.md |
+| Kreutzmann 2003 (Wiley) | Abstract only — full text needs a library login | research/manual/kreutzmann-2003.md |
+| Mindat search | Loaded; no Shimshal mineral locality exists | — |
+| Din et al. 2019 (ScienceDirect) | CAPTCHA — not bypassed; owner can open it by hand | — |
+| eFloras (Flora of Pakistan) | Site firewall blocked the browser after a few requests; stopped | — |
+| Ecography 2025 snow leopard (ecog.08074) | 404 — the DOI recorded by the agent is wrong | — |
+| SummitPost Harjoldur Sar | Page deleted | — |
+| ELP Wakhi (endangeredlanguages.com) | 404 | — |
+| UNESCO WAL Wakhi | Site error (500) | — |
+| ITU 1994 geological map | Not tried: image viewer only; reading map units by eye is not reliable data | — |

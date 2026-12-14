@@ -4,15 +4,15 @@
 
 | Level | Meaning | Entries |
 |---|---|---|
-| 1 | Scientifically documented | 24 |
+| 1 | Scientifically documented | 31 |
 | 2 | Verified local observation | 0 |
 | 3 | Community reported | 0 |
 | 4 | Probable occurrence | 0 |
 | 5 | Unverified | 0 |
-| | **Total listed** | **24** |
-| | **Confirmed (L1–2)** | **24** |
+| | **Total listed** | **31** |
+| | **Confirmed (L1–2)** | **31** |
 
-## Mineral (13)
+## Mineral (14)
 
 ### Level 1 — Scientifically documented
 
@@ -236,6 +236,32 @@ General references: Barthelmy n.d. [S-MIN-0010]
 
 *Missing information:* names.wakhi, names.urdu, attributes.physical
 
+#### Plagioclase (sodic, 'acid plagioclase') — *plagioclase*
+`SA-MIN-0015` · **Level 1 — Scientifically documented** · mineral / feldspar (plagioclase series)
+
+> Recorded as detrital and relic grains in Shimshal valley rocks (Casnedi & Nicora 1985; Gaetani et al. 1995).
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** mineral
+- **Formula:** (Na,Ca)(Si,Al)4O8 (oligoclase; sodic end of the plagioclase series)
+- **Crystal system:** Triclinic
+- **Colour:** Colourless, white, grey, greenish (oligoclase, webmineral)
+- **Lustre:** Vitreous
+- **Physical:** Two good cleavages at nearly right angles (webmineral, oligoclase).
+- **Formation process:** Detrital grains from eroded granitic/crystalline rocks; primary mineral of the dykes, later altered.
+- **Associated rocks:** sandstone; slate; dyke rock
+
+**Evidence and claims**
+
+- L1 · *occurrence* — Acid (sodium-rich) plagioclase is one of the detrital grains, with quartz, zircon and tourmaline, in the sandstones of the Shimshal Slates. <sub>(Casnedi 1985 [S-MIN-0001], p. 465)</sub>
+- L1 · *occurrence* — Relics of strongly altered plagioclase survive locally in the hydrothermally altered dykes that cut the Shimshal Slates. <sub>(Casnedi 1985 [S-MIN-0001], p. 466)</sub>
+- L1 · *occurrence* — Subarkose sandstones with plagioclase occur along the gully from the Shimshal bridge up to Zardgar Bin. <sub>(Gaetani 1995 [S-MIN-0003], p. 133)</sub>
+
+General references: Barthelmy n.d. [S-MIN-0010]
+
+*Missing information:* names.wakhi, names.urdu, attributes.mohs
+
 #### Pyrite (detrital, auriferous) — *FeS2*
 `SA-MIN-0002` · **Level 1 — Scientifically documented** · mineral / sulphide
 
@@ -360,6 +386,7 @@ General references: Barthelmy n.d. [S-MIN-0010]
 
 - L1 · *occurrence* — Placer gold deposits are reported from the Shimshal Valley; gold is carried in detrital auriferous pyrite (up to c. 1700 ppm Au by electron microprobe). <sub>(Alam 2023 [S-MIN-0005], Abstract)</sub>
 - L1 · *provenance* — The authors link the gold mineralisation to the Hunza Plutonic Unit (Karakorum Axial Batholith) in the valley's catchment, on Co/Ni, Mo/Ni ratios and detrital-zircon U-Pb data; sulphur isotopes suggest a magmatic sulphur source. <sub>(Alam 2023 [S-MIN-0005], Abstract)</sub>
+- L1 · *history* — In June 1934 Schomberg travelled with two gold washers who said the water of the Shimshal river was then too high for gold washing; later they reported that they had tried the streams by the Shimshal Pass and found very little gold. <sub>(Schomberg 1936 [S-GEO-0003], pp. 35-36, 72)</sub>
 - L4 · *occurrence* — Placer concentrate collected along the stretch 'from Passu to Shimshal' was used in a gold-extraction (amalgamation/cyanidation) test, yielding 10.24 g/t Au and 22 g/t Ag in the extracted product. <sub>(Alam 2019 [S-MIN-0006], Abstract)</sub>
 - L5 · *community_report* — A 2024 local opinion piece reports rumours of 'minerals and gold' in Shimshal and says exploration leases were granted for an area upstream of the village at the confluence of the Yazghil and Khurdopin glaciers, without laboratory verification. <sub>(Saka 2024 [S-MIN-0009], Article text (summary fetch))</sub>
 
@@ -369,7 +396,7 @@ General references: Barthelmy n.d. [S-MIN-0010]
 
 *Missing information:* names.wakhi, names.urdu, attributes.physical, attributes.local_sites
 
-## Rock (10)
+## Rock (16)
 
 ### Level 1 — Scientifically documented
 
@@ -409,6 +436,23 @@ General references: Barthelmy n.d. [S-MIN-0010]
 
 *Missing information:* names.wakhi, names.urdu, attributes.colour, attributes.physical
 
+#### Dolomitic breccia — *dolomitic breccia*
+`SA-ROC-0013` · **Level 1 — Scientifically documented** · rock / sedimentary/tectonic breccia
+
+> Recorded in the Karum Kush Dolomites (Casnedi & Nicora 1985).
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** rock
+- **Formation process:** Broken angular fragments of dolomite cemented together; the source does not state whether the breccia is sedimentary or tectonic.
+- **Associated rocks:** dolostone; dyke rock
+
+**Evidence and claims**
+
+- L1 · *occurrence* — A dolomitic breccia occurs in the Karum Kush Dolomites along the Shimshal River, photographed beside a vertical dyke (point 3 of the authors' sketch map). <sub>(Casnedi 1985 [S-MIN-0001], Fig. 3b, p. 467)</sub>
+
+*Missing information:* names.wakhi, names.urdu, attributes.physical, attributes.colour
+
 #### Dolostone (dolomite rock) — *dolostone*
 `SA-ROC-0002` · **Level 1 — Scientifically documented** · rock / sedimentary carbonate
 
@@ -427,6 +471,23 @@ General references: Barthelmy n.d. [S-MIN-0010]
 **Images.** [photograph](https://commons.wikimedia.org/wiki/File:Dolomite_Morocco.jpg) by The original uploader was Dlloyd at English Wikipedia. (CC BY-SA 3.0, reference only)
 
 *Missing information:* names.wakhi, names.urdu, attributes.colour, attributes.physical
+
+#### Gneiss (as pebbles) — *gneiss*
+`SA-ROC-0016` · **Level 1 — Scientifically documented** · rock / metamorphic (clasts)
+
+> Recorded only as pebbles in Gircha Formation conglomerates (Gaetani et al. 1995).
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** rock
+- **Formation process:** Banded high-grade metamorphic rock, eroded from an older basement and redeposited as pebbles.
+- **Associated rocks:** conglomerate; sandstone
+
+**Evidence and claims**
+
+- L1 · *occurrence* — Conglomerate beds in the Gircha Formation include granitoid and gneissic pebbles further to the south in Shimshal. <sub>(Gaetani 1995 [S-MIN-0003], p. 113)</sub>
+
+*Missing information:* names.wakhi, names.urdu, attributes.physical, attributes.colour
 
 #### Granite (Shimshal Pass granitic bodies) — *granite*
 `SA-ROC-0008` · **Level 1 — Scientifically documented** · rock / plutonic igneous
@@ -506,6 +567,25 @@ General references: Barthelmy n.d. [S-MIN-0010]
 
 *Missing information:* names.wakhi, names.urdu, attributes.colour, attributes.physical
 
+#### Marl — *marl*
+`SA-ROC-0012` · **Level 1 — Scientifically documented** · rock / sedimentary (mixed carbonate-clay)
+
+> Recorded in the Karum Kush Dolomites section and the Lupghar Formation in the Shimshal valley.
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** rock
+- **Colour:** Green (in the Karum Kush section)
+- **Formation process:** Mixed lime mud and clay deposited in a shallow sea.
+- **Associated rocks:** limestone; dolostone; shale
+
+**Evidence and claims**
+
+- L1 · *occurrence* — In the partial section of the Karum Kush Dolomites along the Shimshal River, nodular limestones and limestones with green marls occur between massive dolomites. <sub>(Casnedi 1985 [S-MIN-0001], Fig. 3, p. 467)</sub>
+- L1 · *occurrence* — Member 2 of the Lupghar Formation, a mixed unit of limestones separated by marls and shales, is about 130 m thick in the Shimshal valley. <sub>(Gaetani 1995 [S-MIN-0003], p. 133)</sub>
+
+*Missing information:* names.wakhi, names.urdu, attributes.physical
+
 #### Phyllite (contact and low-grade metapelite) — *phyllite*
 `SA-ROC-0009` · **Level 1 — Scientifically documented** · rock / metamorphic
 
@@ -525,6 +605,24 @@ General references: Barthelmy n.d. [S-MIN-0010]
 **Images.** [photograph](https://commons.wikimedia.org/wiki/File:PhylliteUSGOV.jpg) by See Commons file page (Public domain, reference only)
 
 *Missing information:* names.wakhi, names.urdu, attributes.colour, attributes.physical
+
+#### Quartzite — *quartzite*
+`SA-ROC-0015` · **Level 1 — Scientifically documented** · rock / metamorphic / quartz-rich clastic
+
+> Recorded in the Pasu Slates and lower-valley slates.
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** rock
+- **Formation process:** Quartz-rich sandstone hardened by recrystallisation.
+- **Associated rocks:** slate; limestone
+
+**Evidence and claims**
+
+- L1 · *occurrence* — The Pasu Slates, which reach the mouth of the Shimshal valley, are slates with intercalations of limestones and quartzites. <sub>(Casnedi 1985 [S-MIN-0001], p. 468)</sub>
+- L1 · *occurrence* — Quartzitic layers in the lower Shimshal valley slates show boudinage (stretched into sausage-like pieces). <sub>(Zanchi 1994 [S-MIN-0002], p. 129)</sub>
+
+*Missing information:* names.wakhi, names.urdu, attributes.physical, attributes.colour
 
 #### Sandstone (quartzarenite / subarkose) — *sandstone*
 `SA-ROC-0005` · **Level 1 — Scientifically documented** · rock / clastic sedimentary
@@ -546,6 +644,24 @@ General references: Barthelmy n.d. [S-MIN-0010]
 
 *Missing information:* names.wakhi, names.urdu, attributes.colour, attributes.physical
 
+#### Siltstone — *siltstone*
+`SA-ROC-0011` · **Level 1 — Scientifically documented** · rock / clastic sedimentary
+
+> Recorded in the Shimshal Slates and the Panjshah Formation at Lupghar.
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** rock
+- **Formation process:** Fine silt deposited by dilute turbidity currents on a deep sea floor, or on a shallow shelf.
+- **Associated rocks:** slate; sandstone; shale
+
+**Evidence and claims**
+
+- L1 · *occurrence* — The Shimshal Slates consist of black shales slightly metamorphosed into slates, with siltstones and fine sandstones in thin repeated (turbidite) sequences. <sub>(Casnedi 1985 [S-MIN-0001], p. 465)</sub>
+- L1 · *occurrence* — Bioturbated, locally fossiliferous quartz-rich siltstones prevail in Member 1 of the Panjshah Formation in the Lupghar area. <sub>(Gaetani 1995 [S-MIN-0003], p. 133)</sub>
+
+*Missing information:* names.wakhi, names.urdu, attributes.physical, attributes.colour
+
 #### Slate — *slate*
 `SA-ROC-0001` · **Level 1 — Scientifically documented** · rock / low-grade metamorphic
 
@@ -566,4 +682,21 @@ General references: Barthelmy n.d. [S-MIN-0010]
 **Images.** [photograph](https://commons.wikimedia.org/wiki/File:SlateUSGOV.jpg) by See Commons file page (Public domain, reference only)
 
 *Missing information:* names.wakhi, names.urdu, attributes.colour, attributes.physical
+
+#### Stromatolitic dolomite (stromatolites) — *stromatolitic dolomite*
+`SA-ROC-0014` · **Level 1 — Scientifically documented** · rock / biogenic sedimentary carbonate
+
+> Recorded in the Karum Kush Dolomites section (Casnedi & Nicora 1985).
+
+**Names.** Wakhi: not documented · Urdu: not documented
+
+- **Type:** rock
+- **Formation process:** Layered mats built by microbes in shallow, warm water, later turned to dolomite.
+- **Associated rocks:** dolostone; limestone
+
+**Evidence and claims**
+
+- L1 · *occurrence* — Stromatolites ('stromatoliths') are marked within massive dolomites in the partial section of the Karum Kush Dolomites along the Shimshal River. <sub>(Casnedi 1985 [S-MIN-0001], Fig. 3, p. 467)</sub>
+
+*Missing information:* names.wakhi, names.urdu, attributes.physical, attributes.colour
 

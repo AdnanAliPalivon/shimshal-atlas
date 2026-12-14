@@ -109,10 +109,23 @@
             }
           ],
           "notes": "Community claim; not independently verified."
+        },
+        {
+          "id": "SA-CUL-0001/C8",
+          "field": "history",
+          "statement": "Butz and Cook (2020) report that all Shimshalis descend from, or married descendants of, Mamu Shah, who settled the area about 14 generations ago.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction), p. 1"
+            }
+          ],
+          "notes": "Spelled 'Mamu Shah' in this source; the same founding figure as Mamusing / Mamu Singh. Agrees with the 14 generations of C2; differs from 17 (C1) and 11 (C5)."
         }
       ],
       "attributes": {
-        "description": "A founding tradition shared across Shimshal: an ancestor, Mamusing (also written Mamu Singh), came with his wife, reopened an old channel and began the village; his son Sher won the Pamir pastures. The tradition is told in songs, stories and festival skits and is used as a charter for land rights.",
+        "description": "A founding tradition shared across Shimshal: an ancestor, Mamusing (also written Mamu Singh or Mamu Shah), came with his wife, reopened an old channel and began the village; his son Sher won the Pamir pastures. The tradition is told in songs, stories and festival skits and is used as a charter for land rights.",
         "when": "Told as happening several centuries ago (11, 14, 15 or 17 generations depending on the version)",
         "where": "Shimshal village (Z1); the story also involves Avgarch/Avgarchi (Z6) and the Pamir (Z3)",
         "how": null,
@@ -401,7 +414,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Several scholarly sources document that Shimshalis built, largely by their own communal labour with AKRSP and later government support, a jeep road linking the village to the Karakoram Highway, completed in 2003 after about 17-18 years.",
-      "summary_plain": "For hundreds of years the only way to Shimshal was a hard walk of two or three days through deep gorges. Shimshalis decided to build a road themselves, and after many years of hard work it opened in 2003. It brought new chances and new worries.",
+      "summary_plain": "Before the road, reaching the market towns meant walking for days through deep gorges: about a week around 1970. In 1985 Shimshalis began building a road themselves, blasting and digging it out of the rock. After about 18 years of hard work it opened to jeeps in 2003. It brought new chances and new worries.",
       "claims": [
         {
           "id": "SA-CUL-0004/C1",
@@ -493,15 +506,106 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0004/C8",
+          "field": "history",
+          "statement": "Around 1970 the walk with heavy loads from Shimshal to neighbouring Hunza villages took about a week; by the early 1980s new bridges and a better footpath had cut it to about four days.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'The road to Shimshal'"
+            }
+          ],
+          "notes": "Butz and Cook (2020) give the same picture: a week's walk plus pony track in 1970, four days by the early 1980s."
+        },
+        {
+          "id": "SA-CUL-0004/C9",
+          "field": "history",
+          "statement": "The community began building its own link road from the Karakoram Highway in 1985. By 1988 it reached about 10 km, and the fastest local walkers then needed about 20 hours to get from the village to the highway.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'The road to Shimshal'"
+            }
+          ],
+          "notes": "Start year 1985 differs from Fontanari's 1982 (C4); both kept."
+        },
+        {
+          "id": "SA-CUL-0004/C10",
+          "field": "history",
+          "statement": "The road took 18 years to finish, with help from the district government and development agencies, and opened in November 2003; the drive from the highway then took about four hours, and a round trip to Gilgit became possible in a day.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'The road to Shimshal'"
+            }
+          ],
+          "notes": "Drive time differs from Butz and Cook (2020): under three hours (C11)."
+        },
+        {
+          "id": "SA-CUL-0004/C11",
+          "field": "history",
+          "statement": "Butz and Cook (2020) state that the road was begun in 1985 and built over 18 years with help from government and NGOs, mainly AKRSP; villagers blasted and dug it out of rock and across landslides, often on stretches that government contractors thought too dangerous. It opened to vehicles in autumn 2003; the trip from the highway took under three hours, and a jeep service soon made a round trip to Aliabad or Gilgit possible in a long day. The old footpath to the highway was about 60 km.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction), p. 1; abstract"
+            }
+          ],
+          "notes": "Length about 60 km here; other sources give 40 km (C5), 53 km (C3) or 62 km (Khan 2012). Kept, not reconciled."
+        },
+        {
+          "id": "SA-CUL-0004/C12",
+          "field": "history",
+          "statement": "In January 2010 the Attabad landslide dammed the Hunza River; the lake drowned 23 km of the Karakoram Highway and cut Shimshal and about 20,000 other people of Gojal off from the south. Boats carried people across the lake between Husseini and Attabad until the highway link was restored through tunnels in autumn 2015.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction), pp. 1-2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-CUL-0004/C13",
+          "field": "change",
+          "statement": "After the road opened, Shimshal gained an English-medium high school, a hotel, a guesthouse, shops and piped drinking water; solar panels lit most houses, and people travelled more to hospitals, which improved care for women in pregnancy and birth. As of 2011 there was still no hospital in the village.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'The road to Shimshal'"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-CUL-0004/C14",
+          "field": "change",
+          "statement": "Oral testimonies recorded in 2000-2002 show mixed hopes and worries about the road: more income and opportunity and easier travel for women, but fears of less mutual help, changing customs and new risks. Women took on more farm work as men earned cash outside the village.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "sections on the testimonies and 'Narratives of accessibility'"
+            }
+          ],
+          "notes": "Based on the Panos oral-testimony project (60 people interviewed by December 2002; 35 testimonies published as Mountain Voices, S-CUL-0002). Narrators are not named in the atlas."
         }
       ],
       "attributes": {
         "description": "Shimshal's isolation shaped its self-reliance. The community lobbied for a road from the 1980s, then built much of it themselves as voluntary communal work, with AKRSP aid and later contractors; it opened to jeeps in 2003. A daily jeep service followed (from 2005 according to Abidi-Habib & Lawrence).",
-        "when": "Built c. 1982/1985-2003",
+        "when": "Built 1985-2003 (Cook & Butz 2011; Butz & Cook 2020); Fontanari gives 1982-2003",
         "where": "Passu-Shimshal road along the Shimshal River gorge (Z2; see SA-ROU-0001)",
-        "how": "Voluntary labour by village men organised through Village Organisations and the volunteer corps; nomus sponsorship by families; AKRSP technical and financial support; government contractors for some sections.",
+        "how": "Villagers blasted and dug the road out of rock and across landslides, often on stretches contractors thought too dangerous (Butz & Cook 2020). Voluntary labour by village men organised through Village Organisations and the volunteer corps; nomus sponsorship by families; AKRSP technical and financial support; government contractors for some sections.",
         "meaning": "A symbol of the community's determination to shape its own future (Sökefeld 2018 p. 3).",
-        "change": "Easier travel for students and workers, more tourists and goods; concerns about individualism and loss of unity; women's mobility beyond the village affected differently from men's (Cook & Butz 2018, 2021 abstracts).",
+        "change": "Easier travel for students and workers, more tourists and goods; concerns about individualism and loss of unity; women's mobility beyond the village affected differently from men's (Cook & Butz 2018, 2021 abstracts). The January 2010 Attabad landslide lake cut the highway link to the south until it was restored through tunnels in autumn 2015 (Butz & Cook 2020).",
         "related_entries": [
           "SA-CUL-0024",
           "SA-CUL-0025",
@@ -521,7 +625,7 @@
         "names.wakhi"
       ],
       "needs_local_confirmation": [
-        "Road length (40 / 53 / 62 km) and construction start year (1982 vs 1985)"
+        "Road length (40 / 53 / 55 / 60 / 62 km) and construction start year (1982 vs 1985)"
       ],
       "merged_ids": [],
       "notes": ""
@@ -619,6 +723,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0005/C7",
+          "field": "history",
+          "statement": "Kreutzmann (2003) argues that the mountain communities of the Pamirian Knot, Wakhi farmers and Kirghiz herders, were not isolated refuges but were shaped by nearly two centuries of exchange, and that borders drawn in the late 19th century split them between Afghanistan, Tajikistan, Pakistan and China, with livestock-keeping adapting to changing politics.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-CUL-0025",
+              "locator": "abstract"
+            }
+          ],
+          "notes": "abstract_only source; capped at Level 4. Regional argument; Shimshal is not named in the abstract."
         }
       ],
       "attributes": {
@@ -662,7 +779,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Shimshal is a cluster of hamlets on terraced glacial and alluvial deposits; community sources record that a 1964 glacier-dam flood destroyed half the old clustered settlement, after which people rebuilt in a dispersed pattern.",
-      "summary_plain": "Shimshal is not one tight village but several small hamlets spread along the valley. Long ago the houses stood close together, but a big flood in 1964 washed many away. Families rebuilt more spread out, among their fields.",
+      "summary_plain": "Shimshal is not one tight village but four small villages spread along the valley, about 2,800 to 3,300 metres high. Long ago the houses stood close together, but a big flood in 1964 washed many away. Families rebuilt more spread out, among their fields.",
       "claims": [
         {
           "id": "SA-CUL-0006/C1",
@@ -744,10 +861,79 @@
             }
           ],
           "notes": "Figures from different dates and definitions; preserved, not reconciled."
+        },
+        {
+          "id": "SA-CUL-0006/C6",
+          "field": "occurrence",
+          "statement": "Shimshal has four farming villages, Farmanabad, Aminabad, Centre Shimshal and Khizerabad, between 2,800 and 3,200 m, with high pastures reaching 5,000 m and small seasonal hamlets used for farming or herding. Rashid et al. (2023) likewise list four permanent villages.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction), p. 1"
+            },
+            {
+              "source": "S-CUL-0026",
+              "locator": "Sec. 2.1.1 (citing Hameed et al. 2022)"
+            }
+          ],
+          "notes": "Height range differs from 3,000-3,300 m in C1; both kept."
+        },
+        {
+          "id": "SA-CUL-0006/C7",
+          "field": "history",
+          "statement": "Cook and Butz (2011) describe Shimshal as a farming and herding community of about 150 households at about 3,000 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'The road to Shimshal'"
+            }
+          ],
+          "notes": "Dated household figures differ between sources (C5, C8-C10); preserved, not reconciled."
+        },
+        {
+          "id": "SA-CUL-0006/C8",
+          "field": "history",
+          "statement": "Butz and Cook (2020) give Shimshal about 250 households.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction)"
+            }
+          ],
+          "notes": "Compare about 150 (C7, 2011) and 300 (C9, Ali & Khan 2007)."
+        },
+        {
+          "id": "SA-CUL-0006/C9",
+          "field": "history",
+          "statement": "Citing Ali and Khan (2007), Khattak et al. (2020) give Shimshal about 2,500 people in 300 households in four hamlets.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0027",
+              "locator": "Study area (citing Ali & Khan 2007)"
+            }
+          ],
+          "notes": "Original source not seen. Conflicts with about 150 households in 2011 (C7)."
+        },
+        {
+          "id": "SA-CUL-0006/C10",
+          "field": "history",
+          "statement": "Rashid et al. (2023) drew their 2018 sample of 80 households from 230 households in Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0026",
+              "locator": "Sec. 2.2"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
-        "description": "The permanent village: hamlets on terraces with fields, channels and houses, at c. 3,000-3,300 m.",
+        "description": "The permanent villages (Farmanabad, Aminabad, Centre Shimshal and Khizerabad): hamlets on terraces with fields, channels and houses, at c. 2,800-3,300 m.",
         "when": null,
         "where": "Shimshal village (Z1; see SA-SET-0001)",
         "how": null,
@@ -882,6 +1068,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0007/C8",
+          "field": "language",
+          "statement": "Butz and Cook (2020) describe Shimshalis as Wakhi speakers and note that Wakhi was long an unwritten language; only a few Shimshalis read or write it. Their 2020 photo book gives its captions in English, Wakhi and Urdu.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction), pp. 1, 3; abstract"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
@@ -890,7 +1089,7 @@
         "where": "Throughout Shimshal (Z1-Z4)",
         "how": null,
         "meaning": "Language carries the songs, stories, place-names and herding knowledge of the community.",
-        "change": "Concern about loss of Wakhi vocabulary and fluency among young people (testimonies, 2000); poetry, songs at school and an alphabet effort as responses.",
+        "change": "Concern about loss of Wakhi vocabulary and fluency among young people (testimonies, 2000); poetry, songs at school and an alphabet effort as responses. Wakhi was long unwritten and only a few Shimshalis read or write it (Butz & Cook 2020 p. 3).",
         "related_entries": [
           "SA-CUL-0041",
           "SA-CUL-0042"
@@ -1196,7 +1395,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Extensive herding of yaks, sheep, goats and cattle on more than three dozen pastures across about 2,700 km² is the best-documented feature of Shimshal's economy and identity.",
-      "summary_plain": "Shimshal families keep yaks, sheep and goats, and some cows. The animals spend much of the year on wide mountain pastures far from the village. Herding gives milk, butter, wool and meat, and money from selling yaks.",
+      "summary_plain": "Shimshal families keep yaks, sheep and goats, and some cows. The animals spend much of the year on wide mountain pastures far from the village. Herding gives milk, butter, wool and meat, and money from selling yaks. Sometimes wolves and snow leopards take animals, which is a hard loss for a family; strong pens and careful herding help keep the flocks safe.",
       "claims": [
         {
           "id": "SA-CUL-0010/C1",
@@ -1275,13 +1474,52 @@
             }
           ],
           "notes": "abstract_only."
+        },
+        {
+          "id": "SA-CUL-0010/C7",
+          "field": "practice",
+          "statement": "In 2018 the 80 Shimshal households surveyed held 701 yaks, 1,051 goats, 1,342 sheep, 293 cows and 25 donkeys, on average 42.7 animals per household.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0026",
+              "locator": "Table 1"
+            }
+          ],
+          "notes": "Surveyed households only (80 of 230); compare the 1995 community census in C1."
+        },
+        {
+          "id": "SA-CUL-0010/C8",
+          "field": "practice",
+          "statement": "Rashid et al. describe the pastures as lying in four directions from the villages: the Lupghar uplands to the west, Ghujerab to the north, the Yazghil uplands to the east and the Shimshal Pass uplands to the north-east. Yaks summer at the Shimshal Pass and in winter are taken further north towards the Shirilek lowlands near the Chinese border, guarded in turns by experienced male herders for three to four months. In early autumn, animals from all the villages are brought to one pasture and herded by women from different villages. The Shimshal Nature Trust manages pastures, rangeland and wildlife.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0026",
+              "locator": "Sec. 2.1.1; Fig. 2"
+            }
+          ],
+          "notes": "Shirilek = Sherelik / Sher-a Lik (SA-PAS-0010)."
+        },
+        {
+          "id": "SA-CUL-0010/C9",
+          "field": "change",
+          "statement": "Predators killed 233 animals belonging to the surveyed households in 2018 (59 yaks, 107 goats, 66 sheep, 1 cow); 76% of these households lost animals that year, a loss estimated at about 28.5% of household income. Most Shimshal losses happened in summer, when sheep and goats graze pastures without proper pens. The authors recommend better pens, careful herding, roads and other income.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0026",
+              "locator": "Table 2; Sec. 3.2.1; Sec. 3.4; Sec. 3.5; Sec. 5"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
         "description": "The second, 'dominant' pillar of combined mountain agriculture. Yaks graze the highest pastures and are sold for meat; sheep and goats give wool, milk and meat for the household; cattle are kept in the village for daily milk; donkeys were added in recent decades for carrying loads.",
         "when": "All year; summer in high pastures, winter in village pens or winter pastures",
         "where": "Pastures of the Shimshal valley, Pamir, Ghujerav and Braldu side (Z2-Z4)",
-        "how": null,
+        "how": "Summer grazing on the high pastures; in winter yaks are guarded in turns by experienced male herders; in early autumn animals from all villages are herded together by women from different villages (Rashid et al. 2023).",
         "meaning": null,
         "change": "Shift towards yaks in the late 20th century, then back towards sheep and goats; yak numbers fell by about a third by 2023 because of sales (Kreutzmann 2025 pp. 19, 21).",
         "related_entries": [
@@ -1316,7 +1554,6 @@
         "M-culture-0002"
       ],
       "missing": [
-        "attributes.how",
         "attributes.meaning"
       ],
       "needs_local_confirmation": [
@@ -1571,6 +1808,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0012/C7",
+          "field": "change",
+          "statement": "By 2005-2007 the pastures were becoming more linked with men visiting for a 'traditional' experience, while women went less.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "final section"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-CUL-0012/C8",
+          "field": "practice",
+          "statement": "In early autumn, animals from all the villages are brought to one pasture and herded by women from different villages.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0026",
+              "locator": "Sec. 2.1.1"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
@@ -1697,19 +1960,33 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0013/C6",
+          "field": "practice",
+          "statement": "Rashid et al. (2023) describe yaks being taken in winter beyond their summer grazing at the Shimshal Pass, further north towards the Shirilek lowlands near the Chinese border, and guarded in turns by experienced male herders for three to four months.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0026",
+              "locator": "Sec. 2.1.1"
+            }
+          ],
+          "notes": "Shirilek = Sherelik / Sher-a Lik (SA-PAS-0010). Three to four months here vs about seven months for the whole winter stay in C1."
         }
       ],
       "attributes": {
         "description": "A demanding rotation: a small team of men keeps the community's yaks through the winter on reserved pastures on the far side of the Shimshal Pass, then hands them back in spring and gives an account of any losses.",
         "when": "Mid-September to mid-May",
-        "where": "Winter pastures beyond the Shimshal Pass along the Braldu and Oprang rivers (Z4)",
+        "where": "Winter pastures beyond the Shimshal Pass along the Braldu and Oprang rivers (Z4); towards Shirilek (Sherelik, SA-PAS-0010) near the Chinese border",
         "how": "Rotation among yak-owning households; owners provide food and supplies; replacements can be paid.",
         "meaning": "A herder who brought the yaks through a hard winter could gain great respect (Butz 1993 p. 492).",
         "change": "From household rotation to hired winter shepherds paid through the Falahi Committee (Kreutzmann 2025 p. 23).",
         "related_entries": [
           "SA-CUL-0010",
           "SA-CUL-0014",
-          "SA-CUL-0032"
+          "SA-CUL-0032",
+          "SA-PAS-0010"
         ],
         "wakhi_terms": [
           {
@@ -3793,6 +4070,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0030/C8",
+          "field": "practice",
+          "statement": "Butz and Cook (2020) describe Shimshalis as Shia Ismaili Muslims.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0024",
+              "locator": "Part 1 (Introduction), p. 1"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
@@ -3980,7 +4270,7 @@
       },
       "evidence_level": 3,
       "occurrence_summary": "Community documents and testimonies describe traditional hunting rules (sharing game, sparing females and young) and the community's own ban on hunting from the late 1990s.",
-      "summary_plain": "In the past some Shimshalis hunted ibex and blue sheep, but with strict rules. Hunters shared the meat with everyone and never shot mothers or babies. In the 1990s the community decided by itself to stop hunting to protect the animals.",
+      "summary_plain": "In the past some Shimshalis hunted ibex and blue sheep, but with strict rules. Hunters shared the meat with everyone and never shot mothers or babies. In the 1990s the community decided by itself to stop hunting to protect the animals. Today a few paid trophy hunts are allowed each year, and most of the fee goes to the community for shared projects and conservation.",
       "claims": [
         {
           "id": "SA-CUL-0032/C1",
@@ -4033,6 +4323,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0032/C5",
+          "field": "practice",
+          "statement": "Shimshal Community Controlled Hunting Area was notified in 2006. The first blue sheep trophy hunt in Gilgit-Baltistan was auctioned in 2004; up to eight permits are issued a year, and 27 blue sheep were taken up to 2014. 80% of the fees go to the community for public works and conservation and 20% to the Wildlife Department.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0027",
+              "locator": "Study area; Introduction; Discussion"
+            }
+          ],
+          "notes": "C4 (S-CUL-0006) gives a 75% community share; both kept, not reconciled."
         }
       ],
       "attributes": {
@@ -4239,6 +4542,19 @@
             }
           ],
           "notes": "abstract_only."
+        },
+        {
+          "id": "SA-CUL-0034/C6",
+          "field": "history",
+          "statement": "Cook and Butz (2011), citing Butz (2006), state that portering for trekkers and climbers was Shimshal's largest source of cash income through the 1990s.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'Narratives of accessibility' (citing Butz 2006)"
+            }
+          ],
+          "notes": "Butz 2006 not seen."
         }
       ],
       "attributes": {
@@ -4335,6 +4651,19 @@
             {
               "source": "S-CUL-0004",
               "locator": "p. 116"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-CUL-0035/C5",
+          "field": "practice",
+          "statement": "Shimshal's surroundings include several peaks over 7,000 m, and Shimshali men are celebrated mountaineers.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-CUL-0023",
+              "locator": "section 'Narratives of accessibility'"
             }
           ],
           "notes": ""

@@ -90,7 +90,7 @@
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": true,
-      "notes": "Publisher page returned HTTP 403; only an abstract summary (via web search) and Crossref metadata were seen. Reported: double-observer (capture-mark-recapture) survey of Shimshal and Sockterabad community controlled hunting areas; ~834 blue sheep, ~0.6/km2; ~80 males per 100 females; young:female 0.5. Pages not confirmed. Title misspells Pseudois."
+      "notes": "Publisher page returned HTTP 403; only an abstract summary (via web search) and Crossref metadata were seen. Reported: double-observer (capture-mark-recapture) survey of Shimshal and Sockterabad community controlled hunting areas; ~834 blue sheep, ~0.6/km2; ~80 males per 100 females; young:female 0.5. Pages not confirmed. Title misspells Pseudois. Full text later read: see S-FAU-3110."
     },
     {
       "id": "S-FAU-0505",
@@ -1584,7 +1584,7 @@
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": true,
-      "notes": "Open access (CC BY) but the publisher returned HTTP 403 to automated requests; only the abstract (via Semantic Scholar API) was read. 2018 household interview survey in Khunjerab and Shimshal valleys: 233 livestock heads per year depredated in Shimshal vs 125 in Khunjerab; more depredation in summer in Shimshal (winter in Khunjerab); economic loss US$76,063 in Shimshal (avg US$950.8 per household, c. 30% of annual household income); 83% of Shimshal participants expressed a negative attitude towards wild carnivores. Predator species and livestock types not given in the abstract."
+      "notes": "Open access (CC BY) but the publisher returned HTTP 403 to automated requests; only the abstract (via Semantic Scholar API) was read. 2018 household interview survey in Khunjerab and Shimshal valleys: 233 livestock heads per year depredated in Shimshal vs 125 in Khunjerab; more depredation in summer in Shimshal (winter in Khunjerab); economic loss US$76,063 in Shimshal (avg US$950.8 per household, c. 30% of annual household income); 83% of Shimshal participants expressed a negative attitude towards wild carnivores. Predator species and livestock types not given in the abstract. Full text later read: see S-FAU-3109."
     },
     {
       "id": "S-FAU-3003",
@@ -2017,6 +2017,60 @@
       "discovered_via": null,
       "shimshal_specific": false,
       "notes": "Revision 1325876902; plain-text extract via MediaWiki API. General species account (not Shimshal-specific); used only for description/identification attributes."
+    },
+    {
+      "id": "S-FAU-3109",
+      "type": "journal_article",
+      "authors": "Rashid, W.; Shi, J.; Rahim, I. ur; Dong, S.; Khurshid, M.; Ali, A.; Yousafzai, M. T.",
+      "year": 2023,
+      "title": "Spatial and seasonal variation of livestock depredation by large carnivores in the Pamir Mountains of northern Pakistan",
+      "container": "Conservation Science and Practice",
+      "volume": "5",
+      "issue": "7",
+      "pages": "e12951",
+      "doi": "10.1111/csp2.12951",
+      "url": "https://doi.org/10.1111/csp2.12951",
+      "access": "full_text",
+      "accessed": "2026-12-14",
+      "discovered_via": null,
+      "shimshal_specific": true,
+      "notes": "Open access (CC BY); full text read in a browser on 2026-12-14 (research/manual/rashid-2023-depredation.md). Same work as S-FAU-3002 and S-EDU-0132, which were abstract only. 2018 interview survey of 80 of 230 Shimshal households: livestock held (Table 1), animals lost in 2018 (Table 2) and 2008-2018 (Table 3), seasonal pattern (3.5, 4.2), share of losses by predator for Shimshal and Khunjerab together (3.5), income loss (3.4), herding system (2.1.1). Shimshal figures are for the surveyed households, not the whole valley."
+    },
+    {
+      "id": "S-FAU-3110",
+      "type": "journal_article",
+      "authors": "Khattak, R. H.; Ali, H.; Rehman, E. U.; Nawaz, M. A.",
+      "year": 2020,
+      "title": "Population structure of blue sheep (Pseudois nayaur) in Shimshal Valley, Gilgit-Baltistan, Pakistan",
+      "container": "Pakistan Journal of Zoology",
+      "volume": "52",
+      "issue": "2",
+      "pages": null,
+      "doi": "10.17582/journal.pjz/20180919050909",
+      "url": "https://researcherslinks.com/articles/population-structure-of-blue-sheep-pseudios-nayaur-2670",
+      "access": "full_text",
+      "accessed": "2026-12-14",
+      "discovered_via": null,
+      "shimshal_specific": true,
+      "notes": "Open access; full text read in a browser on 2026-12-14 (research/manual/khattak-2020-blue-sheep.md). Same work as S-FAU-0504 and S-EDU-0028 (abstract only; S-EDU-0028 gives the year as 2019). Double-observer survey 25 Sep-23 Oct 2014 in Shimshal and Socterabad CCHAs; density, herd size and make-up, mange, earlier counts (cited), trophy hunting and revenue split, lambing and rut. The location of the largest herd is withheld in the atlas (sensitive species)."
+    },
+    {
+      "id": "S-FAU-3111",
+      "type": "database_record",
+      "authors": "McCarthy, T.; Mallon, D. P.; Jackson, R.; Zahler, P.; McCarthy, K.",
+      "year": 2017,
+      "title": "Panthera uncia. The IUCN Red List of Threatened Species 2017: e.T22732A50664030",
+      "container": "The IUCN Red List of Threatened Species",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "doi": "10.2305/IUCN.UK.2017-2.RLTS.T22732A50664030.EN",
+      "url": null,
+      "access": "full_text",
+      "accessed": "2026-12-14",
+      "discovered_via": null,
+      "shimshal_specific": false,
+      "notes": "Assessment read in a browser on 2026-12-14 (research/manual/iucn-snow-leopard.md). Global scope: Vulnerable (C1), assessed 8 November 2016, published 2017; population decreasing; 2,710-3,386 mature individuals; habitats forest, shrubland, grassland, rocky areas."
     }
   ]
 }

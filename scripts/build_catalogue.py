@@ -40,6 +40,7 @@ SECTIONS = [
      lambda e: e["domain"] == "fauna" and e.get("category") != "bird"),
     ("minerals.md", "Gemstones, minerals and rocks", lambda e: e["domain"] == "mineral"),
     ("geology.md", "Geological formations and tectonic structures", lambda e: e["id"].startswith("SA-TEC-")),
+    ("people.md", "People and ways of life", lambda e: e["domain"] == "culture"),
     ("geography.md", "Geography — peaks, glaciers, pastures, waters and routes",
      lambda e: e["domain"] == "geography" and not e["id"].startswith("SA-TEC-")),
 ]
@@ -51,7 +52,7 @@ def load_json(p):
 
 def load_all():
     entries = []
-    for sub in ("flora", "fauna", "minerals", "geography"):
+    for sub in ("flora", "fauna", "minerals", "geography", "culture"):
         for p in sorted((DATA / sub).glob("*.json")):
             for e in load_json(p).get("entries", []):
                 e["_file"] = f"{sub}/{p.name}"
@@ -69,7 +70,10 @@ def load_all():
         synonyms += load_json(p).get("synonyms", [])
     topics = []
     for p in sorted((DATA / "education").glob("*.json")):
-        topics += load_json(p).get("topics", [])
+        t = load_json(p).get("topics", [])
+        # fun-facts.json keys its "topics" by topic id; only topic records are lists of dicts
+        if isinstance(t, list):
+            topics += [x for x in t if isinstance(x, dict) and x.get("id")]
     registry = {}
     rp = DATA / "sources" / "registry.json"
     if rp.exists():

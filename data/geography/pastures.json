@@ -1164,6 +1164,19 @@
           ],
           "notes": "",
           "id": "SA-PAS-0008/C4"
+        },
+        {
+          "id": "SA-PAS-0008/C5",
+          "field": "seasonal_use",
+          "statement": "In late August 2023 a climbing team saw a herd of more than 40 yaks still grazing fresh grass near its base camp (about 4,350 m) in the Gunj-e Dur area, and herders coming up to take yaks down towards the Shimshal Pass before winter.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0606",
+              "locator": "p. c. 16"
+            }
+          ],
+          "notes": "Single dated observation by visitors."
         }
       ],
       "attributes": {
@@ -1446,6 +1459,19 @@
           ],
           "notes": "Approximate reading of a published chart.",
           "id": "SA-PAS-0010/C5"
+        },
+        {
+          "id": "SA-PAS-0010/C6",
+          "field": "seasonal_use",
+          "statement": "Rashid et al. (2023) describe yaks being taken in winter towards the 'Shirilek lowlands' near the Chinese border, where experienced male herders guard them in turns for three to four months.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Sec. 2.1.1"
+            }
+          ],
+          "notes": "'Shirilek' is taken to be this pasture (spelling as printed)."
         }
       ],
       "attributes": {

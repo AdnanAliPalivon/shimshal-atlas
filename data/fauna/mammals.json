@@ -40,7 +40,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Confirmed in Shimshal by sign surveys, camera-trap photographs and scat genetics; individuals identified. Locations withheld.",
-      "summary_plain": "The snow leopard is a pale, spotted big cat with thick fur and a very long tail. Cameras and scientists have found it in Shimshal, where people call it pes. It is rare and shy, so the places where it lives are kept secret to protect it.",
+      "summary_plain": "The snow leopard is a pale, spotted big cat with thick fur and a very long tail. Cameras and scientists have found it in Shimshal, where people call it pes. It is rare and shy, so the places where it lives are kept secret to protect it. Around the world it is listed as Vulnerable, and its numbers are thought to be going down.",
       "claims": [
         {
           "id": "SA-MAM-0001/C1",
@@ -136,7 +136,7 @@
         {
           "id": "SA-MAM-0001/C8",
           "field": "human_wildlife_conflict",
-          "statement": "A 2018 household survey found that large carnivores killed about 233 livestock a year in Shimshal valley (125 in Khunjerab valley), mostly in summer in Shimshal; the losses averaged about 30% of a household's annual income, and 83% of Shimshal participants expressed a negative attitude towards wild carnivores.",
+          "statement": "A 2018 household survey found that large carnivores killed 233 livestock in Shimshal valley (125 in Khunjerab valley), mostly in summer in Shimshal; the losses averaged nearly 30% of a household's annual income, and 83% of Shimshal participants expressed a negative attitude towards wild carnivores.",
           "level": 1,
           "sources": [
             {
@@ -144,7 +144,46 @@
               "locator": "Abstract"
             }
           ],
-          "notes": "Only the abstract was read; it does not split losses between snow leopard, wolf and other carnivores. Same claim added to SA-MAM-0002."
+          "notes": "Abstract only. The full text (S-FAU-3109; see C10-C11) shows that the 233 animals are the 2018 losses of the 80 households surveyed, not a valley-wide yearly rate, and gives the income loss as 28.5%. Same claim added to SA-MAM-0002."
+        },
+        {
+          "id": "SA-MAM-0001/C9",
+          "field": "conservation_status",
+          "statement": "The IUCN Red List assesses the snow leopard globally as Vulnerable (criterion C1): assessed 8 November 2016 and published 2017, with a decreasing population trend and an estimated 2,710-3,386 mature individuals worldwide.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3111",
+              "locator": "Assessment e.T22732A50664030: Red List category and criteria; Population (trend, mature individuals)"
+            }
+          ],
+          "notes": "Global assessment, not a Shimshal measurement. Matches conservation.iucn = VU."
+        },
+        {
+          "id": "SA-MAM-0001/C10",
+          "field": "human_wildlife_conflict",
+          "statement": "In a 2018 interview survey of 80 of Shimshal's 230 households, the surveyed households lost 233 animals to predators that year (59 yaks, 107 goats, 66 sheep, 1 cow), and 76% of them lost at least one animal; they reported 771 losses for 2008-2018. Across Shimshal and Khunjerab valleys together, herders blamed snow leopards for 84% of losses and wolves for 14%.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Sec. 2.2; Table 2; Sec. 3.2.1; Table 3; Sec. 3.5"
+            }
+          ],
+          "notes": "Predator shares are for both valleys combined and rest on herders' reports. Corrects the reading of C8."
+        },
+        {
+          "id": "SA-MAM-0001/C11",
+          "field": "human_wildlife_conflict",
+          "statement": "In Shimshal 68.1% of the reported losses happened in summer, when sheep and goats graze pastures without proper pens, while yak losses were higher in winter. The 2018 losses were estimated at about 28.5% of household income. The authors recommend better pens (corrals), careful herding, roads and other sources of income.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Sec. 3.4; Sec. 3.5; Sec. 4.2; Sec. 5"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
@@ -169,13 +208,14 @@
         "tracks": "Front footpads average 90-100 mm long and 70-80 mm wide, front paws slightly larger than hind (ADW); track measurements as such are not given.",
         "general_sources": [
           "S-FAU-0530",
-          "S-FAU-1036"
+          "S-FAU-1036",
+          "S-FAU-3111"
         ],
         "elevation_note": "Species-wide range from ADW (usually 3,000-4,500 m); not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "VU",
-        "iucn_assessed": null,
+        "iucn_assessed": "2017",
         "national": "Critically Endangered in Pakistan (Sheikh & Molur 2005, as cited in S-FAU-0500 p.5)",
         "cites": "I"
       },
@@ -286,7 +326,7 @@
         {
           "id": "SA-MAM-0002/C5",
           "field": "human_wildlife_conflict",
-          "statement": "A 2018 household survey found that large carnivores killed about 233 livestock a year in Shimshal valley, mostly in summer; losses averaged about 30% of household annual income.",
+          "statement": "A 2018 household survey found that large carnivores killed 233 livestock in Shimshal valley, mostly in summer; losses averaged nearly 30% of household annual income.",
           "level": 1,
           "sources": [
             {
@@ -294,7 +334,20 @@
               "locator": "Abstract"
             }
           ],
-          "notes": "Only the abstract was read; predator species are not separated in it."
+          "notes": "Abstract only. The full text (S-FAU-3109; see C6 and SA-MAM-0001/C10) shows the 233 animals are the 2018 losses of the 80 households surveyed, and gives 28.5% of household income."
+        },
+        {
+          "id": "SA-MAM-0002/C6",
+          "field": "human_wildlife_conflict",
+          "statement": "In the 2018 survey, herders in Shimshal and Khunjerab valleys together blamed wolves for 14% of livestock losses and snow leopards for 84%; herders in Shimshal focus groups said they wanted fewer wolves and snow leopards. Unlike in Khunjerab, no stray dogs were reported killing livestock in Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Sec. 3.5; Sec. 3.6; Sec. 4.2"
+            }
+          ],
+          "notes": "Shares are for both valleys combined."
         }
       ],
       "attributes": {
@@ -676,7 +729,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Shimshal holds Pakistan's main (and the species' westernmost) blue sheep population, documented by repeated direct counts.",
-      "summary_plain": "The blue sheep has a slate-grey coat that blends in with the rocks, and horns that sweep up, out and back. Herds graze the grassy slopes of the Shimshal Pamir, close to cliffs where they can escape. People here call it ramapoi.",
+      "summary_plain": "The blue sheep has a slate-grey coat that blends in with the rocks, and horns that sweep up, out and back. Herds graze the grassy slopes of the Shimshal Pamir, close to cliffs where they can escape. People here call it ramapoi. Shimshal is the blue sheep's main stronghold in Pakistan; one 2014 count found a herd of 150. Lambs are born between April and July.",
       "claims": [
         {
           "id": "SA-MAM-0005/C1",
@@ -756,9 +809,13 @@
             {
               "source": "S-FAU-0504",
               "locator": "Abstract"
+            },
+            {
+              "source": "S-FAU-3110",
+              "locator": "Abstract; Methods; Results"
             }
           ],
-          "notes": "Abstract only seen; survey year not confirmed."
+          "notes": "Statement read from the abstract. The full text (S-FAU-3110) confirms the survey dates, 25 Sep-23 Oct 2014; details in C11-C12."
         },
         {
           "id": "SA-MAM-0005/C7",
@@ -811,6 +868,123 @@
             }
           ],
           "notes": "Secondary compilation."
+        },
+        {
+          "id": "SA-MAM-0005/C11",
+          "field": "local_abundance",
+          "statement": "A double-observer survey from 25 September to 23 October 2014 in the Shimshal and Socterabad Community Controlled Hunting Areas counted 754 blue sheep in 17 sightings and estimated 834 +/- 356 in both areas, about 730 of them in Shimshal CCHA. Density was highest in Shimshal CCHA, 1.06 per km2 (0.2 in Socterabad), and the authors call Shimshal the species' main stronghold in Pakistan.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Abstract; Methods; Results; Discussion"
+            }
+          ],
+          "notes": "Differs from the 2023 rut-season count (C5: 1,251; 2.08/km2); methods, season and area differ."
+        },
+        {
+          "id": "SA-MAM-0005/C12",
+          "field": "local_population",
+          "statement": "In the 2014 survey the 17 herds averaged 44.5 animals (46.4 in Shimshal CCHA); the largest herd, 150 animals, was in Shimshal CCHA. Animals were 42.7% females, 34.1% males and 23.2% young (about one young to two females). In autumn, mature males kept in small male groups near the snow line, seen at about 4,350 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Results; 'Herd composition'; Discussion"
+            }
+          ],
+          "notes": "The source names the place of the largest herd; withheld here because the species is sensitive."
+        },
+        {
+          "id": "SA-MAM-0005/C13",
+          "field": "local_status",
+          "statement": "Sarcoptic mange (Sarcoptes scabiei) killed blue sheep in Shimshal around 2000.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Discussion (citing Dagleish et al. 2007)"
+            }
+          ],
+          "notes": "Primary source not seen."
+        },
+        {
+          "id": "SA-MAM-0005/C14",
+          "field": "local_abundance",
+          "statement": "An earlier count cited by Khattak et al. (2020) recorded 35 blue sheep in Shimshal in 1976.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Discussion"
+            }
+          ],
+          "notes": "Historical figure as cited; original survey not seen. Methods and areas differ between counts; kept as a separate dated claim."
+        },
+        {
+          "id": "SA-MAM-0005/C15",
+          "field": "local_abundance",
+          "statement": "An earlier count cited by Khattak et al. (2020) recorded 170 blue sheep in Shimshal in 1986.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Discussion"
+            }
+          ],
+          "notes": "Historical figure as cited; original survey not seen. Methods and areas differ between counts; kept as a separate dated claim."
+        },
+        {
+          "id": "SA-MAM-0005/C16",
+          "field": "local_abundance",
+          "statement": "Wegge (1988), as cited by Khattak et al. (2020), estimated 1,500-2,000 blue sheep in Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Discussion"
+            }
+          ],
+          "notes": "Historical figure as cited; original survey not seen. Methods and areas differ between counts; kept as a separate dated claim."
+        },
+        {
+          "id": "SA-MAM-0005/C17",
+          "field": "local_abundance",
+          "statement": "An earlier count cited by Khattak et al. (2020) recorded 600 blue sheep in Shimshal in 1989.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Discussion"
+            }
+          ],
+          "notes": "Historical figure as cited; original survey not seen. Methods and areas differ between counts; kept as a separate dated claim."
+        },
+        {
+          "id": "SA-MAM-0005/C18",
+          "field": "local_status",
+          "statement": "Shimshal and Socterabad CCHAs were notified in 2006; Shimshal CCHA borders Khunjerab National Park on the east and north. The first blue sheep trophy hunt in Gilgit-Baltistan was auctioned in 2004, and 27 blue sheep were taken by trophy hunters up to 2014, with up to eight permits a year. 80% of the fees go to the community for public works and conservation and 20% to the Wildlife Department.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Study area; Introduction; Discussion"
+            }
+          ],
+          "notes": "Another source gives a 75% community share (SA-CUL-0032/C4); both kept, not reconciled."
+        },
+        {
+          "id": "SA-MAM-0005/C19",
+          "field": "breeding",
+          "statement": "Khattak et al. give the blue sheep lambing season as April-July and the rut as late November to January.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3110",
+              "locator": "Discussion"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
@@ -828,14 +1002,15 @@
         "behaviour": "Herds; usually near cliffs for escape.",
         "seasonality": "Resident.",
         "migration": null,
-        "breeding": "Rut late November-mid January.",
+        "breeding": "Rut late November to January (mid January in some references); lambing April-July.",
         "ecological_importance": "Favoured prey of snow leopard.",
         "distribution_shimshal": null,
         "calls": "Gives sharp alarm calls to warn the rest of the herd.",
         "tracks": null,
         "general_sources": [
           "S-FAU-0534",
-          "S-FAU-1034"
+          "S-FAU-1034",
+          "S-FAU-3110"
         ],
         "elevation_note": "Species-wide range from ADW; not a Shimshal measurement."
       },
@@ -3028,6 +3203,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-MAM-0024/C6",
+          "field": "local_population",
+          "statement": "The 80 Shimshal households surveyed in 2018 held 701 yaks; 59 of their yaks were killed by predators that year, and yak losses were higher in winter than in summer.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Table 1; Table 2; Sec. 3.5"
+            }
+          ],
+          "notes": "Surveyed households only (80 of 230)."
+        },
+        {
+          "id": "SA-MAM-0024/C7",
+          "field": "local_distribution",
+          "statement": "Yaks spend the summer at the Shimshal Pass; in winter they are taken further north towards the Shirilek lowlands near the Chinese border, where experienced male herders guard them in turns for three to four months.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Sec. 2.1.1"
+            }
+          ],
+          "notes": "Shirilek is the Sherelik / Sher-a Lik winter pasture (SA-PAS-0010)."
         }
       ],
       "attributes": {
@@ -3143,6 +3344,19 @@
             }
           ],
           "notes": "Collective term; also applies to SA-MAM-0026."
+        },
+        {
+          "id": "SA-MAM-0025/C4",
+          "field": "local_population",
+          "statement": "The 80 Shimshal households surveyed in 2018 held 1,342 sheep; predators killed 66 of them that year.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Table 1; Table 2"
+            }
+          ],
+          "notes": "Surveyed households only (80 of 230)."
         }
       ],
       "attributes": {
@@ -3257,6 +3471,19 @@
             }
           ],
           "notes": "Collective term; also applies to SA-MAM-0025."
+        },
+        {
+          "id": "SA-MAM-0026/C4",
+          "field": "local_population",
+          "statement": "The 80 Shimshal households surveyed in 2018 held 1,051 goats; predators killed 107 of them that year, more than any other kind of livestock.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Table 1; Table 2"
+            }
+          ],
+          "notes": "Surveyed households only (80 of 230). Unlike the 1995 census (C2), this sample held more sheep than goats; sample and date differ."
         }
       ],
       "attributes": {
@@ -3369,6 +3596,19 @@
             }
           ],
           "notes": "Community data."
+        },
+        {
+          "id": "SA-MAM-0027/C4",
+          "field": "local_population",
+          "statement": "The 80 Shimshal households surveyed in 2018 held 293 cows; one was killed by a predator that year.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Table 1; Table 2"
+            }
+          ],
+          "notes": "Surveyed households only (80 of 230)."
         }
       ],
       "attributes": {
@@ -3474,6 +3714,19 @@
             }
           ],
           "notes": "Community data."
+        },
+        {
+          "id": "SA-MAM-0028/C3",
+          "field": "local_population",
+          "statement": "The 80 Shimshal households surveyed in 2018 held 25 donkeys.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3109",
+              "locator": "Table 1"
+            }
+          ],
+          "notes": "Surveyed households only (80 of 230)."
         }
       ],
       "attributes": {

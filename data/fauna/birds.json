@@ -3641,7 +3641,7 @@
       },
       "conservation": {
         "iucn": "NT",
-        "iucn_assessed": null,
+        "iucn_assessed": "2021",
         "national": null,
         "cites": null
       },
@@ -3792,7 +3792,7 @@
       },
       "conservation": {
         "iucn": "NT",
-        "iucn_assessed": null,
+        "iucn_assessed": "2021",
         "national": null,
         "cites": null
       },
@@ -9689,7 +9689,7 @@
       },
       "conservation": {
         "iucn": "VU",
-        "iucn_assessed": null,
+        "iucn_assessed": "2019",
         "national": null,
         "cites": null
       },
@@ -9942,7 +9942,7 @@
       },
       "conservation": {
         "iucn": "NT",
-        "iucn_assessed": null,
+        "iucn_assessed": "2022",
         "national": null,
         "cites": null
       },
@@ -10589,7 +10589,7 @@
       },
       "conservation": {
         "iucn": "NT",
-        "iucn_assessed": null,
+        "iucn_assessed": "2021",
         "national": null,
         "cites": null
       },

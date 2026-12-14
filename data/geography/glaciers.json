@@ -2748,6 +2748,19 @@
           ],
           "notes": "",
           "id": "SA-GLA-0014/C1"
+        },
+        {
+          "id": "SA-GLA-0014/C2",
+          "field": "history",
+          "statement": "A 2023 climbing team reported a very warm summer in the Gunj-e Dur area: at about 6,000 m summit temperatures were barely below freezing even at night, with loose rock and small avalanches.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0606",
+              "locator": "Expedition summary, p. 2"
+            }
+          ],
+          "notes": "Dated observation by visitors, not a climate measurement."
         }
       ],
       "attributes": {

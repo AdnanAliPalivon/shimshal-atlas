@@ -3348,6 +3348,19 @@
           ],
           "notes": "Which Furzeen camp this was is not stated.",
           "id": "SA-SET-0029/C6"
+        },
+        {
+          "id": "SA-SET-0029/C7",
+          "field": "local_elevation",
+          "statement": "A 2023 climbing expedition report gives Past Furzin as a camp at about 3,500 m on a three-day trek from Shimshal village (about 3,000 m) via Arbob Peryan (about 3,900 m) to a base camp at about 4,350 m in the Gunj-e Dur area.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0606",
+              "locator": "itinerary, p. c. 8"
+            }
+          ],
+          "notes": "Trip-report altitudes; compare 3,550 m on Kreutzmann's map (C2)."
         }
       ],
       "attributes": {

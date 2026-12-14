@@ -415,6 +415,24 @@
       "discovered_via": null,
       "shimshal_specific": true,
       "notes": "Short summary: first ascent of Peak 6104 (Harjoldur Sar) by the south couloir and west ridge; attempts in Spregh Yaz valley and Chot Pert Nala; base camp reached from Shimshal village. Full report PDF not read."
+    },
+    {
+      "id": "S-GEO-0606",
+      "type": "expedition_record",
+      "authors": "British-Dutch Shimshal Expedition 2023",
+      "year": 2023,
+      "title": "British-Dutch 2023 Shimshal Expedition (expedition report)",
+      "container": "British Mountaineering Council expedition reports",
+      "volume": null,
+      "issue": null,
+      "pages": "55 pp.",
+      "doi": null,
+      "url": "https://services.thebmc.co.uk/media/files/international/2023%20expeditions/British-Dutch%202023%20Shimshal%20Expedition.pdf",
+      "access": "full_text",
+      "accessed": "2026-12-14",
+      "discovered_via": null,
+      "shimshal_specific": true,
+      "notes": "Climbers' trip report, read 2026-12-14 (research/manual/bmc-2023-expedition.md). August 2023 trip to the Gunj-e Dur area: trek stages and approximate camp heights, a very warm summer, yaks near base camp. Good for route stages and dated observations; weak for science. Peak names given by the climbers ('Tuki Sar', 'AK Sar') are not local names and are not used. A place-name meaning told to the climbers is not added (needs local confirmation). Facts only; no text or images reused."
     }
   ]
 }
