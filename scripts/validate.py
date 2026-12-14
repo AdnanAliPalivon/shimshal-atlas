@@ -210,8 +210,7 @@ def main():
             warn(mid, f"media subject {mrec.get('subject')} is not a catalogue entry")
 
     # ---- synonyms
-    syn_path = DATA / "taxonomy" / "synonyms.json"
-    if syn_path.exists():
+    for syn_path in sorted((DATA / "taxonomy").glob("*synonyms.json")):
         d = load(syn_path) or {}
         for s in d.get("synonyms", []):
             if s.get("entry") and s["entry"] not in entries:

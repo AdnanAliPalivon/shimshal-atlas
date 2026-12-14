@@ -32,7 +32,7 @@ There is deliberately no application code in this repository yet.
 - [Evidence framework](docs/EVIDENCE_FRAMEWORK.md) — the five credibility levels
 - [Schema](docs/SCHEMA.md) — data structures and identifiers
 - [Scope](docs/SCOPE.md) — what counts as Shimshal
-- [Catalogue](docs/CATALOGUE.md) — human-readable catalogue (generated)
+- [Catalogue](docs/catalogue/README.md) — human-readable catalogue (generated)
 - [Completion report](docs/CATALOGUE_REPORT.md) — counts, gaps, validation (generated)
 
 ## Working with the data
@@ -40,7 +40,7 @@ There is deliberately no application code in this repository yet.
 ```bash
 python3 scripts/validate.py        # validate every file
 python3 scripts/build_registry.py  # merge source registry
-python3 scripts/build_catalogue.py # regenerate docs/CATALOGUE.md and docs/CATALOGUE_REPORT.md
+python3 scripts/build_catalogue.py # regenerate docs/catalogue/ and docs/CATALOGUE_REPORT.md
 ```
 
 ## Principles
