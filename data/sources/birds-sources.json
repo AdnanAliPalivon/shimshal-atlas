@@ -397,6 +397,21 @@
       "discovered_via": "S-FAU-0001",
       "shimshal_specific": false,
       "notes": "Cited by S-FAU-0001 as the basis of the status column ('Description') of Table 2; not accessed."
+    },
+    {
+      "id": "S-FAU-0023",
+      "type": "database_record",
+      "authors": "Shah, Imran",
+      "year": 2020,
+      "title": "Brandt's Mountain Finch (Leucosticte brandti) (51339963128) — photograph, Khurdopin, Shimshal, 27 Dec 2020",
+      "container": "Wikimedia Commons (from Flickr)",
+      "url": "https://commons.wikimedia.org/wiki/File:Brandt%27s_Mountain_Finch_(Leucosticte_brandti)_(51339963128).jpg",
+      "doi": null,
+      "access": "full_text",
+      "accessed": "2026-12-14",
+      "discovered_via": null,
+      "shimshal_specific": true,
+      "notes": "Photograph with camera GPS 36.314808, 75.485136 (Khurdopin glacier area, zone Z2/Z5) and timestamp 2020-12-27 12:57. Identification by the photographer (birdsofgilgit.com)."
     }
   ]
 }

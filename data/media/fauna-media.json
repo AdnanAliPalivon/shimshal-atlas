@@ -1856,6 +1856,24 @@
       "ai_generated": false,
       "retrieved": "2026-12-14",
       "notes": "Commons description: Himalayan Field Mouse (Apodemus pallipes) Camera GPS in Commons metadata: 36.700692, 67.231711."
+    },
+    {
+      "id": "M-fauna-0104",
+      "subject": "SA-BRD-0046",
+      "kind": "photograph",
+      "creator": "Imran Shah",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brandt%27s_Mountain_Finch_(Leucosticte_brandti)_(51339963128).jpg",
+      "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Brandt%27s_Mountain_Finch_%28Leucosticte_brandti%29_%2851339963128%29.jpg/960px-Brandt%27s_Mountain_Finch_%28Leucosticte_brandti%29_%2851339963128%29.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "attribution": "Imran Shah, CC BY-SA 2.0, via Wikimedia Commons",
+      "subject_identification": "Brandt's Mountain Finch (Leucosticte brandti), as identified by the photographer",
+      "photographed_in_shimshal": true,
+      "location_taken": "Khurdopin, Shimshal (camera GPS 36.3148, 75.4851), 27 Dec 2020",
+      "role": "local_evidence",
+      "ai_generated": false,
+      "retrieved": "2026-12-14",
+      "notes": "Atlas visual check: plumage consistent with the species in winter; not expert-reviewed."
     }
   ]
 }

@@ -5342,6 +5342,19 @@
             }
           ],
           "notes": "Records: 4657167776, 2023-06-06, count 1, 36.4924 N 75.5845 E | 4212657494, 2022-12-22, count X (present, not counted), 36.4924 N 75.5845 E | 4360972772, 2022-12-23, count X (present, not counted), 36.4924 N 75.5845 E | 2724582775, 2019-07-05, count 1, 36.4924 N 75.5845 E | 4744409748, 2016-09-04, count 4, 36.5035 N 75.6206 E. L11363442 is used by seven observers 2006-2025 and its species list matches the Avibase KNP checklist (S-FAU-0017); the same observer's iNaturalist records at 36.5034, 75.6206 carry place guess 'Khunjerab National Park, Khunjerab'. Would be Level 2 if the location were confirmed to be in Shimshal."
+        },
+        {
+          "id": "SA-BRD-0046/C3",
+          "field": "occurrence",
+          "statement": "Photographed at Khurdopin, Shimshal, on 27 December 2020 (winter record), camera GPS 36.31 N, 75.49 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FAU-0023",
+              "locator": "Commons file 51339963128; EXIF GPS and timestamp"
+            }
+          ],
+          "notes": "Identification by the photographer; image linked as local evidence (M-fauna-0104). Adds winter presence to the summer survey record."
         }
       ],
       "attributes": {
@@ -5382,6 +5395,7 @@
       },
       "sensitive_location": false,
       "media": [
+        "M-fauna-0104",
         "M-fauna-0043"
       ],
       "missing": [

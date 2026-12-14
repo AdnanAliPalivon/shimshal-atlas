@@ -446,7 +446,7 @@ def main():
              "| Section | Listed | Confirmed (L1–2) | L3 | L4 | L5 |", "|---|---|---|---|---|---|"]
     for fname, title, pred in SECTIONS:
         ents = [e for e in entries if pred(e)]
-        sec_counts.append((title.split(" — ")[-1] if " — " in title else title, ents))
+        sec_counts.append((title, ents))
         if not ents:
             continue
         write_section(fname, title, ents, sources, media)
