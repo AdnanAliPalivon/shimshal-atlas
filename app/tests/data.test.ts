@@ -17,7 +17,7 @@ const index: Index = pub("index.json");
 const media: Record<string, Media> = pub("media.json");
 const sources: Record<string, Source> = pub("sources.json");
 const entries: Entry[] = readdirSync(join(root, "public", "data", "entries")).flatMap((f) => Object.values(pub(`entries/${f}`)) as Entry[]);
-const original = [...catDir("fauna"), ...catDir("flora"), ...catDir("minerals"), ...catDir("geography")].flatMap((f) => cat(f).entries);
+const original = [...catDir("fauna"), ...catDir("flora"), ...catDir("minerals"), ...catDir("geography"), ...catDir("culture")].flatMap((f) => cat(f).entries);
 
 describe("catalogue fidelity", () => {
   it("includes every catalogue entry exactly once", () => {
@@ -148,6 +148,8 @@ describe("reader text without citations", () => {
   it("drops citations but keeps dates and facts", () => {
     expect(clean("'Summer Breeder' in Khan et al. 2012 Table 2 (status column after Grimmett et al. 2008)")).toBe("'Summer Breeder'");
     expect(clean("No recordings from the Shimshal query box (S-FAU-0018, checked 2026-12-14).")).toBe("No recordings from the Shimshal query box.");
+    expect(clean("Riverbank and village (Z1)")).toBe("Riverbank and village");
+    expect(clean("Upper pastures (Z3–Z4).")).toBe("Upper pastures.");
     expect(clean("Velocities peaked in July 1979 at >5 km/a.")).toBe("Velocities peaked in July 1979 at >5 km/a.");
     expect(clean("A surge peaked in summer 1979 (Hewitt 1998).")).toBe("A surge peaked in summer 1979.");
     expect(clean("First climbed in 1986 by a Japanese team.")).toBe("First climbed in 1986 by a Japanese team.");

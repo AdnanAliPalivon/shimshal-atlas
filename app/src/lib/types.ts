@@ -50,6 +50,7 @@ export interface Entry {
   taxonomy: Record<string, unknown> | null;
   level: Level;
   summary: string;
+  plain?: string | null;
   claims: Claim[];
   attributes: Record<string, unknown>;
   conservation: { iucn?: string | null; iucn_assessed?: string | null; national?: string | null; cites?: string | null } | null;

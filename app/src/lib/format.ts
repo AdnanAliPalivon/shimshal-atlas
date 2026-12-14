@@ -30,6 +30,7 @@ export const IUCN: Record<string, string> = {
 
 /** Turns attribute keys into readable labels. */
 export const LABEL: Record<string, string> = {
+  when: "When", where: "Where", how: "How", meaning: "What it means", change: "How it has changed", related_entries: "Linked pages", wakhi_terms: "Wakhi words",
   description: "What it is", identification: "How to recognise it", habitat: "Where it lives", distribution_shimshal: "Where in Shimshal",
   elevation_m: "Height range", size: "Size", weight: "Weight", sex_differences: "Male and female", diet: "What it eats", behaviour: "Behaviour",
   seasonality: "When it is here", migration: "Migration", breeding: "Breeding", calls: "Listen for", tracks: "Tracks and signs",
@@ -50,6 +51,6 @@ const SRC_ID = /\s*\(?\b(?:per\s)?S-[A-Z]{3}-\d{4}(?:[,;]\s?S-[A-Z]{3}-\d{4})*\)
 export function clean(text: string): string {
   let t = text;
   for (let i = 0; i < 2; i++) t = t.replace(CIT_PAREN, "");
-  t = t.replace(CIT_PHRASE, "").replace(SRC_ID, "");
+  t = t.replace(CIT_PHRASE, "").replace(SRC_ID, "").replace(/\s*\(\s*(?:zones?\s*)?Z\d(?:\s*[-–,/]\s*Z?\d)*\s*\)/gi, "");
   return t.replace(/\(\s*\)/g, "").replace(/\s+([.,;:])/g, "$1").replace(/([.,;:])\1+/g, "$1").replace(/\s{2,}/g, " ").replace(/^[\s,;:]+/, "").replace(/\s(?:by|in|from|after|per|see|of)([.;])/g, "$1").trim();
 }

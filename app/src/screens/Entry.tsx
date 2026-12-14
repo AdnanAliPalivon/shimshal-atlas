@@ -129,7 +129,9 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
         {pair && !after && <PairCompare m={pair} />}
         {after && <p className="ref" style={{ marginTop: -10, marginBottom: 14 }}>Drag to compare {pair!.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]} with {after.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]}.</p>}
 
-        {surge ? <SurgeFacts id={e.id} claims={claims} /> : <Glance e={e} />}
+        {e.plain && <p className="lede" style={{ fontSize: 18, lineHeight: 1.5, margin: "0 4px 18px" }}>{e.plain}</p>}
+        {e.domain === "culture" && typeof a.description === "string" && <p style={{ fontSize: 16, lineHeight: 1.55, margin: "0 4px 6px" }}>{clean(a.description)}</p>}
+        {e.domain === "culture" ? null : surge ? <SurgeFacts id={e.id} claims={claims} /> : <Glance e={e} />}
         {surge && <SurgeTimeline id={e.id} claims={claims} />}
 
         {!isLiving && lo !== null && hi !== null && (
@@ -170,7 +172,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
 
         {old && <ThenCard m={old} />}
 
-        <Details e={e} claims={claims} index={index} skip={storyKeys} />
+        <Details e={e} claims={claims} index={index} skip={e.domain === "culture" ? new Set([...storyKeys, "description"]) : storyKeys} />
 
         {e.conservation && (e.conservation.iucn || e.conservation.national || e.conservation.cites) && (
           <Fold icon={FOLD_ICON.shield} title="Conservation" preview={conservationLine(e)}>
@@ -246,7 +248,10 @@ export function Fold({ icon, title, preview, children, bare, first }: { icon: st
   return <section className="card" style={{ marginTop: 12, overflow: "hidden" }}>{inner}</section>;
 }
 
+const e_CULT_WHAT = ["when", "where", "how", "wakhi_terms"];
 const THEMES: [string, string[]][] = [
+  ["What it is", e_CULT_WHAT],
+  ["Why it matters", ["meaning", "change", "related_entries"]],
   ["What it looks like", ["description", "identification", "size", "weight", "sex_differences", "seasonal_plumage", "tracks", "colour", "crystal_system", "physical", "type", "glacier_type"]],
   ["Where it is", ["habitat", "distribution_shimshal", "location_description", "global_range", "regional_distribution", "associated_rocks", "parent_features", "adjacent_features", "associated_peaks", "range", "flow_direction", "drainage", "prominence_m"]],
   ["How it lives", ["diet", "breeding", "seasonality", "migration", "flowering", "ecological_importance", "ecological_significance"]],
@@ -255,6 +260,8 @@ const THEMES: [string, string[]][] = [
   ["People and this place", ["history", "seasonal_use", "cultural_significance", "traditional_uses", "toxicity_safety"]],
 ];
 const THEME_ICON: Record<string, string> = {
+  "What it is": "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8v.01M11 12h1v5h1",
+  "Why it matters": "M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z",
   "What it looks like": "M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z",
   "Where it is": "M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z",
   "How it lives": "M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7",

@@ -87,7 +87,7 @@ export function Home({ away }: { away: number | null }) {
   );
 }
 
-const COVERS: Partial<Record<GroupKey, string>> = { birds: "SA-BRD-0035", mammals: "SA-MAM-0002", plants: "SA-FLO", rocks: "SA-MIN-0002", places: "SA-LAK-0001" };
+const COVERS: Partial<Record<GroupKey, string>> = { birds: "SA-BRD-0035", mammals: "SA-MAM-0002", plants: "SA-FLO", rocks: "SA-MIN-0002", places: "SA-LAK-0001", people: "SA-CUL-0041" };
 type Shelf = { key: string; g: GroupKey; label: string; list: IndexEntry[]; cover?: string };
 function coverFor(list: IndexEntry[], prefer: string | undefined, media: Record<string, Media>): Media | undefined {
   const inG = list.filter((e) => e.img && media[e.img] && media[e.img].kind !== "satellite_image" && media[e.img].kind !== "map");

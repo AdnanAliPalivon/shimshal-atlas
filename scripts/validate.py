@@ -51,7 +51,7 @@ def load(path):
 
 
 def collection_files():
-    for sub in ("flora", "fauna", "minerals", "geography"):
+    for sub in ("flora", "fauna", "minerals", "geography", "culture"):
         for p in sorted((DATA / sub).glob("*.json")):
             yield p
 
