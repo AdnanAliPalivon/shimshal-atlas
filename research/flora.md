@@ -71,3 +71,27 @@ No lichen or fungi files were created because no valid records were found.
 - Resolve whether Braldu (above Chikor) belongs in a Shimshal zone; if so, 13 entries that are L4 only because of Braldu specimens would become L2.
 - Confirm all vernacular names and their language with Wakhi speakers in Shimshal.
 - Add life forms, habitats, elevations, IUCN status and English names (most entries list these in `missing`).
+
+## Enrichment pass (2026-12-14)
+
+Goal: fill general (non-Shimshal) descriptive attributes for flora entries. Occurrence claims, levels, names (scientific/Wakhi/Urdu), media and conservation were not touched.
+
+**Sources used.** World Flora Online taxon pages (`https://www.worldfloraonline.org/taxon/wfo-…`). Their "Local Descriptions" section reproduces the morphological descriptions of **Flora of Pakistan** (via Tropicos) and **Flora of China @ efloras.org**. One source record per species page: S-FLO-0100 to S-FLO-0177 (78 records, access `full_text`, `discovered_via` S-FLO-0016). Names were matched to WFO IDs with the WFO matching API. Homonyms were resolved by the entry's authority.
+
+**Not reachable.** eFloras.org and legacy.tropicos.org, the primary Flora of Pakistan and Flora of China pages, both returned a Cloudflare bot-verification page, by script and in a browser. The check was not bypassed. POWO was already known to be blocked. WFO carries only the morphology paragraph, not the habitat, elevation or distribution paragraphs. Midway through the pass the WFO portal began resetting connections, and it stayed down for more than 30 minutes, so the pass was stopped.
+
+**Coverage.** 78 of 282 vascular entries (31 at Level 1, 47 at Level 2) received:
+- `life_form`, `description` (plain-language paraphrase, 2–3 sentences) and `identification`: 78 each
+- `flowering`: 52, taken from the Flora of China phenology statement and labelled as such
+
+`names.english` was filled only where WFO lists an English nationally preferred name or the treatment gives one. All such entries already had an English name, so none were added. Filled fields were removed from `missing`.
+
+**Gaps.**
+- `habitat` and `elevation_m`: 0 filled, because no reachable source gave them.
+- `toxicity_safety`: unchanged.
+- No WFO description exists for many taxa, including several Asteraceae, Apiaceae and *Hymenidium*.
+- WFO pages were never fetched for about 115 entries because of the outage. This covers most of the Fabaceae, Gentianaceae, Lamiaceae and Poaceae and all Level 3–5 entries.
+- 57 names had no unique WFO match and were not re-matched.
+- Bryophytes (10): none done.
+
+**Next steps.** Re-run the fetch when the WFO portal is back. Scripts and raw pages are in the session scratchpad (`flora-enrich/`). For habitat, elevation and flowering in Pakistan, use the Flora of Pakistan treatments on Tropicos or eFloras, which need manual access from a normal browser session.
