@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Playful · Ask an elder</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F6B4F}a:hover{color:#1F2A24}
+@keyframes wave{0%,100%{transform:scaleY(0.35)}50%{transform:scaleY(1)}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F6EEF8; color: #1F2A24; font-family: Nunito, system-ui, sans-serif; position: relative; overflow: hidden">
+  <header style="padding: 56px 22px 0; display: flex; justify-content: space-between; align-items: center">
+    <a href="PlayCard.dc.html" aria-label="Back" style="width: 44px; height: 44px; border-radius: 22px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; color: #1F2A24"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-weight: 800; font-size: 14px; color: #6B3F86">Ask an elder</span>
+    <span style="width: 44px"></span>
+  </header>
+
+  <sc-if value="{{asking}}" hint-placeholder-val="{{ true }}">
+    <div style="padding: 18px 22px 0">
+      <h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-size: 28px; font-weight: 600; line-height: 1.12">Show this to someone who grew up here.</h1>
+      <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.45; color: #3B4640">Grandparents often know names no book has written down.</p>
+      <div style="margin-top: 16px; border-radius: 26px; overflow: hidden; background: #FFFFFF; box-shadow: 0 10px 30px rgba(75,43,94,0.15)">
+        <img src="/_blob/6323fff835463bdc70b71913ecdfb31e" alt="Wallcreeper on a rock face" style="width: 100%; height: 230px; object-fit: cover; display: block">
+        <div style="padding: 14px 18px; font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600">What do you call this bird?</div>
+      </div>
+      <sc-if value="{{notRecorded}}" hint-placeholder-val="{{ true }}">
+        <button onClick="{{record}}" style="margin-top: 18px; width: 100%; height: 64px; border-radius: 32px; border: 0; background: #6B3F86; color: #FFFFFF; font: 800 17px Nunito, sans-serif; display: flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0014 0M12 18v3"></path></svg>Record their answer
+        </button>
+        <button style="margin-top: 8px; width: 100%; height: 44px; border: 0; background: transparent; color: #4B2B5E; font: 800 15px Nunito, sans-serif">Or type it</button>
+      </sc-if>
+      <sc-if value="{{recorded}}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top: 16px; padding: 14px 16px; border-radius: 20px; background: #FFFFFF; display: flex; align-items: center; gap: 12px">
+          <span aria-hidden="true" style="display: flex; gap: 3px; align-items: center; height: 30px">
+            <span style="width: 4px; height: 30px; background: #6B3F86; border-radius: 2px; animation: wave 1s ease-in-out infinite"></span>
+            <span style="width: 4px; height: 30px; background: #6B3F86; border-radius: 2px; animation: wave 1s ease-in-out 0.2s infinite"></span>
+            <span style="width: 4px; height: 30px; background: #6B3F86; border-radius: 2px; animation: wave 1s ease-in-out 0.4s infinite"></span>
+            <span style="width: 4px; height: 30px; background: #6B3F86; border-radius: 2px; animation: wave 1s ease-in-out 0.1s infinite"></span>
+            <span style="width: 4px; height: 30px; background: #6B3F86; border-radius: 2px; animation: wave 1s ease-in-out 0.3s infinite"></span>
+          </span>
+          <span style="font-weight: 800; font-size: 15px">Recording saved · 0:06</span>
+        </div>
+        <fieldset style="margin: 14px 0 0; padding: 0; border: 0">
+          <legend style="font-weight: 800; font-size: 15px; margin-bottom: 8px">Who may hear it?</legend>
+          <sc-for list="{{choices}}" as="c" hint-placeholder-count="3">
+            <button role="radio" aria-checked="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}"><span style="font-weight: 800; font-size: 15px">{{c.label}}</span><span style="font-size: 13px; color: #4A5650">{{c.hint}}</span></button>
+          </sc-for>
+        </fieldset>
+        <button onClick="{{send}}" style="margin-top: 6px; width: 100%; height: 54px; border-radius: 27px; border: 0; background: #6B3F86; color: #FFFFFF; font: 800 16px Nunito, sans-serif; cursor: pointer">Save</button>
+      </sc-if>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{thanked}}" hint-placeholder-val="{{ false }}">
+    <div style="padding: 60px 28px 0; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <span aria-hidden="true" style="width: 96px; height: 96px; border-radius: 48px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(75,43,94,0.15)"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6B3F86" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z"></path></svg></span>
+      <h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-size: 30px; font-weight: 600; line-height: 1.1">Thank you, and thank them.</h1>
+      <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #3B4640">{{thanks}}</p>
+      <a href="PlayHome.dc.html" style="margin-top: 10px; height: 52px; padding: 0 28px; border-radius: 26px; background: #2F6B4F; color: #FFFFFF; font: 800 16px Nunito, sans-serif; text-decoration: none; display: flex; align-items: center">Back to today</a>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { st: 'ask', who: 'team' }; }
+  renderVals() {
+    const { st, who } = this.state;
+    const C = [
+      ['family', 'Only my family', 'Stays on this phone.'],
+      ['team', 'Shimshal language team', 'Wakhi speakers listen before anything is shared.'],
+      ['all', 'Everyone, after review', 'Credited as "told by a Shimshal elder", or by name if they wish.']
+    ];
+    const thanks = { family: 'Their voice is kept safely in your field book, just for your family.', team: 'The Shimshal language team will listen. If others agree, the name joins the atlas, credited to the person who said it.', all: 'Once Wakhi speakers have checked it, everyone using the atlas will hear their voice, credited the way they chose.' };
+    return {
+      asking: st !== 'done', thanked: st === 'done',
+      notRecorded: st === 'ask', recorded: st === 'rec',
+      record: () => this.setState({ st: 'rec' }),
+      send: () => this.setState({ st: 'done' }),
+      thanks: thanks[who],
+      choices: C.map(([k, label, hint]) => ({
+        label, hint, on: who === k ? 'true' : 'false',
+        pick: () => this.setState({ who: k }),
+        style: 'width: 100%; margin-bottom: 8px; padding: 10px 14px; border-radius: 16px; text-align: left; display: flex; flex-direction: column; gap: 2px; cursor: pointer; font-family: Nunito, sans-serif; color: #1F2A24; ' + (who === k ? 'background: #FFFFFF; border: 2px solid #6B3F86' : 'background: rgba(255,255,255,0.55); border: 2px solid transparent')
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

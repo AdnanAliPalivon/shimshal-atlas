@@ -144,6 +144,46 @@
    "h": 844,
    "title": "Look around — name the peaks (interactive)",
    "is_interactive": true
+  },
+  "PlayHome.dc.html": {
+   "x": 0,
+   "y": 6780,
+   "w": 390,
+   "h": 844,
+   "title": "Today: a home that knows the season",
+   "is_interactive": false
+  },
+  "PlayTrail.dc.html": {
+   "x": 470,
+   "y": 6780,
+   "w": 390,
+   "h": 844,
+   "title": "Your trail: progress follows the herders' route (interactive)",
+   "is_interactive": true
+  },
+  "PlayFieldBook.dc.html": {
+   "x": 940,
+   "y": 6780,
+   "w": 390,
+   "h": 844,
+   "title": "My field book: collect what you find (interactive)",
+   "is_interactive": true
+  },
+  "PlayCard.dc.html": {
+   "x": 1410,
+   "y": 6780,
+   "w": 390,
+   "h": 844,
+   "title": "A new find: celebrate, then flip the card (interactive)",
+   "is_interactive": true
+  },
+  "PlayElder.dc.html": {
+   "x": 1880,
+   "y": 6780,
+   "w": 390,
+   "h": 844,
+   "title": "Ask an elder: voices, with consent (interactive)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -164,7 +204,12 @@
   "Tablet.dc.html",
   "IdWizard.dc.html",
   "OfflinePack.dc.html",
-  "LookAround.dc.html"
+  "LookAround.dc.html",
+  "PlayHome.dc.html",
+  "PlayTrail.dc.html",
+  "PlayFieldBook.dc.html",
+  "PlayCard.dc.html",
+  "PlayElder.dc.html"
  ],
  "notes": {
   "t1": {
@@ -222,6 +267,27 @@
    "w": 380,
    "fill": "green",
    "text": "What each Tier 1 reference changed:\n• Merlin: step-by-step bird finder; offline Shimshal pack\n• Seek: the finder stops at genus or family instead of guessing\n• iNaturalist: sightings near a sensitive site are blurred too (species page)\n• Birds of the World: species page in fixed sections, with an 'About this account' footer and review date\n• swisstopo: Khurdopin 2015 and 2017 compare slider\n• PeakVisor: Look around, peaks named from the village\n• Mindat: mineral properties panel, locality path, numbered references\n• IUCN Red List: full category scale with the current one highlighted"
+  },
+  "t5": {
+   "x": 0,
+   "y": 6520,
+   "text": "5 · Exploration: warm, playful, a little addictive",
+   "kind": "title1",
+   "maxW": 2750
+  },
+  "n5": {
+   "x": 2350,
+   "y": 6780,
+   "w": 400,
+   "fill": "orange",
+   "text": "Emotional rules for this direction:\n• Greets by time and season, and says what is happening in the valley now\n• One small thing a day, never a wall of content\n• Rest days never break your trail; no guilt messages, no nagging alerts\n• Uncertainty is framed as an invitation ('Ask an elder', 'Help us find it')\n• Calm, never cute, around threatened animals; their places stay hidden\n• Celebrate finds; honour the people who share knowledge\n• Elders choose who may hear their voice (family, language team, or everyone)\n• Animations are switched off when the phone asks for reduced motion"
+  },
+  "n6": {
+   "x": 2350,
+   "y": 7230,
+   "w": 400,
+   "fill": "gray",
+   "text": "Illustrative: the reader's own progress (day 6, 23 finds, dates found) is sample state, not catalogue data. Everything about the valley (route, heights, the kuch, Wakhi names, hints) comes from the catalogue.\n\nTo check with the community: using the herders' route and the word 'kuch' as the progress metaphor."
   }
  },
  "designSystems": []

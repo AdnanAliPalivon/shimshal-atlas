@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Playful · Your trail to the Pamir</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F6B4F}a:hover{color:#1F2A24}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(242,166,90,0.7)}100%{box-shadow:0 0 0 16px rgba(242,166,90,0)}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: linear-gradient(180deg, #CFE4EE 0%, #EAF2EC 45%, #FFF8EE 100%); color: #1F2A24; font-family: Nunito, system-ui, sans-serif; position: relative; overflow: hidden">
+  <header style="position: absolute; top: 54px; left: 22px; right: 22px">
+    <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3C5A4B">Your trail · day 6</span>
+    <h1 style="margin: 4px 0 0; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-size: 30px; font-weight: 600; line-height: 1.08">Follow the herds<br>up to the Pamir</h1>
+  </header>
+
+  <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; inset: 0" aria-hidden="true">
+    <path d="M0 260 L70 200 L120 230 L190 170 L250 215 L320 160 L390 210 L390 300 L0 300 Z" fill="#B7CAD3"></path>
+    <path d="M90 700 C40 640 250 610 230 540 C210 470 90 480 120 410 C150 340 290 360 260 290 C245 255 200 250 210 220" fill="none" stroke="#D7C7A8" stroke-width="16" stroke-linecap="round"></path>
+    <path d="M90 700 C40 640 250 610 230 540 C210 470 90 480 120 410" fill="none" stroke="#2F6B4F" stroke-width="6" stroke-linecap="round"></path>
+    <path d="M120 410 C150 340 290 360 260 290 C245 255 200 250 210 220" fill="none" stroke="#9C8E74" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"></path>
+  </svg>
+
+  <sc-for list="{{camps}}" as="c" hint-placeholder-count="5">
+    <button onClick="{{c.pick}}" aria-label="{{c.aria}}" style="{{c.btn}}"><span style="{{c.dot}}">{{c.icon}}</span><span style="{{c.tag}}">{{c.name}}</span></button>
+  </sc-for>
+
+  <section style="position: absolute; left: 16px; right: 16px; bottom: 22px; background: #FFFFFF; border-radius: 26px; padding: 16px 18px; box-shadow: 0 10px 30px rgba(31,42,36,0.15)">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-size: 22px; font-weight: 600">{{sel.name}}</span>
+      <span style="font-weight: 800; font-size: 14px; color: #3C5A4B">{{sel.alt}}</span>
+    </div>
+    <p style="margin: 6px 0 0; font-size: 15px; line-height: 1.45">{{sel.fact}}</p>
+    <div style="margin-top: 6px; font-size: 12px; font-weight: 700; color: #5A655F">{{sel.src}}</div>
+    <div style="margin-top: 12px; padding-top: 12px; border-top: 1px solid #EEE6D8; display: flex; justify-content: space-between; align-items: center; gap: 10px">
+      <span style="font-size: 14px; line-height: 1.35; color: #3B4640">{{sel.next}}</span>
+      <a href="IdChallenge.dc.html" style="flex-shrink: 0; height: 44px; padding: 0 16px; border-radius: 22px; background: #2F6B4F; color: #FFFFFF; font-weight: 800; font-size: 14px; text-decoration: none; display: flex; align-items: center">Keep walking</a>
+    </div>
+  </section>
+
+  <div style="position: absolute; left: 22px; top: 156px; display: flex; gap: 6px; align-items: center" aria-label="This week: 5 days walked, 1 rest day">
+    <span style="width: 22px; height: 22px; border-radius: 11px; background: #2F6B4F"></span>
+    <span style="width: 22px; height: 22px; border-radius: 11px; background: #2F6B4F"></span>
+    <span style="width: 22px; height: 22px; border-radius: 11px; background: #FFFFFF; border: 2px dashed #9C8E74; box-sizing: border-box"></span>
+    <span style="width: 22px; height: 22px; border-radius: 11px; background: #2F6B4F"></span>
+    <span style="width: 22px; height: 22px; border-radius: 11px; background: #2F6B4F"></span>
+    <span style="width: 22px; height: 22px; border-radius: 11px; background: #2F6B4F"></span>
+    <span style="margin-left: 6px; font-size: 13px; font-weight: 700; color: #3B4640">Rest days never break your trail</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sel: 'shu' }; }
+  renderVals() {
+    const C = [
+      { id: 'vil', name: 'The village', alt: '≈ 3,100 m', x: 90, y: 700, done: true, fact: 'One short season, one crop a year: wheat, barley, potatoes and peas.', src: 'Told by a villager · Panos oral testimony, 2003' },
+      { id: 'tang', name: 'Pamir-i-Tang', alt: 'the gorge', x: 230, y: 540, done: true, fact: 'Since 1996 the herds have climbed this way, on a path the community built together.', src: 'Documented · Kreutzmann 2025' },
+      { id: 'shu', name: 'Shuijerab', alt: '4,151 m', x: 120, y: 410, here: true, fact: 'The spring move, the kuch, brought the herds here on 16 May 2023.', src: 'Documented · Kreutzmann 2025 · height: Schomberg 1936' },
+      { id: 'shw', name: 'Shuwert', alt: '4,600 m', x: 260, y: 290, fact: 'About fifty huts and stone night pens. Women have long herded here for about five months each summer.', src: 'Documented · Kreutzmann 2025' },
+      { id: 'pam', name: 'The Pamir lakes', alt: '4,755 m', x: 210, y: 220, fact: 'People tell how the ancestor Sher won the Pamir for Shimshal in a polo match played on yaks.', src: 'Oral tradition · Panos oral testimony, 2003' }
+    ];
+    const sel = C.find((c) => c.id === this.state.sel) || C[2];
+    const next = { vil: 'You passed here on day 1.', tang: 'You passed here on day 3.', shu: 'You are here. 3 more birds to reach Shuwert.', shw: 'Unlocks when you know 3 more birds.', pam: 'The last camp. Reach it to finish your first trail.' };
+    return {
+      camps: C.map((c) => {
+        const on = c.id === sel.id;
+        const size = c.here ? 46 : 34;
+        return {
+          name: c.name,
+          aria: c.name + (c.here ? ', you are here' : c.done ? ', reached' : ', not reached yet'),
+          pick: () => this.setState({ sel: c.id }),
+          icon: c.here ? '' : c.done ? '✓' : '',
+          btn: 'position: absolute; left: ' + (c.x - 23) + 'px; top: ' + (c.y - 23) + 'px; width: 46px; height: 46px; border: 0; background: transparent; padding: 0; cursor: pointer; display: flex; align-items: center; justify-content: center',
+          dot: 'width: ' + size + 'px; height: ' + size + 'px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font: 800 16px Nunito, sans-serif; color: #FFFFFF; ' + (c.here ? 'background: #F2A65A; border: 4px solid #FFFFFF; animation: pulse 1.8s ease-out infinite' : c.done ? 'background: #2F6B4F; border: 3px solid #FFFFFF' : 'background: #FFFFFF; border: 3px solid #9C8E74') + (on && !c.here ? '; box-shadow: 0 0 0 4px rgba(47,107,79,0.35)' : ''),
+          tag: 'position: absolute; ' + (c.x > 195 ? 'right: 52px' : 'left: 52px') + '; top: 11px; white-space: nowrap; font: ' + (on ? '800' : '700') + ' 14px Nunito, sans-serif; color: #1F2A24; background: ' + (on ? '#FFFFFF' : 'rgba(255,255,255,0.75)') + '; padding: 3px 10px; border-radius: 12px'
+        };
+      }),
+      sel: { name: sel.name, alt: sel.alt, fact: sel.fact, src: sel.src, next: next[sel.id] }
+    };
+  }
+}
+</script>
+</body>
+</html>
