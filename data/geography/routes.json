@@ -117,7 +117,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0046",
+        "M-geography-0047",
+        "M-geography-0048"
+      ],
       "missing": [
         "attributes.coordinates",
         "attributes.elevation_m"

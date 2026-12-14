@@ -226,7 +226,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0001",
+        "M-geography-0002"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -394,7 +397,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0003",
+        "M-geography-0004",
+        "M-geography-0005"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu"
@@ -515,7 +522,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0006"
+      ],
       "missing": [
         "names.wakhi",
         "prominence_m",
@@ -656,7 +665,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0007",
+        "M-geography-0008"
+      ],
       "missing": [
         "attributes.elevation_m (7492 m commonly quoted; no primary source read)",
         "prominence_m",
@@ -1030,7 +1042,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0009"
+      ],
       "missing": [
         "names.wakhi",
         "attributes.history (Shimshal-side ascents)"
@@ -1146,7 +1160,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0010"
+      ],
       "missing": [
         "prominence_m",
         "names.wakhi",
@@ -1300,7 +1316,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0011",
+        "M-geography-0012"
+      ],
       "missing": [
         "prominence_m",
         "names.wakhi",
@@ -1443,7 +1462,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0013",
+        "M-geography-0014"
+      ],
       "missing": [
         "prominence_m",
         "names.wakhi",
@@ -1582,7 +1604,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0015"
+      ],
       "missing": [
         "prominence_m",
         "names.wakhi",
@@ -1697,7 +1721,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0016",
+        "M-geography-0017"
+      ],
       "missing": [
         "prominence_m",
         "names.wakhi",
@@ -1951,7 +1978,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0018",
+        "M-geography-0019"
+      ],
       "missing": [
         "prominence_m",
         "names.wakhi",
@@ -2646,7 +2676,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0020"
+      ],
       "missing": [
         "attributes.history (first ascent)",
         "names.wakhi"

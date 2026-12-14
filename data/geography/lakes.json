@@ -131,7 +131,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0033"
+      ],
       "missing": [
         "names.wakhi"
       ],
@@ -255,7 +257,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0034",
+        "M-geography-0035"
+      ],
       "missing": [
         "attributes.elevation_m"
       ],

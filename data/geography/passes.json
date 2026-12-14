@@ -120,7 +120,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0036"
+      ],
       "missing": [
         "attributes.elevation_m.value"
       ],

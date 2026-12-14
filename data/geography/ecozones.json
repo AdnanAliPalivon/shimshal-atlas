@@ -85,7 +85,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0049",
+        "M-geography-0050",
+        "M-geography-0051"
+      ],
       "missing": [
         "attributes.coordinates"
       ],
@@ -180,7 +184,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0052"
+      ],
       "missing": [
         "attributes.coordinates"
       ],

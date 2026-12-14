@@ -539,7 +539,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0021",
+        "M-geography-0022",
+        "M-geography-0023"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -810,7 +814,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0024"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -1108,7 +1114,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0025",
+        "M-geography-0026",
+        "M-geography-0027"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -1413,7 +1423,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0028",
+        "M-geography-0029",
+        "M-geography-0030"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -1627,7 +1641,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0031",
+        "M-geography-0032"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
