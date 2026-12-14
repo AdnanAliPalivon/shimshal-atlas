@@ -14,13 +14,21 @@ body{margin:0}
 a{color:#2E5B47}a:hover{color:#1E2621}
 </style>
 </helmet>
-<div style="width: 390px; min-height: 1820px; background: #F3EEE3; color: #1E2621; font-family: Inter, system-ui, sans-serif">
-  <div style="position: relative; height: 380px">
-    <img src="/_blob/f720c009b3c4cef86d9250812fab8fb5" alt="Satellite image of Khurdopin Glacier" style="width: 100%; height: 100%; object-fit: cover">
+<div style="width: 390px; min-height: 1940px; background: #F3EEE3; color: #1E2621; font-family: Inter, system-ui, sans-serif">
+  <div style="position: relative; height: 436px; overflow: hidden">
+    <img src="/_blob/783657d8657e413a18bec6bc3b46fa81" alt="Khurdopin Glacier from space, 20 August 2015, before the surge" style="position: absolute; left: 0; top: 0; width: 390px; height: 436px; object-fit: cover">
+    <div style="{{afterStyle}}">
+      <img src="/_blob/0242be4ed849778229b75fb71aa05f51" alt="Khurdopin Glacier from space, 21 May 2017, during the surge" style="width: 390px; height: 436px; object-fit: cover; display: block">
+    </div>
+    <div style="{{lineStyle}}" aria-hidden="true"></div>
     <a href="Atlas.dc.html" aria-label="Back to atlas" style="position: absolute; top: 54px; left: 16px; width: 44px; height: 44px; border-radius: 22px; background: rgba(243,238,227,0.92); display: flex; align-items: center; justify-content: center; color: #1E2621"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
-    <span style="position: absolute; left: 12px; bottom: 12px; font-size: 10px; color: #FFFDF7; background: rgba(0,0,0,0.5); padding: 4px 8px; border-radius: 10px">Satellite · NASA/METI/AIST ASTER, public domain</span>
+    <span style="position: absolute; left: 12px; bottom: 12px; font-size: 12px; font-weight: 600; color: #FFFDF7; background: rgba(0,0,0,0.55); padding: 4px 9px; border-radius: 10px">21 May 2017</span>
+    <span style="position: absolute; right: 12px; bottom: 12px; font-size: 12px; font-weight: 600; color: #FFFDF7; background: rgba(0,0,0,0.55); padding: 4px 9px; border-radius: 10px">20 Aug 2015</span>
   </div>
-
+  <div style="padding: 10px 20px 0; display: flex; flex-direction: column; gap: 4px">
+    <input type="range" min="0" max="100" value="{{split}}" onInput="{{onSplit}}" aria-label="Compare 2017 with 2015" style="width: 100%; height: 32px; accent-color: #3D6E85">
+    <span style="font-size: 12px; color: #4A514C">Drag to compare. The dark tongue in the lower right pushed forward during the surge. Satellite: NASA/METI/AIST ASTER, public domain.</span>
+  </div>
   <div style="padding: 22px 20px 0">
     <span style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #3D6E85">Glacier · surge-type · flows north</span>
     <h1 style="margin: 4px 0 0; font-family: Fraunces, Georgia, serif; font-size: 34px; font-weight: 600; line-height: 1.05">Khurdopin Glacier</h1>
@@ -76,9 +84,18 @@ a{color:#2E5B47}a:hover{color:#1E2621}
   </section>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1820}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1940}}'>
 class Component extends DCLogic {
-  renderVals() { return {}; }
+  constructor(p) { super(p); this.state = { split: 50 }; }
+  renderVals() {
+    const v = this.state.split;
+    return {
+      split: String(v),
+      onSplit: (e) => this.setState({ split: Number(e.target.value) }),
+      afterStyle: 'position: absolute; left: 0; top: 0; height: 436px; overflow: hidden; width: ' + Math.round(390 * v / 100) + 'px',
+      lineStyle: 'position: absolute; top: 0; height: 436px; width: 2px; background: #FFFDF7; box-shadow: 0 0 4px rgba(0,0,0,0.5); left: ' + (Math.round(390 * v / 100) - 1) + 'px'
+    };
+  }
 }
 </script>
 </body>

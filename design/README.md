@@ -11,6 +11,7 @@ Row 1: three visual directions for the home screen (A Field Journal, B Glacial N
 Row 2: direction A key screens: collections, species, evidence, mineral, atlas, glacier, lesson,
 identification challenge, search, field journal.
 Row 3: dark appearance and tablet layout.
+Row 4: patterns taken from the Tier 1 references (see docs/design/INSPIRATION.md): bird finder, offline pack, peak finder; the species, mineral and glacier pages were revised too.
 
 All text, counts, dates, evidence levels and Wakhi names come from the Step 1 catalogue in `data/`.
 Status: awaiting design approval. No production code until approved.

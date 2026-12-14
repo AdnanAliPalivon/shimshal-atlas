@@ -43,7 +43,7 @@
    "x": 470,
    "y": 1524,
    "w": 390,
-   "h": 1960,
+   "h": 2400,
    "title": "Species detail — Snow leopard"
   },
   "Evidence.dc.html": {
@@ -57,7 +57,7 @@
    "x": 1410,
    "y": 1524,
    "w": 390,
-   "h": 1500,
+   "h": 1780,
    "title": "Mineral detail — Placer gold"
   },
   "Atlas.dc.html": {
@@ -72,8 +72,9 @@
    "x": 2350,
    "y": 1524,
    "w": 390,
-   "h": 1820,
-   "title": "Geographical feature — Khurdopin Glacier"
+   "h": 1940,
+   "title": "Geographical feature — Khurdopin (interactive compare)",
+   "is_interactive": true
   },
   "Lesson.dc.html": {
    "x": 2820,
@@ -108,17 +109,41 @@
   },
   "DarkSpecies.dc.html": {
    "x": 0,
-   "y": 4160,
+   "y": 4360,
    "w": 390,
    "h": 844,
    "title": "Dark appearance — Species detail"
   },
   "Tablet.dc.html": {
    "x": 900,
-   "y": 4160,
+   "y": 4360,
    "w": 1180,
    "h": 820,
    "title": "Tablet — Atlas with detail panel"
+  },
+  "IdWizard.dc.html": {
+   "x": 0,
+   "y": 5560,
+   "w": 390,
+   "h": 844,
+   "title": "Identify a bird — step by step (interactive)",
+   "is_interactive": true
+  },
+  "OfflinePack.dc.html": {
+   "x": 470,
+   "y": 5560,
+   "w": 390,
+   "h": 844,
+   "title": "Offline pack (interactive)",
+   "is_interactive": true
+  },
+  "LookAround.dc.html": {
+   "x": 940,
+   "y": 5560,
+   "w": 390,
+   "h": 844,
+   "title": "Look around — name the peaks (interactive)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -136,7 +161,10 @@
   "Search.dc.html",
   "FieldJournal.dc.html",
   "DarkSpecies.dc.html",
-  "Tablet.dc.html"
+  "Tablet.dc.html",
+  "IdWizard.dc.html",
+  "OfflinePack.dc.html",
+  "LookAround.dc.html"
  ],
  "notes": {
   "t1": {
@@ -162,14 +190,14 @@
   },
   "t3": {
    "x": 0,
-   "y": 3900,
+   "y": 4100,
    "text": "3 · Dark appearance and tablet",
    "kind": "title1",
    "maxW": 2080
   },
   "n2": {
    "x": 470,
-   "y": 4160,
+   "y": 4360,
    "w": 340,
    "text": "Dark appearance: the paper turns to night and photographs keep their colour. Evidence colours are lightened to keep 4.5:1 contrast. Follows the phone's setting.",
    "fill": "gray"
@@ -180,6 +208,20 @@
    "w": 340,
    "text": "Navigation: four tabs (Discover, Collections, Atlas, Learn). Search and the field journal sit in the Discover header. Every species, rock and place page links back to its sources through 'How we know'.",
    "fill": "blue"
+  },
+  "t4": {
+   "x": 0,
+   "y": 5300,
+   "text": "4 · Patterns from the Tier 1 references",
+   "kind": "title1",
+   "maxW": 1800
+  },
+  "n4": {
+   "x": 1410,
+   "y": 5560,
+   "w": 380,
+   "fill": "green",
+   "text": "What each Tier 1 reference changed:\n• Merlin: step-by-step bird finder; offline Shimshal pack\n• Seek: the finder stops at genus or family instead of guessing\n• iNaturalist: sightings near a sensitive site are blurred too (species page)\n• Birds of the World: species page in fixed sections, with an 'About this account' footer and review date\n• swisstopo: Khurdopin 2015 and 2017 compare slider\n• PeakVisor: Look around, peaks named from the village\n• Mindat: mineral properties panel, locality path, numbered references\n• IUCN Red List: full category scale with the current one highlighted"
   }
  },
  "designSystems": []

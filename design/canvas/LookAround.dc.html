@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Look around — name the peaks</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2E5B47}a:hover{color:#1E2621}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: linear-gradient(#6F93AB 0%, #B9CCD6 55%, #D9E1E3 70%); color: #1E2621; font-family: Inter, system-ui, sans-serif; position: relative; overflow: hidden">
+  <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; inset: 0" aria-hidden="true">
+    <path d="{{ridgeFar}}" fill="#8E9DA3"></path>
+    <path d="{{ridge}}" fill="#5F6E73" stroke="#F4F6F6" stroke-width="1.5"></path>
+    <path d="M0 640 L60 600 L130 630 L210 590 L300 625 L390 605 L390 844 L0 844 Z" fill="#3E3A33"></path>
+    <sc-for list="{{leaders}}" as="l" hint-placeholder-count="9">
+      <path d="{{l.d}}" stroke="{{l.stroke}}" stroke-width="1" fill="none"></path>
+    </sc-for>
+  </svg>
+
+  <header style="position: absolute; top: 54px; left: 16px; right: 16px; display: flex; justify-content: space-between; align-items: center">
+    <a href="Atlas.dc.html" aria-label="Close camera" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(20,26,23,0.55); display: flex; align-items: center; justify-content: center; color: #FFFDF7"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+    <span style="font-size: 12px; font-weight: 600; color: #FFFDF7; background: rgba(20,26,23,0.55); padding: 6px 12px; border-radius: 14px">From Shimshal village · facing south-west</span>
+  </header>
+
+  <sc-for list="{{peaks}}" as="p" hint-placeholder-count="9">
+    <button onClick="{{p.pick}}" aria-label="{{p.aria}}" style="{{p.btn}}"><span style="{{p.txt}}">{{p.label}}</span></button>
+  </sc-for>
+  <sc-for list="{{peaks}}" as="p" hint-placeholder-count="9">
+    <span style="{{p.dot}}" aria-hidden="true"></span>
+  </sc-for>
+
+  <div style="position: absolute; left: 0; right: 0; top: 650px; height: 26px; display: flex; font-size: 11px; font-weight: 600; color: #FFFDF7" aria-hidden="true">
+    <span style="position: absolute; left: 66px">SSW</span><span style="position: absolute; left: 202px">SW</span><span style="position: absolute; left: 330px">WSW</span>
+  </div>
+
+  <section style="position: absolute; left: 12px; right: 12px; bottom: 24px; background: #FBF8F1; border-radius: 18px; padding: 14px 16px; box-shadow: 0 4px 16px rgba(0,0,0,0.25)">
+    <div style="display: flex; justify-content: space-between; align-items: baseline">
+      <span style="font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600">{{sel.name}}</span>
+      <span style="font-family: Fraunces, Georgia, serif; font-size: 20px">{{sel.h}}</span>
+    </div>
+    <div style="margin-top: 4px; font-size: 14px; color: #3B423D">{{sel.line}}</div>
+    <div style="margin-top: 6px; font-size: 12px; color: #4A514C">{{sel.ev}}</div>
+    <p style="margin: 8px 0 0; font-size: 11px; line-height: 1.4; color: #5B625C">Camera view sketched. Directions are computed from the atlas's coordinates; a nearer ridge may hide some peaks, and heights are stretched for reading.</p>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sel: 'dis' }; }
+  renderVals() {
+    const P = [
+      { id: 'kun', n: 'Kunyang Chhish', h: 7852, b: 200.8, a: 10.0, d: 27.6, lv: 2, pr: 'approximate' },
+      { id: 'whi', n: 'Shimshal Whitehorn', h: 6303, b: 206.1, a: 21.2, d: 8.5, lv: 2, pr: 'uncertain' },
+      { id: 'yaz', n: 'Yazghil Dome South', h: 7400, b: 207.9, a: 15.1, d: 16.3, lv: 2, pr: 'uncertain' },
+      { id: 'dis', n: 'Distaghil Sar', h: 7885, b: 222.8, a: 16.1, d: 16.9, lv: 2, pr: 'approximate' },
+      { id: 'bul', n: 'Bularung Sar', h: 7200, b: 227.2, a: 10.7, d: 22.2, lv: 2, pr: 'uncertain' },
+      { id: 'tri', n: 'Trivor', h: 7728, b: 231.1, a: 10.1, d: 26.5, lv: 2, pr: 'uncertain' },
+      { id: 'mal', n: 'Malangutti Sar', h: 7025, b: 241.4, a: 13.2, d: 17.2, lv: 2, pr: 'uncertain' },
+      { id: 'mom', n: 'Momhil Sar', h: 7343, b: 242.3, a: 8.7, d: 28.5, lv: 2, pr: 'uncertain' },
+      { id: 'lup', n: 'Lupghar Sar', h: 7215, b: 249.2, a: 8.6, d: 27.9, lv: 5, pr: 'uncertain' }
+    ];
+    const X = (b) => (b - 190) / 65 * 390, Y = (a) => 600 - a * 14;
+    let last = -99;
+    const pts = P.map((p) => { const x = X(p.b), y = Y(p.a); const lx = Math.max(x, last + 24); last = lx; return { ...p, x, y, lx }; });
+    const ridge = 'M0 600 L30 540 ' + pts.map((p, i) => { const prev = i ? pts[i - 1] : null; const v = prev ? 'L' + ((prev.x + p.x) / 2).toFixed(0) + ' ' + (Math.max(prev.y, p.y) + 40).toFixed(0) + ' ' : ''; return v + 'L' + p.x.toFixed(0) + ' ' + p.y.toFixed(0); }).join(' ') + ' L390 520 L390 640 L0 640 Z';
+    const ridgeFar = 'M0 560 L50 500 L120 520 L180 470 L260 500 L330 480 L390 500 L390 640 L0 640 Z';
+    const fmt = (n) => n.toLocaleString('en-US');
+    const sel = pts.find((p) => p.id === this.state.sel) || pts[3];
+    const EV = { 2: 'Height and position from published sources · position ', 5: 'Unconfirmed in the atlas · position ' };
+    return {
+      ridge, ridgeFar,
+      leaders: pts.map((p) => ({ d: 'M' + p.lx.toFixed(0) + ' 250 L' + p.x.toFixed(0) + ' ' + (p.y - 6).toFixed(0), stroke: p.id === sel.id ? '#FFFDF7' : 'rgba(255,253,247,0.6)' })),
+      peaks: pts.map((p) => {
+        const on = p.id === sel.id;
+        return {
+          label: p.n + ' · ' + fmt(p.h),
+          aria: p.n + ', ' + fmt(p.h) + ' metres',
+          pick: () => this.setState({ sel: p.id }),
+          btn: 'position: absolute; left: ' + (p.lx - 22).toFixed(0) + 'px; top: 128px; width: 44px; height: 126px; border: 0; background: transparent; padding: 0; cursor: pointer',
+          txt: 'position: absolute; left: 22px; bottom: 0; transform-origin: left bottom; transform: rotate(-62deg); white-space: nowrap; font: ' + (on ? '700' : '600') + ' 12px Inter, sans-serif; color: ' + (on ? '#1E2621' : '#FFFDF7') + '; background: ' + (on ? '#FFFDF7' : 'rgba(20,26,23,0.5)') + '; padding: 2px 7px; border-radius: 8px' + (p.lv === 5 ? '; font-style: italic' : ''),
+          dot: 'position: absolute; left: ' + (p.x - 4).toFixed(0) + 'px; top: ' + (p.y - 4).toFixed(0) + 'px; width: 8px; height: 8px; border-radius: 4px; background: ' + (on ? '#FFFDF7' : 'rgba(255,253,247,0.8)') + '; box-shadow: 0 0 0 2px rgba(20,26,23,0.4)'
+        };
+      }),
+      sel: { name: sel.n, h: fmt(sel.h) + ' m', line: sel.d.toFixed(0) + ' km away · bearing ' + sel.b.toFixed(0) + '°', ev: EV[sel.lv] + sel.pr }
+    };
+  }
+}
+</script>
+</body>
+</html>

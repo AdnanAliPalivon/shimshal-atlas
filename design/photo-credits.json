@@ -167,5 +167,23 @@
   "role": "historical_photo",
   "source": "Commons album page, lower-left panel cropped",
   "note": "Used in GlacierDetail as the 1925 photo"
+ },
+ "khurdopin_2015": {
+  "subject": "Khurdopin Glacier",
+  "creator": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+  "license": "Public domain (US government work)",
+  "role": "satellite",
+  "source": "https://asterweb.jpl.nasa.gov/gallery/images/2015x.jpg",
+  "date": "2015-08-20",
+  "note": "Aligned before/after pair used in the GlacierDetail compare slider"
+ },
+ "khurdopin_2017": {
+  "subject": "Khurdopin Glacier",
+  "creator": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+  "license": "Public domain (US government work)",
+  "role": "satellite",
+  "source": "https://asterweb.jpl.nasa.gov/gallery/images/khurdopin2017.jpg",
+  "date": "2017-05-21",
+  "note": "Aligned before/after pair used in the GlacierDetail compare slider"
  }
 }
