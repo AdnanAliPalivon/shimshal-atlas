@@ -325,6 +325,32 @@
           ],
           "notes": "Consistent with the 2016-2017 surge documented by Steiner et al. 2018.",
           "id": "SA-GLA-0001/C21"
+        },
+        {
+          "id": "SA-GLA-0001/C22",
+          "field": "history",
+          "statement": "Khurdopin was already surging when the satellite velocity record began in 1998. The fast phase lasted less than a year; the top speed was about 1 km per year in November 1998, about 100 times faster than after the surge.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0507",
+              "locator": "Khurdopin results (section not recorded)"
+            }
+          ],
+          "notes": "Peak dated November 1998 here; other sources date this surge to 1999 (C8) or 2000 (C13). Kept as dated claims."
+        },
+        {
+          "id": "SA-GLA-0001/C23",
+          "field": "measurement",
+          "statement": "Quincey et al. (2011) describe Khurdopin as more than 20 km long and mostly debris-covered.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0507",
+              "locator": "Khurdopin description (section not recorded)"
+            }
+          ],
+          "notes": "A lower bound; compare 41 km (C4) and RGI 38.3 km / 31.6 km (C2, C3). Measurement date not stated."
         }
       ],
       "attributes": {
@@ -512,6 +538,20 @@
             "unit": "m2",
             "date_measured": "2017-07 (late July, after partial drainage)",
             "claim": "SA-GLA-0001/C12"
+          },
+          {
+            "quantity": "peak surface velocity (1998-99 surge)",
+            "value": "about 1",
+            "unit": "km/a",
+            "date_measured": "1998-11",
+            "claim": "SA-GLA-0001/C22"
+          },
+          {
+            "quantity": "length (lower bound)",
+            "value": ">20",
+            "unit": "km",
+            "date_measured": "not stated (published 2011)",
+            "claim": "SA-GLA-0001/C23"
           }
         ],
         "history": [
@@ -522,7 +562,8 @@
           "SA-GLA-0001/C12",
           "SA-GLA-0001/C13",
           "SA-GLA-0001/C14",
-          "SA-GLA-0001/C15"
+          "SA-GLA-0001/C15",
+          "SA-GLA-0001/C22"
         ],
         "cultural_significance": [
           "SA-GLA-0001/C16",
@@ -999,6 +1040,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-GLA-0003/C10",
+          "field": "history",
+          "statement": "Local citizen scientists sampled meltwater from the Yazghil Glacier between October 2018 and September 2019, one of three glaciers sampled in a study of where Shimshal River water comes from.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "sampling description"
+            }
+          ],
+          "notes": "Spelling as printed in Lund et al. (2023)."
         }
       ],
       "attributes": {
@@ -1109,7 +1163,8 @@
           "SA-GLA-0003/C4",
           "SA-GLA-0003/C5",
           "SA-GLA-0003/C6",
-          "SA-GLA-0003/C7"
+          "SA-GLA-0003/C7",
+          "SA-GLA-0003/C10"
         ],
         "cultural_significance": [],
         "scope_zone": "Z5",
@@ -1297,6 +1352,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-GLA-0004/C9",
+          "field": "history",
+          "statement": "Local citizen scientists sampled meltwater from the Mulungutti Glacier between October 2018 and September 2019, one of three glaciers sampled in a study of where Shimshal River water comes from.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "sampling description"
+            }
+          ],
+          "notes": "Spelling as printed in Lund et al. (2023). 'Mulungutti' is the RGI spelling of this glacier (C8)."
         }
       ],
       "attributes": {
@@ -1419,7 +1487,8 @@
         "history": [
           "SA-GLA-0004/C4",
           "SA-GLA-0004/C6",
-          "SA-GLA-0004/C7"
+          "SA-GLA-0004/C7",
+          "SA-GLA-0004/C9"
         ],
         "cultural_significance": [],
         "scope_zone": "Z5",
@@ -1548,6 +1617,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-GLA-0005/C6",
+          "field": "history",
+          "statement": "Local citizen scientists sampled meltwater from the Mohmil Glacier between October 2018 and September 2019, one of three glaciers sampled in a study of where Shimshal River water comes from.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "sampling description"
+            }
+          ],
+          "notes": "Spelling as printed in Lund et al. (2023). Spelled 'Mohmil' in the paper; taken by the atlas to be the Momhil Glacier."
         }
       ],
       "attributes": {
@@ -1638,7 +1720,8 @@
         ],
         "history": [
           "SA-GLA-0005/C4",
-          "SA-GLA-0005/C5"
+          "SA-GLA-0005/C5",
+          "SA-GLA-0005/C6"
         ],
         "cultural_significance": [],
         "scope_zone": "Z5",

@@ -76,9 +76,9 @@
 
 - Source records across domains: 655
 - Distinct works after de-duplication: 605
-- Accessed in some form (full, partial, abstract or database query): 579
-- Full text read: 502 · partly read: 24 · database queries: 30 · abstract only: 23
-- Discovered but not accessed (metadata or citation only): 26
+- Accessed in some form (full, partial, abstract or database query): 580
+- Full text read: 505 · partly read: 24 · database queries: 30 · abstract only: 21
+- Discovered but not accessed (metadata or citation only): 25
 - Shimshal-specific works: 105
 - Full list: [catalogue/sources.md](catalogue/sources.md)
 
@@ -104,7 +104,7 @@
   - EDU-004 Regional tectonics: the Karakoram Fault and continuing convergence — levels: child, intermediate, advanced; sources: 1
   - EDU-005 Mountain building and erosion — levels: child, intermediate, advanced; sources: 3
   - EDU-006 How glaciers form and move — levels: child, intermediate, advanced; sources: 3
-  - EDU-007 Surge-type glaciers — levels: child, intermediate, advanced; sources: 4
+  - EDU-007 Surge-type glaciers — levels: child, intermediate, advanced; sources: 6
   - EDU-008 The Karakoram anomaly — levels: child, intermediate, advanced; sources: 5
   - EDU-009 Glacial lake outburst floods (GLOFs) — levels: child, intermediate, advanced; sources: 4
   - EDU-010 Rivers: how they form and shape valleys — levels: child, intermediate, advanced; sources: 6
@@ -118,7 +118,7 @@
   - EDU-018 Climate change in high mountains — levels: child, intermediate, advanced; sources: 3
   - EDU-019 Glacier dynamics: measuring glacier health — levels: child, intermediate, advanced; sources: 4
   - EDU-020 Traditional pastoralism — levels: child, intermediate, advanced; sources: 4
-  - EDU-021 Seasonal migration and grazing in Shimshal — levels: child, intermediate, advanced; sources: 3
+  - EDU-021 Seasonal migration and grazing in Shimshal — levels: child, intermediate, advanced; sources: 4
   - EDU-022 Community conservation — levels: child, intermediate, advanced; sources: 3
   - EDU-023 The yearly move to the Shimshal Pamir — levels: child, intermediate, advanced; sources: 2
   - EDU-024 Summer at the pasture huts: butter and qurut — levels: child, intermediate, advanced; sources: 5
@@ -129,7 +129,7 @@
   - EDU-029 Porters and mountaineers of Shimshal — levels: child, intermediate, advanced; sources: 9
   - EDU-030 Shimshal Nature Trust: the community's own conservancy — levels: child, intermediate, advanced; sources: 6
   - EDU-031 Nomus and rajaki: building together — levels: child, intermediate, advanced; sources: 6
-  - EDU-032 From glacier to field: how meltwater feeds Shimshal — levels: child, intermediate, advanced; sources: 4
+  - EDU-032 From glacier to field: how meltwater feeds Shimshal — levels: child, intermediate, advanced; sources: 5
   - EDU-033 The snow leopard of Shimshal — levels: child, intermediate, advanced; sources: 9
   - EDU-034 Marco Polo sheep: the great-horned travellers — levels: child, intermediate, advanced; sources: 5
   - EDU-035 Himalayan ibex: climbers of the cliffs — levels: child, intermediate, advanced; sources: 3
@@ -366,12 +366,15 @@ Validation result: **passed**
 - `SA-CUL-0004` Isolation and the Shimshal road: Road length (40 / 53 / 55 / 60 / 62 km) and construction start year (1982 vs 1985)
 - `SA-CUL-0007` Wakhi language in Shimshal: Whether Shimshal Wakhi forms a distinct sub-dialect (Schomberg 1936) needs linguistic confirmation
 - `SA-CUL-0009` Irrigation channels: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
+- `SA-CUL-0010` Yak, sheep and goat herding: Herding words shpunig, chat kala, door and youzeen as spelled in a published 2001 herder interview (MRD 2003); language of each term not stated; confirm with a Wakhi speaker from Shimshal
 - `SA-CUL-0010` Yak, sheep and goat herding: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (zugh vs ʒuɣ̌)
 - `SA-CUL-0011` Kooch: the seasonal migration to the Pamir: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (kuch/kooch; pamer/pameer)
 - `SA-CUL-0012` Women as stewards of the summer pastures: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0013` Winter yak herders (shpun): Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (shpun/shpoon/shapoon)
+- `SA-CUL-0013` Winter yak herders (shpun): shpun as spelled in a published 2001 herder interview (MRD 2003); needs local confirmation
 - `SA-CUL-0014` The sur shift system and the Falahi Committee: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0015` Butter and qurut: dairy work in the pastures: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (glossary terms; language of each term not stated)
+- `SA-CUL-0015` Butter and qurut: dairy work in the pastures: rogan and qurut as spelled in a published 2001 herder interview (MRD 2003); language not stated; needs local confirmation
 - `SA-CUL-0016` Kooch festival: welcoming the herds home: Current practice of the Kooch festival (sources from 2000-2001)
 - `SA-CUL-0016` Kooch festival: welcoming the herds home: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0017` Shartwurza and Wulyo: the 'promised guests' in the Pamir: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
@@ -385,6 +388,7 @@ Validation result: **passed**
 - `SA-CUL-0023` The Shimshal sun calendar and the kongra tower: Names and order of sun positions need confirmation from a calendar specialist
 - `SA-CUL-0023` The Shimshal sun calendar and the kongra tower: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0024` Nomus: building for the community in a loved one's name: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (nomus/nomos)
+- `SA-CUL-0024` Nomus: building for the community in a loved one's name: nomus as spelled in a published 2001 herder interview (MRD 2003); needs local confirmation
 - `SA-CUL-0026` Clans, the village council and community leaders: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (clan names; whether kuyotch is a Wakhi term was not stated by Butz)
 - `SA-CUL-0031` Sacred places, offerings and blessings: Location and present use of Yakhtash (not mapped; not to be published precisely without community consent)
 - `SA-CUL-0031` Sacred places, offerings and blessings: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
@@ -392,6 +396,7 @@ Validation result: **passed**
 - `SA-CUL-0038` Pasture huts and settlements: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0039` Traditional foods of Shimshal: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (food names from the glossary; language of each term not stated)
 - `SA-CUL-0040` Weaving: woollen cloth and yak-hair rugs: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
+- `SA-CUL-0040` Weaving: woollen cloth and yak-hair rugs: pulos as spelled in a published 2001 herder interview (MRD 2003) (compare palos); needs local confirmation
 - `SA-CUL-0042` Folk tales and drama: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0044` Traditional games: polo, tuksori and more: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
 - `SA-CUL-0047` Traditional clothing: Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (glossary terms; some may be Urdu/Persian loanwords)

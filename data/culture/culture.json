@@ -597,6 +597,19 @@
             }
           ],
           "notes": "Based on the Panos oral-testimony project (60 people interviewed by December 2002; 35 testimonies published as Mountain Voices, S-CUL-0002). Narrators are not named in the atlas."
+        },
+        {
+          "id": "SA-CUL-0004/C15",
+          "field": "history",
+          "statement": "Butz and Cook (2011) note that the Karakoram Highway officially opened in 1978 and reshaped the region, and that Shimshal completed a 40-km link road to it in 2003.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0013",
+              "locator": "abstract"
+            }
+          ],
+          "notes": "abstract_only source; capped at Level 4. Same work as S-CUL-0016 (C5). Length 40 km differs from 53 km (C3) and about 60 km (C7, C11); kept, not reconciled."
         }
       ],
       "attributes": {
@@ -930,6 +943,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0006/C11",
+          "field": "history",
+          "statement": "The editorial introduction to a 2003 herder interview gives Shimshal about 1,400 inhabitants.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "editorial introduction"
+            }
+          ],
+          "notes": "Dated figure (2003). Ali & Butz (2003) give 1,700 inhabitants (C5); both kept, not reconciled."
+        },
+        {
+          "id": "SA-CUL-0006/C12",
+          "field": "history",
+          "statement": "Lund et al. (2023) give Shimshal village, at about 3,100 m, about 2,000 people.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "study-area description"
+            }
+          ],
+          "notes": "Dated figure (2023 paper). Compare about 2,500 people citing 2007 (C9) and the household counts in C5, C7, C8 and C10."
         }
       ],
       "attributes": {
@@ -1513,6 +1552,45 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0010/C10",
+          "field": "practice",
+          "statement": "A Shimshal yak herder interviewed in 2001 described herding by rotation: every household takes its turn. The system was tried around 1997 and restarted around 2000, with disputes over fairness; inexperienced herders go in groups of two experienced herders and one new one.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3."
+        },
+        {
+          "id": "SA-CUL-0010/C11",
+          "field": "practice",
+          "statement": "The herder said herders clean water channels each year to bring water to dry pasture land and grow grass for winter, and that some pastures are rested in summer so that female yaks stay strong. He preferred yaks to goats and sheep, which harm trees; yaks give milk, butter, cheese, meat and hair rugs.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3."
+        },
+        {
+          "id": "SA-CUL-0010/C12",
+          "field": "practice",
+          "statement": "The herder's interview uses the words shpunig (herding), chat kala (cows, goats and sheep), door (a side valley used as pasture) and youzeen (the breeding season).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account (words in the English text)"
+            }
+          ],
+          "notes": "Words as spelled in a published 2001 herder interview (MRD 2003); the language of each word is not stated. Needs local confirmation."
         }
       ],
       "attributes": {
@@ -1545,6 +1623,22 @@
           {
             "value": "ʒuɣ̌",
             "claim": "SA-CUL-0010/C5"
+          },
+          {
+            "value": "shpunig",
+            "claim": "SA-CUL-0010/C12"
+          },
+          {
+            "value": "chat kala",
+            "claim": "SA-CUL-0010/C12"
+          },
+          {
+            "value": "door",
+            "claim": "SA-CUL-0010/C12"
+          },
+          {
+            "value": "youzeen",
+            "claim": "SA-CUL-0010/C12"
           }
         ],
         "general_sources": []
@@ -1557,7 +1651,8 @@
         "attributes.meaning"
       ],
       "needs_local_confirmation": [
-        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (zugh vs ʒuɣ̌)"
+        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (zugh vs ʒuɣ̌)",
+        "Herding words shpunig, chat kala, door and youzeen as spelled in a published 2001 herder interview (MRD 2003); language of each term not stated; confirm with a Wakhi speaker from Shimshal"
       ],
       "merged_ids": [],
       "notes": ""
@@ -1973,6 +2068,19 @@
             }
           ],
           "notes": "Shirilek = Sherelik / Sher-a Lik (SA-PAS-0010). Three to four months here vs about seven months for the whole winter stay in C1."
+        },
+        {
+          "id": "SA-CUL-0013/C7",
+          "field": "practice",
+          "statement": "A Shimshal yak herder interviewed in 2001 used shpun for herder and said about eight herders looked after 800-900 yaks, five at the main Pamir pasture and three at Shirilik (Sheralik).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. Word as spelled in a published 2001 herder interview (MRD 2003). Compare nine hired winter shepherds (C1) and six or seven men (C2)."
         }
       ],
       "attributes": {
@@ -2000,6 +2108,10 @@
           {
             "value": "shpoon",
             "claim": "SA-CUL-0013/C2"
+          },
+          {
+            "value": "shpun",
+            "claim": "SA-CUL-0013/C7"
           }
         ],
         "general_sources": []
@@ -2008,7 +2120,8 @@
       "media": [],
       "missing": [],
       "needs_local_confirmation": [
-        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (shpun/shpoon/shapoon)"
+        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (shpun/shpoon/shapoon)",
+        "shpun as spelled in a published 2001 herder interview (MRD 2003); needs local confirmation"
       ],
       "merged_ids": [],
       "notes": ""
@@ -2214,6 +2327,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0015/C6",
+          "field": "practice",
+          "statement": "A Shimshal yak herder interviewed in 2001 used rogan for butter and qurut for cheese.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account (words in the English text)"
+            }
+          ],
+          "notes": "Words as spelled in a published 2001 herder interview (MRD 2003); the language of each word is not stated."
         }
       ],
       "attributes": {
@@ -2245,6 +2371,14 @@
           {
             "value": "vandan",
             "claim": "SA-CUL-0015/C2"
+          },
+          {
+            "value": "rogan",
+            "claim": "SA-CUL-0015/C6"
+          },
+          {
+            "value": "qurut",
+            "claim": "SA-CUL-0015/C6"
           }
         ],
         "general_sources": []
@@ -2256,7 +2390,8 @@
         "attributes.change"
       ],
       "needs_local_confirmation": [
-        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (glossary terms; language of each term not stated)"
+        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (glossary terms; language of each term not stated)",
+        "rogan and qurut as spelled in a published 2001 herder interview (MRD 2003); language not stated; needs local confirmation"
       ],
       "merged_ids": [],
       "notes": ""
@@ -3364,6 +3499,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0024/C7",
+          "field": "practice",
+          "statement": "A Shimshal yak herder interviewed in 2001 described nomus as a household sponsoring a community project named after it, such as a water channel at Chikorben and huts at Suraghel and Sher Lakhash.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. Word and place names as spelled in a published 2001 herder interview (MRD 2003)."
         }
       ],
       "attributes": {
@@ -3395,6 +3543,10 @@
           {
             "value": "špun xun",
             "claim": "SA-CUL-0024/C1"
+          },
+          {
+            "value": "nomus",
+            "claim": "SA-CUL-0024/C7"
           }
         ],
         "general_sources": []
@@ -3403,7 +3555,8 @@
       "media": [],
       "missing": [],
       "needs_local_confirmation": [
-        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (nomus/nomos)"
+        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (nomus/nomos)",
+        "nomus as spelled in a published 2001 herder interview (MRD 2003); needs local confirmation"
       ],
       "merged_ids": [],
       "notes": ""
@@ -3738,6 +3891,45 @@
             {
               "source": "S-CUL-0001",
               "locator": "p. 26"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-CUL-0027/C7",
+          "field": "practice",
+          "statement": "SNT's own website (archived 2013, text apparently from the late 1990s) lists a board of 13: one member each from the Local Council, the Volunteer Service (men), the Volunteer Service (women), the Shimshal Scouts, the Union Council member, the Numberdar and the Local Education Board; three members chosen by villagers for their commitment to the Trust's vision; and three general members by yearly rotation.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-EDU-0108",
+              "locator": "'Organization' page"
+            }
+          ],
+          "notes": "Community's own publication. Differs from Ali & Butz (2003), who describe thirteen members chosen by the eight sub-clans for three years (C3); both kept, not reconciled."
+        },
+        {
+          "id": "SA-CUL-0027/C8",
+          "field": "practice",
+          "statement": "For 1998/99 the website assigns each programme to a village body: Environmental Education to the government boys' school and the D.J. girls' middle school; Self-Help Development to the Shimshal Volunteer Corps; the Cultural Programme to the Wakhi Tajik Culture Association Shimshal; the Visitors' Programme and Mountaineering School to the Climbers Club of Shimshal; Nature Stewardship to the Shimshal Boy Scouts; and Women's Development to the Shimshal Ladies Volunteer Corps.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-EDU-0108",
+              "locator": "'Organization' page, 1998/99 programmes"
+            }
+          ],
+          "notes": "Community's own publication; shows how the work was shared across village institutions."
+        },
+        {
+          "id": "SA-CUL-0027/C9",
+          "field": "history",
+          "statement": "The editorial introduction to a 2003 herder interview says that since 1974 there had been plans, made without proper consultation, to put most of Shimshal's pastures in Khunjerab National Park, and that SNT wrote the community's own management plan.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "editorial introduction"
             }
           ],
           "notes": ""
@@ -5288,6 +5480,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "id": "SA-CUL-0040/C6",
+          "field": "practice",
+          "statement": "A Shimshal yak herder interviewed in 2001 said yak hair is made into rugs (pulos) that are said to last about 200 years.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. Word as spelled in a published 2001 herder interview (MRD 2003); compare the spelling palos (C2, C3)."
         }
       ],
       "attributes": {
@@ -5322,6 +5527,10 @@
           {
             "value": "zaiboki",
             "claim": "SA-CUL-0040/C1"
+          },
+          {
+            "value": "pulos",
+            "claim": "SA-CUL-0040/C6"
           }
         ],
         "general_sources": []
@@ -5334,7 +5543,8 @@
         "attributes.change"
       ],
       "needs_local_confirmation": [
-        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal"
+        "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal",
+        "pulos as spelled in a published 2001 herder interview (MRD 2003) (compare palos); needs local confirmation"
       ],
       "merged_ids": [],
       "notes": ""

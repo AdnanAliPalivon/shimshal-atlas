@@ -339,7 +339,7 @@
           {
             "name": "Shuzerav",
             "source": "S-GEO-0002",
-            "locator": "PAKISTAN 16 (Laili, id=574), Section 3",
+            "locator": "PAKISTAN 16 (id=574), Section 3",
             "note": "probable variant; needs confirmation"
           },
           {
@@ -482,7 +482,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+              "locator": "PAKISTAN 16 (id=574), Section 3"
             }
           ],
           "notes": ""

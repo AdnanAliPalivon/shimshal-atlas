@@ -4,11 +4,11 @@
 
 | Access | Works |
 |---|---|
-| Full text read | 502 |
+| Full text read | 505 |
 | Partly read | 24 |
 | Database queried | 30 |
-| Abstract only | 23 |
-| Title/metadata only | 9 |
+| Abstract only | 21 |
+| Title/metadata only | 8 |
 | Known only from citations | 17 |
 | **Total distinct works** | **605** |
 
@@ -75,7 +75,7 @@
 - Cook, N.; Butz, D. (2011) [Narratives of accessibility and social change in Shimshal, northern Pakistan](https://bioone.org/journals/mountain-research-and-development/volume-31/issue-1/MRD-JOURNAL-D-10-00092.1) *Mountain Research and Development*. — Full text read · Shimshal-specific · `S-CUL-0015, S-CUL-0023`
 - Cook, N.; Butz, D. (2018) [Gendered mobilities in the making: moving from a pedestrian to vehicular mobility landscape in Shimshal, Pakistan](https://doi.org/10.1080/14649365.2017.1294702) *Social & Cultural Geography*. — Abstract only · Shimshal-specific · `S-CUL-0020`
 - Cook, N.; Butz, D. (2021) ['The road changes everything': shifting gendered mobilities, spaces and subjectivities in Shimshal, Pakistan](https://doi.org/10.1080/0966369X.2020.1811643) *Gender, Place and Culture*. — Abstract only · Shimshal-specific · `S-CUL-0017`
-- Copland, L.; Sylvestre, T.; Bishop, M. P.; Shroder, J. F.; Seong, Y. B.; Owen, L. A.; Bush, A.; Kamp, U. (2011) [Expanded and Recently Increased Glacier Surging in the Karakoram](https://doi.org/10.1657/1938-4246-43.4.503) *Arctic, Antarctic, and Alpine Research*. — Abstract only · `S-EDU-0008, S-GEO-0506`
+- Copland, L.; Sylvestre, T.; Bishop, M. P.; Shroder, J. F.; Seong, Y. B.; Owen, L. A.; Bush, A.; Kamp, U. (2011) [Expanded and recently increased glacier surging in the Karakoram](https://doi.org/10.1657/1938-4246-43.4.503) *Arctic, Antarctic, and Alpine Research*. — Full text read · `S-EDU-0008, S-GEO-0506`
 - Cornell Lab of Ornithology (2026) [eBird Observation Dataset (EOD), accessed through GBIF (dataset 4fa7b334-ce0d-4e88-aaae-2e0c138d049e)](https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e) *GBIF.org*. — Database queried · `S-FAU-0005`
 - Dakota, A. (2009) [Cinclus cinclus (white-throated dipper) — species account](https://animaldiversity.org/accounts/Cinclus_cinclus/) *Animal Diversity Web, University of Michigan Museum of Zoology*. — Full text read · `S-FAU-1012`
 - Davidson, R. (2018) [Yad Sar and Peak 5,855m](https://americanalpineclub.org/publications/aaj/yad-sar-and-peak-5855m/) *American Alpine Journal 60*. — Full text read · Shimshal-specific · `S-GEO-0603`
@@ -339,7 +339,7 @@
 - Körner, C. (2016) [Plant adaptation to cold climates](https://pmc.ncbi.nlm.nih.gov/articles/PMC5130066) *F1000Research*. — Full text read · `S-EDU-0017`
 - Körner, C. (2021) [Alpine Plant Life: Functional Plant Ecology of High Mountain Ecosystems (3rd edition)](https://doi.org/10.1007/978-3-030-59538-8) *Springer Nature, Cham*. — Title/metadata only · `S-EDU-0018`
 - Lepage, D. (Avibase) (2026) [Avibase bird checklist: Khunjerab National Park (region PKna03)](https://avibase.bsc-eoc.org/checklist.jsp?region=PKna03) *Avibase*. — Full text read · `S-FAU-0017`
-- Lund, J.; Forster, R. R.; Jameel, Y.; Rupper, S. B.; Deeb, E. J.; Dars, G. H.; Zaheer, A.; Ali, M.; Ghafoor, A.; Khan, G.; Arfan, M.; Liston, G. E.; Qureshi, J. A.; Carling, G.; Burian, S. J. (2023) [Constraining Mountain Streamflow Constituents by Integrating Citizen Scientist Acquired Geochemical Samples and Sentinel-1 SAR Wet Snow Time-Series for the Shimshal Catchment in the Karakoram Mountains of Pakistan](https://doi.org/10.1029/2022WR032171) *Water Resources Research*. — Title/metadata only · Shimshal-specific · `S-GEO-0515`
+- Lund, J.; Forster, R. R.; Jameel, Y.; Rupper, S. B.; Deeb, E. J.; Dars, G. H.; Zaheer, A.; Ali, M.; Ghafoor, A.; Khan, G.; Arfan, M.; Liston, G. E.; Qureshi, J. A.; Carling, G.; Burian, S. J. (2023) [Constraining Mountain Streamflow Constituents by Integrating Citizen Scientist Acquired Geochemical Samples and Sentinel-1 SAR Wet Snow Time-Series for the Shimshal Catchment in the Karakoram Mountains of Pakistan](https://doi.org/10.1029/2022WR032171) *Water Resources Research*. — Full text read · Shimshal-specific · `S-GEO-0515`
 - MacDonald, K. I. (1998) Push and shove: spatial history and the construction of a portering economy in northern Pakistan *Comparative Studies in Society and History*. — Known only from citations · `S-EDU-0033`
 - Margalida, A.; Braun, M. S.; Negro, J. J.; Schulze-Hagen, K.; Wink, M. (2019) [Cosmetic colouring by Bearded Vultures Gypaetus barbatus: still no evidence for an antibacterial function](https://pmc.ncbi.nlm.nih.gov/articles/PMC6525594/) *PeerJ*. — Full text read · `S-EDU-0141`
 - Margalida, A.; Villalba, D. (2017) [The importance of the nutritive value of old bones in the diet of Bearded vultures Gypaetus barbatus](https://pmc.ncbi.nlm.nih.gov/articles/PMC5556076/) *Scientific Reports*. — Full text read · `S-EDU-0140`
@@ -375,6 +375,7 @@
 - Pampanini, R. (1930) La flora del Caracorùm *In: Dainelli, G., Spedizione Italiana De Filippi nell'Himalaia, Caracorùm e Turchestan Cinese*. — Known only from citations · `S-FLO-0021`
 - Panos Oral Testimony Programme (2000) [Mountain Voices: Pakistan 23 - testimony transcript (male, 51, mountaineer, Shimshal)](https://mountainvoices.org/Testimony.asp%3Fid=582.html) *Mountain Voices (Panos London)*. — Full text read · Shimshal-specific · `S-EDU-0102`
 - Panos Oral Testimony Programme [Mountain Voices: Pakistan - Development theme page](https://mountainvoices.org/pa_th_development.asp.html) *Mountain Voices (Panos London)*. — Full text read · Shimshal-specific · `S-EDU-0101`
+- Panos Oral Testimony Programme (interviewee and interviewer named in the article) (2003) [Yak grazing in the Shimshal Valley, Pakistan](https://lib.icimod.org/record/11146) *Mountain Research and Development*. — Full text read · Shimshal-specific · `S-EDU-0034, S-FLO-0025`
 - Panos Oral Testimony Programme (narrator: Qandoon, Pakistan 4) [Mountain Voices oral testimony: Qandoon, farmer, Lupghar pasture, Shimshal (Pakistan 4)](https://mountainvoices.org/Testimony.asp%3Fid=596.html) *Mountain Voices, Panos London*. — Partly read · Shimshal-specific · `S-FLO-0006`
 - Panos Oral Testimony Programme (narrator: Roshan, Pakistan 21) [Mountain Voices oral testimony: Roshan, farmer, Shimshal (Pakistan 21)](https://mountainvoices.org/Testimony.asp%3Fid=580.html) *Mountain Voices, Panos London*. — Partly read · Shimshal-specific · `S-FLO-0007`
 - Panos Oral Testimony Programme; Shimshal Nature Trust (2003) [Mountain Voices: oral testimonies from the Karakorum mountains, Pakistan - glossary of local terms (incl. Shimshal food glossary and Shimshal festival glossary)](https://mountainvoices.org/pa_glossary.html) *Panos London, mountainvoices.org*. — Full text read · Shimshal-specific · `S-CUL-0003`
@@ -384,7 +385,7 @@
 - Pines, R. (2011) [Actitis hypoleucos (common sandpiper) — species account](https://animaldiversity.org/accounts/Actitis_hypoleucos/) *Animal Diversity Web, University of Michigan Museum of Zoology*. — Full text read · `S-FAU-1001`
 - Polo, M.; Yule, H. (translator/editor); Cordier, H. (notes) [The Travels of Marco Polo — Volume 1 (Yule-Cordier edition)](https://www.gutenberg.org/cache/epub/10636/pg10636.txt) *Project Gutenberg eBook #10636*. — Full text read · `S-EDU-0134`
 - Prunes, J. (1983) [Asia, Pakistan, Distaghil Sar, Second Ascent](https://publications.americanalpineclub.org/articles/12198328001) *American Alpine Journal*. — Full text read · Shimshal-specific · `S-GEO-0527`
-- Quincey, D. J.; Braun, M.; Glasser, N. F.; Bishop, M. P.; Hewitt, K.; Luckman, A. (2011) [Karakoram glacier surge dynamics](https://doi.org/10.1029/2011GL049004) *Geophysical Research Letters*. — Abstract only · `S-GEO-0507`
+- Quincey, D. J.; Braun, M.; Glasser, N. F.; Bishop, M. P.; Hewitt, K.; Luckman, A. (2011) [Karakoram glacier surge dynamics](https://doi.org/10.1029/2011GL049004) *Geophysical Research Letters*. — Full text read · `S-GEO-0507`
 - Quincey, D. J.; Luckman, A. (2014) [Brief Communication: On the magnitude and frequency of Khurdopin glacier surge events](https://tc.copernicus.org/articles/8/571/2014/) *The Cryosphere*. — Full text read · Shimshal-specific · `S-GEO-0503`
 - Qureshi, R. (2006) Floral baseline study of Khunjerab National Park *WWF-Pakistan, Gilgit*. — Known only from citations · `S-FLO-0018`
 - Qureshi, R.; Khan, W. A.; Bhatti, G. R.; Khan, B.; Iqbal, S.; Ahmad, M. S.; Abid, M.; Yaqub, A. (2011) [First report on the biodiversity of Khunjerab National Park, Pakistan](https://www.pakbs.org/pjbot/PDFs/43(2)/PJB43(2)0849.pdf) *Pakistan Journal of Botany*. — Full text read · `S-FAU-0002, S-FLO-0003`
@@ -409,7 +410,6 @@
 - Searle, M.P. (1991) Geology and Tectonics of the Karakoram Mountains *John Wiley & Sons, Chichester*. — Known only from citations · `S-MIN-0013`
 - Seers, T. (2018) [Peaks around Boesam Pass](https://americanalpineclub.org/publications/aaj/peaks-around-boesam-pass/) *American Alpine Journal 60*. — Full text read · Shimshal-specific · `S-GEO-0601`
 - Shah, Imran (2020) [Brandt's Mountain Finch (Leucosticte brandti) (51339963128) — photograph, Khurdopin, Shimshal, 27 Dec 2020](https://commons.wikimedia.org/wiki/File:Brandt%27s_Mountain_Finch_(Leucosticte_brandti)_(51339963128).jpg) *Wikimedia Commons (from Flickr)*. — Full text read · Shimshal-specific · `S-FAU-0023`
-- Shah, Laili (interviewee); Shah, Hajat (interviewer); Panos Oral Testimony Programme (2003) [Yak grazing in the Shimshal Valley, Pakistan: an interview with farmer/herdsman Laili Shah, conducted for the Panos Oral Testimony Programme](https://lib.icimod.org/record/11146) *Mountain Research and Development*. — Full text read · Shimshal-specific · `S-EDU-0034, S-FLO-0025`
 - Shah, S.H.; Khan, S. (1980) [Geology and geochemistry of part of Hunza area, Gilgit Agency (Information Release No. 115)](https://gsp.gov.pk/wp-content/uploads/2026/02/Geology-and-geochemistry-of-part-of-Hunza-area-gilgit-Agency.pdf) *Geological Survey of Pakistan, Quetta*. — Partly read · `S-MIN-0015`
 - Shedayi, A. A.; Xu, M.; Hussain, F.; Sadia, S.; Naseer, I.; Bano, S. (2016) [Threatened plant resources: distribution and ecosystem services in the world's high elevation park of the Karakoram ranges](https://mail.pakbs.org/pjbot/PDFs/48(3)/19.pdf) *Pakistan Journal of Botany*. — Full text read · `S-FLO-0024`
 - Sherrill, E. (2002) [Mustela altaica (mountain weasel) — species account](https://animaldiversity.org/accounts/Mustela_altaica/) *Animal Diversity Web, University of Michigan Museum of Zoology*. — Full text read · `S-FAU-1029`

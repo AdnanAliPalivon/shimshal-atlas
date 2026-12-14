@@ -158,7 +158,7 @@
 - **Where:** Village (Z1)
 - **How:** Wool and hair spun by women; woven on a loom by specialist weavers.
 - **Related entries:** SA-CUL-0003; SA-CUL-0010; SA-CUL-0047
-- **Wakhi terms:** palos; patto; sakht; cheker poodh; zaiboki
+- **Wakhi terms:** palos; patto; sakht; cheker poodh; zaiboki; pulos
 
 **Evidence and claims**
 
@@ -167,10 +167,11 @@
 - L3 · *occurrence* — A narrator who learned weaving at 25 from his brother (who had trained in Ghulkin) describes weaving patto on a loom (sakht) in two designs, cheker poodh ('partridge footprint') and zaiboki, occasionally sharma rugs, and that women made the threads. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0002], Testimony Pakistan 10, section 1; Panos Oral Testimony Programme 2003 [S-CUL-0002], Testimony Pakistan 10, section 2; Panos Oral Testimony Programme 2003 [S-CUL-0002], Testimony Pakistan 10, section 3)</sub>
 - L3 · *practice* — The glossary defines palos as a local woven carpet of yak or goat hair (sharma in Burushaski), and patto/bett as coarse woollen cloth. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0003], entries 'palos', 'sharma', 'patto', 'bett')</sub>
 - L3 · *change* — Demand for the woollen cloth declined by 2001, forcing the weaver to seek other income. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0002], Summary of testimony 10)</sub>
+- L3 · *practice* — A Shimshal yak herder interviewed in 2001 said yak hair is made into rugs (pulos) that are said to last about 200 years. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
 
 *Missing information:* attributes.when, attributes.meaning, attributes.change
 
-*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal
+*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal; pulos as spelled in a published 2001 herder interview (MRD 2003) (compare palos); needs local confirmation
 
 ## Festival (8)
 
@@ -391,7 +392,7 @@
 - **Where:** Pasture settlements, especially Shuwert and Shuijerab (Z3)
 - **How:** Milking in the pen, churning butter, boiling and drying the residue into qurut.
 - **Related entries:** SA-CUL-0012; SA-CUL-0017; SA-CUL-0039; SA-CUL-0030
-- **Wakhi terms:** qurut; saghoo; Mirgichig; vandan
+- **Wakhi terms:** qurut; saghoo; Mirgichig; vandan; rogan; qurut
 
 **Evidence and claims**
 
@@ -400,10 +401,11 @@
 - L1 · *change* — Milk processing has declined as women skilled in making butter and qurut no longer go to the pastures regularly. <sub>(Kreutzmann 2025 [S-CUL-0001], p. 28)</sub>
 - L3 · *practice* — The glossary describes qurut as local cheese: the residue of milk curds after butter is extracted is boiled until thick and dried into hard cubes; butter was churned in a saghoo, a cylindrical wooden churn about four feet long; vandan is the enclosure where yaks are milked in the Pamir. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0003], entries 'qurut', 'saghoo', 'vandan')</sub>
 - L3 · *practice* — The glossary describes Mirgichig as a purification custom inaugurating the milking season on arrival at the pastures; butter and cheese are made with great care and given as zakat with a special prayer. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0003], festival glossary 'Mirgichig')</sub>
+- L3 · *practice* — A Shimshal yak herder interviewed in 2001 used rogan for butter and qurut for cheese. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account (words in the English text))</sub>
 
 *Missing information:* attributes.meaning, attributes.change
 
-*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (glossary terms; language of each term not stated)
+*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (glossary terms; language of each term not stated); rogan and qurut as spelled in a published 2001 herder interview (MRD 2003); language not stated; needs local confirmation
 
 ### Level 3 — Community reported
 
@@ -487,6 +489,7 @@
 - L1 · *history* — Around 1970 the walk with heavy loads from Shimshal to neighbouring Hunza villages took about a week; by the early 1980s new bridges and a better footpath had cut it to about four days. <sub>(Cook 2011 [S-CUL-0023], section 'The road to Shimshal')</sub>
 - L1 · *history* — The community began building its own link road from the Karakoram Highway in 1985. By 1988 it reached about 10 km, and the fastest local walkers then needed about 20 hours to get from the village to the highway. <sub>(Cook 2011 [S-CUL-0023], section 'The road to Shimshal')</sub>
 - L3 · *history* — The Mountain Voices site states the road was completed in 2003 after 17 years, after the interviews were recorded; narrators welcomed it but feared migration would erode unity. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0002], Introducing the area)</sub>
+- L4 · *history* — Butz and Cook (2011) note that the Karakoram Highway officially opened in 1978 and reshaped the region, and that Shimshal completed a 40-km link road to it in 2003. <sub>(Butz 2011 [S-GEO-0013], abstract)</sub>
 - L4 · *history* — Butz and Cook describe the 2003 link road as 40 kilometres long, and note that the Attabad landslide (January 2010) then cut the community off from vehicular access to the rest of Pakistan. <sub>(Butz 2011 [S-CUL-0016], abstract)</sub>
 
 **Images.** [photograph](https://commons.wikimedia.org/wiki/File:Malanguti_Bridge.jpg) by Maaz Kamal (CC BY-SA 4.0, reference only) · [photograph](https://commons.wikimedia.org/wiki/File:Shimshal_Tangh.jpg) by Fayeem Avzl (CC BY-SA 4.0, reference only) · [photograph](https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_moeizaam_lopen_aan_de_rand_van_de_Shimsha,_Bestanddeelnr_29_03.jpg) by Ph. C. Visser and Jenny Visser-Hooft (Nationaal Archief) (CC0 1.0, reference only)
@@ -715,6 +718,9 @@
 - L1 · *practice* — SNT holds the common territories in legal trust as a waqf, an inalienable not-for-profit property under Islamic law; it reports to the Ismaili Council; trophy-hunting proceeds have financed a household water supply and a school project. <sub>(Abidi-Habib 2007 [S-CUL-0006], sections 'Revolt as an adaptive cycle', 'Qualities that favor adaptive change')</sub>
 - L1 · *practice* — SNT zoned the territory into wilderness, wildlife core, semi-pasture, pasture, semi-agricultural, agricultural and commercial zones, and introduced a community hunting ban. <sub>(Ali 2003 [S-CUL-0004], p. 115, Box 1; Shimshal Nature Trust (compiled and edited by D. Butz) 1999 [S-CUL-0008], section 3.5)</sub>
 - L1 · *history* — Shimshal Nature Trust agreed in 2001 to share the burden of nature protection with the national park management, though the conflict was not resolved. <sub>(Kreutzmann 2025 [S-CUL-0001], p. 26)</sub>
+- L1 · *history* — The editorial introduction to a 2003 herder interview says that since 1974 there had been plans, made without proper consultation, to put most of Shimshal's pastures in Khunjerab National Park, and that SNT wrote the community's own management plan. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], editorial introduction)</sub>
+- L3 · *practice* — SNT's own website (archived 2013, text apparently from the late 1990s) lists a board of 13: one member each from the Local Council, the Volunteer Service (men), the Volunteer Service (women), the Shimshal Scouts, the Union Council member, the Numberdar and the Local Education Board; three members chosen by villagers for their commitment to the Trust's vision; and three general members by yearly rotation. <sub>(Shimshal Nature Trust 2013 [S-EDU-0108], 'Organization' page)</sub>
+- L3 · *practice* — For 1998/99 the website assigns each programme to a village body: Environmental Education to the government boys' school and the D.J. girls' middle school; Self-Help Development to the Shimshal Volunteer Corps; the Cultural Programme to the Wakhi Tajik Culture Association Shimshal; the Visitors' Programme and Mountaineering School to the Climbers Club of Shimshal; Nature Stewardship to the Shimshal Boy Scouts; and Women's Development to the Shimshal Ladies Volunteer Corps. <sub>(Shimshal Nature Trust 2013 [S-EDU-0108], 'Organization' page, 1998/99 programmes)</sub>
 
 *Missing information:* attributes.how, names.wakhi
 
@@ -937,7 +943,7 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 - **How:** Summer grazing on the high pastures; in winter yaks are guarded in turns by experienced male herders; in early autumn animals from all villages are herded together by women from different villages (Rashid et al. 2023).
 - **Change:** Shift towards yaks in the late 20th century, then back towards sheep and goats; yak numbers fell by about a third by 2023 because of sales (Kreutzmann 2025 pp. 19, 21).
 - **Related entries:** SA-CUL-0011; SA-CUL-0012; SA-CUL-0013; SA-CUL-0014; SA-CUL-0015
-- **Wakhi terms:** zugh; kla; jerav; ʒuɣ̌
+- **Wakhi terms:** zugh; kla; jerav; ʒuɣ̌; shpunig; chat kala; door; youzeen
 
 **Evidence and claims**
 
@@ -949,13 +955,16 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 - L1 · *practice* — In 2018 the 80 Shimshal households surveyed held 701 yaks, 1,051 goats, 1,342 sheep, 293 cows and 25 donkeys, on average 42.7 animals per household. <sub>(Rashid 2023 [S-CUL-0026], Table 1)</sub>
 - L1 · *practice* — Rashid et al. describe the pastures as lying in four directions from the villages: the Lupghar uplands to the west, Ghujerab to the north, the Yazghil uplands to the east and the Shimshal Pass uplands to the north-east. Yaks summer at the Shimshal Pass and in winter are taken further north towards the Shirilek lowlands near the Chinese border, guarded in turns by experienced male herders for three to four months. In early autumn, animals from all the villages are brought to one pasture and herded by women from different villages. The Shimshal Nature Trust manages pastures, rangeland and wildlife. <sub>(Rashid 2023 [S-CUL-0026], Sec. 2.1.1; Fig. 2)</sub>
 - L1 · *change* — Predators killed 233 animals belonging to the surveyed households in 2018 (59 yaks, 107 goats, 66 sheep, 1 cow); 76% of these households lost animals that year, a loss estimated at about 28.5% of household income. Most Shimshal losses happened in summer, when sheep and goats graze pastures without proper pens. The authors recommend better pens, careful herding, roads and other income. <sub>(Rashid 2023 [S-CUL-0026], Table 2; Sec. 3.2.1; Sec. 3.4; Sec. 3.5; Sec. 5)</sub>
+- L3 · *practice* — A Shimshal yak herder interviewed in 2001 described herding by rotation: every household takes its turn. The system was tried around 1997 and restarted around 2000, with disputes over fairness; inexperienced herders go in groups of two experienced herders and one new one. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
+- L3 · *practice* — The herder said herders clean water channels each year to bring water to dry pasture land and grow grass for winter, and that some pastures are rested in summer so that female yaks stay strong. He preferred yaks to goats and sheep, which harm trees; yaks give milk, butter, cheese, meat and hair rugs. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
+- L3 · *practice* — The herder's interview uses the words shpunig (herding), chat kala (cows, goats and sheep), door (a side valley used as pasture) and youzeen (the breeding season). <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account (words in the English text))</sub>
 - L4 · *practice* — Herding decisions in Shimshal are informed by both instrumental (economic) and symbolic considerations. <sub>(Butz 1996 [S-CUL-0018], abstract)</sub>
 
 **Images.** [photograph](https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG) by Goharanwar14 (CC BY-SA 4.0, photographed in Shimshal)
 
 *Missing information:* attributes.meaning
 
-*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (zugh vs ʒuɣ̌)
+*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (zugh vs ʒuɣ̌); Herding words shpunig, chat kala, door and youzeen as spelled in a published 2001 herder interview (MRD 2003); language of each term not stated; confirm with a Wakhi speaker from Shimshal
 
 ## Music_story (3)
 
@@ -1051,6 +1060,8 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 
 - L1 · *occurrence* — Shimshal's villages sit on a series of glacial and alluvial deposits terraced for several hundred years, irrigated by meltwater streams or the river, between 3000 and 3300 m. <sub>(Ali 2003 [S-CUL-0004], p. 111)</sub>
 - L1 · *history* — Rashid et al. (2023) drew their 2018 sample of 80 households from 230 households in Shimshal. <sub>(Rashid 2023 [S-CUL-0026], Sec. 2.2)</sub>
+- L1 · *history* — The editorial introduction to a 2003 herder interview gives Shimshal about 1,400 inhabitants. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], editorial introduction)</sub>
+- L1 · *history* — Lund et al. (2023) give Shimshal village, at about 3,100 m, about 2,000 people. <sub>(Lund 2023 [S-GEO-0515], study-area description)</sub>
 - L1 · *history* — In 2007 the schools list names the hamlets Shimshal Centre, Khizerabad, Aminabad and Farmanabad. <sub>(Khan 2012 [S-CUL-0012], p. 132, Table 4.7)</sub>
 - L1 · *history* — In 1934 Schomberg counted fifty houses with 160 males and estimated about 350 inhabitants. <sub>(Schomberg 1936 [S-CUL-0014], p. 38)</sub>
 - L1 · *history* — Population and household estimates over time: about 120 households (Knudsen 1999), ~1100 inhabitants (SNT plan, late 1990s), 1700 inhabitants (Ali & Butz 2003), some 200 households (2007), 266 households (Kreutzmann 2025). <sub>(Knudsen 1999 [S-CUL-0013], p. 12; Ali 2003 [S-CUL-0004], p. 111; Abidi-Habib 2007 [S-CUL-0006], Introduction; Kreutzmann 2025 [S-CUL-0001], p. 17; Shimshal Nature Trust (compiled and edited by D. Butz) 1999 [S-CUL-0008], section 1.1)</sub>
@@ -1135,7 +1146,7 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 - **Meaning:** Honours the dead, builds shared infrastructure, earns blessings and reputation (namus).
 - **Change:** Now coordinated with SNT priorities and the Ismaili council; tourists have sometimes sponsored nomus (Fontanari 2022 p. 533).
 - **Related entries:** SA-CUL-0004; SA-CUL-0009; SA-CUL-0025; SA-CUL-0038
-- **Wakhi terms:** nomus; perien; skord; špun xun
+- **Wakhi terms:** nomus; perien; skord; špun xun; nomus
 
 **Evidence and claims**
 
@@ -1145,8 +1156,9 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 - L3 · *practice* — The glossary explains nomus as households with sufficient resources sponsoring a track, bridge or building in the name of a relative, providing resources and food for volunteers; it derives from Arabic namus (reputation, honour). <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0003], entry 'nomus')</sub>
 - L3 · *practice* — The Mountain Voices introduction calls nomus 'the philanthropic system of community development unique to Shimshal', carried out in the name of a relative and to generate blessings from God. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0002], Introducing the area)</sub>
 - L3 · *meaning* — A narrator says nomus 'played a revolutionary role in the development of our community' when there was no government aid. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0002], Summary of testimony 34)</sub>
+- L3 · *practice* — A Shimshal yak herder interviewed in 2001 described nomus as a household sponsoring a community project named after it, such as a water channel at Chikorben and huts at Suraghel and Sher Lakhash. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
 
-*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (nomus/nomos)
+*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (nomus/nomos); nomus as spelled in a published 2001 herder interview (MRD 2003); needs local confirmation
 
 #### Winter yak herders (shpun)
 `SA-CUL-0013` · **Level 1 — Scientifically documented** · practice / winter herding
@@ -1162,7 +1174,7 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 - **Meaning:** A herder who brought the yaks through a hard winter could gain great respect (Butz 1993 p. 492).
 - **Change:** From household rotation to hired winter shepherds paid through the Falahi Committee (Kreutzmann 2025 p. 23).
 - **Related entries:** SA-CUL-0010; SA-CUL-0014; SA-CUL-0032; SA-PAS-0010
-- **Wakhi terms:** samistone shpun; shpun; shpoon
+- **Wakhi terms:** samistone shpun; shpun; shpoon; shpun
 
 **Evidence and claims**
 
@@ -1172,8 +1184,9 @@ General references: Wikipedia contributors 2026 [S-CUL-0021]
 - L1 · *practice* — Rashid et al. (2023) describe yaks being taken in winter beyond their summer grazing at the Shimshal Pass, further north towards the Shirilek lowlands near the Chinese border, and guarded in turns by experienced male herders for three to four months. <sub>(Rashid 2023 [S-CUL-0026], Sec. 2.1.1)</sub>
 - L3 · *practice* — The glossary defines shpun as herder, usually those who spend the winter in the pastures with the yaks. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0003], entry 'shpun')</sub>
 - L3 · *practice* — Winter herders at the Pamir were traditionally allowed limited hunting because food was hard to transport in winter. <sub>(Panos Oral Testimony Programme 2003 [S-CUL-0002], Testimony Pakistan 35, section 14; Shimshal Nature Trust (compiled and edited by D. Butz) 1999 [S-CUL-0008], section 1.3)</sub>
+- L3 · *practice* — A Shimshal yak herder interviewed in 2001 used shpun for herder and said about eight herders looked after 800-900 yaks, five at the main Pamir pasture and three at Shirilik (Sheralik). <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
 
-*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (shpun/shpoon/shapoon)
+*Needs local confirmation:* Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (shpun/shpoon/shapoon); shpun as spelled in a published 2001 herder interview (MRD 2003); needs local confirmation
 
 #### Women as stewards of the summer pastures
 `SA-CUL-0012` · **Level 1 — Scientifically documented** · practice / gender and herding

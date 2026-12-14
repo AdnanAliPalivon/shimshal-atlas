@@ -140,11 +140,11 @@
       "pages": "503-516",
       "doi": "10.1657/1938-4246-43.4.503",
       "url": null,
-      "access": "metadata_only",
+      "access": "full_text",
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": false,
-      "notes": "Bibliographic data only; search-engine summary says 90 surge-type glaciers identified and new surges roughly doubled after 1990 - not verified against the paper. Cited by Bolch et al. 2019 ch.7 for surging being especially common in the Karakoram."
+      "notes": "Full text read in a browser on 2026-12-14 (research/manual/glaciers-water-2011-2023.md); Table 1 (the per-glacier list) would not load. Same work as S-GEO-0506. 90 surge-type glaciers in the Karakoram (51 seen surging, 21 likely, 18 possible); 13 new surges in 1976-1990 and 26 in 1990-2004, in a time of more snowfall and mass gain; short active and long quiet phases (often about 25-40 years in the Karakoram); fewer than 1% of the world's glaciers surge; record advances of Kutiah (1953) and Hassanabad (1904-05). Shimshal glaciers could not be checked against Table 1."
     },
     {
       "id": "S-EDU-0009",
@@ -599,9 +599,9 @@
     {
       "id": "S-EDU-0034",
       "type": "journal_article",
-      "authors": "Shah, Laili (interviewee); Shah, Hajat (interviewer); Panos Oral Testimony Programme",
+      "authors": "Panos Oral Testimony Programme (interviewee and interviewer named in the article)",
       "year": 2003,
-      "title": "Yak grazing in the Shimshal Valley, Pakistan: an interview with farmer/herdsman Laili Shah, conducted for the Panos Oral Testimony Programme",
+      "title": "Yak grazing in the Shimshal Valley, Pakistan",
       "container": "Mountain Research and Development",
       "volume": "23",
       "issue": "2",
@@ -612,7 +612,7 @@
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": true,
-      "notes": "Full 3-page PDF (ICIMOD library) read. Community testimony (Level 3-type). Intro: ~1400 inhabitants; 2700 km2 of pastures; KNP inclusion plans since 1974. Herder (32, herding since 15) describes yak pasture sequence on the Shimshal Pamir (Ganjdoor ~2 months, Shuraghel ~2 months, males to Sheralik), resting pastures, rotation of herding duty among households, ~800 yaks (c. 2001) vs 100-150 in the past, ~200 births/yr, products milk, butter, qurut, meat, rugs. Place-name spellings vary within the text."
+      "notes": "Full 3-page PDF (ICIMOD library) read. Community testimony (Level 3-type). Intro: ~1400 inhabitants; 2700 km2 of pastures; KNP inclusion plans since 1974. Herder (32, herding since 15) describes yak pasture sequence on the Shimshal Pamir (Ganjdoor ~2 months, Shuraghel ~2 months, males to Sheralik), resting pastures, rotation of herding duty among households, ~800 yaks (c. 2001) vs 100-150 in the past, ~200 births/yr, products milk, butter, qurut, meat, rugs. Place-name spellings vary within the text. Same work as S-FLO-0025. Interviewee and interviewer are not named in the atlas."
     },
     {
       "id": "S-EDU-0035",
@@ -828,7 +828,7 @@
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": true,
-      "notes": "Archived copy (Internet Archive) of the Shimshal Nature Trust website. Text appears to come from the SNT founding document of the late 1990s (work plans 1994-2008; 'For 1998/99'); the Drupal page says published 20 March 2013. Written by the community in its own voice."
+      "notes": "Archived copy (Internet Archive) of the Shimshal Nature Trust website. Text appears to come from the SNT founding document of the late 1990s (work plans 1994-2008; 'For 1998/99'); the Drupal page says published 20 March 2013. Written by the community in its own voice. Re-read in a browser on 2026-12-14 (research/manual/snt-and-road-abstract.md): board of 13 and its make-up; 1998/99 programmes and the village bodies that ran them."
     },
     {
       "id": "S-EDU-0109",

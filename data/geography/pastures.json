@@ -82,7 +82,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+              "locator": "PAKISTAN 16 (id=574), Section 2"
             }
           ],
           "notes": ""
@@ -193,6 +193,19 @@
           ],
           "notes": "Each place has its own atlas entry where available.",
           "id": "SA-PAS-0001/C12"
+        },
+        {
+          "id": "SA-PAS-0001/C13",
+          "field": "seasonal_use",
+          "statement": "A Shimshal yak herder interviewed in 2001 (published 2003) gave the yearly yak round: Ganjdoor about two months, then Shuraghel about two months, with males sent to Shirilik (Sheralik) and young yaks kept with their mothers; when snow starts in Arab-a-Door the herd moves to Rost-a-Door and Ghorsuw, then back to the main pasture for the breeding season (youzeen), when males go to Ghor Zerav for about a month and a half and pregnant females stay. Some pastures are rested in summer.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. Same herder's round as C5 (Mountain Voices version). 'Ghor Zerav' as printed here; C5 gives Ghujerab; identity not confirmed."
         }
       ],
       "attributes": {
@@ -236,7 +249,8 @@
           "SA-PAS-0001/C3",
           "SA-PAS-0001/C4",
           "SA-PAS-0001/C5",
-          "SA-PAS-0001/C10"
+          "SA-PAS-0001/C10",
+          "SA-PAS-0001/C13"
         ],
         "cultural_significance": [],
         "scope_zone": "Z3",
@@ -323,7 +337,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+              "locator": "PAKISTAN 16 (id=574), Section 2"
             }
           ],
           "notes": ""
@@ -1134,7 +1148,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+              "locator": "PAKISTAN 16 (id=574), Section 2"
             }
           ],
           "notes": ""
@@ -1190,7 +1204,7 @@
           {
             "name": "Ganjdoor",
             "source": "S-GEO-0002",
-            "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            "locator": "PAKISTAN 16 (id=574), Section 2"
           },
           {
             "name": "Gunjidur",
@@ -1265,7 +1279,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+              "locator": "PAKISTAN 16 (id=574), Section 2"
             }
           ],
           "notes": ""
@@ -1399,7 +1413,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+              "locator": "PAKISTAN 16 (id=574), Section 2"
             }
           ],
           "notes": ""
@@ -1472,6 +1486,19 @@
             }
           ],
           "notes": "'Shirilek' is taken to be this pasture (spelling as printed)."
+        },
+        {
+          "id": "SA-PAS-0010/C7",
+          "field": "seasonal_use",
+          "statement": "A Shimshal yak herder interviewed in 2001 said Shirilik is about 10 days' walk from Shuraghel and could only be used after the China-Pakistan border was settled. Its side valleys are small: Sheralik holds no more than about 200 yaks in bad weather, and Arab-a-Door gives grazing for about 15 days, Rost-a-Door about a month and Chap-a-Door about 15 days.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. Spellings Shirilik and Sheralik both occur in the text. C1 gives 'five days from Ganjdoor' for Shireen Iloq; different start point, not reconciled."
         }
       ],
       "attributes": {
@@ -1480,12 +1507,12 @@
           {
             "name": "Sherelik",
             "source": "S-GEO-0002",
-            "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            "locator": "PAKISTAN 16 (id=574), Section 2"
           },
           {
             "name": "Shireen Iloq (place within Sherelik)",
             "source": "S-GEO-0002",
-            "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            "locator": "PAKISTAN 16 (id=574), Section 2"
           },
           {
             "name": "Shirin Yailaq (valley; possible match)",
@@ -1501,6 +1528,11 @@
             "name": "Shirinlokh",
             "source": "S-GEO-0001",
             "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Shirilik / Sheralik",
+            "source": "S-FLO-0025",
+            "locator": "herder's account"
           }
         ],
         "coordinates": null,
@@ -1520,7 +1552,8 @@
         "drainage": null,
         "history": [],
         "seasonal_use": [
-          "SA-PAS-0010/C5"
+          "SA-PAS-0010/C5",
+          "SA-PAS-0010/C7"
         ],
         "cultural_significance": [],
         "scope_zone": "Z4",
@@ -1568,7 +1601,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+              "locator": "PAKISTAN 16 (id=574), Section 3"
             }
           ],
           "notes": ""
@@ -1632,7 +1665,7 @@
           {
             "name": "Quz",
             "source": "S-GEO-0002",
-            "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+            "locator": "PAKISTAN 16 (id=574), Section 3"
           },
           {
             "name": "Kuz",
@@ -1711,7 +1744,7 @@
           "sources": [
             {
               "source": "S-GEO-0002",
-              "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+              "locator": "PAKISTAN 16 (id=574), Section 3"
             }
           ],
           "notes": ""

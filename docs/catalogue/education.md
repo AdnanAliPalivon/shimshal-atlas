@@ -261,9 +261,9 @@ When Khurdopin surges, its ice can block a river, so people in Shimshal watch it
 
 **For students and adults.** A surge-type glacier switches between long quiet phases and short active phases. During the quiet phase, ice builds up in the upper part while the lower tongue thins. Then, in the active phase, the glacier can flow ten to a hundred times faster, moving the stored ice downhill and often pushing its snout forward. Surges are not caused directly by a single warm or snowy year; they come from changes in how water and heat behave at the glacier bed. The Karakoram has one of the world's highest concentrations of surge-type glaciers, and Khurdopin and Yazghil in the Shimshal area are well-documented examples.
 
-**Advanced.** Surges are recurrent periods of elevated flow at one to two orders of magnitude above quiescent rates (Bolch et al. 2019); Farinotti et al. (2020) describe ten- to hundredfold acceleration lasting months to years. Bhambri et al. (2017) inventoried 221 surge-type and surge-like glaciers in the Karakoram, whose basins cover ~43% of the glacierized area (counts differ slightly between the abstract and results section); active phases ranged from months to over 15 years, and recurrence intervals from about a decade to more than a century. The cause of surging in the extended HKH is 'largely unknown' (Bolch et al. 2019), though links to climate, internal dynamics and thermal regime have been proposed; Bolch et al. (2012) note surges almost doubled since 1990, possibly linked to positive mass budgets, and Copland et al. (2011) reported a post-1990 increase (not verified here).
+**Advanced.** Surges are recurrent periods of elevated flow at one to two orders of magnitude above quiescent rates (Bolch et al. 2019); Farinotti et al. (2020) describe ten- to hundredfold acceleration lasting months to years. Bhambri et al. (2017) inventoried 221 surge-type and surge-like glaciers in the Karakoram, whose basins cover ~43% of the glacierized area (counts differ slightly between the abstract and results section); active phases ranged from months to over 15 years, and recurrence intervals from about a decade to more than a century. The cause of surging in the extended HKH is 'largely unknown' (Bolch et al. 2019), though links to climate, internal dynamics and thermal regime have been proposed; Bolch et al. (2012) note surges almost doubled since 1990, possibly linked to positive mass budgets, and Copland et al. (2011) found 90 surge-type glaciers in the Karakoram and twice as many new surges in 1990-2004 (26) as in 1976-1990 (13).
 
-Khurdopin Glacier (Shimshal Valley) surged in 1979, 1999 and 2017, a ~20-year cycle; earlier lake-drainage floods possibly linked to surges occurred in 1901 or 1904, 1923, 1944 and 1960 (Steiner et al. 2018, after Hewitt & Liu 2010). Ice accumulated above a steep section of the tongue after 1999; during 2015–2017 the surface between km 3 and 12 rose 50–160 m, and peak velocities exceeded 5000 m a⁻¹ (5200 m a⁻¹) in May 2017 - among the fastest recorded for a mountain glacier. Bhambri et al. (2017) report surge peaks of Yazghil Glacier in 1990, 1998 and 2006 (~8-year cycle), with no surge having occurred by the end of 2016.
+Khurdopin Glacier (Shimshal Valley) surged in 1979, 1999 and 2017, a ~20-year cycle (Quincey et al. 2011 found it already surging when their satellite record began in 1998, peaking at about 1 km a⁻¹ in November 1998); earlier lake-drainage floods possibly linked to surges occurred in 1901 or 1904, 1923, 1944 and 1960 (Steiner et al. 2018, after Hewitt & Liu 2010). Ice accumulated above a steep section of the tongue after 1999; during 2015–2017 the surface between km 3 and 12 rose 50–160 m, and peak velocities exceeded 5000 m a⁻¹ (5200 m a⁻¹) in May 2017 - among the fastest recorded for a mountain glacier. Bhambri et al. (2017) report surge peaks of Yazghil Glacier in 1990, 1998 and 2006 (~8-year cycle), with no surge having occurred by the end of 2016.
 
 Surges matter for hazards because advancing tongues can dam rivers (SROCC cites Khurdopin among such cases; Hock et al. 2019).
 
@@ -277,14 +277,17 @@ Surges matter for hazards because advancing tongues can dam rivers (SROCC cites 
 - Peak Khurdopin flow velocities exceeded 5000 m per year in May 2017. <sub>(Steiner 2018 [S-EDU-0009])</sub>
 - Yazghil Glacier surge peaks occurred in 1990, 1998 and 2006, suggesting an ~8-year cycle. <sub>(Bhambri 2017 [S-EDU-0007])</sub>
 - Surge-related glacier advances have dammed rivers and caused major floods, mostly in North America and High Mountain Asia (citing Steiner et al. 2018 among others). <sub>(Hock 2019 [S-EDU-0014])</sub>
+- Copland et al. found 90 surge-type glaciers in the Karakoram (51 seen surging, 21 likely, 18 possible); fewer than 1% of the world's glaciers surge. <sub>(Copland 2011 [S-EDU-0008])</sub>
+- New Karakoram surges doubled: 13 began in 1976-1990 and 26 in 1990-2004, a time of more snowfall and glaciers gaining mass. <sub>(Copland 2011 [S-EDU-0008])</sub>
+- Khurdopin was already surging when satellite measurements began in 1998; its top speed, about 1 km a year in November 1998, was about 100 times its speed after the surge. <sub>(Quincey 2011 [S-GEO-0507])</sub>
 
 **Common misconceptions.** A surge is not the same as a glacier advancing because of climate change; surges are internal instabilities and can happen while the region warms.; A surging glacier does not gain ice during the surge - it redistributes existing ice downhill.; Surge dates for Khurdopin differ between sources (1999 vs 2000) - date conventions (start vs peak) can differ.
 
 **Visual explanation ideas.** Two-panel profile: quiescent phase (thick upper reservoir, thin tongue) vs active phase (ice moved down, snout advanced).; Timeline of Khurdopin surges 1901/1904–2017 with river-blocking events marked.; Satellite before/after pair concept for Khurdopin 2016 vs 2017 (only from properly licensed imagery).
 
-**Open questions.** Has Yazghil surged since 2016? Has Khurdopin shown signs of the next surge?; Copland et al. 2011 and Imran & Ahmad 2021 seen only as metadata; resolve the 1999/2000 Khurdopin date discrepancy.
+**Open questions.** Has Yazghil surged since 2016? Has Khurdopin shown signs of the next surge?; Imran & Ahmad 2021 seen only as metadata; resolve the Khurdopin date discrepancy (peak November 1998 in Quincey et al. 2011; 1999 or 2000 elsewhere).
 
-Sources: Bhambri 2017 [S-EDU-0007]; Steiner 2018 [S-EDU-0009]; Bolch 2019 [S-EDU-0013]; Hock 2019 [S-EDU-0014]
+Sources: Bhambri 2017 [S-EDU-0007]; Steiner 2018 [S-EDU-0009]; Bolch 2019 [S-EDU-0013]; Hock 2019 [S-EDU-0014]; Copland 2011 [S-EDU-0008]; Quincey 2011 [S-GEO-0507]
 
 ## EDU-008 · The Karakoram anomaly
 *Theme: glaciology*
@@ -552,7 +555,7 @@ Bar-headed geese illustrate extreme performance: satellite-tracked birds cross t
 
 For Karakoram mammals (ibex, blue sheep, snow leopard, yak) no species-specific physiological study was accessed here; descriptions of their adaptations should be sourced before publication.
 
-**In Shimshal.** Shimshal's high pastures (above ~4,500 m on the Shimshal Pamir) host snow leopards, blue sheep and Himalayan ibex (Nawaz & Hameed 2015; GB FWP 2024) and herded yaks (Laili Shah interview 2003) - all living with low oxygen and severe cold. Species-specific adaptation data from Shimshal were not found.
+**In Shimshal.** Shimshal's high pastures (above ~4,500 m on the Shimshal Pamir) host snow leopards, blue sheep and Himalayan ibex (Nawaz & Hameed 2015; GB FWP 2024) and herded yaks (herder interview, MRD 2003) - all living with low oxygen and severe cold. Species-specific adaptation data from Shimshal were not found.
 
 **Key facts**
 - At 5,000–6,000 m, oxygen partial pressure is roughly half of the sea-level value. <sub>(Scott 2015 [S-EDU-0019])</sub>
@@ -633,7 +636,7 @@ Learning how the web fits together helps people and wildlife share the mountains
 
 In the Shimshal area, the prey base includes a large blue sheep population (1,251 counted in Shimshal CCHA, Nov 2023) and Himalayan ibex (269 counted in Shimshal CCHA, Dec 2023–Feb 2024) (GB FWP 2024). Snow leopard occupancy in Khunjerab NP, its buffer and Shimshal was estimated at 0.88 in 2010, the highest among surveyed areas in Pakistan (Nawaz & Hameed 2015). Marco Polo sheep visiting Khunjerab from China declined over 1992–2012, with fewer lambs possibly due to predation by avian and mammalian predators (Haider et al. 2018); this is adjacent context, not Shimshal evidence.
 
-**In Shimshal.** Locally documented links: blue sheep and ibex populations in Shimshal CCHA (GB FWP 2024), snow leopards detected in Shimshal by camera traps and scat genetics (Nawaz & Hameed 2015), and a large livestock population on the same pastures (Butz 2002; Laili Shah 2003). No diet study from Shimshal itself was found, so local percentages should not be inferred from Baltistan or Indian studies.
+**In Shimshal.** Locally documented links: blue sheep and ibex populations in Shimshal CCHA (GB FWP 2024), snow leopards detected in Shimshal by camera traps and scat genetics (Nawaz & Hameed 2015), and a large livestock population on the same pastures (Butz 2002; herder interview, MRD 2003). No diet study from Shimshal itself was found, so local percentages should not be inferred from Baltistan or Indian studies.
 
 **Key facts**
 - In Baltistan, livestock made up about 70% of snow leopard consumed biomass; Siberian ibex 21%, markhor 7%, birds 2%. <sub>(Anwar 2011 [S-EDU-0022])</sub>
@@ -790,18 +793,18 @@ Today, life is changing. Many young people study or work far away. Park and bord
 
 **Advanced.** Butz (2002) describes Shimshal as a farming and herding village of about 110 extended households, holding about 2,700 km² of territory. A 1995 survey (Shimshal Environmental Education Programme, cited by Butz) recorded about 4,500 goats, 2,500 sheep, 1,000 yaks, 400 cattle and 30 donkeys in some three dozen pastures, including three large and highly productive alpine areas; after portering, sales of livestock, cheese and wool were the community's largest cash source (~US$20,000 per year). Pastures are 'symbolic resources' - places for spiritual renewal, celebrations and history, and definitive of Shimshali character (Butz 1996, as summarised in Butz 2002).
 
-A 2001 oral-testimony interview with herder Laili Shah (MRD 2003) gives an insider view: Shimshal (~1,400 inhabitants) depends greatly on transhumant herding; yaks provide milk, butter, qurut (cheese), meat and rugs; the community then held about 800 yaks, compared with 100–150 in the past; herders rest some pastures in summer; and herding duty had recently been organised in rotation among households, with disputes about fairness. Kreutzmann (2025, abstract) describes Shimshal as among the Karakoram valleys best endowed with pasture, but reports a shrinking pastoral workforce due to outmigration and declining youth interest, shifting gendered responsibilities for pasture management, and resistance to encroachment by neighbouring communities and outside interests.
+A 2001 oral-testimony interview with a Shimshal yak herder (MRD 2003) gives an insider view: Shimshal (~1,400 inhabitants) depends greatly on transhumant herding; yaks provide milk, butter, qurut (cheese), meat and rugs; the community then held about 800 yaks, compared with 100–150 in the past; herders rest some pastures in summer; and herding duty had recently been organised in rotation among households, with disputes about fairness. Kreutzmann (2025, abstract) describes Shimshal as among the Karakoram valleys best endowed with pasture, but reports a shrinking pastoral workforce due to outmigration and declining youth interest, shifting gendered responsibilities for pasture management, and resistance to encroachment by neighbouring communities and outside interests.
 
 Numbers differ between sources and dates (e.g. 1,000 yaks in 1995 vs ~800 in c. 2001), which should be presented as time-specific snapshots.
 
-**In Shimshal.** All sources in this topic are Shimshal-specific ethnography or testimony (Butz 2002; Laili Shah interview 2003; Kreutzmann 2025 abstract; Al Jazeera 2017 photo essay). Statements from the interview are community testimony (Evidence Level 3-type), not independent verification.
+**In Shimshal.** All sources in this topic are Shimshal-specific ethnography or testimony (Butz 2002; herder interview, MRD 2003; Kreutzmann 2025 abstract; Al Jazeera 2017 photo essay). Statements from the interview are community testimony (Evidence Level 3-type), not independent verification.
 
 **Key facts**
 - Shimshal was described as a farming and herding village of about 110 extended households with a territory of 2,700 km². <sub>(Butz 2002 [S-EDU-0030])</sub>
 - A 1995 survey recorded about 4,500 goats, 2,500 sheep, 1,000 yaks, 400 cattle and 30 donkeys in some three dozen pastures. <sub>(Butz 2002 [S-EDU-0030])</sub>
 - Pastures are understood as places for spiritual renewal, sites for celebrations, repositories of history and definitive of Shimshali character. <sub>(Butz 2002 [S-EDU-0030])</sub>
-- Herder Laili Shah reported about 800 yaks in Shimshal (c. 2001), compared with 100–150 in the past. <sub>(Shah 2003 [S-EDU-0034])</sub>
-- Yaks provide milk, butter (rogan), cheese (qurut), meat and rugs (pulos), according to Laili Shah. <sub>(Shah 2003 [S-EDU-0034])</sub>
+- A Shimshal yak herder reported about 800 yaks in Shimshal (c. 2001), compared with 100–150 in the past. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- Yaks provide milk, butter (rogan), cheese (qurut), meat and rugs (pulos), according to a Shimshal yak herder. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
 - Shimshal's pastoral workforce is shrinking because of outmigration and declining youth interest (abstract). <sub>(Kreutzmann 2025 [S-EDU-0035])</sub>
 
 **Common misconceptions.** Pastoralists are not aimless wanderers; movements follow planned, rule-governed seasonal routes.; Traditional herding is not unchanging - Shimshal's practices have adapted to new pressures.; Livestock numbers are not fixed facts; they vary year to year and between sources.
@@ -810,7 +813,7 @@ Numbers differ between sources and dates (e.g. 1,000 yaks in 1995 vs ~800 in c. 
 
 **Open questions.** Butz 1996 (Canadian Geographer) not accessed - primary ethnography.; Full text of Kreutzmann 2025 (CC BY) should be obtained for current herd numbers and gender roles.; Wakhi terms (shpun, qurut, rogan, pulos, nomus) are as transcribed in the 2003 interview - spellings need local confirmation.
 
-Sources: Butz 2002 [S-EDU-0030]; Shah 2003 [S-EDU-0034]; Kreutzmann 2025 [S-EDU-0035]; Khan 2012 [S-FLO-0005]
+Sources: Butz 2002 [S-EDU-0030]; Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034]; Kreutzmann 2025 [S-EDU-0035]; Khan 2012 [S-FLO-0005]
 
 ## EDU-021 · Seasonal migration and grazing in Shimshal
 *Theme: culture*
@@ -831,7 +834,7 @@ It is one of Shimshal's oldest stories, and it is still going on.
 
 **For students and adults.** Shimshal's herders practise transhumance: livestock spend summer on distant high pastures and return toward the village for winter. The largest summer grazing area is the Shimshal Pamir, a high grassland plateau, with pasture settlements such as Shuwert. Herds of yaks, sheep and goats are moved between named pastures in a sequence, so that each pasture is grazed for a set time and some are rested. Women have long played a central role in summer herding and dairy work on the Pamir, though roles are changing. The system depends on shared rules, rotations of duty among households and detailed knowledge of the landscape.
 
-**Advanced.** The 2001 Laili Shah interview (MRD 2003) describes yak management on the Shimshal Pamir: yaks are first taken to Ganjdoor pasture for about two months and then to Shuraghel for about two months; at Ganjdoor they are split by sex, with larger males taken to Sheralik and young yaks kept with their mothers; five herders lived in the main Pamir pasture and three at Sheralik; when snow begins in side valleys ('doors') such as Arab-a-Door, herds move to Rost-a-Door and Ghorsuw and back to the main pasture for the breeding season, when males go to Ghor Zerav for about a month and a half. Carrying capacities are described in herders' terms (e.g. Sheralik not suitable for more than 200 yaks in bad weather; Arab-a-Door good for only 15 days). Herding duty rotated among households, and some summer pastures are deliberately left ungrazed so animals have grass and females stay strong for calving. Herders also maintain water channels and build shelters on the Pamir through sponsored community projects (nomus). Access to some pastures (e.g. Shirilik/Sheralik) reportedly changed after China–Pakistan border demarcation.
+**Advanced.** A 2001 interview with a Shimshal yak herder (MRD 2003) describes yak management on the Shimshal Pamir: yaks are first taken to Ganjdoor pasture for about two months and then to Shuraghel for about two months; at Ganjdoor they are split by sex, with larger males taken to Sheralik and young yaks kept with their mothers; five herders lived in the main Pamir pasture and three at Sheralik; when snow begins in side valleys ('doors') such as Arab-a-Door, herds move to Rost-a-Door and Ghorsuw and back to the main pasture for the breeding season, when males go to Ghor Zerav for about a month and a half. Carrying capacities are described in herders' terms (e.g. Sheralik not suitable for more than 200 yaks in bad weather; Arab-a-Door good for only 15 days). Herding duty rotated among households, and some summer pastures are deliberately left ungrazed so animals have grass and females stay strong for calving. Herders also maintain water channels and build shelters on the Pamir through sponsored community projects (nomus). Access to some pastures (e.g. Shirilik/Sheralik) reportedly changed after China–Pakistan border demarcation.
 
 A 2017 photo essay reports that Wakhi women lead the seasonal grazing, with a few men, spending about five months in summer settlements above 4,600 m and making butter, cheese and qurut (Al Jazeera 2017; journalism). Kreutzmann (2025, abstract) reports that pasture management responsibilities have been shifting between household members and that the pastoral workforce is shrinking.
 
@@ -840,12 +843,13 @@ Spellings of pasture names vary even within one source (Shuraghel/Suraghel; Sher
 **In Shimshal.** This topic is entirely Shimshal-specific. The pasture names and sequence come from a single published herder interview (Level 3-type testimony) and should be confirmed locally before mapping.
 
 **Key facts**
-- In the Pamir, yaks are first kept at Ganjdoor pasture for about two months, then at Shuraghel for about two months (herder testimony). <sub>(Shah 2003 [S-EDU-0034])</sub>
-- Larger male yaks are taken to Sheralik while young yaks stay with their mothers; five herders stay in the main Pamir pasture and three at Sheralik. <sub>(Shah 2003 [S-EDU-0034])</sub>
-- Some Pamir pastures are saved (not grazed) in summer so that yaks, especially females, do not become weak before winter. <sub>(Shah 2003 [S-EDU-0034])</sub>
-- Herding duty was organised in rotation among village households, with disputes over fairness. <sub>(Shah 2003 [S-EDU-0034])</sub>
+- In the Pamir, yaks are first kept at Ganjdoor pasture for about two months, then at Shuraghel for about two months (herder testimony). <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- Larger male yaks are taken to Sheralik while young yaks stay with their mothers; five herders stay in the main Pamir pasture and three at Sheralik. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- Some Pamir pastures are saved (not grazed) in summer so that yaks, especially females, do not become weak before winter. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- Herding duty was organised in rotation among village households, with disputes over fairness. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
 - Wakhi women lead the seasonal grazing with a few men, spending about five months in a summer settlement above 4,600 m. <sub>(Tat 2017 [S-EDU-0037])</sub>
-- Shimshal pastures are scattered across 2,700 km² of the central Karakoram; plans to include most of them in Khunjerab National Park date from 1974. <sub>(Shah 2003 [S-EDU-0034])</sub>
+- Shimshal pastures are scattered across 2,700 km² of the central Karakoram; plans to include most of them in Khunjerab National Park date from 1974. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- A herder said Shirilik is about 10 days' walk from Shuraghel and could only be used after the China-Pakistan border was settled. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025])</sub>
 
 **Common misconceptions.** Transhumance is not nomadism - Shimshalis have a permanent village and move herds seasonally.; Summer herding is not only men's work; women have a central documented role in Shimshal.; The pasture sequence is not a fixed timetable; it shifts with weather, snow and herd size.
 
@@ -853,7 +857,7 @@ Spellings of pasture names vary even within one source (Shuraghel/Suraghel; Sher
 
 **Open questions.** Exact months of departure and return vary between unverified accounts (mid-May vs mid-June); need a published ethnographic source (Butz 1996; Kreutzmann 2025 full text).; Geographic locations of Ganjdoor, Shuraghel, Sheralik, Arab-a-Door, Rost-a-Door, Ghorsuw, Ghor Zerav need confirmation (geography team).; Has the women-led summer herding continued since 2017?
 
-Sources: Shah 2003 [S-EDU-0034]; Tat 2017 [S-EDU-0037]; Kreutzmann 2025 [S-EDU-0035]
+Sources: Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034]; Tat 2017 [S-EDU-0037]; Kreutzmann 2025 [S-EDU-0035]; Panos Oral Testimony Programme 2003 [S-FLO-0025]
 
 ## EDU-022 · Community conservation
 *Theme: culture*
@@ -885,7 +889,7 @@ Knudsen (1999) and Butz (1996, 1998) analyse the KNP conflict in more depth but 
 - Khunjerab National Park was created in 1975 as an IUCN Category II park; administrators interpreted its 2,300 km² area to include most of Shimshal's pastoral territory. <sub>(Butz 2002 [S-EDU-0030])</sub>
 - About two-thirds of Shimshal's territory was designated as part of an IUCN Category II national park. <sub>(Butz 2002 [S-EDU-0030])</sub>
 - The SNT plan states that indigenous customs need only be formalised and articulated to gain support (SNT 1999, quoted by Butz). <sub>(Butz 2002 [S-EDU-0030])</sub>
-- Plans to include most Shimshal pastures in Khunjerab National Park date from 1974, without adequate consultation of Shimshalis. <sub>(Shah 2003 [S-EDU-0034])</sub>
+- Plans to include most Shimshal pastures in Khunjerab National Park date from 1974, without adequate consultation of Shimshalis. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
 - Shimshal is a Community Controlled Hunting Area where 1,251 blue sheep were counted in November 2023. <sub>(Forest 2024 [S-EDU-0027])</sub>
 
 **Common misconceptions.** Community conservation is not the absence of rules - it relies on detailed local rules and institutions.; National parks and local livelihoods are not automatically in conflict, but in Shimshal's case park plans were contested.; Trophy hunting revenue and conservation outcomes are debated; claims about benefits need evidence.
@@ -894,7 +898,7 @@ Knudsen (1999) and Butz (1996, 1998) analyse the KNP conflict in more depth but 
 
 **Open questions.** Current status of SNT and its relationship to KNP management (post-2002) - Kreutzmann 2025 full text may help.; Knudsen 1999 and SNT 1999 plan not accessed.; Revenue-sharing figures for Shimshal CCHA come only from news reports - need official source.; Conflicting KNP area figures (2,300 vs ~4,400 km²).
 
-Sources: Forest 2024 [S-EDU-0027]; Butz 2002 [S-EDU-0030]; Shah 2003 [S-EDU-0034]
+Sources: Forest 2024 [S-EDU-0027]; Butz 2002 [S-EDU-0030]; Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034]
 
 ## EDU-023 · The yearly move to the Shimshal Pamir
 *Theme: culture*
@@ -1241,7 +1245,7 @@ Today, village groups such as scouts and volunteer corps carry this tradition fo
 - Traditionally households sponsored bridges, channels, trails and travellers' shelters; a rotating committee now sets priorities and scouts and volunteers do the work. <sub>(Shimshal Nature Trust 2013 [S-EDU-0110])</sub>
 - Collective work called 'rajaki' maintains channels, roads and paths; non-participants pay in cash or kind; widows and female-headed households are exempt. <sub>(Khan 2012 [S-FLO-0005])</sub>
 - In February 2015 scouts and volunteers dug the 4 km Korband channel themselves to irrigate fields before spring ploughing. <sub>(Mir 2015 [S-EDU-0112])</sub>
-- Herders in the Pamir also clean and build water channels and community buildings as nomus. <sub>(Shah 2003 [S-EDU-0034])</sub>
+- Herders in the Pamir also clean and build water channels and community buildings as nomus. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
 - Since 1996 the Pamir has been reached by the Pamir-e Tang, a route built by communal efforts (nomos). <sub>(Kreutzmann 2025 [S-EDU-0035])</sub>
 
 **Common misconceptions.** Nomus is not a tax: it is a voluntary gift that honours a family member.; Self-help does not mean no outside help: partners like AKRSP have supported some projects.
@@ -1250,7 +1254,7 @@ Today, village groups such as scouts and volunteer corps carry this tradition fo
 
 **Open questions.** How is nomus organised today, and which recent projects used it?; What is the Wakhi spelling of nomus and rajaki?
 
-Sources: Panos Oral Testimony Programme n.d. [S-EDU-0101]; Shimshal Nature Trust 2013 [S-EDU-0110]; Khan 2012 [S-FLO-0005]; Mir 2015 [S-EDU-0112]; Shah 2003 [S-EDU-0034]; Kreutzmann 2025 [S-EDU-0035]
+Sources: Panos Oral Testimony Programme n.d. [S-EDU-0101]; Shimshal Nature Trust 2013 [S-EDU-0110]; Khan 2012 [S-FLO-0005]; Mir 2015 [S-EDU-0112]; Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034]; Kreutzmann 2025 [S-EDU-0035]
 
 ## EDU-032 · From glacier to field: how meltwater feeds Shimshal
 *Theme: hydrology*
@@ -1271,9 +1275,9 @@ Every green field in Shimshal is a gift of ice.
 
 **For students and adults.** In the arid valleys of upper Hunza, including Shimshal, glacier and snow meltwater are the main sources of irrigation water; the main rivers are too deeply cut and fast to use. Channels take water from streams issuing from glacier snouts, or from the glacier surface across side moraines, and lead it gently along slopes to terraced fields. The oldest recorded channels in upper Hunza date to at least 1780. Shimshal village lies at about 3,100 m, with cultivated land between 3,000 and 3,300 m, allowing one crop a year: mainly wheat, barley, potatoes and peas, on about 300 ha. River flow follows the melt: snowmelt dominates from April to June, glacier melt from late June to September, with peak flow in July-August. Channels need constant communal maintenance, and when a glacier surface lowers ('down-wasting'), channels fed from it may lose their source.
 
-**Advanced.** Parveen et al. (2015) show that in Passu, Borith and Ghulkin glacier and snow meltwater are the primary irrigation sources, carried by channels from the Batura, Passu, Ghulkin and Gulmit glaciers; the Hunza River is too incised and powerful to be used, and the earliest recorded channels date to at least 1780 (Batura Glacier to Zarkhon Passu). Channels tapping glacier surfaces lose their supply when the glacier down-wastes and must be rebuilt; high sources deliver water later because of daily and seasonal temperature cycles. Nazeer et al. (2023) model Hunza River runoff as 45-48% glacier melt, 30-34% snowmelt and 21-23% rain, with low flow October-March, snowmelt-dominated April-June and glacier-melt-dominated late June-September flow peaking in July/August. For Shimshal, the Mountain Voices introduction gives a village altitude of 3,100 m, cultivation between 3,000 and 3,300 m, one crop a year (wheat, barley, potatoes, peas) and food self-sufficiency; Kreutzmann (2025) gives about 300 ha of irrigated cropland; Khan (2012) describes grassland created by channels several kilometres long and the community's storage of 2-3 years of wheat after the 1960s floods. Shimshal-specific channel discharge data were not found.
+**Advanced.** Parveen et al. (2015) show that in Passu, Borith and Ghulkin glacier and snow meltwater are the primary irrigation sources, carried by channels from the Batura, Passu, Ghulkin and Gulmit glaciers; the Hunza River is too incised and powerful to be used, and the earliest recorded channels date to at least 1780 (Batura Glacier to Zarkhon Passu). Channels tapping glacier surfaces lose their supply when the glacier down-wastes and must be rebuilt; high sources deliver water later because of daily and seasonal temperature cycles. Nazeer et al. (2023) model Hunza River runoff as 45-48% glacier melt, 30-34% snowmelt and 21-23% rain, with low flow October-March, snowmelt-dominated April-June and glacier-melt-dominated late June-September flow peaking in July/August. For Shimshal, the Mountain Voices introduction gives a village altitude of 3,100 m, cultivation between 3,000 and 3,300 m, one crop a year (wheat, barley, potatoes, peas) and food self-sufficiency; Kreutzmann (2025) gives about 300 ha of irrigated cropland; Khan (2012) describes grassland created by channels several kilometres long and the community's storage of 2-3 years of wheat after the 1960s floods. Shimshal-specific channel discharge data were not found. For the Shimshal River itself, Lund et al. (2023) combined water samples collected by local citizen scientists (October 2018-September 2019) with satellite snow maps: about 85% of yearly flow is meltwater (about 45% snowmelt, 40% glacier melt), the rest baseflow, in a watershed of about 2,800 km² that is about 25% glacier-covered.
 
-**In Shimshal.** Shimshal-specific crop and land data (Mountain Voices; Kreutzmann 2025; Khan 2012; Express Tribune 2015). Hydrology and channel engineering are documented for nearby Passu-Borith-Ghulkin and the Hunza basin, not measured in Shimshal.
+**In Shimshal.** Shimshal-specific crop and land data (Mountain Voices; Kreutzmann 2025; Khan 2012; Express Tribune 2015). The water sources of the Shimshal River were measured by Lund et al. (2023) with samples from local citizen scientists; channel engineering is documented for nearby Passu-Borith-Ghulkin and the Hunza basin, not measured in Shimshal.
 
 **Key facts**
 - In Upper Hunza's arid valleys, glacier and snow meltwater are the primary water sources for farming; the Hunza River is too deeply cut and fast to be used for irrigation. <sub>(Parveen 2015 [S-EDU-0123])</sub>
@@ -1283,6 +1287,9 @@ Every green field in Shimshal is a gift of ice.
 - Hunza River flow is low October-March; snowmelt dominates April-June, glacier melt late June-September, peaking in July/August. <sub>(Nazeer 2023 [S-EDU-0151])</sub>
 - Shimshal village lies at 3,100 m with most cultivated land at 3,000-3,300 m; one crop a year of wheat, barley, potatoes and peas; Shimshal is one of few communities that feeds itself. <sub>(Panos Oral Testimony Programme n.d. [S-EDU-0100])</sub>
 - About 300 hectares of irrigated cropland (barley, wheat, potatoes, fodder) are cultivated in Shimshal. <sub>(Kreutzmann 2025 [S-EDU-0035])</sub>
+- About 85% of the Shimshal River's yearly flow is meltwater - about 45% from snow and 40% from glaciers; the rest is groundwater (baseflow). <sub>(Lund 2023 [S-GEO-0515])</sub>
+- The Shimshal watershed covers about 2,800 km² from 2,500 to 7,800 m, and about a quarter of it is glacier. <sub>(Lund 2023 [S-GEO-0515])</sub>
+- Local citizen scientists collected river, spring and glacier-melt water samples from October 2018 to September 2019 to measure where the river's water comes from. <sub>(Lund 2023 [S-GEO-0515])</sub>
 
 **Common misconceptions.** Fields are not watered from the big river: it is too deep and fast; water comes by channels from side streams and glaciers.; Rain is not the main water source here; meltwater is.
 
@@ -1290,7 +1297,7 @@ Every green field in Shimshal is a gift of ice.
 
 **Open questions.** Which glaciers and streams feed Shimshal's main channels?; How has channel water supply changed as glaciers change?
 
-Sources: Parveen 2015 [S-EDU-0123]; Nazeer 2023 [S-EDU-0151]; Panos Oral Testimony Programme n.d. [S-EDU-0100]; Kreutzmann 2025 [S-EDU-0035]
+Sources: Parveen 2015 [S-EDU-0123]; Nazeer 2023 [S-EDU-0151]; Panos Oral Testimony Programme n.d. [S-EDU-0100]; Kreutzmann 2025 [S-EDU-0035]; Lund 2023 [S-GEO-0515]
 
 ## EDU-033 · The snow leopard of Shimshal
 *Theme: biology*
@@ -1557,9 +1564,9 @@ Herders take turns, and new herders always go with experienced ones to learn the
 - Yaks live at 3,000-6,000 m; over 17.6 million exist and they were domesticated more than 7,300 years ago. <sub>(Ayalew 2021 [S-EDU-0135])</sub>
 - Compared with cattle, yaks have relatively larger lungs and hearts and high haemoglobin concentrations. <sub>(Ayalew 2021 [S-EDU-0135])</sub>
 - Yaks keep warm with long outer hair over dense down, a compact body and no functional sweat glands. <sub>(Ayalew 2021 [S-EDU-0135])</sub>
-- Yaks give Shimshal milk, butter, cheese, meat and hair for rugs that the herder says can last about 200 years. <sub>(Shah 2003 [S-EDU-0034])</sub>
-- About 800 yaks c. 2001; about 8 herders look after 800-900 yaks in rotation among households; new herders go with experienced ones. <sub>(Shah 2003 [S-EDU-0034])</sub>
-- The herder prefers yaks because they are mountain animals needing no extra care; some pasture is saved ungrazed in summer. <sub>(Shah 2003 [S-EDU-0034])</sub>
+- Yaks give Shimshal milk, butter, cheese, meat and hair for rugs that the herder says can last about 200 years. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- About 800 yaks c. 2001; about 8 herders look after 800-900 yaks in rotation among households; new herders go with experienced ones. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
+- The herder prefers yaks because they are mountain animals needing no extra care; some pasture is saved ungrazed in summer. <sub>(Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034])</sub>
 - In July 2010 more than 5,000 yaks were grazing around the Shimshal Pamir lakes, while forage could support only about 715 yaks for six months. <sub>(Khan 2012 [S-FLO-0001])</sub>
 - In 2018, 80 surveyed Shimshal households held 701 yaks; in winter yaks are taken towards the Shirilek lowlands near the Chinese border and guarded in turns for 3-4 months. <sub>(Rashid 2023 [S-FAU-3109])</sub>
 
@@ -1569,7 +1576,7 @@ Herders take turns, and new herders always go with experienced ones to learn the
 
 **Open questions.** How many yaks does Shimshal keep today?; Why do the 2001 and 2010 yak figures differ so much?
 
-Sources: Ayalew 2021 [S-EDU-0135]; Shah 2003 [S-EDU-0034]; Khan 2012 [S-FLO-0001]; Rashid 2023 [S-FAU-3109]
+Sources: Ayalew 2021 [S-EDU-0135]; Panos Oral Testimony Programme (interviewee and interviewer named in the article) 2003 [S-EDU-0034]; Khan 2012 [S-FLO-0001]; Rashid 2023 [S-FAU-3109]
 
 ## EDU-040 · Living with wolves and snow leopards
 *Theme: ecology*

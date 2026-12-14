@@ -132,6 +132,71 @@
             }
           ],
           "notes": "Date of that flood not given in the passage read."
+        },
+        {
+          "id": "SA-RIV-0001/C8",
+          "field": "measurement",
+          "statement": "Lund et al. (2023) give the Shimshal watershed as about 2,800 km2, from 2,500 to 7,800 m, with about 25% glacier cover; the valley runs about 60 km east-west.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "study-area description"
+            }
+          ],
+          "notes": "Hydrological watershed; not the same as the community territory of about 2,700 km2 (SA-VAL-0001)."
+        },
+        {
+          "id": "SA-RIV-0001/C9",
+          "field": "measurement",
+          "statement": "About 92% of precipitation in the watershed falls in winter as snow, over 80% of it above 5,000 m; the end-of-summer snowline lies at 4,800-5,300 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "study-area and snow-mapping description"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0001/C10",
+          "field": "measurement",
+          "statement": "Using water samples collected by local citizen scientists from October 2018 to September 2019 (8 river sites, 3 springs and 3 glaciers), Lund et al. (2023) found that about 85% of the Shimshal River's yearly flow is meltwater, about 45% from snow and 40% from glaciers; the rest is baseflow (groundwater).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "results (water-source shares)"
+            }
+          ],
+          "notes": "Shimshal-specific. A model study for the whole Hunza River gives different shares (EDU-032); different basins."
+        },
+        {
+          "id": "SA-RIV-0001/C11",
+          "field": "measurement",
+          "statement": "Shimshal's glaciers gained a little mass in 2011-2013, about +0.31 m water equivalent a year.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "study-area description"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0001/C12",
+          "field": "drainage",
+          "statement": "The Shimshal River is a major tributary of the Hunza River, which supplies about 12% of Upper Indus flow.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0515",
+              "locator": "study-area description"
+            }
+          ],
+          "notes": ""
         }
       ],
       "attributes": {
@@ -169,7 +234,57 @@
           "SA-RIV-0002",
           "SA-RIV-0005"
         ],
-        "measurements": [],
+        "measurements": [
+          {
+            "quantity": "watershed area",
+            "value": 2800,
+            "unit": "km2",
+            "date_measured": "not stated (published 2023)",
+            "claim": "SA-RIV-0001/C8"
+          },
+          {
+            "quantity": "glacier cover of watershed",
+            "value": 25,
+            "unit": "%",
+            "date_measured": "not stated (published 2023)",
+            "claim": "SA-RIV-0001/C8"
+          },
+          {
+            "quantity": "share of precipitation falling as winter snow",
+            "value": 92,
+            "unit": "%",
+            "date_measured": "not stated (published 2023)",
+            "claim": "SA-RIV-0001/C9"
+          },
+          {
+            "quantity": "meltwater share of yearly flow",
+            "value": 85,
+            "unit": "%",
+            "date_measured": "2018-10 to 2019-09",
+            "claim": "SA-RIV-0001/C10"
+          },
+          {
+            "quantity": "snowmelt share of yearly flow",
+            "value": 45,
+            "unit": "%",
+            "date_measured": "2018-10 to 2019-09",
+            "claim": "SA-RIV-0001/C10"
+          },
+          {
+            "quantity": "glacier-melt share of yearly flow",
+            "value": 40,
+            "unit": "%",
+            "date_measured": "2018-10 to 2019-09",
+            "claim": "SA-RIV-0001/C10"
+          },
+          {
+            "quantity": "glacier mass balance",
+            "value": 0.31,
+            "unit": "m w.e./a",
+            "date_measured": "2011-2013",
+            "claim": "SA-RIV-0001/C11"
+          }
+        ],
         "drainage": "Hunza River -> Gilgit River -> Indus.",
         "history": [
           "SA-RIV-0001/C4",

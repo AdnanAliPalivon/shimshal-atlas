@@ -122,11 +122,11 @@
       "pages": "503-516",
       "doi": "10.1657/1938-4246-43.4.503",
       "url": "https://doi.org/10.1657/1938-4246-43.4.503",
-      "access": "abstract_only",
+      "access": "full_text",
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": false,
-      "notes": "Only the abstract (via OpenAlex) was read; publisher and BioOne pages blocked automated access. Cited by Steiner et al. 2018 and Quincey & Luckman 2014 for Khurdopin surges (1979, 1999). Its per-glacier table could not be checked."
+      "notes": "Full text read in a browser on 2026-12-14 (research/manual/glaciers-water-2011-2023.md); Table 1 (the per-glacier list) would not load, so Shimshal glaciers could not be checked in it. Same work as S-EDU-0008. Cited by Steiner et al. 2018 and Quincey & Luckman 2014 for Khurdopin surges (1979, 1999)."
     },
     {
       "id": "S-GEO-0507",
@@ -140,11 +140,11 @@
       "pages": "L18504",
       "doi": "10.1029/2011GL049004",
       "url": "https://doi.org/10.1029/2011GL049004",
-      "access": "abstract_only",
+      "access": "full_text",
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": false,
-      "notes": "Abstract only (OpenAlex). Cited by Quincey & Luckman 2014 for the 1999 Khurdopin surge."
+      "notes": "Free access; full text read in a browser on 2026-12-14 (research/manual/glaciers-water-2011-2023.md). Khurdopin was already surging when the satellite record began in 1998; fast phase under a year; top speed about 1 km per year in November 1998, about 100 times the post-surge speed; glacier over 20 km long and mostly debris-covered. General: surges build up over about 2 years; peak speeds 10-100 times quiet speeds, fastest in the lowest 10 km."
     },
     {
       "id": "S-GEO-0508",
@@ -284,11 +284,11 @@
       "pages": "e2022WR032171",
       "doi": "10.1029/2022WR032171",
       "url": null,
-      "access": "metadata_only",
+      "access": "full_text",
       "accessed": "2026-12-14",
       "discovered_via": null,
       "shimshal_specific": true,
-      "notes": "Open access per OpenAlex but publisher blocked automated access; only metadata seen. Should define the Shimshal catchment and its glacier cover - priority to read."
+      "notes": "Open access; full text read in a browser on 2026-12-14 (research/manual/glaciers-water-2011-2023.md). Shimshal watershed about 2,800 km2 (2,500-7,800 m), about 25% glacier cover; village at about 3,100 m with about 2,000 people; about 92% of precipitation falls as winter snow; local citizen scientists sampled river, spring and glacier-melt water (Yazghil, Mulungutti, Mohmil) from October 2018 to September 2019; about 85% of yearly river flow is meltwater (about 45% snow, 40% glacier), the rest baseflow; glacier mass gain 2011-2013."
     },
     {
       "id": "S-GEO-0516",

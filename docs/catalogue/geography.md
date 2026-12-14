@@ -75,7 +75,7 @@
 - **Feature type:** glacier
 - **Location description:** South-east of Shimshal village; tongue reaches the Shimshal/Virjerab valley floor (RGI 7.0 terminus ~36.36 N, 75.44 E).
 - **Adjacent features:** SA-GLA-0002 Virjerab Glacier; SA-GLA-0007 Yukshin Gardan Glacier; SA-PEA-0007 Kanjut Sar; SA-PEA-0018 Khurdopin Sar; SA-PSS-0009
-- **History:** SA-GLA-0001/C8; SA-GLA-0001/C9; SA-GLA-0001/C10; SA-GLA-0001/C11; SA-GLA-0001/C12; SA-GLA-0001/C13; SA-GLA-0001/C14; SA-GLA-0001/C15
+- **History:** SA-GLA-0001/C8; SA-GLA-0001/C9; SA-GLA-0001/C10; SA-GLA-0001/C11; SA-GLA-0001/C12; SA-GLA-0001/C13; SA-GLA-0001/C14; SA-GLA-0001/C15; SA-GLA-0001/C22
 - **Cultural significance:** SA-GLA-0001/C16; SA-GLA-0001/C17
 - **Rgi ids:** rgi7: RGI2000-v7.0-G-14-21665; rgi6: RGI60-14.04404; glims_id_rgi7: G075492E36141N; glims_id_rgi6: G075438E36192N
 - **Glacier type:** surge-type valley glacier, debris-covered tongue
@@ -105,6 +105,8 @@
 - **ice-dammed lake volume:** 72000 m3 (measured 2017-05 (beginning of May))
 - **lake area:** 100000 m2 (measured 2017-07 (late July, before drainage))
 - **lake area:** 40000 m2 (measured 2017-07 (late July, after partial drainage))
+- **peak surface velocity (1998-99 surge):** about 1 km/a (measured 1998-11)
+- **length (lower bound):** >20 km (measured not stated (published 2011))
 
 **Evidence and claims**
 
@@ -118,6 +120,8 @@
 - L1 · *flow_direction* — Surge features move down-glacier towards the north. <sub>(Quincey 2014 [S-GEO-0503], Fig. 1 caption)</sub>
 - L1 · *dataset_record* — RGI 7.0 record RGI2000-v7.0-G-14-21665 ('Khurdopin Glacier', GLIMS ID G075492E36141N): area 189.65 km2, elevation 3326-7706 m (median 5335 m), maximum length 38258 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.3613 N, 75.4436 E. <sub>(RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21665)</sub>
 - L1 · *name* — Spelled 'Khurdopin' in peer-reviewed literature and RGI; the 2025 climbing report uses 'Khurdopin Sar' / 'Khudopin Sar' for the peak above it. <sub>(Steiner 2018 [S-GEO-0502], title; RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21665; Navarrete 2026 [S-GEO-0535], text)</sub>
+- L1 · *history* — Khurdopin was already surging when the satellite velocity record began in 1998. The fast phase lasted less than a year; the top speed was about 1 km per year in November 1998, about 100 times faster than after the surge. <sub>(Quincey 2011 [S-GEO-0507], Khurdopin results (section not recorded))</sub>
+- L1 · *measurement* — Quincey et al. (2011) describe Khurdopin as more than 20 km long and mostly debris-covered. <sub>(Quincey 2011 [S-GEO-0507], Khurdopin description (section not recorded))</sub>
 - L1 · *dataset_record* — RGI 6.0 record RGI60-14.04404 (GLIMS ID G075438E36192N): area 203.336 km2, elevation 3314-7718 m (median 5391 m), maximum length 31640 m, SURGING code 3; image date 1998-08-13. <sub>(RGI Consortium 2017 [S-GEO-0501], RGI 6.0 record RGI60-14.04404)</sub>
 - L1 · *measurement* — Khurdopin Glacier is approximately 41 km long and 1.5 km wide, with an elevation range from 3300 m a.s.l. in the Shimshal Valley to 7760 m a.s.l.; the lower 10 km of the tongue is heavily debris covered. <sub>(Steiner 2018 [S-GEO-0502], Sect. 3; Quincey 2014 [S-GEO-0503], Sect. 2 (41 km, 1.5 km, debris-covered lowermost 10 km))</sub>
 - L1 · *measurement* — During the 2017 surge, surface velocities increased up to 5200 m/a between early 2017 and the beginning of June, falling below 200 m/a in most parts by September 2017; quiescent-phase velocities on the main tongue are below 5 m/a. <sub>(Steiner 2018 [S-GEO-0502], Sect. 3; Fig. 1)</sub>
@@ -198,7 +202,7 @@
 - **Feature type:** glacier
 - **Location description:** West of Shimshal village; drains the north side of Distaghil Sar to the Shimshal River (SA-GLA-0004/C5).
 - **Adjacent features:** SA-PEA-0001 Distaghil Sar; SA-PEA-0011 Malangutti Sar; SA-PEA-0006 Yazghil Dome North; SA-PEA-0013 Shimshal Whitehorn
-- **History:** SA-GLA-0004/C4; SA-GLA-0004/C6; SA-GLA-0004/C7
+- **History:** SA-GLA-0004/C4; SA-GLA-0004/C6; SA-GLA-0004/C7; SA-GLA-0004/C9
 - **Rgi ids:** rgi7: RGI2000-v7.0-G-14-21842; rgi6: RGI60-14.03893; glims_id_rgi7: G075202E36377N; glims_id_rgi6: G075206E36338N
 - **Glacier type:** valley glacier; RGI 7.0 surge_type=3, RGI 6.0 SURGING=0 (conflict)
 - **Flow direction:** north (RGI 7.0 aspect ~22 deg)
@@ -221,6 +225,7 @@
 - L1 · *dataset_record* — RGI 7.0 record RGI2000-v7.0-G-14-21842 ('Mulungutti Glacier', GLIMS ID G075202E36377N): area 90.13 km2, elevation 2939-7806 m (median 5653 m), maximum length 23933 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.4973 N, 75.2131 E. <sub>(RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21842)</sub>
 - L1 · *dataset_record* — RGI 6.0 record RGI60-14.03893 (GLIMS ID G075206E36338N): area 97.75 km2, elevation 2911-7799 m (median 5664 m), maximum length 23889 m, SURGING code 0; image date 1998-08-13. <sub>(RGI Consortium 2017 [S-GEO-0501], RGI 6.0 record RGI60-14.03893)</sub>
 - L1 · *name* — Spellings: Malangutti (HJ 1986; AAJ 1986, 1989, 2009), Mulungutti (RGI 6.0/7.0), Malungutti (NASA EO 2017; AAJ 2025), Melangutti (Alpine Journal 2007). <sub>(Venables 1986 [S-GEO-0541], text; RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21842; Voiland 2017 [S-GEO-0514], text; Griffin 2007 [S-GEO-0545], p. 308; Gordon 2025 [S-GEO-0536], text)</sub>
+- L1 · *history* — Local citizen scientists sampled meltwater from the Mulungutti Glacier between October 2018 and September 2019, one of three glaciers sampled in a study of where Shimshal River water comes from. <sub>(Lund 2023 [S-GEO-0515], sampling description)</sub>
 - L2 · *history* — In September 1984 the snout of the Malangutti glacier had advanced right across the main (Shimshal) valley. <sub>(Venables 1986 [S-GEO-0541], Shimshal section, approach)</sub>
 - L2 · *structure* — The glacier has three upper branches: the east branch curves up towards Yazghil Domes North and South, the central branch to the foot of Disteghil Sar's north face, and the west branch towards Malangutti Sar. <sub>(Venables 1986 [S-GEO-0541], Shimshal section)</sub>
 - L2 · *history* — Expeditions have placed base camp on the Malangutti Glacier at 3600 m (late-1980s season) and describe the glacier as 'badly convoluted', protecting the north side of Disteghil Sar. <sub>(Goto 1989 [S-GEO-0524], text; Normand 2009 [S-GEO-0526], text)</sub>
@@ -241,7 +246,7 @@
 
 - **Feature type:** glacier
 - **Adjacent features:** SA-PEA-0009 Momhil Sar; SA-PEA-0010 Trivor; SA-PEA-0012 Bularung Sar; SA-GLA-0006 Lupghar Yaz Glacier
-- **History:** SA-GLA-0005/C4; SA-GLA-0005/C5
+- **History:** SA-GLA-0005/C4; SA-GLA-0005/C5; SA-GLA-0005/C6
 - **Rgi ids:** rgi7: RGI2000-v7.0-G-14-21955; rgi6: RGI60-14.03405; glims_id_rgi7: G075110E36318N; glims_id_rgi6: G075145E36324N
 - **Glacier type:** valley glacier; surge-type per Bhambri et al. 2017 (RGI 6.0 SURGING=0 conflicts)
 - **Flow direction:** north (RGI 7.0 aspect ~14 deg)
@@ -263,6 +268,7 @@
 - L1 · *dataset_record* — RGI 7.0 record RGI2000-v7.0-G-14-21955 ('Momhil Glacier', GLIMS ID G075110E36318N): area 66.94 km2, elevation 2887-7730 m (median 5537 m), maximum length 29641 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.5067 N, 75.05 E. <sub>(RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21955)</sub>
 - L1 · *dataset_record* — RGI 6.0 record RGI60-14.03405 (GLIMS ID G075145E36324N): area 73.262 km2, elevation 2881-7506 m (median 5630 m), maximum length 30252 m, SURGING code 0; image date 1998-08-13. <sub>(RGI Consortium 2017 [S-GEO-0501], RGI 6.0 record RGI60-14.03405)</sub>
 - L1 · *history* — Momhil (inventory ID 41) is listed among surge-type glaciers whose active phase did not reach the terminus. <sub>(Bhambri 2017 [S-GEO-0504], Results (surge-modified behaviour paragraph))</sub>
+- L1 · *history* — Local citizen scientists sampled meltwater from the Mohmil Glacier between October 2018 and September 2019, one of three glaciers sampled in a study of where Shimshal River water comes from. <sub>(Lund 2023 [S-GEO-0515], sampling description)</sub>
 - L2 · *history* — The second ascent of Trivor (1991) was made by a Japanese expedition that approached up the Momhil Glacier. <sub>(Griffin 2024 [S-GEO-0533], text)</sub>
 
 **Images.** [satellite_image](https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG) by NASA (ISS Expedition 14 crew photograph ISS014-E-6851); derivative by Commons users (Public domain, reference only) · [satellite_image](https://commons.wikimedia.org/wiki/File:Momhil_trivor_ISS.png) by NASA (ISS Expedition 14 crew photograph ISS014-E-6851); annotated derivative by Commons users (Public domain, reference only)
@@ -384,7 +390,7 @@
 - **Feature type:** glacier
 - **Location description:** Flows north-east from the Hispar Muztagh crest (Kunyang Chhish - Pumari Chhish) to the Shimshal valley near Shimshal village.
 - **Adjacent features:** SA-PEA-0002 Kunyang Chhish; SA-PEA-0004 Pumari Chhish; SA-PEA-0005 Yazghil Dome South; SA-PEA-0008 Yukshin Gardan Sar; SA-GLA-0004 Malangutti Glacier
-- **History:** SA-GLA-0003/C4; SA-GLA-0003/C5; SA-GLA-0003/C6; SA-GLA-0003/C7
+- **History:** SA-GLA-0003/C4; SA-GLA-0003/C5; SA-GLA-0003/C6; SA-GLA-0003/C7; SA-GLA-0003/C10
 - **Rgi ids:** rgi7: RGI2000-v7.0-G-14-21865; rgi6: RGI60-14.03334; glims_id_rgi7: G075270E36240N; glims_id_rgi6: G075308E36242N
 - **Glacier type:** surge-type valley glacier (Bhambri et al. 2017); RGI codes conflict
 - **Flow direction:** north-east (RGI 7.0 aspect ~52 deg)
@@ -404,6 +410,7 @@
 **Evidence and claims**
 
 - L1 · *occurrence* — Yazghil Glacier is recorded in RGI 6.0/7.0 ('Yazgil Glacier'), with a terminus at about 36.41 N, 75.40 E close to Shimshal village; NASA Earth Observatory names it among the four Shimshal Valley glaciers most prone to blocking the river. <sub>(RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21865; RGI Consortium 2017 [S-GEO-0501], RGI 6.0 record RGI60-14.03334; Voiland 2017 [S-GEO-0514], article text)</sub>
+- L1 · *history* — Local citizen scientists sampled meltwater from the Yazghil Glacier between October 2018 and September 2019, one of three glaciers sampled in a study of where Shimshal River water comes from. <sub>(Lund 2023 [S-GEO-0515], sampling description)</sub>
 - L1 · *dataset_record* — RGI 7.0 record RGI2000-v7.0-G-14-21865 ('Yazgil Glacier', GLIMS ID G075270E36240N): area 115.6 km2, elevation 3187-7802 m (median 5871 m), maximum length 30476 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.4087 N, 75.3991 E. <sub>(RGI 7.0 Consortium 2023 [S-GEO-0500], RGI 7.0 record RGI2000-v7.0-G-14-21865)</sub>
 - L1 · *dataset_record* — RGI 6.0 record RGI60-14.03334 (GLIMS ID G075308E36242N): area 133.753 km2, elevation 3234-7709 m (median 5910 m), maximum length 31403 m, SURGING code 0; image date 1998-08-13. <sub>(RGI Consortium 2017 [S-GEO-0501], RGI 6.0 record RGI60-14.03334)</sub>
 - L1 · *history* — Yazghil Glacier (inventory ID 42) shows surge peaks in 1990, 1998 and 2006, suggesting an ~8-year cycle; an implied 2014 surge had not occurred by the end of 2016. Velocities were greater in 1997-1998 than in 1989-90 and 2005-2006. <sub>(Bhambri 2017 [S-GEO-0504], Results; Fig. 3)</sub>
@@ -876,7 +883,7 @@
 - L1 · *occurrence* — Schomberg was told that a valley coming in from the north-west near Shuijerab was the Ganj-i-dur or 'Valley of Wealth', named for the abundant milk yielded by the flocks pastured there. <sub>(Schomberg 1936 [S-GEO-0003], p. 56; Appendix p. 232 ('The valley of plenty'))</sub>
 - L1 · *location* — Kreutzmann's map labels 'Gunjidur', a pasture settlement on a stream of the same name north of Shuijerab, reached by the yak migration route from Shuijerab. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
 - L2 · *occurrence* — A 2018 expedition report describes the 'Gunj-e Dur glacial system' (First and Second East Gunj-e Dur glaciers) three days' walk from Shimshal. <sub>(Davidson 2018 [S-GEO-0603], full report)</sub>
-- L3 · *seasonal_use* — In the Pamir, yaks are first taken to Ganjdoor pasture for about two months; young yaks with their mothers stay there while larger males go to Sherelik. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 2)</sub>
+- L3 · *seasonal_use* — In the Pamir, yaks are first taken to Ganjdoor pasture for about two months; young yaks with their mothers stay there while larger males go to Sherelik. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 2)</sub>
 - L3 · *seasonal_use* — In late August 2023 a climbing team saw a herd of more than 40 yaks still grazing fresh grass near its base camp (about 4,350 m) in the Gunj-e Dur area, and herders coming up to take yaks down towards the Shimshal Pass before winter. <sub>(British-Dutch Shimshal Expedition 2023 2023 [S-GEO-0606], p. c. 16)</sub>
 
 *Missing information:* attributes.coordinates, attributes.elevation_m
@@ -904,7 +911,7 @@
 - L1 · *seasonal_use* — 2023: about thirty people on sur duty walked two days from Shimshal village across the Boesam Pass to huts below Mandiqshlaq; up to 30 yaks and 2,000 sheep and goats grazed in summer (p. 27). Elsewhere: only 25-30 yaks and about 1,000 sheep and goats herded from mid-May to mid-September, two shepherds at a time (p. 19). <sub>(Kreutzmann 2025 [S-GEO-0001], pp. 19, 27)</sub>
 - L1 · *history* — In 1935, twelve Shimshal households' shepherds went to Ghujerav (42 to the Pamir); by 1985 six persons herded flocks there (Kreutzmann 2025, citing Qudratullah Beg 1935, Schomberg 1936, Shipton et al. 1938). <sub>(Kreutzmann 2025 [S-GEO-0001], p. 18)</sub>
 - L1 · *dispute* — Shimshal's use of the Ghujerav Valley is challenged by the Abgerchi villages of Upper Gojal; the dispute is in a court case still pending (2025). <sub>(Kreutzmann 2025 [S-GEO-0001], p. 27)</sub>
-- L3 · *seasonal_use* — Male yaks are taken to Ghujerab for about one and a half months during the breeding season (testimony, 2001). <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 2)</sub>
+- L3 · *seasonal_use* — Male yaks are taken to Ghujerab for about one and a half months during the breeding season (testimony, 2001). <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 2)</sub>
 - L3 · *history* — Testimony: when the Pamir was under dispute, Ghujerab was used as Shimshal's main pasture. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 13 (Chughbai, id=571), Section 2; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 2 (Inayat, id=578), Section 14)</sub>
 - L3 · *place_name_meaning* — Schomberg glosses Ghujerab as 'The cow valley. Ghui = cow; Jerab = valley'. <sub>(Schomberg 1936 [S-GEO-0003], Appendix of place-names, p. 232)</sub>
 
@@ -999,7 +1006,7 @@
 - L1 · *history* — Pakistan established a military post at Kuz (shown on Kreutzmann's Figure 1). <sub>(Kreutzmann 2025 [S-GEO-0001], p. 22 and Fig. 1)</sub>
 - L1 · *occurrence* — Kreutzmann's map shows Kuz (3,725 m) with a pasture-settlement symbol and a military-post symbol in the Braldu valley between Gozkhun and Qomush; the legend says it was a Chinese military post until 1963 and a Pakistan military post from 1963 to 1971, and is presently abandoned. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
 - L1 · *local_elevation* — Kuz is shown at 3,725 m on Kreutzmann's map. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
-- L3 · *occurrence* — Testimony: 'For the winter season we have a specific place called Quz in Shuzerav as well as in Shuwert'; summer grazing by women in Shuwert should use Quz-a-ser-Door and Loopzui-a-sar (and Bochboya sar or the Quz area) rather than winter-reserved ground. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 3)</sub>
+- L3 · *occurrence* — Testimony: 'For the winter season we have a specific place called Quz in Shuzerav as well as in Shuwert'; summer grazing by women in Shuwert should use Quz-a-ser-Door and Loopzui-a-sar (and Bochboya sar or the Quz area) rather than winter-reserved ground. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 3)</sub>
 - L3 · *place_name_meaning* — Schomberg glosses 'Kus = Kuz' as 'a sort of grass that grows in damp, swampy places. Also = shade'. <sub>(Schomberg 1936 [S-GEO-0003], Appendix of place-names, p. 233)</sub>
 
 *Missing information:* attributes.coordinates
@@ -1017,7 +1024,7 @@
 - **Elevation m:** 3940
 - **Location description:** Winter pastures along the Shaksgam River near the Oprang confluence (Sher-a Lik) and Shirinlokh further downstream, on the Pakistan side of the boundary.
 - **Adjacent features:** SA-SET-0017; SA-SET-0018
-- **Seasonal use:** SA-PAS-0010/C5
+- **Seasonal use:** SA-PAS-0010/C5; SA-PAS-0010/C7
 
 **Evidence and claims**
 
@@ -1025,7 +1032,8 @@
 - L1 · *occurrence* — Kreutzmann's map shows Sher-a Lik and Shirinlokh with the symbol for a pasture settlement and camp. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
 - L1 · *seasonal_use* — On Kreutzmann's chart, Sher-a Lik (c. 3,940 m) is the November-January stage of the hardy yaks, sheep and goats. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis))</sub>
 - L1 · *seasonal_use* — Rashid et al. (2023) describe yaks being taken in winter towards the 'Shirilek lowlands' near the Chinese border, where experienced male herders guard them in turns for three to four months. <sub>(Rashid 2023 [S-FAU-3109], Sec. 2.1.1)</sub>
-- L3 · *occurrence* — Sherelik is a winter yak pasture: large males are herded there, with a place called Shireen Iloq (five days from Ganjdoor) and side valleys Arab-a-Door, Rost-a-Door, Chap-a-Door and Ghorsuw; Sherelik carries no more than about 200 yaks in poor weather; a barren place called Sherbuloq is used in heavy snow. The narrator notes a channel existed there 'before the border demarcation [with China]'. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 2)</sub>
+- L3 · *occurrence* — Sherelik is a winter yak pasture: large males are herded there, with a place called Shireen Iloq (five days from Ganjdoor) and side valleys Arab-a-Door, Rost-a-Door, Chap-a-Door and Ghorsuw; Sherelik carries no more than about 200 yaks in poor weather; a barren place called Sherbuloq is used in heavy snow. The narrator notes a channel existed there 'before the border demarcation [with China]'. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 2)</sub>
+- L3 · *seasonal_use* — A Shimshal yak herder interviewed in 2001 said Shirilik is about 10 days' walk from Shuraghel and could only be used after the China-Pakistan border was settled. Its side valleys are small: Sheralik holds no more than about 200 yaks in bad weather, and Arab-a-Door gives grazing for about 15 days, Rost-a-Door about a month and Chap-a-Door about 15 days. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
 - L4 · *occurrence* — Schomberg mentions the Shirin Yailaq, whose head meets the head of the Pamir-i-tang towards the South Oprang; OSM maps a stream 'Shirin Yailaq' (way 1433935879) from about 36.590 N, 75.821 E to 36.632 N, 75.907 E in the Shaksgam drainage. <sub>(Schomberg 1936 [S-GEO-0003], p. 58; OpenStreetMap contributors 2026 [S-GEO-0007], way 1433935879)</sub>
 
 *Missing information:* attributes.coordinates
@@ -1043,7 +1051,7 @@
 - **Location description:** High pasture complex around the Shimshal Pass at the head of the Pamir-i-Tang, including the pasture settlements Shuijerab and Shuwert and the pass lakes; extends across the Indus-Tarim watershed (Shuwert lies on the Braldu side, see SA-SET-0003).
 - **Adjacent features:** SA-PSS-0001; SA-SET-0002; SA-SET-0003; SA-LAK-0001; SA-RIV-0002; SA-SET-0019; SA-SET-0020; SA-SET-0021; SA-SET-0022; SA-PAS-0009
 - **History:** SA-PAS-0001/C6; SA-PAS-0001/C7
-- **Seasonal use:** SA-PAS-0001/C2; SA-PAS-0001/C3; SA-PAS-0001/C4; SA-PAS-0001/C5; SA-PAS-0001/C10
+- **Seasonal use:** SA-PAS-0001/C2; SA-PAS-0001/C3; SA-PAS-0001/C4; SA-PAS-0001/C5; SA-PAS-0001/C10; SA-PAS-0001/C13
 
 **Evidence and claims**
 
@@ -1054,8 +1062,9 @@
 - L1 · *seasonal_use* — Summer pasturing in the Shimshal Pamir has been mainly women's work (shepherdesses spending about five months in Shuijerab and Shuwert); winter herding far from the village is a male domain. Shepherdesses declined from >40 (1935, late 1980s) to 20 (2013), 15 (2017) and 2 full-season shepherdesses (2023), replaced by a rotational shift (sur) system; in 2023 about 130 persons served in the Shimshal Pamir; herds moved (kuch) to Shuijerab on 16 May with return scheduled 10 October 2023. <sub>(Kreutzmann 2025 [S-GEO-0001], pp. 19, 21-25)</sub>
 - L1 · *history* — For a period the Shimshal Pass and winter pastures were controlled by China, and Pakistan established a military post at Kuz; women were then encouraged not to stay alone in Shuwert (Kreutzmann 2025). Testimony states the 'main Pamir' was occupied by the Chinese for about 20 years, during which villagers used Ghujerab instead. <sub>(Kreutzmann 2025 [S-GEO-0001], p. 22; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 2 (Inayat, id=578), Section 14; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 13 (Chughbai, id=571), Section 2)</sub>
 - L3 · *history* — Kreutzmann's map marks an area beyond the Shimshal Pass (Braldu and Shaksgam side) as 'under Chinese domination and control 1946-1949 and 1951-1963 according to local sources', during which pasture access beyond Shuwert was denied. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
+- L3 · *seasonal_use* — A Shimshal yak herder interviewed in 2001 (published 2003) gave the yearly yak round: Ganjdoor about two months, then Shuraghel about two months, with males sent to Shirilik (Sheralik) and young yaks kept with their mothers; when snow starts in Arab-a-Door the herd moves to Rost-a-Door and Ghorsuw, then back to the main pasture for the breeding season (youzeen), when males go to Ghor Zerav for about a month and a half and pregnant females stay. Some pastures are rested in summer. <sub>(Panos Oral Testimony Programme 2003 [S-FLO-0025], herder's account)</sub>
 - L3 · *seasonal_use* — Community testimony (2000): herders spend about one month in the lower pasture Shujerab, then three months on the high pasture ('Shur' as printed), then return to Shujerab for about a month as grass regrows; in winter many small pastures 'on the Chinese border side' are used. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 2 (Inayat, id=578), Section 14)</sub>
-- L3 · *seasonal_use* — Winter yak herding (testimony of a winter herder, 2001): in the Pamir yaks go first to Ganjdoor (about two months), then Shuraghel (about two months); male yaks are taken to Sherelik; in the breeding season males are taken to Ghujerab for about one and a half months while pregnant females stay in the main pasture. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 2)</sub>
+- L3 · *seasonal_use* — Winter yak herding (testimony of a winter herder, 2001): in the Pamir yaks go first to Ganjdoor (about two months), then Shuraghel (about two months); male yaks are taken to Sherelik; in the breeding season males are taken to Ghujerab for about one and a half months while pregnant females stay in the main pasture. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 2)</sub>
 - L3 · *history* — Oral tradition: Shimshal's rights over the Pamir were secured by the ancestor Sher, who won a polo match (played with yaks) against Kyrgyz herders who also claimed it; the match was played on the plain of Pamir between 'Waraow (the pass towards China)' and 'Gulchinwashk (the pass towards Shimshal)'. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 3 (Asmat, id=589), Section 21; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], Pakistan collection introduction page)</sub>
 - L3 · *occurrence* — Testimony describes the main Pamir as 'a huge meadow with two lakes in the middle'. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 2 (Inayat, id=578), Section 14)</sub>
 - L3 · *name_usage* — 'Pamir' is glossed as 'Shimshal's mountain pastures' in the Shimshal oral-testimony glossary; Kreutzmann gives 'pamer' as the Wakhi word for high pastures. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], Pakistan glossary (pa_glossary.html), entry 'Pamir'; Kreutzmann 2025 [S-GEO-0001], p. 21)</sub>
@@ -1079,7 +1088,7 @@
 
 - L1 · *location* — Kreutzmann's map labels 'Shuragh Ghel' as a pasture settlement on the Braldu side, east of Buch Pol and below Shuwert, on the yak migration route to Chikor. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
 - L1 · *occurrence* — Kreutzmann's map shows Shuragh Ghel with the symbol for a pasture settlement and camp. <sub>(Kreutzmann 2025 [S-GEO-0001], Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure))</sub>
-- L3 · *occurrence* — Shuraghel is a pasture used for winter yak grazing (about two months, after Ganjdoor). <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 2)</sub>
+- L3 · *occurrence* — Shuraghel is a pasture used for winter yak grazing (about two months, after Ganjdoor). <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 2)</sub>
 - L3 · *occurrence* — A bridge was once built (as nomus) across 'the river of Shuraghel (name of a pasture)'. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 20 (Khayal Baig, id=579), Section 6)</sub>
 - L3 · *history* — A herder said a house was built in Suraghel as a nomus project around 2001. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 5)</sub>
 
@@ -1149,7 +1158,7 @@
 
 **Evidence and claims**
 
-- L3 · *occurrence* — Zarsunik, near Shuwert, is a 'vushdon' (area where grass is saved for winter) designated by forefathers; summer herders must not graze it. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 3)</sub>
+- L3 · *occurrence* — Zarsunik, near Shuwert, is a 'vushdon' (area where grass is saved for winter) designated by forefathers; summer herders must not graze it. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 3)</sub>
 
 *Missing information:* attributes.coordinates, attributes.elevation_m
 
@@ -1956,14 +1965,26 @@
 - **Drainage:** Hunza River -> Gilgit River -> Indus.
 - **History:** SA-RIV-0001/C4; SA-RIV-0001/C5; SA-RIV-0001/C6; SA-RIV-0001/C7
 - **Flow direction:** East to west
+- **watershed area:** 2800 km2 (measured not stated (published 2023))
+- **glacier cover of watershed:** 25 % (measured not stated (published 2023))
+- **share of precipitation falling as winter snow:** 92 % (measured not stated (published 2023))
+- **meltwater share of yearly flow:** 85 % (measured 2018-10 to 2019-09)
+- **snowmelt share of yearly flow:** 45 % (measured 2018-10 to 2019-09)
+- **glacier-melt share of yearly flow:** 40 % (measured 2018-10 to 2019-09)
+- **glacier mass balance:** 0.31 m w.e./a (measured 2011-2013)
 
 **Evidence and claims**
 
 - L1 · *occurrence* — The Shingshal river flows into the left (east) side of the Hunza river through a narrow gorge opposite Pasu (1934). <sub>(Schomberg 1936 [S-GEO-0003], pp. 24-25)</sub>
+- L1 · *measurement* — Using water samples collected by local citizen scientists from October 2018 to September 2019 (8 river sites, 3 springs and 3 glaciers), Lund et al. (2023) found that about 85% of the Shimshal River's yearly flow is meltwater, about 45% from snow and 40% from glaciers; the rest is baseflow (groundwater). <sub>(Lund 2023 [S-GEO-0515], results (water-source shares))</sub>
+- L1 · *measurement* — Shimshal's glaciers gained a little mass in 2011-2013, about +0.31 m water equivalent a year. <sub>(Lund 2023 [S-GEO-0515], study-area description)</sub>
+- L1 · *drainage* — The Shimshal River is a major tributary of the Hunza River, which supplies about 12% of Upper Indus flow. <sub>(Lund 2023 [S-GEO-0515], study-area description)</sub>
 - L1 · *occurrence* — The Khurdopin Glacier, located in the Shimshal Valley, periodically blocks the river (called the 'Vijerab River' by the authors) forming an ice-dammed lake (Steiner et al. 2018). <sub>(Steiner 2018 [S-GEO-0006], pp. 95-97)</sub>
 - L1 · *glof_history* — Floods possibly caused by drainage of the Khurdopin ice-dammed lake are reported after surges in 1901 or 1904, 1923, 1944 and 1960; surges were observed in 1979, 1999 and 2017. In 2017 the lake drained from about 21 July to 5 August; the river washed away the road at multiple locations, destroyed at least one main bridge and eroded farmland, making the valley inaccessible for a week. Most reported drainages were not catastrophic. <sub>(Steiner 2018 [S-GEO-0006], pp. 96-97, citing Hewitt and Liu 2010 and Iturrizaga 2005; Hewitt 2010 [S-GEO-0015], cited by Steiner et al. 2018, p. 96; Iturrizaga 2005 [S-GEO-0014], cited by Steiner et al. 2018, p. 96)</sub>
 - L1 · *glof_history* — Sudden drainage of the Khurdopin lake has destroyed downstream villages before, leading to an early warning system with bonfires along the slopes of the entire Shimshal Valley (Steiner et al. 2018 citing Iturrizaga 2005). <sub>(Steiner 2018 [S-GEO-0006], p. 96; Iturrizaga 2005 [S-GEO-0014], cited by Steiner et al. 2018, p. 96)</sub>
 - L1 · *glof_history* — Schomberg (1934): 'the famous Shingshal flood' completed the destruction of Pasu village, leaving a wide stony river bed. <sub>(Schomberg 1936 [S-GEO-0003], p. 24)</sub>
+- L1 · *measurement* — Lund et al. (2023) give the Shimshal watershed as about 2,800 km2, from 2,500 to 7,800 m, with about 25% glacier cover; the valley runs about 60 km east-west. <sub>(Lund 2023 [S-GEO-0515], study-area description)</sub>
+- L1 · *measurement* — About 92% of precipitation in the watershed falls in winter as snow, over 80% of it above 5,000 m; the end-of-summer snowline lies at 4,800-5,300 m. <sub>(Lund 2023 [S-GEO-0515], study-area and snow-mapping description)</sub>
 - L2 · *occurrence* — OSM maps the Shimshāl River (relation 15426183; ways 347985649, 682021793, 7917421, 75641541, 682021794, 75641507) from about 36.337 N, 75.535 E to its confluence with the Hunza River at about 36.492 N, 74.895 E. <sub>(OpenStreetMap contributors 2026 [S-GEO-0007], relation 15426183; way 75641507 (downstream end))</sub>
 - L3 · *glof_history* — Testimony: the narrator witnessed the 'Shimshal [glacial] lake' burst about three times, once washing away half the village (orchards, houses, fields); warnings were relayed by fire or smoke between lookouts (Yazghel Sar Gharsar, Baland Sam, Waeen Sar, 'Nazuk Saman Loopghar', the top of Abdegar) down to Hunza. Another narrator recalls a flood that destroyed forest and fields at Shimshal and also land at Gulmit and Passu. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 13 (Chughbai, id=571), Section 12; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 3 (Asmat, id=589), Section 15; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 34 (Raza, id=594), Section 11)</sub>
 
@@ -2848,7 +2869,7 @@
 - L1 · *occurrence* — In 1934 Schomberg passed 'the hamlet of Shuwert, occupied only for a few weeks every year' below the Shingshal Pass on the descent towards the Braldu; a villager listed forty-two houses. He noted plenty of good grass at Shuwert later in the season. <sub>(Schomberg 1936 [S-GEO-0003], pp. 62, 144)</sub>
 - L2 · *occurrence* — OSM node 6064676316 'Shuvert' (place=locality) at 36.4225 N, 75.6962 E, south-east of the mapped Shimshal Pass node (36.4342 N, 75.6877 E). <sub>(OpenStreetMap contributors 2026 [S-GEO-0007], node 6064676316; node 6598939587)</sub>
 - L2 · *watershed_position* — Both Schomberg's route description and the OSM positions place Shuwert on the north-eastern (Shimshal Braldu, Tarim-basin) side of the Shimshal Pass, i.e. across the Indus-Tarim divide from Shuijerab. <sub>(Schomberg 1936 [S-GEO-0003], pp. 60-63; OpenStreetMap contributors 2026 [S-GEO-0007], nodes 6064676316, 6598939587; way 681738362)</sub>
-- L3 · *seasonal_use* — Winter-reserved places (Quz, Zarsunik) near Shuwert must not be grazed in summer; women graze summer stock in Quz-a-ser-Door, Loopzui-a-sar or Bochboya sar. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (Laili, id=574), Section 3)</sub>
+- L3 · *seasonal_use* — Winter-reserved places (Quz, Zarsunik) near Shuwert must not be grazed in summer; women graze summer stock in Quz-a-ser-Door, Loopzui-a-sar or Bochboya sar. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 16 (id=574), Section 3)</sub>
 - L3 · *history* — A yak shelter at Shuwert and bridges there were built as nomus projects. <sub>(Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 14 (Bashi, id=572), Section 1; Panos Institute Oral Testimony Programme 2003 [S-GEO-0002], PAKISTAN 20 (Khayal Baig, id=579), Section 6)</sub>
 - L3 · *place_name_meaning* — Schomberg glosses Shuwert as 'From Shu = black, Wert = rock, stone, especially a millstone. The black millstone'; Showertsar is the summit above the hamlet. <sub>(Schomberg 1936 [S-GEO-0003], Appendix of place-names, p. 235)</sub>
 

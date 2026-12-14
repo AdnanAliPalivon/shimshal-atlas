@@ -3229,6 +3229,58 @@
             }
           ],
           "notes": "Shirilek is the Sherelik / Sher-a Lik winter pasture (SA-PAS-0010)."
+        },
+        {
+          "id": "SA-MAM-0024/C8",
+          "field": "local_population",
+          "statement": "A Shimshal yak herder interviewed in 2001 said the village once had about 100-150 yaks and had about 800 at the time. When numbers neared about 900, animals began to die from lack of grass and heavy winter snow, and the herd had never reached 1,000. About 200 calves were born each year, and he suggested selling about 100 a year.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. The 1995 community census counted 960 yaks (C3), more than this account's 800 and its limit of about 900; later counts are higher still (C2). Kept as dated claims, not reconciled."
+        },
+        {
+          "id": "SA-MAM-0024/C9",
+          "field": "local_distribution",
+          "statement": "The same herder described the yearly round on the Pamir: about two months at Ganjdoor, then about two months at Shuraghel; males go to Shirilik (Sheralik) while young yaks stay with their mothers. When snow starts in the side valley Arab-a-Door the herd moves to Rost-a-Door and Ghorsuw, then back to the main pasture for the breeding season; males then spend about a month and a half at Ghor Zerav while pregnant females stay at the main pasture.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3. Place names as printed; see SA-PAS-0001, SA-PAS-0008, SA-PAS-0009 and SA-PAS-0010."
+        },
+        {
+          "id": "SA-MAM-0024/C10",
+          "field": "local_population",
+          "statement": "According to the herder, about eight herders looked after 800-900 yaks, five at the main Pamir pasture and three at Shirilik; every household took its turn, and new herders went in groups of two experienced herders and one beginner.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3."
+        },
+        {
+          "id": "SA-MAM-0024/C11",
+          "field": "traditional_use",
+          "statement": "The herder said yaks give milk, butter, cheese, meat and hair for rugs said to last about 200 years, and that he preferred yaks to goats and sheep, which harm trees.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FLO-0025",
+              "locator": "herder's account"
+            }
+          ],
+          "notes": "One herder's account (2001), published as an interview in 2003; community report, Level 3."
         }
       ],
       "attributes": {
