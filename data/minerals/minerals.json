@@ -1,0 +1,1008 @@
+{
+  "collection": "minerals",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-MIN-0001",
+      "domain": "mineral",
+      "category": "ore",
+      "subcategory": "native element; detrital/placer",
+      "names": {
+        "scientific": "Au",
+        "authority": null,
+        "rank": null,
+        "english": "Gold (placer gold)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Placer gold in the Shimshal Valley is documented in a 2023 geochemical study (abstract seen); bedrock sources are unknown.",
+      "claims": [
+        {
+          "id": "SA-MIN-0001/C1",
+          "field": "occurrence",
+          "statement": "Placer gold deposits are reported from the Shimshal Valley; gold is carried in detrital auriferous pyrite (up to c. 1700 ppm Au by electron microprobe).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0005",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2 (Shimshal Valley placers). Abstract only; exact sample sites not seen. Primary (bedrock) source deposits are stated to be unlocated."
+        },
+        {
+          "id": "SA-MIN-0001/C2",
+          "field": "provenance",
+          "statement": "The authors link the gold mineralisation to the Hunza Plutonic Unit (Karakorum Axial Batholith) in the valley's catchment, on Co/Ni, Mo/Ni ratios and detrital-zircon U-Pb data; sulphur isotopes suggest a magmatic sulphur source.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0005",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Interpretation by the authors; full text not read."
+        },
+        {
+          "id": "SA-MIN-0001/C3",
+          "field": "occurrence",
+          "statement": "Placer concentrate collected along the stretch 'from Passu to Shimshal' was used in a gold-extraction (amalgamation/cyanidation) test, yielding 10.24 g/t Au and 22 g/t Ag in the extracted product.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-MIN-0006",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Graded 4 because the sampled stretch includes Passu (Z6) and sample sites inside the Shimshal valley are not specified in the abstract. Figures refer to a processed concentrate, not to in-situ grade."
+        },
+        {
+          "id": "SA-MIN-0001/C4",
+          "field": "community_report",
+          "statement": "A 2024 local opinion piece reports rumours of 'minerals and gold' in Shimshal and says exploration leases were granted for an area upstream of the village at the confluence of the Yazghil and Khurdopin glaciers, without laboratory verification.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-MIN-0009",
+              "locator": "Article text (summary fetch)"
+            }
+          ],
+          "notes": "Reports rumour and leasing, not a verified find. Recorded for completeness; no value or deposit claim is made."
+        }
+      ],
+      "attributes": {
+        "type": "ore",
+        "formula": "Au",
+        "crystal_system": "Isometric",
+        "mohs": "2.5-3",
+        "colour": "Yellow, pale yellow (webmineral)",
+        "lustre": "Metallic",
+        "physical": null,
+        "formation_process": "Detrital (placer) gold in river sediments; per S-MIN-0005 derived from an epithermal/magmatic-hydrothermal system related to the Hunza Plutonic Unit.",
+        "associated_rocks": [
+          "placer gravels",
+          "Karakorum Axial Batholith granitoids (inferred source)"
+        ],
+        "regional_distribution": "Placer gold is also washed elsewhere along the Hunza and Indus drainages (context only, not Shimshal evidence).",
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.local_sites"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "No commercial assessment is made or implied."
+    },
+    {
+      "id": "SA-MIN-0002",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "sulphide",
+      "names": {
+        "scientific": "FeS2",
+        "authority": null,
+        "rank": null,
+        "english": "Pyrite (detrital, auriferous)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Detrital gold-bearing pyrite from Shimshal Valley placers is documented (abstract seen).",
+      "claims": [
+        {
+          "id": "SA-MIN-0002/C1",
+          "field": "occurrence",
+          "statement": "Detrital auriferous pyrite was analysed from Shimshal Valley placer deposits (trace elements, EPMA mapping, XRD, S and Pb isotopes).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0005",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2. Abstract only."
+        },
+        {
+          "id": "SA-MIN-0002/C2",
+          "field": "occurrence",
+          "statement": "Hydrothermally altered dykes cutting the slates of the Shimshal valley contain opaque minerals described as 'mostly sulphures' (species not specified).",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 466"
+            }
+          ],
+          "notes": "Sulphide species not identified; not specific evidence for pyrite."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "FeS2",
+        "crystal_system": "Isometric",
+        "mohs": "6.5",
+        "colour": "Pale brass yellow (webmineral)",
+        "lustre": "Metallic",
+        "physical": null,
+        "formation_process": "Sulphide; in the Shimshal placers interpreted as eroded from hydrothermal mineralisation.",
+        "associated_rocks": [
+          "placer gravels",
+          "altered dykes (unspecified sulphides)"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0003",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "silicate; metamorphic",
+      "names": {
+        "scientific": "(Fe,Mg,Mn)2Al4Si2O10(OH)4",
+        "authority": null,
+        "rank": null,
+        "english": "Chloritoid",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Reported in low-grade metamorphic slates of the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-MIN-0003/C1",
+          "field": "occurrence",
+          "statement": "Chloritoid occurs occasionally, with epidote, in sericite-muscovite-biotite schistosity of low-grade slates in the lower Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129 (Sost Unit)"
+            },
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2 (lower Shimshal valley)."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "(Fe++,Mg,Mn)2Al4Si2O10(OH)4",
+        "crystal_system": "Triclinic (webmineral)",
+        "mohs": "6.5",
+        "colour": "Green-grey to dark green (webmineral)",
+        "lustre": "Pearly",
+        "physical": null,
+        "formation_process": "Low-grade regional metamorphism of aluminous pelites.",
+        "associated_rocks": [
+          "slate",
+          "phyllite"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0004",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "silicate; metamorphic",
+      "names": {
+        "scientific": "Ca2(Fe,Al)Al2(SiO4)(Si2O7)O(OH)",
+        "authority": null,
+        "rank": null,
+        "english": "Epidote",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Reported in low-grade slates of the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-MIN-0004/C1",
+          "field": "occurrence",
+          "statement": "Epidote occurs occasionally in the low-grade metapelites (slates) of the lower Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            },
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "Ca2(Fe+++,Al)3(SiO4)3(OH)",
+        "crystal_system": "Monoclinic",
+        "mohs": "7",
+        "colour": "Yellowish green, brownish green, black (webmineral)",
+        "lustre": "Vitreous",
+        "physical": null,
+        "formation_process": "Low-grade metamorphism.",
+        "associated_rocks": [
+          "slate",
+          "phyllite"
+        ],
+        "regional_distribution": "Also frequent in recrystallised granodiorites of the Hunza plutonic unit of the Karakorum Axial Batholith (S-MIN-0002 p. 131) - context, not located in Shimshal.",
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0005",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "mica",
+      "names": {
+        "scientific": "KAl2(Si3Al)O10(OH,F)2",
+        "authority": null,
+        "rank": null,
+        "english": "Muscovite (including sericite)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Reported as sericite/muscovite in slates of the lower valley and in phyllites near the Shimshal Pass.",
+      "claims": [
+        {
+          "id": "SA-MIN-0005/C1",
+          "field": "occurrence",
+          "statement": "Sericite and muscovite define the schistosity of slates in the lower Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            },
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-MIN-0005/C2",
+          "field": "occurrence",
+          "statement": "Muscovite occurs, with andalusite, garnet and biotite, in contact-metamorphic phyllites near the Shimshal Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z3/Z5 (near Shimshal Pass). Abstract only."
+        },
+        {
+          "id": "SA-MIN-0005/C3",
+          "field": "occurrence",
+          "statement": "Sericite ('white micas') is a product of hydrothermal alteration of dykes intruding the Shimshal slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 466"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "KAl2(Si3Al)O10(OH,F)2",
+        "crystal_system": "Monoclinic",
+        "mohs": "2-2.5",
+        "colour": "White, silver-white, grey (webmineral)",
+        "lustre": "Vitreous to pearly",
+        "physical": null,
+        "formation_process": "Low-grade regional and contact metamorphism; hydrothermal alteration (sericite).",
+        "associated_rocks": [
+          "slate",
+          "phyllite",
+          "altered dykes"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0006",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "mica",
+      "names": {
+        "scientific": "K(Mg,Fe)3AlSi3O10(OH,F)2",
+        "authority": null,
+        "rank": null,
+        "english": "Biotite",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Reported in metamorphic slates and phyllites of the Shimshal valley and Shimshal Pass area.",
+      "claims": [
+        {
+          "id": "SA-MIN-0006/C1",
+          "field": "occurrence",
+          "statement": "Fine-grained biotite occurs in the schistosity of lower Shimshal valley slates and in contact phyllites near the Shimshal Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            },
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2 and Z3/Z5."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "K(Mg,Fe++)3[AlSi3O10(OH,F)2]",
+        "crystal_system": "Monoclinic",
+        "mohs": "2.5-3",
+        "colour": "Dark brown, greenish brown (webmineral)",
+        "lustre": "Vitreous to pearly",
+        "physical": null,
+        "formation_process": "Low-grade regional and contact metamorphism; also a granitoid mineral.",
+        "associated_rocks": [
+          "slate",
+          "phyllite",
+          "granodiorite"
+        ],
+        "regional_distribution": "Biotite is a common constituent of the Karakorum Axial Batholith granodiorites (S-MIN-0002 p. 131).",
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0007",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "aluminosilicate; contact metamorphic",
+      "names": {
+        "scientific": "Al2SiO5",
+        "authority": null,
+        "rank": null,
+        "english": "Andalusite",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Reported in contact-metamorphic phyllites near the Shimshal Pass (abstract seen).",
+      "claims": [
+        {
+          "id": "SA-MIN-0007/C1",
+          "field": "occurrence",
+          "statement": "Andalusite occurs, with garnet, muscovite and biotite, in phyllites in the contact aureole of large granitic bodies near the Shimshal Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z3/Z5. Abstract only; exact locality not seen."
+        },
+        {
+          "id": "SA-MIN-0007/C2",
+          "field": "occurrence",
+          "statement": "Andalusite-biotite-muscovite-chlorite contact metapelites are reported around the main mid-Cretaceous plutons of the Misgar Unit, which include plutons in the upper Shimshal valley; andalusite contact metapelites also occur in the Guhjal Unit, which closes in the lowermost Shimshal valley.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 128 and p. 130"
+            }
+          ],
+          "notes": "Unit-wide statements; Shimshal-specific locality not given."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "Al2SiO5",
+        "crystal_system": "Orthorhombic",
+        "mohs": "6.5-7",
+        "colour": "Grey, brown, red, green (webmineral)",
+        "lustre": "Vitreous",
+        "physical": null,
+        "formation_process": "Contact metamorphism of pelites around granitic intrusions.",
+        "associated_rocks": [
+          "phyllite",
+          "granite"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0008",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "garnet group; metamorphic",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Garnet (species not specified)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Metamorphic garnet reported in phyllites near the Shimshal Pass (abstract seen).",
+      "claims": [
+        {
+          "id": "SA-MIN-0008/C1",
+          "field": "occurrence",
+          "statement": "Garnet occurs with andalusite, muscovite and biotite in contact-metamorphic phyllites near the Shimshal Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z3/Z5. Garnet species not given in the abstract. Metamorphic rock-forming garnet; no gem-quality material is reported."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": null,
+        "crystal_system": "Isometric (group)",
+        "mohs": null,
+        "colour": null,
+        "lustre": null,
+        "physical": null,
+        "formation_process": "Contact metamorphism of pelites.",
+        "associated_rocks": [
+          "phyllite"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.formula",
+        "attributes.mohs",
+        "attributes.colour",
+        "attributes.lustre",
+        "species"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Group-level entry; not to be confused with gem garnet localities elsewhere in Gilgit-Baltistan."
+    },
+    {
+      "id": "SA-MIN-0009",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "silicate; accessory/detrital",
+      "names": {
+        "scientific": "ZrSiO4",
+        "authority": null,
+        "rank": null,
+        "english": "Zircon (detrital)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Detrital zircon is recorded in the Shimshal Slates and in Shimshal Valley placers.",
+      "claims": [
+        {
+          "id": "SA-MIN-0009/C1",
+          "field": "occurrence",
+          "statement": "Zircon is a detrital grain in the sandy fraction of the Shimshal Slates turbidites.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-MIN-0009/C2",
+          "field": "occurrence",
+          "statement": "Detrital zircon from the Shimshal Valley placers was dated by U-Pb.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0005",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z2. Abstract only."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "ZrSiO4",
+        "crystal_system": "Tetragonal",
+        "mohs": "7.5",
+        "colour": "Brown, reddish brown, colourless (webmineral)",
+        "lustre": "Adamantine",
+        "physical": null,
+        "formation_process": "Accessory igneous mineral, resistant detrital grain.",
+        "associated_rocks": [
+          "slate",
+          "sandstone",
+          "placer gravels"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0010",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "tourmaline group; detrital",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Tourmaline (species not specified)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Detrital tourmaline grains recorded in the Shimshal Slates.",
+      "claims": [
+        {
+          "id": "SA-MIN-0010/C1",
+          "field": "occurrence",
+          "statement": "Tourmaline is a detrital grain in the sandy fraction of the Shimshal Slates turbidites.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465"
+            }
+          ],
+          "notes": "Scope Z2. Detrital grains; no crystals or gem material reported."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": null,
+        "crystal_system": "Trigonal (group)",
+        "mohs": null,
+        "colour": null,
+        "lustre": null,
+        "physical": null,
+        "formation_process": "Detrital heavy mineral.",
+        "associated_rocks": [
+          "slate",
+          "sandstone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.formula",
+        "attributes.mohs",
+        "attributes.colour",
+        "attributes.lustre",
+        "species"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Not to be confused with gem tourmaline from Shigar/Skardu pegmatites (not Shimshal)."
+    },
+    {
+      "id": "SA-MIN-0011",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "phyllosilicate; alteration",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Chlorite (group)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded as an alteration mineral in dykes of the Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-MIN-0011/C1",
+          "field": "occurrence",
+          "statement": "Chlorite is a hydrothermal alteration product, with carbonates, sericite and sulphides, of dykes intruding the Shimshal valley slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 466"
+            }
+          ],
+          "notes": "Scope Z2 (dykes between the Hunza confluence and Shimshal village)."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": null,
+        "crystal_system": null,
+        "mohs": null,
+        "colour": null,
+        "lustre": null,
+        "physical": null,
+        "formation_process": "Hydrothermal alteration; low-grade metamorphism.",
+        "associated_rocks": [
+          "altered dykes",
+          "slate"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.formula",
+        "attributes.crystal_system",
+        "attributes.mohs",
+        "attributes.colour",
+        "attributes.lustre",
+        "species"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0012",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "carbonate",
+      "names": {
+        "scientific": "CaMg(CO3)2",
+        "authority": null,
+        "rank": null,
+        "english": "Dolomite (mineral)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Rock-forming carbonate of the dolostones of the lower Shimshal gorge.",
+      "claims": [
+        {
+          "id": "SA-MIN-0012/C1",
+          "field": "occurrence",
+          "statement": "Dolomite is the main constituent of the Karum Kush Dolomites in the lower Shimshal gorge, where synsedimentary fractures are cemented by secondary dolomite.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 468"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "CaMg(CO3)2",
+        "crystal_system": "Trigonal",
+        "mohs": "3.5-4",
+        "colour": "White, grey (webmineral)",
+        "lustre": "Vitreous",
+        "physical": null,
+        "formation_process": "Sedimentary/diagenetic carbonate; secondary vein cement.",
+        "associated_rocks": [
+          "dolostone",
+          "dolomitic marble"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0013",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "carbonate",
+      "names": {
+        "scientific": "CaCO3",
+        "authority": null,
+        "rank": null,
+        "english": "Calcite",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded as veinlets in the Shimshal Slates.",
+      "claims": [
+        {
+          "id": "SA-MIN-0013/C1",
+          "field": "occurrence",
+          "statement": "Calcite occurs mostly as veinlets in the Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "CaCO3",
+        "crystal_system": "Trigonal",
+        "mohs": "3",
+        "colour": "Colourless, white (webmineral)",
+        "lustre": "Vitreous",
+        "physical": null,
+        "formation_process": "Vein filling.",
+        "associated_rocks": [
+          "slate",
+          "limestone"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MIN-0014",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "silicate",
+      "names": {
+        "scientific": "SiO2",
+        "authority": null,
+        "rank": null,
+        "english": "Quartz",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Detrital quartz and quartzitic layers are recorded in the Shimshal valley slates.",
+      "claims": [
+        {
+          "id": "SA-MIN-0014/C1",
+          "field": "occurrence",
+          "statement": "Well-rounded quartz is the dominant detrital grain of the Shimshal Slates sandstones, and quartz pebbles occur in their conglomerates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465-466"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-MIN-0014/C2",
+          "field": "occurrence",
+          "statement": "Quartzitic layers in the lower Shimshal valley slates show boudinage.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "SiO2",
+        "crystal_system": "Trigonal",
+        "mohs": "7",
+        "colour": "Colourless, white, grey (webmineral)",
+        "lustre": "Vitreous",
+        "physical": null,
+        "formation_process": "Detrital; metamorphic quartzite layers.",
+        "associated_rocks": [
+          "slate",
+          "sandstone",
+          "conglomerate"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "No crystal (specimen) localities in Shimshal are documented in sources seen."
+    }
+  ]
+}

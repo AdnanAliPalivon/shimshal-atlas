@@ -1,0 +1,1141 @@
+{
+  "collection": "geology-structures",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-TEC-0001",
+      "domain": "geography",
+      "category": "terrane",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Karakoram (Karakorum) Block / North Karakorum Terrain",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Shimshal lies within the North Karakorum terrain of the Karakoram Block.",
+      "claims": [
+        {
+          "id": "SA-TEC-0001/C1",
+          "field": "occurrence",
+          "statement": "The Shimshal valley lies in the North Karakorum Terrain (sedimentary cover north of the Karakorum Axial Batholith) of the Karakorum Block, mapped from the Chapursan valley to the Shimshal Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 125-128, title"
+            },
+            {
+              "source": "S-MIN-0005",
+              "locator": "Title/abstract"
+            }
+          ],
+          "notes": "Scope Z2-Z5."
+        }
+      ],
+      "attributes": {
+        "feature_type": "terrane",
+        "alt_names": [
+          "Karakorum Block",
+          "Northern Karakorum Terrain (Searle 1991)",
+          "Northern Sedimentary Belt"
+        ],
+        "coordinates": null,
+        "location_description": "Peri-Gondwanan block between the Shyok Suture (south) and Rushan-Pshart Suture (north); Permian-Cretaceous sedimentary cover north of the axial batholith.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "age": "Permian to Cretaceous cover (Gaetani et al. 1995; Zanchi & Gaetani 1994)",
+        "scope_zone": "Z2-Z5",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0002",
+      "domain": "geography",
+      "category": "batholith",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Karakorum Axial Batholith (Hunza Plutonic Unit)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The axial batholith bounds the Shimshal valley to the south.",
+      "claims": [
+        {
+          "id": "SA-TEC-0002/C1",
+          "field": "occurrence",
+          "statement": "The southern ridge of the Shimshal valley is made of granodiorites of the Karakorum axial batholith.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 464"
+            }
+          ],
+          "notes": "Scope Z5."
+        },
+        {
+          "id": "SA-TEC-0002/C2",
+          "field": "occurrence",
+          "statement": "The Hunza Plutonic Unit lies in the catchment of the Shimshal Valley and is proposed as the source of placer-gold mineralisation.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0005",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Abstract only."
+        },
+        {
+          "id": "SA-TEC-0002/C3",
+          "field": "age",
+          "statement": "The Hunza Unit is mid-Cretaceous; the only reliable crystallisation age cited is a U-Pb zircon age of 95 Ma (Le Fort et al. 1983).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 131"
+            }
+          ],
+          "notes": "Age is for the unit regionally (Hunza valley), not a Shimshal sample."
+        }
+      ],
+      "attributes": {
+        "feature_type": "batholith",
+        "alt_names": [
+          "KAB",
+          "Karakoram Batholith",
+          "Hunza Unit / Hunza Plutonic Unit (Debon et al. 1987)"
+        ],
+        "coordinates": null,
+        "location_description": "Batholith of mainly granodiorite separating the North Karakorum sedimentary cover from metamorphic rocks to the south.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "age": "Mid-Cretaceous (Hunza Unit); Paleocene-Eocene Batura Unit elsewhere",
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0003",
+      "domain": "geography",
+      "category": "terrane",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Sost Unit",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The Sost Unit (a fold-and-thrust antiformal stack) extends into the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0003/C1",
+          "field": "occurrence",
+          "statement": "Low-grade metamorphism was observed in the lowermost thrust sheets of the Sost Unit along the lower part of the Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 128-129"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "feature_type": "terrane",
+        "alt_names": [
+          "Sost belt"
+        ],
+        "coordinates": null,
+        "location_description": "Antiformal stack of Permian-Cretaceous sheets between the Upper Hunza Fault (SE) and the Northern Fault (N).",
+        "parent_features": [
+          "SA-TEC-0001"
+        ],
+        "adjacent_features": [
+          "SA-TEC-0004",
+          "SA-TEC-0005"
+        ],
+        "age": null,
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0004",
+      "domain": "geography",
+      "category": "terrane",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Guhjal Unit",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The eastern end of the Guhjal Unit is in the lowermost Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0004/C1",
+          "field": "occurrence",
+          "statement": "The Guhjal Unit (Pasu Slates and Guhjal Fm) closes sharply eastward in the lowermost Shimshal valley, where its dolomitic marbles end against a subvertical N-S fault.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 130"
+            }
+          ],
+          "notes": "Scope Z2 (lowermost valley)."
+        }
+      ],
+      "attributes": {
+        "feature_type": "terrane",
+        "alt_names": [
+          "Gujal Unit"
+        ],
+        "coordinates": null,
+        "location_description": "Tectonic unit between the Karakorum Axial Batholith and the Upper Hunza Fault.",
+        "parent_features": [
+          "SA-TEC-0001"
+        ],
+        "adjacent_features": [
+          "SA-TEC-0002",
+          "SA-TEC-0003"
+        ],
+        "age": null,
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0005",
+      "domain": "geography",
+      "category": "terrane",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Misgar Unit",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The slate-dominated Misgar Unit appears to extend into the upper Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0005/C1",
+          "field": "occurrence",
+          "statement": "Granodioritic plutons intruding the Misgar Unit occur eastward in the Ghujerab and upper Shimshal valleys, indicating the unit extends into the upper Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 128"
+            }
+          ],
+          "notes": "Extent inferred from this sentence; map sheet (S-MIN-0011) not seen."
+        }
+      ],
+      "attributes": {
+        "feature_type": "terrane",
+        "alt_names": [
+          "Misgar Slates"
+        ],
+        "coordinates": null,
+        "location_description": "Monotonous Misgar Slates (>1000 m), strongly folded, low-grade; thrust south over the Sost Unit along the Northern Fault.",
+        "parent_features": [
+          "SA-TEC-0001"
+        ],
+        "adjacent_features": [
+          "SA-TEC-0003"
+        ],
+        "age": null,
+        "scope_zone": "Z2/Z5",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0006",
+      "domain": "geography",
+      "category": "fault",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Upper Hunza Fault",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "A possible eastward continuation into the lower Shimshal valley is suggested but not demonstrated.",
+      "claims": [
+        {
+          "id": "SA-TEC-0006/C1",
+          "field": "occurrence",
+          "statement": "The Upper Hunza Fault separates the Guhjal and Sost units; NW-SE shear zones in the lower Shimshal valley may possibly be related to its eastward continuation.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 128-130"
+            }
+          ],
+          "notes": "The source explicitly calls the connection possible and poorly understood; graded 4."
+        }
+      ],
+      "attributes": {
+        "feature_type": "fault",
+        "alt_names": [
+          "Hunza Fault"
+        ],
+        "coordinates": null,
+        "location_description": "NE-vergent fault bounding the Sost Unit to the south-east.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-TEC-0003",
+          "SA-TEC-0004"
+        ],
+        "age": null,
+        "scope_zone": "Z2 (uncertain)",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0007",
+      "domain": "geography",
+      "category": "fault",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "N-S fault terminating the Guhjal marbles (unnamed)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "An unnamed N-S fault bounds the Guhjal Unit in the lowermost Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0007/C1",
+          "field": "occurrence",
+          "statement": "A subvertical N-S trending fault in the lowermost Shimshal valley terminates the Guhjal Unit dolomitic marbles.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 130"
+            }
+          ],
+          "notes": "Scope Z2. Unnamed in the source."
+        }
+      ],
+      "attributes": {
+        "feature_type": "fault",
+        "alt_names": [],
+        "coordinates": null,
+        "location_description": "Subvertical, N-S trending; possibly inherited from the original palaeogeography (per source).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-TEC-0004"
+        ],
+        "age": null,
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0008",
+      "domain": "geography",
+      "category": "structure",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal valley folds and strike-slip fault system",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Folds and strike-slip faults of Cenozoic deformation are documented in the Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0008/C1",
+          "field": "occurrence",
+          "statement": "NW-SE-trending folds due to north-eastward tectonic transport, and large E-W sinistral and NW-SE dextral strike-slip faults, are present in the Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            },
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129, p. 132"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "feature_type": "structure",
+        "alt_names": [],
+        "coordinates": null,
+        "location_description": "Polyphase deformation: NE-directed folding coeval with low-grade metamorphism, later E-W sinistral and NW-SE dextral faulting.",
+        "parent_features": [
+          "SA-TEC-0001"
+        ],
+        "adjacent_features": [],
+        "age": null,
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0009",
+      "domain": "geography",
+      "category": "structure",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Sost Anticline (alternative interpretation)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "A competing interpretation places Shimshal on the SW flank of a Sost mega-anticline.",
+      "claims": [
+        {
+          "id": "SA-TEC-0009/C1",
+          "field": "occurrence",
+          "statement": "Tahirkheli et al. (1990) interpret a NNW-SSE Sost mega-anticline as the main structure of the Upper Hunza Valley, with the Shimshal valley controlled by its south-western flank.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0007",
+              "locator": "p. 205-206, Fig. 2"
+            }
+          ],
+          "notes": "Published interpretation naming Shimshal."
+        },
+        {
+          "id": "SA-TEC-0009/C2",
+          "field": "conflict",
+          "statement": "Gaetani et al. (1995) state that the stratigraphic and tectonic interpretations of Tahirkheli et al. are not followed; the Italian scheme uses Misgar, Sost and Guhjal tectonic units instead.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 109"
+            }
+          ],
+          "notes": "Conflict preserved, not resolved."
+        }
+      ],
+      "attributes": {
+        "feature_type": "structure",
+        "alt_names": [],
+        "coordinates": null,
+        "location_description": "NNW-SSE mega-anticline with Gircha Fm in its core (per Tahirkheli et al. 1990).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "age": null,
+        "scope_zone": "Z2 (interpretive)",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0010",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Gircha Formation",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The Lower Permian Gircha Formation crops out in the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0010/C1",
+          "field": "occurrence",
+          "statement": "An Upper Palaeozoic fossil-bearing outcrop of the Gircha Formation (limestones and slates; bryozoan sample N5) occurs at the start of the path from the Hunza into the Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 469-471, Fig. 1 (loc. 5), Fig. 5"
+            }
+          ],
+          "notes": "Scope Z2 (valley mouth)."
+        },
+        {
+          "id": "SA-TEC-0010/C2",
+          "field": "occurrence",
+          "statement": "The Gircha Fm is represented in the Shimshal column; its thickness seemingly increases in Shimshal, where conglomerates with granitoid and gneissic pebbles and fluvio-deltaic point-bar deposits occur.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 110 (Fig. 3), p. 113, p. 145"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [
+          "Gircha Fm"
+        ],
+        "coordinates": null,
+        "location_description": "Terrigenous (slate, sandstone, quartzarenite/arkose, conglomerate) unit, Asselian-Sakmarian; base never exposed.",
+        "parent_features": [
+          "SA-TEC-0003"
+        ],
+        "adjacent_features": [],
+        "age": "Early Permian (Asselian-Sakmarian)",
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0011",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Lupghar Formation",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The Sakmarian Lupghar Formation is documented in the Shimshal section.",
+      "claims": [
+        {
+          "id": "SA-TEC-0011/C1",
+          "field": "occurrence",
+          "statement": "Lupghar Fm Member 1 in the Shimshal section yields the brachiopods Hunzina tenuisulcata and Trigonotreta paucicostulata (zone c. 65 m thick).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 130; p. 114 Figs 5, 8 (specimens KL 19-49, KL 19-5)"
+            }
+          ],
+          "notes": "Shimshal section: gully from Shimshal bridge towards Zardgar Bin (Z1/Z2)."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [],
+        "coordinates": null,
+        "location_description": "Mixed terrigenous-carbonate shelf to carbonate ramp, Sakmarian.",
+        "parent_features": [
+          "SA-TEC-0003"
+        ],
+        "adjacent_features": [],
+        "age": "Sakmarian (Early Permian)",
+        "scope_zone": "Z1/Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0012",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Panjshah Formation",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The Panjshah Formation is documented in the Zardgar Bin gully above Shimshal.",
+      "claims": [
+        {
+          "id": "SA-TEC-0012/C1",
+          "field": "occurrence",
+          "statement": "Panjshah Fm Member 2 was sampled in the Zardgar Bin gully, Shimshal valley (sample KK 307, dasycladacean-fusulinid limestone); subarkoses occur along the gully from Shimshal bridge to Zardgar Bin.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 136 (pl. 9 fig. 1), p. 133"
+            }
+          ],
+          "notes": "Scope Z1/Z2."
+        },
+        {
+          "id": "SA-TEC-0012/C2",
+          "field": "measurement",
+          "statement": "A thickness of about 130 m is given for the Shimshal valley (stated in the Panjshah Fm description, apparently for Member 2).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 133"
+            }
+          ],
+          "notes": "Member attribution of the 130 m figure is ambiguous in the text layout."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [],
+        "coordinates": null,
+        "location_description": "Mixed terrigenous-carbonate unit, Kubergandian to Murgabian-Midian, unconformable base.",
+        "parent_features": [
+          "SA-TEC-0003"
+        ],
+        "adjacent_features": [],
+        "age": "Middle Permian (Kubergandian-Murgabian/Midian)",
+        "scope_zone": "Z1/Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0013",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Kundil Formation",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The Late Permian Kundil cherty limestone is reported to extend into the Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0013/C1",
+          "field": "occurrence",
+          "statement": "The Kundil Formation (well-bedded cherty limestones with resedimented megabreccias) crops out from the Chapursan to the Shimshal valleys.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 141; Fig. 3 (Shimshal column)"
+            }
+          ],
+          "notes": "Exact outcrop in Shimshal not specified."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [],
+        "coordinates": null,
+        "location_description": "Deeper-water cherty limestones, Late Permian.",
+        "parent_features": [
+          "SA-TEC-0003"
+        ],
+        "adjacent_features": [],
+        "age": "Late Permian",
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0014",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Slates (informal)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Informal name for the thick slates of the lower-middle Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0014/C1",
+          "field": "occurrence",
+          "statement": "Informal name for the very thick slate-turbidite sequence cut by the Shimshal River up to Shimshal village; unfossiliferous, supposed Carboniferous s.l.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 464-468"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-TEC-0014/C2",
+          "field": "correlation",
+          "statement": "Casnedi & Nicora note the Shimshal Slates could belong to the Gircha Formation (as on Desio's 1964 map) but keep them separate; later work (Zanchi & Gaetani 1994) attributes slates of the region to Gircha Fm/Pasu Slates and Misgar Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 469-470"
+            },
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 128-130"
+            }
+          ],
+          "notes": "Informal unit; nomenclature unresolved."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [
+          "Shimshal Slates"
+        ],
+        "coordinates": null,
+        "location_description": "Deep-sea turbiditic black slates with sandstone and conglomerate intervals and altered dykes.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "age": "Carboniferous? (inferred; no fossils)",
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0015",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Karum Kush Dolomites (informal)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Informal name for the dolostones of the lower Shimshal gorge.",
+      "claims": [
+        {
+          "id": "SA-TEC-0015/C1",
+          "field": "occurrence",
+          "statement": "Informal name for the thick dolostones of the lower Shimshal gorge extending north toward Tupopdan and Karum Kush peaks; probably overthrust onto the Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 464, 468-469, Fig. 3"
+            }
+          ],
+          "notes": "Scope Z2/Z5."
+        },
+        {
+          "id": "SA-TEC-0015/C2",
+          "field": "correlation",
+          "statement": "Desio (1964) mapped this sequence as Triassic Gujhal Dolomites; Casnedi & Nicora consider the correlation uncertain (no fossils; frequent dykes).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-MIN-0012",
+              "locator": "via S-MIN-0001 p. 469"
+            },
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 469"
+            }
+          ],
+          "notes": "Desio map not seen."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [
+          "Karum Kush Dolomites"
+        ],
+        "coordinates": null,
+        "location_description": "Shallow-water platform dolostones with limestone intercalations; >750 m in the lower part.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "age": "Unknown (no fossils)",
+        "scope_zone": "Z2/Z5",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0016",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Pasu Slates",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "The Pasu Slates reach the mouth of the Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0016/C1",
+          "field": "occurrence",
+          "statement": "The Pasu Slates are shown at the confluence of the Shimshal and Hunza valleys; slates south-east of the Karum Kush Dolomites may belong to them.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 469-470, Fig. 5"
+            }
+          ],
+          "notes": "Scope Z2/Z6 boundary (confluence)."
+        },
+        {
+          "id": "SA-TEC-0016/C2",
+          "field": "occurrence",
+          "statement": "The Pasu Slates form the lower (terrigenous) part of the Guhjal Unit, which terminates in the lowermost Shimshal valley; they are attributed to the Gircha Fm (Upper Palaeozoic).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 130"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [
+          "Passu Slates",
+          "Pasu Tonschiefer (Schneider 1957)"
+        ],
+        "coordinates": null,
+        "location_description": "Slates with limestone and quartzite intercalations.",
+        "parent_features": [
+          "SA-TEC-0004"
+        ],
+        "adjacent_features": [],
+        "age": null,
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-TEC-0017",
+      "domain": "geography",
+      "category": "formation",
+      "subcategory": null,
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Guhjal Formation (Gujhal Dolomite)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Dolomitic marbles of the Guhjal Fm reach the lowermost Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-TEC-0017/C1",
+          "field": "occurrence",
+          "statement": "The calcareous-dolomitic Guhjal Fm forms the upper part of the Guhjal Unit, whose dolomitic marbles terminate in the lowermost Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 130"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-TEC-0017/C2",
+          "field": "conflict",
+          "statement": "Desio (1964) assigned the lower Shimshal valley dolomites to the Gujhal Dolomites; Casnedi & Nicora (1985) considered that correlation uncertain.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 469"
+            },
+            {
+              "source": "S-MIN-0012",
+              "locator": "via S-MIN-0001"
+            }
+          ],
+          "notes": "Conflict preserved."
+        }
+      ],
+      "attributes": {
+        "feature_type": "formation",
+        "alt_names": [
+          "Gujal Dolomite",
+          "Gujhal Dolomites",
+          "Guhjal Fm"
+        ],
+        "coordinates": null,
+        "location_description": "Calcareous-dolomitic unit with anchimetamorphic imprint.",
+        "parent_features": [
+          "SA-TEC-0004"
+        ],
+        "adjacent_features": [],
+        "age": null,
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

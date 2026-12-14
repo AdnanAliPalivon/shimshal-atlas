@@ -1,0 +1,679 @@
+{
+  "collection": "rocks",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-ROC-0001",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "low-grade metamorphic",
+      "names": {
+        "scientific": "slate",
+        "authority": null,
+        "rank": null,
+        "english": "Slate",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Slate is the dominant rock of the Shimshal valley between the Hunza confluence and Shimshal village.",
+      "claims": [
+        {
+          "id": "SA-ROC-0001/C1",
+          "field": "occurrence",
+          "statement": "The Shimshal River up to Shimshal village is mainly cut into a very thick sequence of slates (black shales slightly metamorphosed to slates, with siltstones and fine sandstones; deep-sea turbidites), informally named Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 464-467, Fig. 2"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-ROC-0001/C2",
+          "field": "occurrence",
+          "statement": "Slates of the lower Shimshal valley show axial-plane foliation, transposition, boudinage of quartzitic layers and mylonitic shear zones, with sericite-muscovite-biotite schistosity.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Anchimetamorphism to low-grade metamorphism of deep-marine muds and turbidites.",
+        "associated_rocks": [
+          "siltstone",
+          "sandstone",
+          "conglomerate",
+          "dolostone"
+        ],
+        "regional_distribution": "Similar black slates (Pasu, Misgar slates) occur widely in Upper Hunza.",
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0002",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "sedimentary carbonate",
+      "names": {
+        "scientific": "dolostone",
+        "authority": null,
+        "rank": null,
+        "english": "Dolostone (dolomite rock)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Dolostones form the gorge of the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-ROC-0002/C1",
+          "field": "occurrence",
+          "statement": "The lower Shimshal valley is cut in a deep gorge of carbonate rocks, mostly dolostones (Karum Kush Dolomites), with limestone intercalations at the base; more than 750 m of the lower part was surveyed.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 468, Fig. 3"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Shallow-water carbonate platform deposition (per S-MIN-0001), with later dolomitisation.",
+        "associated_rocks": [
+          "limestone",
+          "slate"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0003",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "metamorphic carbonate",
+      "names": {
+        "scientific": "dolomitic marble",
+        "authority": null,
+        "rank": null,
+        "english": "Marble (dolomitic)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Dolomitic marble is mapped at the eastern end of the Guhjal Unit in the lowermost Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-ROC-0003/C1",
+          "field": "occurrence",
+          "statement": "Dolomitic marbles of the Guhjal Unit terminate along a subvertical N-S trending fault in the lowermost part of the Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 130"
+            }
+          ],
+          "notes": "Scope Z2 (lowermost valley)."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Low-grade metamorphism of dolostones.",
+        "associated_rocks": [
+          "dolostone",
+          "slate"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Possibly the same rock body that Casnedi & Nicora (1985) described as Karum Kush Dolomites; the correlation is not explicitly made in the sources seen."
+    },
+    {
+      "id": "SA-ROC-0004",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "sedimentary carbonate",
+      "names": {
+        "scientific": "limestone",
+        "authority": null,
+        "rank": null,
+        "english": "Limestone",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Fossiliferous Permian limestones are documented near Shimshal village.",
+      "claims": [
+        {
+          "id": "SA-ROC-0004/C1",
+          "field": "occurrence",
+          "statement": "Fossiliferous limestones (bryozoan- and brachiopod-bearing) of Upper Palaeozoic age occur in the Shimshal valley: as pebbles in river debris at Shimshal village and in the Mulungutti Glacier moraine, and in place in the Gircha Fm near the valley mouth.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 469-473, pl. 57-58"
+            }
+          ],
+          "notes": "Scope Z1/Z2/Z5. Pebbles not in situ."
+        },
+        {
+          "id": "SA-ROC-0004/C2",
+          "field": "occurrence",
+          "statement": "Bioclastic limestones and calcarenites of the Lupghar and Panjshah formations were sampled in the Shimshal section (gully from Shimshal bridge towards Zardgar Bin).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 128 (Fig. 11 caption), p. 130, p. 136 (pl. 9 fig. 1)"
+            }
+          ],
+          "notes": "Scope Z1/Z2."
+        },
+        {
+          "id": "SA-ROC-0004/C3",
+          "field": "occurrence",
+          "statement": "Well-bedded cherty limestones of the Kundil Formation crop out from the Chapursan to the Shimshal valleys.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 141"
+            }
+          ],
+          "notes": "Exact Shimshal outcrop not specified."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Marine carbonate deposition on a Permian passive margin.",
+        "associated_rocks": [
+          "dolostone",
+          "sandstone",
+          "marl"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0005",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "clastic sedimentary",
+      "names": {
+        "scientific": "sandstone",
+        "authority": null,
+        "rank": null,
+        "english": "Sandstone (quartzarenite / subarkose)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Sandstones occur within the slate succession and in Permian formations near Shimshal village.",
+      "claims": [
+        {
+          "id": "SA-ROC-0005/C1",
+          "field": "occurrence",
+          "statement": "Fine- to medium-grained subarkoses with plagioclase and silty/volcanic lithic grains occur along the gully from the Shimshal bridge up to Zardgar Bin.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 133"
+            }
+          ],
+          "notes": "Scope Z1/Z2."
+        },
+        {
+          "id": "SA-ROC-0005/C2",
+          "field": "occurrence",
+          "statement": "Thin turbiditic sandstones and thicker medium sandstones occur within the Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Clastic deposition (turbidites; fluvio-deltaic to shelf).",
+        "associated_rocks": [
+          "slate",
+          "conglomerate",
+          "limestone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0006",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "clastic sedimentary",
+      "names": {
+        "scientific": "conglomerate",
+        "authority": null,
+        "rank": null,
+        "english": "Conglomerate",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Conglomerate beds are recorded in the Shimshal Slates and Gircha Formation.",
+      "claims": [
+        {
+          "id": "SA-ROC-0006/C1",
+          "field": "occurrence",
+          "statement": "Organised conglomerates with well-rounded quartz and feldspar pebbles in a shaly matrix occur in the middle part of the Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465-466"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-ROC-0006/C2",
+          "field": "occurrence",
+          "statement": "Conglomerate intercalations with granitoid and gneissic pebbles occur in the Gircha Formation in Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 113"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Channelised clastic deposition.",
+        "associated_rocks": [
+          "slate",
+          "sandstone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0007",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "plutonic igneous",
+      "names": {
+        "scientific": "granodiorite",
+        "authority": null,
+        "rank": null,
+        "english": "Granodiorite (Karakorum Axial Batholith)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Granodiorite forms the south side of the Shimshal valley and plutons in the upper valley.",
+      "claims": [
+        {
+          "id": "SA-ROC-0007/C1",
+          "field": "occurrence",
+          "statement": "The southern ridge of the Shimshal valley is made up of granodiorites of the Karakorum axial batholith.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 464"
+            }
+          ],
+          "notes": "Scope Z5."
+        },
+        {
+          "id": "SA-ROC-0007/C2",
+          "field": "occurrence",
+          "statement": "Granodioritic plutons with mid-late Cretaceous cooling ages intrude the Misgar Unit in the Ghujerab and upper Shimshal valleys.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 128"
+            }
+          ],
+          "notes": "Scope Z2/Z5; exact localities not given in text."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Calc-alkaline plutonism (mid-Cretaceous Hunza unit, per S-MIN-0002).",
+        "associated_rocks": [
+          "slate",
+          "phyllite"
+        ],
+        "regional_distribution": "The Karakorum Axial Batholith extends >250 km along the Karakoram (S-MIN-0002 p. 131).",
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0008",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "plutonic igneous",
+      "names": {
+        "scientific": "granite",
+        "authority": null,
+        "rank": null,
+        "english": "Granite (Shimshal Pass granitic bodies)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Large granitic bodies are reported near the Shimshal Pass (abstract seen).",
+      "claims": [
+        {
+          "id": "SA-ROC-0008/C1",
+          "field": "occurrence",
+          "statement": "A belt of large, previously unknown granitic bodies occurs near the Shimshal Pass, with a contact aureole in phyllites.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z3/Z5. Abstract only; age and composition not seen."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Plutonic intrusion.",
+        "associated_rocks": [
+          "phyllite"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical",
+        "age"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0009",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "metamorphic",
+      "names": {
+        "scientific": "phyllite",
+        "authority": null,
+        "rank": null,
+        "english": "Phyllite (contact and low-grade metapelite)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Low-grade and contact metapelites are reported from the lower valley and the Shimshal Pass area.",
+      "claims": [
+        {
+          "id": "SA-ROC-0009/C1",
+          "field": "occurrence",
+          "statement": "Phyllites bearing andalusite, garnet, muscovite and biotite occur in the contact aureole of granitic bodies near the Shimshal Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Scope Z3/Z5."
+        },
+        {
+          "id": "SA-ROC-0009/C2",
+          "field": "occurrence",
+          "statement": "Low-grade sericite-muscovite metapelites with chloritoid, epidote and biotite occur in the lower Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0004",
+              "locator": "Abstract"
+            },
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            }
+          ],
+          "notes": "Scope Z2."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Regional low-grade and contact metamorphism of pelites.",
+        "associated_rocks": [
+          "slate",
+          "granite"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0010",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "hypabyssal igneous (altered)",
+      "names": {
+        "scientific": "altered dyke rock",
+        "authority": null,
+        "rank": null,
+        "english": "Altered mafic/ultrabasic dyke rock",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Altered dykes are common in the slates and dolostones of the lower and middle valley.",
+      "claims": [
+        {
+          "id": "SA-ROC-0010/C1",
+          "field": "occurrence",
+          "statement": "Numerous dykes discordant to bedding and cleavage intrude the Shimshal Slates and Karum Kush Dolomites; they are deeply hydrothermally altered to carbonates, chlorite, sericite and opaque sulphides with plagioclase relics.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 463 (abstract), p. 466, p. 468, Fig. 3b"
+            }
+          ],
+          "notes": "Scope Z2."
+        },
+        {
+          "id": "SA-ROC-0010/C2",
+          "field": "composition",
+          "statement": "The abstract calls the dykes 'ultrabasic', but the text reports about 50% SiO2 (max 52%) and high alkalis, values more typical of basic rocks; the original composition is uncertain because of alteration.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 463, p. 466"
+            }
+          ],
+          "notes": "Internal inconsistency preserved, not resolved."
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Dyke intrusion followed by hydrothermal alteration.",
+        "associated_rocks": [
+          "slate",
+          "dolostone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.colour",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}
