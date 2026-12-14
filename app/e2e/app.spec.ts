@@ -1,0 +1,87 @@
+import { expect, test } from "@playwright/test";
+
+test("first visit: welcome, then home with real counts", async ({ page }) => {
+  await page.goto("./");
+  await expect(page.getByRole("heading", { name: "A valley, recorded with care." })).toBeVisible();
+  await page.getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: "Next" }).click();
+  await page.getByRole("button", { name: "Begin" }).click();
+  await expect(page.getByText(/Search 513 entries/)).toBeVisible();
+  await expect(page.getByText(/412 living things, stones and places confirmed/)).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "Main" })).toBeVisible();
+});
+
+test.describe("returning visitor", () => {
+  test.beforeEach(async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem("shimshal-atlas:v1", JSON.stringify({ v: 1, welcomed: true })));
+  });
+
+  test("search by Wakhi name finds both choughs", async ({ page }) => {
+    await page.goto("./#/search");
+    await page.getByLabel("Search the atlas").fill("qarga");
+    await expect(page.getByText("2 matches")).toBeVisible();
+    await expect(page.getByRole("link", { name: /Alpine Chough/ })).toBeVisible();
+    await expect(page.getByRole("link", { name: /Red-billed Chough/ })).toBeVisible();
+  });
+
+  test("snow leopard: evidence, privacy, sources and a met stamp", async ({ page }) => {
+    await page.goto("./#/e/SA-MAM-0001");
+    await expect(page.getByRole("heading", { name: "Snow leopard", level: 1 })).toBeVisible();
+    await page.getByRole("button", { name: /Confirmed/ }).click();
+    await expect(page.getByText("How sure are we? Very.")).toBeVisible();
+    await expect(page.getByText("Why we don't show where")).toBeVisible();
+    await expect(page.getByText(/How we know/i)).toBeVisible();
+    await page.getByRole("button", { name: "I've seen signs of one" }).click();
+    await expect(page.getByText("No. 1")).toBeVisible();
+    await page.goto("./#/finds");
+    await expect(page.getByRole("link", { name: "Snow leopard" })).toBeVisible();
+  });
+
+  test("climbing the valley dims animals out of range", async ({ page }) => {
+    await page.goto("./#/g/mammals");
+    await page.getByLabel("Height in metres").fill("5800");
+    await expect(page.getByText(/can live at this height|lives up here/)).toBeVisible();
+  });
+
+  test("map zones and learn stories open", async ({ page }) => {
+    await page.goto("./#/map");
+    await page.getByRole("button", { name: /Zone 3, Shimshal Pamir/ }).click();
+    await expect(page.getByRole("heading", { name: "Shimshal Pamir" })).toBeVisible();
+    await page.goto("./#/learn");
+    await expect(page.getByRole("heading", { name: "Wakhi words" })).toBeVisible();
+    await page.getByRole("link", { name: /Formation of the Karakoram/ }).click();
+    await page.getByRole("radio", { name: "Full detail" }).click();
+    await expect(page.getByText(/Searle & Hacker/).first()).toBeVisible();
+  });
+
+  test("daily guess gives kind feedback and moves on", async ({ page }) => {
+    await page.goto("./#/quiz");
+    await expect(page.getByRole("heading", { name: "Who is this?" })).toBeVisible();
+    const options = page.locator("button[aria-disabled]");
+    await expect(options).toHaveCount(3);
+    for (let i = 0; i < 3; i++) {
+      await options.nth(i).click();
+      if (await page.getByText(/First try\.|You got there\./).isVisible()) break;
+      await expect(page.getByText("Not this one. Try again.")).toBeVisible();
+    }
+    await expect(page.getByRole("button", { name: "Next photo" })).toBeVisible();
+  });
+
+  test("works offline after the first visit", async ({ page, context, browserName }) => {
+    test.skip(browserName === "webkit", "Playwright's WebKit does not run service workers");
+    await page.goto("./");
+    await page.evaluate(async () => { await navigator.serviceWorker.ready; });
+    await page.reload();
+    await context.setOffline(true);
+    await page.goto("./#/e/SA-GLA-0001");
+    await expect(page.getByRole("heading", { name: "Khurdopin Glacier", level: 1 })).toBeVisible();
+    await context.setOffline(false);
+  });
+});
+
+test("installable: manifest and icons", async ({ request }) => {
+  const m = await (await request.get("./manifest.webmanifest")).json();
+  expect(m.display).toBe("standalone");
+  for (const i of m.icons) expect((await request.get("./" + i.src)).ok()).toBe(true);
+  expect((await request.get("./apple-touch-icon.png")).ok()).toBe(true);
+});

@@ -1,0 +1,101 @@
+// Checks that the app's data is a faithful, safe rendering of the catalogue in ../data.
+import { describe, expect, it } from "vitest";
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
+import { search, dayPick } from "../src/lib/data";
+import { mohsRange } from "../src/lib/format";
+import { parse } from "../src/lib/router";
+import type { Entry, Index, Media, Source } from "../src/lib/types";
+
+const root = join(__dirname, "..");
+const pub = (p: string) => JSON.parse(readFileSync(join(root, "public", "data", p), "utf8"));
+const cat = (p: string) => JSON.parse(readFileSync(join(root, "..", "data", p), "utf8"));
+const catDir = (d: string) => readdirSync(join(root, "..", "data", d)).filter((f) => f.endsWith(".json")).map((f) => `${d}/${f}`);
+
+const index: Index = pub("index.json");
+const media: Record<string, Media> = pub("media.json");
+const sources: Record<string, Source> = pub("sources.json");
+const entries: Entry[] = readdirSync(join(root, "public", "data", "entries")).flatMap((f) => Object.values(pub(`entries/${f}`)) as Entry[]);
+const original = [...catDir("fauna"), ...catDir("flora"), ...catDir("minerals"), ...catDir("geography")].flatMap((f) => cat(f).entries);
+
+describe("catalogue fidelity", () => {
+  it("includes every catalogue entry exactly once", () => {
+    expect(entries.length).toBe(original.length);
+    expect(new Set(entries.map((e) => e.id)).size).toBe(original.length);
+    expect(index.entries.length).toBe(original.length);
+  });
+  it("keeps evidence levels, summaries and claims unchanged", () => {
+    const byId = Object.fromEntries(entries.map((e) => [e.id, e]));
+    for (const o of original) {
+      const e = byId[o.id];
+      expect(e.level).toBe(o.evidence_level);
+      expect(e.summary).toBe(o.occurrence_summary);
+      expect(e.claims.map((c) => [c.id, c.level, c.statement])).toEqual(o.claims.map((c: { id: string; level: number; statement: string }) => [c.id, c.level, c.statement]));
+      expect(e.names.scientific).toBe(o.names.scientific);
+      expect(e.names.wakhi).toEqual(o.names.wakhi);
+    }
+  });
+  it("counts only levels 1-2 as confirmed", () => {
+    expect(index.stats.confirmed).toBe(original.filter((o) => o.evidence_level <= 2).length);
+    for (const g of Object.values(index.stats.groups)) expect(g.confirmed).toBeLessThanOrEqual(g.total);
+  });
+  it("lists entries strongest evidence first", () => {
+    const L = index.entries.map((e) => e.L);
+    expect(L).toEqual([...L].sort((a, b) => a - b));
+  });
+  it("resolves every source a claim cites", () => {
+    const missing = entries.flatMap((e) => e.claims.flatMap((c) => c.sources.map((s) => s.source))).filter((s) => !sources[s]);
+    expect(missing).toEqual([]);
+  });
+  it("only links pictures the app holds, never AI images", () => {
+    for (const e of entries) for (const m of e.media) expect(media[m]).toBeDefined();
+    const ai = catDir("media").flatMap((f) => cat(f).media).filter((m: { ai_generated: boolean }) => m.ai_generated).map((m: { id: string }) => m.id);
+    for (const id of ai) expect(media[id]).toBeUndefined();
+    for (const m of Object.values(media)) { expect(m.license).toBeTruthy(); expect(m.attribution).toBeTruthy(); }
+  });
+});
+
+describe("protection of sensitive wildlife", () => {
+  const sensitive = entries.filter((e) => e.sensitive);
+  it("marks the same entries as the catalogue", () => {
+    expect(sensitive.map((e) => e.id).sort()).toEqual(original.filter((o) => o.sensitive_location).map((o) => o.id).sort());
+    expect(sensitive.length).toBeGreaterThan(0);
+  });
+  it("never ships coordinates, map references or photo locations for them", () => {
+    for (const e of sensitive) {
+      expect(e.attributes.coordinates).toBeUndefined();
+      expect(e.attributes.geojson_ref).toBeUndefined();
+      expect(e.attributes.location_description).toBeUndefined();
+      for (const m of e.media) expect(media[m].taken).toBeNull();
+    }
+  });
+  it("drops internal research notes", () => {
+    for (const e of entries) expect((e as unknown as Record<string, unknown>).notes).toBeUndefined();
+  });
+});
+
+describe("helpers", () => {
+  it("finds entries by Wakhi, English and Latin names", () => {
+    expect(search(index.entries, "qarga").map((e) => e.n)).toEqual(expect.arrayContaining(["Alpine Chough", "Red-billed Chough"]));
+    expect(search(index.entries, "snow leopard")[0].id).toBe("SA-MAM-0001");
+    expect(search(index.entries, "panthera uncia")[0].id).toBe("SA-MAM-0001");
+    expect(search(index.entries, "khurdopin")[0].n).toMatch(/Khurdopin/);
+    expect(search(index.entries, "")).toEqual([]);
+  });
+  it("picks the same thing all day and something else tomorrow", () => {
+    const l = [1, 2, 3, 4, 5, 6, 7];
+    expect(dayPick(l, 0, new Date(2026, 11, 14, 8))).toBe(dayPick(l, 0, new Date(2026, 11, 14, 22)));
+    expect(dayPick(l, 0, new Date(2026, 11, 14))).not.toBe(dayPick(l, 0, new Date(2026, 11, 15)));
+  });
+  it("reads Mohs hardness", () => {
+    expect(mohsRange("2.5-3")).toEqual([2.5, 3]);
+    expect(mohsRange("6.5")).toEqual([6.5, 6.5]);
+    expect(mohsRange("n/a")).toBeNull();
+  });
+  it("routes", () => {
+    expect(parse("#/e/SA-MAM-0001")).toEqual({ name: "entry", id: "SA-MAM-0001" });
+    expect(parse("#/search?q=qarga")).toEqual({ name: "search", q: "qarga" });
+    expect(parse("")).toEqual({ name: "home" });
+    expect(parse("#/nope")).toEqual({ name: "missing" });
+  });
+});

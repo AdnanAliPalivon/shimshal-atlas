@@ -1,0 +1,33 @@
+// Writes dist/sw.js. App shell and data are precached; pictures are cached the first time they are seen
+// (or all at once from My finds), so the atlas opens offline and visited pages keep their pictures.
+import { readdirSync, statSync, writeFileSync } from "node:fs";
+import { join, relative } from "node:path";
+import { createHash } from "node:crypto";
+
+const dist = "dist";
+const files = [];
+const walk = (d) => readdirSync(d).forEach((f) => { const p = join(d, f); statSync(p).isDirectory() ? walk(p) : files.push(relative(dist, p)); });
+walk(dist);
+const all = files.filter((f) => f !== "sw.js" && !f.endsWith(".map")).sort();
+const shell = all.filter((f) => !f.startsWith("media/"));
+const hash = createHash("sha256").update(all.join("|") + all.map((f) => statSync(join(dist, f)).size).join(",")).digest("hex").slice(0, 12);
+const sw = `const SHELL = "atlas-shell-${hash}";
+const MEDIA = "atlas-media-v1";
+const FILES = ${JSON.stringify(["./", ...shell.map((f) => "./" + f)])};
+self.addEventListener("install", (e) => { e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
+self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== SHELL && k !== MEDIA).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener("fetch", (e) => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== "GET" || url.origin !== location.origin) return;
+  if (url.pathname.includes("/media/")) {
+    e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request).then((res) => {
+      if (res.ok) { const copy = res.clone(); caches.open(MEDIA).then((c) => c.put(e.request, copy)); }
+      return res;
+    })));
+    return;
+  }
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request).catch(() => caches.match("./"))));
+});
+`;
+writeFileSync(join(dist, "sw.js"), sw);
+console.log(`sw.js: ${shell.length} precached, ${all.length - shell.length} photos cached on view, ${hash}`);

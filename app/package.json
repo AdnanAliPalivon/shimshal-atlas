@@ -1,0 +1,33 @@
+{
+  "name": "shimshal-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shimshal Atlas: an evidence-graded field guide to the natural world of Shimshal.",
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "media": "python3 scripts/fetch_media.py",
+    "dev": "npm run data && vite --port 3410 --host",
+    "build": "npm run data && tsc --noEmit && vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview --port 3411 --host",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run data && vitest run",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

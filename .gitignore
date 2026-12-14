@@ -27,3 +27,4 @@ research/_raw/
 research/_downloads/
 *.pdf
 .claude/settings.local.json
+.media-cache
