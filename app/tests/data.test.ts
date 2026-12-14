@@ -105,3 +105,13 @@ describe("helpers", () => {
     expect(parse("#/nope")).toEqual({ name: "missing" });
   });
 });
+
+import { sentences } from "../src/screens/Entry";
+describe("text into points", () => {
+  it("splits sentences without losing or changing words", () => {
+    const t = "Males carry large horns (c. 100 cm). Coat colour is variable. Found e.g. near Shimshal.";
+    const pts = sentences(t);
+    expect(pts).toEqual(["Males carry large horns (c. 100 cm).", "Coat colour is variable.", "Found e.g. near Shimshal."]);
+    expect(pts.join(" ")).toBe(t);
+  });
+});

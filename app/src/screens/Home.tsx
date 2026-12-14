@@ -21,13 +21,15 @@ export function Home({ away }: { away: number | null }) {
   const localPhotos = Object.values(media).filter((m) => m.inShimshal && m.kind === "photograph" && m.w >= m.h);
   const hero = dayPick(localPhotos, 1);
   const withPhoto = entries.filter((e) => e.img && media[e.img] && e.L <= 2);
-  const animal = dayPick(withPhoto.filter((e) => e.g === "birds" || e.g === "mammals"), 2);
+  const animals = withPhoto.filter((e) => e.g === "birds" || e.g === "mammals");
+  const animal = dayPick(animals, 2);
+  const guess = dayPick(animals, 9); // an animal, as the card promises
   const topic = top.data ? dayPick(top.data, 3) : undefined;
   const placePhoto = dayPick(entries.filter((e) => e.g === "places" && e.img && media[e.img]), 4);
   const metCount = Object.keys(p.met).length;
 
   const picks: Record<Mood, { label: string; kicker: string; title: string; img?: Media; href: string }> = {
-    one: { label: "1 minute", kicker: "Daily guess", title: "Can you name the animal in the photo?", img: animal?.img ? media[dayPick(withPhoto, 9)!.img!] : undefined, href: href.quiz },
+    one: { label: "1 minute", kicker: "Daily guess", title: "Can you name the animal in the photo?", img: guess?.img ? media[guess.img] : undefined, href: href.quiz },
     five: { label: "5 minutes", kicker: "Meet one today", title: animal ? `The ${animal.n.toLowerCase()}` : "Meet one today", img: animal?.img ? media[animal.img] : undefined, href: animal ? href.entry(animal.id) : href.home },
     wander: { label: "Just looking", kicker: "A story", title: topic?.title || "Stories of the valley", img: placePhoto?.img ? media[placePhoto.img] : undefined, href: topic ? href.topic(topic.id) : href.learn },
   };
@@ -36,21 +38,15 @@ export function Home({ away }: { away: number | null }) {
 
   return (
     <>
-      <div className="hero" style={{ height: 430, background: "var(--bg)" }}>
+      <div className="hero" style={{ height: "min(560px, 120vw)", background: "var(--bg)" }}>
         {hero && <Photo m={hero} alt="A view of Shimshal" priority style={{ animation: "drift 18s ease-in-out infinite alternate" }} />}
-        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.62) 0%,rgba(8,12,12,.25) 45%,rgba(244,241,234,0) 70%,var(--bg) 100%)" }} />
+        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.28) 0%,rgba(8,12,12,0) 22%,rgba(8,12,12,0) 62%,var(--bg) 100%)" }} />
         <span className="grain" />
-        <div style={{ position: "absolute", left: 24, right: 24, top: "calc(62px + var(--safe-top))", color: "#fff", textShadow: "0 1px 14px rgba(0,0,0,.35)" }}>
-          <div className="lab" style={{ opacity: 0.9, animation: "fade 1.2s ease-out .2s both" }}>{t.season(now.getMonth())} · {now.toLocaleDateString("en", { weekday: "long" })}</div>
-          <h1 className="d" style={{ fontSize: 44, lineHeight: 0.98, marginTop: 10, animation: `up 1s ${E} .3s both` }}>{t.greeting(now.getHours())},<br /><span className="di">Shimshal.</span></h1>
-          <p style={{ fontSize: 16, lineHeight: 1.45, marginTop: 14, maxWidth: 300, opacity: 0.95, animation: `up 1s ${E} .45s both` }}>
-            {stats.confirmed} living things, stones and places confirmed so far. {stats.total - stats.confirmed} more are still being checked.
-          </p>
-        </div>
-        {hero && <span style={{ position: "absolute", right: 16, top: "calc(30px + var(--safe-top))", fontSize: 10, color: "#fff", opacity: 0.75 }}>{credit(hero)}</span>}
+        <h1 className="d" style={{ position: "absolute", left: 24, top: "calc(22px + var(--safe-top))", fontSize: 24, color: "#fff", textShadow: "0 1px 12px rgba(0,0,0,.35)", animation: `up 1s ${E} .3s both` }}>{t.greeting(now.getHours())}</h1>
+        {hero && <span style={{ position: "absolute", right: 16, top: "calc(28px + var(--safe-top))", fontSize: 10, color: "#fff", opacity: 0.75 }}>{credit(hero)}</span>}
       </div>
 
-      <div className="pad" style={{ position: "relative", marginTop: -92 }}>
+      <div className="pad" style={{ position: "relative", marginTop: -84 }}>
         <a href={href.search()} className="glass tap" style={{ display: "flex", alignItems: "center", gap: 12, height: 56, borderRadius: 28, padding: "0 20px", textDecoration: "none", color: "var(--soft)", fontSize: 16, boxShadow: "var(--sh)", ...upAt(0, 0.5) }}>
           <Icon name="search" size={19} />Search {stats.total} entries
         </a>

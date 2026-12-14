@@ -89,12 +89,16 @@ export function AltitudeScale({ hi }: { hi: number }) {
   );
 }
 
+/** Back control. On photo heroes it sits in the fixed top bar; elsewhere it floats on its own
+ * and leaves a same-size gap in the layout, so it never scrolls out of reach. */
 export function BackButton({ to, onPhoto, label = t.back }: { to: string; onPhoto?: boolean; label?: string }) {
-  return (
-    <button type="button" aria-label={label} onClick={() => back(to)} className={`iconbtn ${onPhoto ? "glass" : "solid"}`}>
+  const btn = (cls: string) => (
+    <button type="button" aria-label={label} onClick={() => back(to)} className={`iconbtn glass ${cls}`}>
       <Icon name="back" />
     </button>
   );
+  if (onPhoto) return btn("");
+  return <><span aria-hidden="true" style={{ width: 44, height: 44, flexShrink: 0, display: "inline-block" }} />{btn("floatback")}</>;
 }
 
 export function TabBar() {

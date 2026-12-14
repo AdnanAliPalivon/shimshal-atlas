@@ -1,4 +1,5 @@
-import { useEffect, useLayoutEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type TouchEvent } from "react";
+import { href } from "@/lib/router";
 import { useRoute } from "@/lib/router";
 import { recordVisit, usePersonal } from "@/lib/store";
 import { TabBar } from "@/ui/parts";
@@ -13,6 +14,9 @@ import { Learn, TopicPage } from "@/screens/Learn";
 import { Finds, About } from "@/screens/Finds";
 
 let awayDays: number | null = null;
+const TABS = ["home", "map", "learn", "finds"] as const;
+const TAB_HREF = [href.home, href.map(), href.learn, href.finds];
+let slide: "slideL" | "slideR" | null = null;
 let visited = false;
 
 export function App() {
@@ -32,9 +36,29 @@ export function App() {
     return () => mq.removeEventListener("change", apply);
   }, [p.dark]);
 
+  // swipe left/right between the four main tabs
+  const start = useRef<{ x: number; y: number; ok: boolean } | null>(null);
+  const onTouchStart = (e: TouchEvent) => {
+    const el = e.target as HTMLElement;
+    const ok = !el.closest("[data-noswipe], .chips, input, textarea, button[aria-label='Flip card']");
+    start.current = { x: e.touches[0].clientX, y: e.touches[0].clientY, ok };
+  };
+  const onTouchEnd = (e: TouchEvent) => {
+    const s0 = start.current; start.current = null;
+    const i = TABS.indexOf(r.name as (typeof TABS)[number]);
+    if (!s0 || !s0.ok || i < 0) return;
+    const dx = e.changedTouches[0].clientX - s0.x, dy = e.changedTouches[0].clientY - s0.y;
+    if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 2) return;
+    const j = i + (dx < 0 ? 1 : -1);
+    if (j < 0 || j >= TABS.length) return;
+    slide = dx < 0 ? "slideL" : "slideR";
+    location.hash = TAB_HREF[j];
+  };
+
   // each new page starts at the top
   const key = JSON.stringify(r);
   useLayoutEffect(() => { window.scrollTo(0, 0); }, [key]);
+  useEffect(() => { slide = null; }, [key]);
 
   if (!p.welcomed && r.name !== "welcome" && r.name !== "entry") return <div className="app"><Welcome /></div>;
 
@@ -46,7 +70,7 @@ export function App() {
     case "group": screen = <Group k={r.key} />; break;
     case "entry": screen = <EntryPage id={r.id} />; break;
     case "quiz": screen = <Quiz />; break;
-    case "map": screen = <MapScreen zone={r.zone} />; break;
+    case "map": screen = <MapScreen />; break;
     case "zone": screen = <ZoneList zone={r.zone} />; break;
     case "learn": screen = <Learn />; break;
     case "topic": screen = <TopicPage id={r.id} />; break;
@@ -60,9 +84,11 @@ export function App() {
     );
   }
   const noTabs = r.name === "welcome" || r.name === "quiz";
+  const tabIndex = TABS.indexOf(r.name as (typeof TABS)[number]);
   return (
     <div className="app">
-      <main key={key} className="screen">{screen}</main>
+      <main key={key} className="screen" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
+        style={slide && tabIndex >= 0 ? { animation: `${slide} .45s cubic-bezier(.2,.8,.2,1) both` } : undefined}>{screen}</main>
       {!noTabs && <TabBar />}
     </div>
   );

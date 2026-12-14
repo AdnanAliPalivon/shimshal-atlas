@@ -66,7 +66,10 @@ h1, h2, h3, p { margin: 0; }
 .hero { position: relative; overflow: hidden; background: #0C100F; }
 .hero .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,12,12,.45), rgba(8,12,12,0) 26%, rgba(8,12,12,0) 58%, rgba(8,12,12,.8)); }
 .hero .credit { position: absolute; right: 12px; bottom: 10px; font-size: 10px; color: #fff; opacity: .78; max-width: 60%; text-align: right; line-height: 1.3; }
-.topbar { position: absolute; left: 16px; right: 16px; top: calc(14px + var(--safe-top)); display: flex; justify-content: space-between; align-items: center; gap: 8px; z-index: 2; }
+/* floating controls stay on screen while the page scrolls */
+.topbar { position: fixed; left: max(16px, calc(50% - 264px)); right: max(16px, calc(50% - 264px)); top: calc(14px + var(--safe-top)); display: flex; justify-content: space-between; align-items: center; gap: 8px; z-index: 30; pointer-events: none; }
+.topbar > * { pointer-events: auto; }
+.floatback { position: fixed; left: max(16px, calc(50% - 264px)); top: calc(14px + var(--safe-top)); z-index: 30; }
 
 /* buttons */
 .iconbtn { width: 44px; height: 44px; border-radius: 22px; display: inline-flex; align-items: center; justify-content: center; border: 0; cursor: pointer; text-decoration: none; flex-shrink: 0; }
@@ -109,6 +112,8 @@ details > summary::-webkit-details-marker { display: none; }
 
 /* motion */
 @keyframes up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes slideL { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: none; } }
+@keyframes slideR { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes settle { from { transform: scale(1.12); } to { transform: scale(1); } }
 @keyframes drift { from { transform: scale(1.06) translate(0,0); } to { transform: scale(1.14) translate(-2%,-1%); } }
@@ -127,3 +132,29 @@ details > summary::-webkit-details-marker { display: none; }
 g.unlit .bc { opacity: .12; transition: opacity .5s; }
 g.lit .bc { opacity: 1; animation: flicker 1.4s ease-in-out var(--d) infinite; transform-box: fill-box; transform-origin: center; transition: opacity .5s; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* references and citations: smaller and lighter so they don't compete with the text */
+.ref { font-size: 11.5px; font-weight: 400; line-height: 1.45; color: var(--soft); opacity: .8; letter-spacing: .01em; }
+ul.points { list-style: none; margin: 0; padding: 0; }
+ul.points > li { position: relative; padding-left: 16px; margin-top: 7px; }
+ul.points > li:first-child { margin-top: 0; }
+ul.points > li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 3px; background: var(--gold); }
+.topbar .glass, .floatback { box-shadow: 0 4px 18px rgba(0,0,0,.14); }
+
+/* satellite map */
+.satmap { position: relative; height: 100dvh; margin: 0 calc(50% - 50vw); width: 100vw; max-width: none; }
+@media (min-width: 560px) { .satmap { margin: 0; width: auto; } }
+.satmap-canvas { position: absolute; inset: 0; background: #1b2224; }
+.satmap-top { position: absolute; left: 0; right: 0; top: 0; z-index: 500; padding: calc(14px + var(--safe-top)) 14px 0; pointer-events: none; }
+.satmap-top > * { pointer-events: auto; }
+.satmap-sheet { position: absolute; left: 12px; right: 12px; bottom: calc(96px + var(--safe-bottom)); z-index: 1100; border-radius: 26px; padding: 18px; animation: up .35s cubic-bezier(.2,.8,.2,1) both; }
+.satmap-x { position: absolute; right: 10px; top: 8px; width: 36px; height: 36px; border: 0; background: none; color: inherit; font-size: 24px; cursor: pointer; }
+.satmap .leaflet-bottom { bottom: calc(86px + var(--safe-bottom)); }
+.satmap .leaflet-control-attribution { font-size: 9px; background: rgba(255,255,255,.7); max-width: 72vw; }
+.satmap .leaflet-control-zoom a { border-radius: 12px !important; }
+.pin { position: relative; display: block; width: 30px; height: 30px; }
+.pin i { position: absolute; left: 9px; top: 9px; width: 12px; height: 12px; border-radius: 6px; background: var(--c); box-shadow: 0 0 0 2px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.5); }
+.pin-peak i { left: 8px; top: 7px; width: 0; height: 0; border-radius: 0; background: none; border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 13px solid var(--c); box-shadow: none; filter: drop-shadow(0 0 1.5px rgba(0,0,0,.8)); }
+.pin.rough::before { content: ""; position: absolute; inset: 0; border-radius: 15px; border: 1.5px dashed var(--c); opacity: .8; }
+.satmap .leaflet-tile-container img { mix-blend-mode: plus-lighter; } /* hide hairline seams between tiles */
+a.primary, a.secondary { text-decoration: none; }

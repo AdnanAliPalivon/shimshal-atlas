@@ -195,4 +195,15 @@ writeFileSync(join(OUT, "index.json"), JSON.stringify({ stats, groups: GROUPS, e
 writeFileSync(join(OUT, "media.json"), JSON.stringify(media));
 writeFileSync(join(OUT, "sources.json"), JSON.stringify(sources));
 writeFileSync(join(OUT, "topics.json"), JSON.stringify(read("education/topics.json").topics));
+// Map: catalogue points (never for sensitive entries) plus sourced outlines from data/geojson/map-layers.geojson.
+const points = full.filter((e) => !e.sensitive_location && e.attributes?.coordinates?.lat != null).map((e) => {
+  const c = e.attributes.coordinates;
+  return { id: e.id, n: e.names.english || e.names.scientific, c: e.category, L: e.evidence_level, lat: c.lat, lon: c.lon, p: c.precision || null };
+});
+const layersFile = join(DATA, "geojson", "map-layers.geojson");
+const layers = existsSync(layersFile) ? JSON.parse(readFileSync(layersFile, "utf8")) : { type: "FeatureCollection", features: [] };
+const sensitiveSet = new Set(full.filter((e) => e.sensitive_location).map((e) => e.id));
+layers.features = layers.features.filter((f) => !sensitiveSet.has(f.properties?.entry_id));
+writeFileSync(join(OUT, "map.json"), JSON.stringify({ points, layers }));
+
 console.log(`data: ${full.length} entries (${stats.confirmed} confirmed), ${Object.keys(media).length} photos, ${Object.keys(sources).length} sources`);

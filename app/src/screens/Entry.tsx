@@ -50,8 +50,8 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
 
   return (
     <article>
-      <div className="hero" style={{ height: hero ? "min(560px, 132vw)" : 300 }}>
-        {hero ? <Photo m={hero} alt={`${name}${hero.inShimshal ? ", photographed in Shimshal" : ""}`} priority position={e.group === "mammals" ? "50% 70%" : "50% 50%"} style={{ animation: `settle 3s ${E} both` }} />
+      <div className="hero" style={{ height: hero ? heroHeight(hero) : 300 }}>
+        {hero ? <Photo m={hero} alt={`${name}${hero.inShimshal ? ", photographed in Shimshal" : ""}`} priority position="50% 42%" style={{ animation: `settle 3s ${E} both` }} />
           : <span className="contour" style={{ position: "absolute", inset: 0 }} />}
         {hero && <span className="shade" />}
         {hero && <span className="grain" />}
@@ -143,7 +143,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           <div className="card" style={{ padding: 20, marginTop: 12, background: "#10171A", color: "#EEF0EC", position: "relative", overflow: "hidden" }}>
             <div className="lab" style={{ color: "#E3B98C" }}>From the valley · local knowledge</div>
             {stories.map((c) => (
-              <p key={c.id} style={{ fontSize: 15, lineHeight: 1.55, marginTop: 10, color: "#D5DBD7" }}>{c.statement} <SourceInline refs={c.sources} sources={sources} dark /></p>
+              <p key={c.id} style={{ fontSize: 15, lineHeight: 1.55, marginTop: 10, color: "#D5DBD7" }}><Rich text={c.statement} /> <SourceInline refs={c.sources} sources={sources} dark /></p>
             ))}
             {beacons && <Beacons />}
             <p className="tiny" style={{ color: "#8E9894", marginTop: 10 }}>Community knowledge, recorded in the sources named. Not independently checked.</p>
@@ -156,7 +156,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           <Section title="Conservation">
             <dl style={{ display: "grid", gridTemplateColumns: "auto 1fr", gap: "6px 14px", margin: 0, fontSize: 15 }}>
               {e.conservation.iucn && <><dt className="soft">Worldwide (IUCN)</dt><dd style={{ margin: 0 }}>{IUCN[e.conservation.iucn] || e.conservation.iucn}{e.conservation.iucn_assessed ? ` (${e.conservation.iucn_assessed})` : ""}</dd></>}
-              {e.conservation.national && <><dt className="soft">Pakistan</dt><dd style={{ margin: 0 }}>{e.conservation.national}</dd></>}
+              {e.conservation.national && <><dt className="soft">Pakistan</dt><dd style={{ margin: 0 }}><Rich text={e.conservation.national} /></dd></>}
               {e.conservation.cites && <><dt className="soft">CITES</dt><dd style={{ margin: 0 }}>Appendix {e.conservation.cites}</dd></>}
             </dl>
           </Section>
@@ -229,6 +229,25 @@ const THEMES: [string, string[]][] = [
   ["Measured", ["measurements"]],
   ["People and this place", ["history", "seasonal_use", "cultural_significance", "traditional_uses", "toxicity_safety"]],
 ];
+const THEME_ICON: Record<string, string> = {
+  "What it looks like": "M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z",
+  "Where it is": "M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21zM12 7a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z",
+  "How it lives": "M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7",
+  "How it formed": "M3 17l9 4 9-4M3 12l9 4 9-4M3 7l9-4 9 4-9 4-9-4z",
+  "Measured": "M3 17L17 3l4 4L7 21l-4-4zM7 13l2 2M10 10l2 2M13 7l2 2",
+  "People and this place": "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15.5c.6-.3 1.3-.5 2-.5 3 0 6 2 6 5",
+  More: "M5 12h.01M12 12h.01M19 12h.01",
+};
+function ThemeTitle({ title }: { title: string }) {
+  return (
+    <span style={{ display: "flex", alignItems: "center", gap: 12 }}>
+      <span aria-hidden="true" style={{ width: 38, height: 38, borderRadius: 19, flexShrink: 0, display: "grid", placeItems: "center", background: "color-mix(in srgb, var(--juniper) 12%, transparent)", color: "var(--juniper)" }}>
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={THEME_ICON[title] || THEME_ICON.More} /></svg>
+      </span>
+      {title}
+    </span>
+  );
+}
 function Details({ e, claims, index }: { e: Entry; claims: Record<string, Claim>; index: IndexEntry[] }) {
   const a = e.attributes;
   const present = (k: string) => k in a && !SKIP_IN_DETAILS.has(k) && !empty(a[k]);
@@ -237,12 +256,12 @@ function Details({ e, claims, index }: { e: Entry; claims: Record<string, Claim>
   return (
     <>
       {themes.filter(([, ks]) => ks.length).map(([title, ks]) => (
-        <Section key={title} title={title}>
+        <Section key={title} title={<ThemeTitle title={title} />}>
           {ks.map((k, i) => (
-            <div key={k} style={{ marginTop: i ? 16 : 4 }}>
+            <div key={k} style={{ marginTop: i ? 18 : 6 }}>
               <h3 className="lab" style={{ color: k === "traditional_uses" ? "var(--goldText)" : "var(--soft)" }}>{LABEL[k] || k.replace(/_/g, " ")}</h3>
-              <div style={{ marginTop: 6, fontSize: 16, lineHeight: 1.55 }}><Value k={k} v={a[k]} claims={claims} index={index} /></div>
-              {k === "traditional_uses" && <p className="tiny soft" style={{ marginTop: 6 }}>{t.traditional}</p>}
+              <div style={{ marginTop: 6, fontSize: 15, lineHeight: 1.5 }}><Value k={k} v={a[k]} claims={claims} index={index} /></div>
+              {k === "traditional_uses" && <p className="ref" style={{ marginTop: 6 }}>{t.traditional}</p>}
             </div>
           ))}
         </Section>
@@ -250,13 +269,52 @@ function Details({ e, claims, index }: { e: Entry; claims: Record<string, Claim>
     </>
   );
 }
+
+/** Splits catalogue text into its own sentences (wording unchanged) so it reads as short points. */
+export function sentences(text: string): string[] {
+  const out: string[] = [];
+  let buf = "";
+  const parts = text.split(/(?<=[.;!?])\s+(?=[A-Z(“"'])/);
+  for (const part of parts) {
+    buf = buf ? `${buf} ${part}` : part;
+    const open = (buf.match(/\(/g) || []).length - (buf.match(/\)/g) || []).length;
+    // keep abbreviations (c., e.g., sp.) and open brackets together with what follows
+    if (open > 0 || /\b(c|ca|e\.g|i\.e|sp|spp|var|subsp|cf|al|approx|No|St|Mt|vs)\.$/i.test(buf)) continue;
+    out.push(buf.trim()); buf = "";
+  }
+  if (buf.trim()) out.push(buf.trim());
+  return out;
+}
+/** Bullet points; the first few show, the rest open on tap. */
+function Points({ text }: { text: string }) {
+  const [open, setOpen] = useState(false);
+  const pts = sentences(text);
+  if (pts.length === 1) return <p style={{ margin: 0 }}><Rich text={pts[0]} /></p>;
+  const shown = open ? pts : pts.slice(0, 3);
+  return (
+    <>
+      <ul className="points">{shown.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
+      {pts.length > 3 && <button className="link" style={{ marginTop: 6, fontSize: 13 }} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Less" : `${pts.length - 3} more`}</button>}
+    </>
+  );
+}
+/** Citations written inside text, e.g. "(Schaller 1976)", are set small and light. */
+const CITE = /(\([^()]*?\b(?:1[6-9]|20)\d{2}[a-z]?\b[^()]*\)|\[[^\]]*\])/g;
+export function Rich({ text }: { text: string }) {
+  const bits = text.split(CITE);
+  return <>{bits.map((b, i) => (i % 2 ? <span key={i} className="ref">{b}</span> : <Fragment key={i}>{b}</Fragment>))}</>;
+}
+const heroHeight = (m: Media) => {
+  const r = m.h / m.w; // photo's own proportions
+  return `clamp(340px, calc(min(100vw, 560px) * ${Math.min(Math.max(r, 0.6), 1.3).toFixed(3)}), 560px)`;
+};
 const empty = (v: unknown) => v === null || v === undefined || v === "" || (Array.isArray(v) && v.length === 0);
 
 function Value({ k, v, claims, index }: { k: string; v: unknown; claims: Record<string, Claim>; index: IndexEntry[] }): ReactNode {
   if (typeof v === "string") {
     if (CLAIM_REF.test(v)) return <ClaimLine c={claims[v]} />;
     if (ENTRY_REF.test(v)) return <EntryLink text={v} index={index} />;
-    return v;
+    return <Points text={v} />;
   }
   if (typeof v === "number") return num(v);
   if (Array.isArray(v)) {
@@ -267,26 +325,26 @@ function Value({ k, v, claims, index }: { k: string; v: unknown; claims: Record<
             <tr key={i} style={{ borderTop: i ? "1px solid var(--hair)" : 0 }}>
               <td style={{ padding: "6px 8px 6px 0" }}>{m.quantity}</td>
               <td style={{ padding: "6px 8px", whiteSpace: "nowrap", fontWeight: 600 }}>{num(m.value)} {m.unit.replace("km2", "km²")}</td>
-              <td className="soft tiny" style={{ padding: "6px 0" }}>measured {m.date_measured}</td>
+              <td className="ref" style={{ padding: "6px 0" }}>measured {m.date_measured}</td>
             </tr>))}
           </tbody>
         </table>
       );
     }
-    const items = v.map((x, i) => <li key={i} style={{ marginTop: i ? 6 : 0 }}><Value k={k} v={x} claims={claims} index={index} /></li>);
-    return <ul style={{ margin: 0, paddingLeft: 18 }}>{items}</ul>;
+    const items = v.map((x, i) => <li key={i}>{typeof x === "string" && !ENTRY_REF.test(x) ? <Rich text={x} /> : <Value k={k} v={x} claims={claims} index={index} />}</li>);
+    return <ul className="points">{items}</ul>;
   }
   if (v && typeof v === "object") {
     const o = v as Record<string, unknown>;
     if ("value" in o) return <>{typeof o.value === "number" ? num(o.value) : String(o.value)}{k.endsWith("_m") ? " m" : ""}{o.date ? <span className="soft tiny"> · {String(o.date)}</span> : null}</>;
-    if ("breeding" in o) return <>Breeds: {String(o.breeding)}. Winters: {String(o.nonbreeding)}. <span className="soft tiny">({String(o.source)})</span></>;
+    if ("breeding" in o) return <>Breeds: {String(o.breeding)}. Winters: {String(o.nonbreeding)}. <span className="ref">({String(o.source)})</span></>;
     return Object.entries(o).filter(([kk]) => !["claim", "source", "sources", "locator"].includes(kk)).map(([kk, vv]) => `${kk}: ${String(vv)}`).join("; ");
   }
   return null;
 }
 function ClaimLine({ c }: { c?: Claim }) {
   if (!c) return null;
-  return <>{c.statement} <Trust level={c.level} small /></>;
+  return <><Rich text={c.statement} /> <Trust level={c.level} small /></>;
 }
 function EntryLink({ text, index }: { text: string; index: IndexEntry[] }) {
   const id = text.match(ENTRY_REF)![0];
@@ -296,7 +354,7 @@ function EntryLink({ text, index }: { text: string; index: IndexEntry[] }) {
 
 function SourceInline({ refs, sources, dark }: { refs: Claim["sources"]; sources: Record<string, Source>; dark?: boolean }) {
   return (
-    <span className="tiny" style={{ color: dark ? "#8E9894" : "var(--soft)" }}>
+    <span className="ref" style={dark ? { color: "#8E9894" } : undefined}>
       ({refs.map((r, i) => {
         const s = sources[r.source];
         return <Fragment key={i}>{i ? "; " : ""}{s ? short(s) : r.source}{r.locator ? `, ${r.locator}` : ""}</Fragment>;
@@ -315,36 +373,47 @@ function Evidence({ e, sources }: { e: Entry; sources: Record<string, Source> })
   const used = [...new Set([...e.claims.flatMap((c) => c.sources.map((s) => s.source)), ...general])];
   const claims = [...e.claims].sort((x, y) => x.level - y.level);
   return (
-    <Section kicker="How we know" title={`${claims.length} ${claims.length === 1 ? "record" : "records"}, ${used.length} ${used.length === 1 ? "source" : "sources"}`}>
-      <p className="small soft">Each statement carries its own evidence mark. A confirmed plant can still have an unconfirmed name or use.</p>
-      <ol style={{ listStyle: "none", padding: 0, margin: "12px 0 0" }}>
-        {(open ? claims : claims.slice(0, 3)).map((c) => (
-          <li key={c.id} style={{ padding: "12px 0", borderTop: "1px solid var(--hair)" }}>
-            <Trust level={c.level} small />
-            <p style={{ fontSize: 15, lineHeight: 1.5, marginTop: 4 }}>{c.statement}</p>
-            <p style={{ marginTop: 4 }}><SourceInline refs={c.sources} sources={sources} /></p>
-          </li>
-        ))}
-      </ol>
-      {claims.length > 3 && <button className="secondary" style={{ width: "100%", marginTop: 6 }} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Show fewer" : `Show all ${claims.length}`}</button>}
-      <details style={{ marginTop: 14 }}>
-        <summary className="link" style={{ fontSize: 14 }}>Sources ({used.length})</summary>
-        <ol style={{ paddingLeft: 18, margin: "10px 0 0", fontSize: 13, lineHeight: 1.5 }}>
-          {used.map((id) => {
-            const s = sources[id];
-            if (!s) return <li key={id}>{id}</li>;
-            return (
-              <li key={id} style={{ marginTop: 6 }}>
-                {s.authors ? `${s.authors} ` : ""}{s.year ? `(${s.year}) ` : ""}<i>{s.title}</i>{s.container ? `. ${s.container}` : ""}{s.pages ? `, ${s.pages}` : ""}.
-                {s.url && <> <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">Open<span className="sr"> (opens outside the atlas)</span></a></>}
-                {s.access !== "full_text" && <span className="soft"> · {s.access.replace(/_/g, " ")}</span>}
-                {general.includes(id) && <span className="soft"> · general information, not Shimshal evidence</span>}
+    <section className="card" style={{ marginTop: 12, overflow: "hidden" }}>
+      <button onClick={() => setOpen(!open)} aria-expanded={open} style={{ all: "unset", boxSizing: "border-box", width: "100%", padding: "16px 20px", display: "flex", alignItems: "center", gap: 12, cursor: "pointer" }}>
+        <span aria-hidden="true" style={{ width: 38, height: 38, borderRadius: 19, display: "grid", placeItems: "center", background: "color-mix(in srgb, var(--goldText) 12%, transparent)", color: "var(--goldText)" }}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h12l4 4v12H4zM8 10h8M8 14h8M8 18h5" /></svg>
+        </span>
+        <span style={{ flex: 1 }}>
+          <span className="d" style={{ fontSize: 19, display: "block" }}>How we know</span>
+          <span className="ref">{claims.length} {claims.length === 1 ? "record" : "records"} · {used.length} {used.length === 1 ? "source" : "sources"}</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" style={{ transition: "transform .3s", transform: open ? "rotate(180deg)" : "none", opacity: 0.6 }}><path d="M6 9l6 6 6-6" /></svg>
+      </button>
+      {open && (
+        <div style={{ padding: "0 20px 18px", animation: `up .4s ${E} both` }}>
+          <p className="ref">Each statement carries its own evidence mark. A confirmed plant can still have an unconfirmed name or use.</p>
+          <ol style={{ listStyle: "none", padding: 0, margin: "8px 0 0" }}>
+            {claims.map((c) => (
+              <li key={c.id} style={{ padding: "12px 0", borderTop: "1px solid var(--hair)" }}>
+                <Trust level={c.level} small />
+                <p style={{ fontSize: 14, lineHeight: 1.5, marginTop: 4 }}><Rich text={c.statement} /></p>
+                <p style={{ marginTop: 3 }}><SourceInline refs={c.sources} sources={sources} /></p>
               </li>
-            );
-          })}
-        </ol>
-      </details>
-    </Section>
+            ))}
+          </ol>
+          <h3 className="lab soft" style={{ marginTop: 14 }}>Sources</h3>
+          <ol className="ref" style={{ paddingLeft: 18, margin: "6px 0 0", lineHeight: 1.5 }}>
+            {used.map((id) => {
+              const s = sources[id];
+              if (!s) return <li key={id}>{id}</li>;
+              return (
+                <li key={id} style={{ marginTop: 6 }}>
+                  {s.authors ? `${s.authors} ` : ""}{s.year ? `(${s.year}) ` : ""}<i>{s.title}</i>{s.container ? `. ${s.container}` : ""}{s.pages ? `, ${s.pages}` : ""}.
+                  {s.url && <> <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">Open<span className="sr"> (opens outside the atlas)</span></a></>}
+                  {s.access !== "full_text" && <> · {s.access.replace(/_/g, " ")}</>}
+                  {general.includes(id) && <> · general information, not Shimshal evidence</>}
+                </li>
+              );
+            })}
+          </ol>
+        </div>
+      )}
+    </section>
   );
 }
 

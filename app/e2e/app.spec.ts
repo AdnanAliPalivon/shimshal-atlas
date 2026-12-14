@@ -7,7 +7,6 @@ test("first visit: welcome, then home with real counts", async ({ page }) => {
   await page.getByRole("button", { name: "Next" }).click();
   await page.getByRole("button", { name: "Begin" }).click();
   await expect(page.getByText(/Search 513 entries/)).toBeVisible();
-  await expect(page.getByText(/412 living things, stones and places confirmed/)).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Main" })).toBeVisible();
 });
 
@@ -30,7 +29,8 @@ test.describe("returning visitor", () => {
     await page.getByRole("button", { name: /Confirmed/ }).click();
     await expect(page.getByText("How sure are we? Very.")).toBeVisible();
     await expect(page.getByText("Why we don't show where")).toBeVisible();
-    await expect(page.getByText(/How we know/i)).toBeVisible();
+    await page.getByRole("button", { name: /How we know/ }).click();
+    await expect(page.getByText("Sources", { exact: true })).toBeVisible();
     await page.getByRole("button", { name: "I've seen signs of one" }).click();
     await expect(page.getByText("No. 1")).toBeVisible();
     await page.goto("./#/finds");
@@ -43,10 +43,17 @@ test.describe("returning visitor", () => {
     await expect(page.getByText(/can live at this height|lives up here/)).toBeVisible();
   });
 
-  test("map zones and learn stories open", async ({ page }) => {
+  test("satellite map pins open a place; the valley list groups cards", async ({ page }) => {
+    await page.route("https://tiles.maps.eox.at/**", (r) => r.fulfill({ status: 204 })); // no network needed
     await page.goto("./#/map");
-    await page.getByRole("button", { name: /Zone 3, Shimshal Pamir/ }).click();
-    await expect(page.getByRole("heading", { name: "Shimshal Pamir" })).toBeVisible();
+    await page.locator('[title="Distaghil Sar"]').click();
+    await expect(page.getByRole("dialog", { name: "Distaghil Sar" })).toBeVisible();
+    await page.getByRole("button", { name: "Peaks" }).click();
+    await expect(page.locator('[title="Distaghil Sar"]')).toHaveCount(0);
+    await page.goto("./#/zone/all");
+    await expect(page.getByRole("heading", { name: "Everything recorded here" })).toBeVisible();
+    await page.getByRole("button", { name: /Show all \d+ Plants/ }).click();
+    await expect(page.getByRole("button", { name: /Show all \d+ Plants/ })).toHaveCount(0);
     await page.goto("./#/learn");
     await expect(page.getByRole("heading", { name: "Wakhi words" })).toBeVisible();
     await page.getByRole("link", { name: /Formation of the Karakoram/ }).click();
