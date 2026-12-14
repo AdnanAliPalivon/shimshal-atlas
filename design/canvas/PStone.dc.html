@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Premium · Stone: pyrite or gold?</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="p" style="width:390px;height:1220px">
+  <div style="position:relative;height:470px;overflow:hidden;background:#0C100F">
+    <img src="{{m.img}}" alt="{{m.alt}}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:settle 2.4s cubic-bezier(.2,.8,.2,1) both">
+    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.45),rgba(8,12,12,0) 28%,rgba(8,12,12,0) 58%,rgba(8,12,12,.82))"></span><span class="grain"></span>
+    <div style="position:absolute;left:20px;right:20px;top:54px;display:flex;justify-content:space-between"><a href="PHome.dc.html" aria-label="Back" class="glass" style="width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;color:var(--ink)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <div role="radiogroup" aria-label="Compare" class="glass" style="display:flex;padding:4px;border-radius:24px"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="2"><button role="radio" aria-checked="{{t.on}}" onClick="{{t.pick}}" style="{{t.style}}">{{t.label}}</button></sc-for></div></div>
+    <div style="position:absolute;left:24px;right:24px;bottom:26px;color:#fff">
+      <div class="lab" style="opacity:.9;display:flex;gap:8px;align-items:center"><span style="width:6px;height:6px;border-radius:3px;background:#E897AB"></span>{{m.kicker}}</div>
+      <div class="d" style="font-size:52px;line-height:.95;margin-top:8px">{{m.name}}</div>
+      <div class="di" style="font-size:18px;margin-top:6px;opacity:.9">{{m.formula}}</div>
+    </div>
+    <span style="position:absolute;right:16px;top:110px;font-size:10px;color:#fff;opacity:.7">{{m.credit}}</span>
+  </div>
+  <div style="padding:20px 24px 0">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span style="display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--juniper)"><span style="display:inline-flex;gap:3px" aria-hidden="true"><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span></span>Confirmed</span><span style="font-size:13px;color:var(--soft)">In river gravels of the valley</span></div>
+    <div class="hair" style="margin:16px 0"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+      <div><div class="lab" style="color:var(--soft)">Colour</div><div class="d" style="font-size:20px;margin-top:4px">{{m.colour}}</div></div>
+      <div><div class="lab" style="color:var(--soft)">Lustre</div><div class="d" style="font-size:20px;margin-top:4px">Metallic</div></div>
+    </div>
+  </div>
+  <section style="padding:22px 16px 0">
+    <div class="card" style="padding:20px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="d" style="font-size:24px">How hard is it?</span><span class="d" style="font-size:28px;color:var(--rocks)">{{m.mohsLabel}}</span></div>
+      <div style="position:relative;margin-top:22px;height:56px">
+        <div style="position:absolute;left:0;right:0;top:14px;height:6px;border-radius:3px;background:linear-gradient(90deg,var(--mist),var(--rocks))"></div>
+        <span style="position:absolute;left:0.0%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">1</span><span style="position:absolute;left:11.1%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">2</span><span style="position:absolute;left:22.2%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">3</span><span style="position:absolute;left:33.3%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">4</span><span style="position:absolute;left:44.4%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">5</span><span style="position:absolute;left:55.6%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">6</span><span style="position:absolute;left:66.7%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">7</span><span style="position:absolute;left:77.8%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">8</span><span style="position:absolute;left:88.9%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">9</span><span style="position:absolute;left:100.0%;top:28px;transform:translateX(-50%);font-size:10px;color:var(--soft)">10</span>
+        <div style="{{m.pin}}"><span style="display:block;width:22px;height:22px;border-radius:11px;background:var(--card);border:2px solid var(--rocks);box-shadow:0 4px 12px rgba(0,0,0,.2)"></span></div>
+      </div>
+      <p style="margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--soft)">{{m.hardText}}</p>
+    </div>
+    <div class="card" style="padding:20px;margin-top:12px">
+      <div class="lab" style="color:var(--goldText)">Gold or fool's gold?</div>
+      <div class="d" style="font-size:24px;line-height:1.15;margin-top:6px">Hardness tells them apart.</div>
+      <p style="margin:8px 0 0;font-size:15px;line-height:1.55">Gold is soft (2.5–3) and pyrite is hard (6.5). Gold is a richer yellow; pyrite is a pale brass. Switch between them at the top to compare.</p>
+      <p style="margin:10px 0 0;font-size:15px;line-height:1.55">In Shimshal, scientists found that some tiny grains of pyrite in the river gravels actually carry gold inside them.</p>
+    </div>
+    <div class="card" style="padding:18px 20px;margin-top:12px;display:flex;gap:14px;align-items:flex-start">
+      <span style="flex-shrink:0;width:40px;height:40px;border-radius:20px;background:var(--mist);display:flex;align-items:center;justify-content:center;color:var(--juniper)" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16h.01"></path></svg></span>
+      <span style="font-size:14px;line-height:1.5;color:var(--soft)"><span class="d" style="display:block;font-size:19px;color:var(--ink)">What we don't say</span>The atlas describes what is here. It does not estimate amounts or value.</span>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1220}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { k: 'pyrite' }; }
+  renderVals() {
+    const M = {
+      pyrite: { label: 'Pyrite', name: 'Pyrite', kicker: 'Mineral · detrital', formula: 'FeS₂', img: '/_blob/3ec4917c8e82a28ff8ca94ca6523eb98', alt: 'Shiny cubes of pyrite', credit: 'Ivar Leidus · CC BY-SA 4.0 · not from Shimshal', colour: 'Pale brass yellow', mohs: 6.5, mohsLabel: '6.5', hardText: 'Between orthoclase (6) and quartz (7) on the Mohs scale. A hard mineral.' },
+      gold: { label: 'Gold', name: 'Gold', kicker: 'Mineral · placer', formula: 'Au', img: '/_blob/0a9e33bd37864c72097d2768e6214026', alt: 'A gold nugget', credit: 'Alchemist-hp · CC BY-SA 3.0 de · not from Shimshal', colour: 'Yellow', mohs: 2.75, mohsLabel: '2.5–3', hardText: 'Close to calcite (3) on the Mohs scale. One of the softer minerals.' }
+    };
+    const m = M[this.state.k];
+    return {
+      m: { ...m, pin: 'position: absolute; top: 6px; left: calc(' + ((m.mohs - 1) / 9 * 100) + '% - 11px); transition: left 1s cubic-bezier(.2,.8,.2,1)' },
+      tabs: Object.keys(M).map((k) => ({ label: M[k].label, on: this.state.k === k ? 'true' : 'false', pick: () => this.setState({ k }),
+        style: 'height: 36px; padding: 0 14px; border-radius: 18px; border: 0; cursor: pointer; font: 600 13px Figtree, sans-serif; transition: all .4s cubic-bezier(.2,.8,.2,1); ' + (this.state.k === k ? 'background: #131819; color: #F4F1EA' : 'background: transparent; color: #131819') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

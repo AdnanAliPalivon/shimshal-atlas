@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Premium · Search (type to filter)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="p" style="width:390px;height:844px">
+  <header style="padding:58px 16px 0">
+    <div style="display:flex;align-items:center;gap:10px"><a href="PHome.dc.html" aria-label="Back" class="" style="background:var(--card);box-shadow:var(--sh);width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;color:var(--ink)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a><span class="d" style="font-size:30px">Search</span></div>
+    <div style="position:relative;margin-top:16px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--soft)" stroke-width="1.6" style="position:absolute;left:16px;top:17px" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      <input class="search" type="search" value="{{q}}" onInput="{{onQ}}" placeholder="Try ‘qarga’, ‘glacier’ or ‘eagle’" aria-label="Search the atlas">
+    </div>
+    <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+      <sc-for list="{{chips}}" as="c" hint-placeholder-count="4"><button onClick="{{c.pick}}" style="{{c.style}}">{{c.label}}</button></sc-for>
+    </div>
+  </header>
+  <div style="padding:18px 16px 0">
+    <div class="lab" style="color:var(--soft)">{{countLine}}</div>
+    <div class="card" style="margin-top:10px;overflow:hidden">
+      <sc-for list="{{results}}" as="r" hint-placeholder-count="6">
+        <a href="{{r.href}}" style="display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--hair);text-decoration:none;animation:fade .4s ease-out both">
+          <span style="{{r.dot}}"></span>
+          <span style="flex:1;min-width:0"><span class="d" style="display:block;font-size:18px">{{r.name}}</span><span style="font-size:12px;color:var(--soft)">{{r.sub}}</span></span>
+          <span class="lab" style="color:var(--soft)">{{r.kind}}</span>
+        </a>
+      </sc-for>
+      <sc-if value="{{none}}" hint-placeholder-val="{{ false }}">
+        <div style="padding:22px 18px"><div class="d" style="font-size:20px">Nothing yet for “{{q}}”.</div><div style="font-size:14px;color:var(--soft);margin-top:6px;line-height:1.45">It may not be recorded in Shimshal. If you know it from here, you can tell us and we'll check.</div></div>
+      </sc-if>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { q: '' }; }
+  renderVals() {
+    const X = [{"name": "Snow leopard", "sub": "Panthera uncia", "key": "mammals", "kind": "Mammal", "href": "PSpecies.dc.html"}, {"name": "Siberian ibex", "sub": "Capra sibirica", "key": "mammals", "kind": "Mammal", "href": "PSpecies.dc.html"}, {"name": "Blue sheep", "sub": "Pseudois nayaur", "key": "mammals", "kind": "Mammal", "href": "PSpecies.dc.html"}, {"name": "Long-tailed marmot", "sub": "Marmota caudata", "key": "mammals", "kind": "Mammal", "href": "PSpecies.dc.html"}, {"name": "Royle's pika", "sub": "Ochotona roylei", "key": "mammals", "kind": "Mammal", "href": "PSpecies.dc.html"}, {"name": "Himalayan Snowcock", "sub": "khirz", "key": "birds", "kind": "Bird", "href": "PSpecies.dc.html"}, {"name": "Golden Eagle", "sub": "bospur", "key": "birds", "kind": "Bird", "href": "PSpecies.dc.html"}, {"name": "Bearded Vulture", "sub": "yirgot", "key": "birds", "kind": "Bird", "href": "PSpecies.dc.html"}, {"name": "Alpine Chough", "sub": "qarga", "key": "birds", "kind": "Bird", "href": "PSpecies.dc.html"}, {"name": "Red-billed Chough", "sub": "qarga", "key": "birds", "kind": "Bird", "href": "PSpecies.dc.html"}, {"name": "Wallcreeper", "sub": "Tichodroma muraria", "key": "birds", "kind": "Bird", "href": "PSpecies.dc.html"}, {"name": "Edelweiss", "sub": "Leontopodium ochroleucum", "key": "plants", "kind": "Plant", "href": "PSpecies.dc.html"}, {"name": "Juniper", "sub": "Juniperus excelsa", "key": "plants", "kind": "Plant", "href": "PSpecies.dc.html"}, {"name": "Pyrite", "sub": "FeS2 \u00b7 detrital", "key": "rocks", "kind": "Mineral", "href": "PStone.dc.html"}, {"name": "Gold", "sub": "placer gold", "key": "rocks", "kind": "Mineral", "href": "PStone.dc.html"}, {"name": "Andalusite", "sub": "mineral", "key": "rocks", "kind": "Mineral", "href": "PStone.dc.html"}, {"name": "Khurdopin Glacier", "sub": "surge-type glacier", "key": "places", "kind": "Glacier", "href": "PPlace.dc.html"}, {"name": "Shimshal Pass", "sub": "pass to the Pamir", "key": "places", "kind": "Pass", "href": "PPlace.dc.html"}, {"name": "Shimshal Pamir lakes", "sub": "lake", "key": "places", "kind": "Lake", "href": "PPlace.dc.html"}];
+    const q = this.state.q.trim().toLowerCase();
+    const hits = q ? X.filter((x) => (x.name + ' ' + x.sub + ' ' + x.kind).toLowerCase().includes(q)) : X.slice(0, 7);
+    return {
+      q: this.state.q, onQ: (e) => this.setState({ q: e.target.value }),
+      chips: ['qarga', 'glacier', 'eagle', 'mineral'].map((c) => ({ label: c, pick: () => this.setState({ q: c }), style: 'height: 34px; padding: 0 14px; border-radius: 17px; cursor: pointer; font: 500 14px Figtree, sans-serif; ' + (q === c ? 'background: var(--ink); color: var(--bg); border: 1px solid var(--ink)' : 'background: transparent; color: var(--ink); border: 1px solid var(--hair)') })),
+      countLine: q ? hits.length + (hits.length === 1 ? ' match' : ' matches') : 'Recently viewed',
+      results: hits.map((h) => ({ ...h, dot: 'flex-shrink: 0; width: 8px; height: 8px; border-radius: 4px; background: var(--' + h.key + ')' })),
+      none: q && hits.length === 0
+    };
+  }
+}
+</script>
+</body>
+</html>

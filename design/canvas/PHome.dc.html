@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Premium · Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="p" style="width:390px;height:1420px">
+  <div style="position:relative;height:430px;overflow:hidden">
+    <img src="/_blob/afeeac272838cf345ba5b232c1323eae" alt="Shimshal village under snow" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:drift 18s ease-in-out infinite alternate">
+    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.62) 0%,rgba(8,12,12,.25) 45%,rgba(244,241,234,0) 70%,var(--bg) 100%)"></span><span class="grain"></span>
+    <div style="position:absolute;left:24px;right:24px;top:62px;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.35)">
+      <div class="lab" style="opacity:.9;animation:fade 1.2s ease-out .2s both">Winter · Monday evening</div>
+      <div class="d" style="font-size:44px;line-height:.98;margin-top:10px;animation:up 1s cubic-bezier(.2,.8,.2,1) .3s both">Good evening,<br><span class="di">Zahra.</span></div>
+      <div style="font-size:16px;line-height:1.45;margin-top:14px;max-width:290px;opacity:.95;animation:up 1s cubic-bezier(.2,.8,.2,1) .45s both">Alpine choughs come down to the villages in winter. Look out for them near the fields.</div>
+    </div>
+    <span style="position:absolute;right:16px;top:64px;font-size:10px;color:#fff;opacity:.75">Shimshalee · CC BY-SA 3.0</span>
+  </div>
+  <div style="position:relative;margin-top:-92px;padding:0 16px">
+    <a href="PSearch.dc.html" class="glass tap" style="display:flex;align-items:center;gap:12px;height:56px;border-radius:28px;padding:0 20px;text-decoration:none;color:var(--soft);font-size:16px;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.50s both"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>Search 496 entries</a>
+    <sc-if value="{{welcome}}" hint-placeholder-val="{{ true }}">
+      <div class="card" style="margin-top:12px;padding:16px 48px 16px 18px;position:relative;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.62s both">
+        <div class="lab" style="color:var(--goldText)">Welcome back</div>
+        <div style="font-size:15px;line-height:1.45;margin-top:4px">Your streak took a rest while you were away. It starts again whenever you do.</div>
+        <button onClick="{{dismiss}}" aria-label="Dismiss" style="position:absolute;right:6px;top:6px;width:42px;height:42px;border:0;background:transparent;color:var(--soft);font-size:22px;cursor:pointer">×</button>
+      </div>
+    </sc-if>
+    <div style="margin-top:22px">
+      <div class="lab" style="color:var(--soft)">How much time do you have?</div>
+      <div role="radiogroup" aria-label="Time available" style="display:flex;gap:8px;margin-top:10px">
+        <sc-for list="{{moods}}" as="m" hint-placeholder-count="3"><button role="radio" aria-checked="{{m.on}}" onClick="{{m.pick}}" style="{{m.style}}">{{m.label}}</button></sc-for>
+      </div>
+      <a href="{{pick.href}}" class="card tap" style="margin-top:12px;display:flex;align-items:center;gap:14px;padding:12px;text-decoration:none;animation:up .6s cubic-bezier(.2,.8,.2,1) both">
+        <span style="position:relative;width:72px;height:72px;border-radius:18px;overflow:hidden;flex-shrink:0"><img src="{{pick.img}}" alt="" style="width:100%;height:100%;object-fit:cover"></span>
+        <span style="flex:1"><span class="lab" style="display:block;color:var(--goldText)">{{pick.kicker}}</span><span class="d" style="display:block;font-size:20px;line-height:1.12;margin-top:4px">{{pick.title}}</span></span>
+        <span style="width:44px;height:44px;border-radius:22px;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;flex-shrink:0;animation:pulse 2.4s ease-out infinite" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"></path></svg></span>
+      </a>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:30px"><span class="d" style="font-size:30px">Explore</span><span style="font-size:13px;color:var(--soft)">28 met so far</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px"><a href="PBrowse.dc.html" class="tap" style="position:relative;display:block;height:196px;border-radius:24px;overflow:hidden;text-decoration:none;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.35s both">
+      <img src="/_blob/338c21babbab306b19a46f9896d967f3" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.05) 30%,rgba(8,12,12,.72))"></span><span class="grain"></span>
+      <span style="position:absolute;right:10px;top:10px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="6 of 84 met"><circle cx="17.0" cy="17.0" r="14.0" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.35)" stroke-width="2"></circle><circle cx="17.0" cy="17.0" r="14.0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="88.0" stroke-dashoffset="81.7" transform="rotate(-90 17.0 17.0)" style="--c:88.0;animation:ring 1.6s cubic-bezier(.2,.8,.2,1) .5s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="Figtree">6</text></svg></span>
+      <span style="position:absolute;left:14px;right:12px;bottom:12px;color:#FFFFFF"><span class="lab" style="display:flex;align-items:center;gap:6px;opacity:.9"><span style="width:6px;height:6px;border-radius:3px;background:var(--birds);box-shadow:0 0 0 2px rgba(255,255,255,.8)"></span>84</span><span class="d" style="display:block;font-size:26px;line-height:1.02;margin-top:4px">Birds</span></span></a><a href="PBrowse.dc.html" class="tap" style="position:relative;display:block;height:196px;border-radius:24px;overflow:hidden;text-decoration:none;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.42s both">
+      <img src="/_blob/b66a5a3478f85fd1e929e95347e1a6ab" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.05) 30%,rgba(8,12,12,.72))"></span><span class="grain"></span>
+      <span style="position:absolute;right:10px;top:10px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="4 of 20 met"><circle cx="17.0" cy="17.0" r="14.0" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.35)" stroke-width="2"></circle><circle cx="17.0" cy="17.0" r="14.0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="88.0" stroke-dashoffset="70.4" transform="rotate(-90 17.0 17.0)" style="--c:88.0;animation:ring 1.6s cubic-bezier(.2,.8,.2,1) .5s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="Figtree">4</text></svg></span>
+      <span style="position:absolute;left:14px;right:12px;bottom:12px;color:#FFFFFF"><span class="lab" style="display:flex;align-items:center;gap:6px;opacity:.9"><span style="width:6px;height:6px;border-radius:3px;background:var(--mammals);box-shadow:0 0 0 2px rgba(255,255,255,.8)"></span>20</span><span class="d" style="display:block;font-size:26px;line-height:1.02;margin-top:4px">Mammals</span></span></a></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px"><a href="PBrowse.dc.html" class="tap" style="position:relative;display:block;height:150px;border-radius:24px;overflow:hidden;text-decoration:none;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.49s both">
+      <img src="/_blob/a6b157bfdb00288261907acd4df6ecf1" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.05) 30%,rgba(8,12,12,.72))"></span><span class="grain"></span>
+      <span style="position:absolute;right:10px;top:10px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="11 of 292 met"><circle cx="17.0" cy="17.0" r="14.0" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.35)" stroke-width="2"></circle><circle cx="17.0" cy="17.0" r="14.0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="88.0" stroke-dashoffset="84.7" transform="rotate(-90 17.0 17.0)" style="--c:88.0;animation:ring 1.6s cubic-bezier(.2,.8,.2,1) .5s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="Figtree">11</text></svg></span>
+      <span style="position:absolute;left:14px;right:12px;bottom:12px;color:#FFFFFF"><span class="lab" style="display:flex;align-items:center;gap:6px;opacity:.9"><span style="width:6px;height:6px;border-radius:3px;background:var(--plants);box-shadow:0 0 0 2px rgba(255,255,255,.8)"></span>292</span><span class="d" style="display:block;font-size:21px;line-height:1.02;margin-top:4px">Plants</span></span></a><a href="PBrowse.dc.html" class="tap" style="position:relative;display:block;height:150px;border-radius:24px;overflow:hidden;text-decoration:none;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.56s both">
+      <img src="/_blob/3ec4917c8e82a28ff8ca94ca6523eb98" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.05) 30%,rgba(8,12,12,.72))"></span><span class="grain"></span>
+      <span style="position:absolute;right:10px;top:10px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="2 of 24 met"><circle cx="17.0" cy="17.0" r="14.0" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.35)" stroke-width="2"></circle><circle cx="17.0" cy="17.0" r="14.0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="88.0" stroke-dashoffset="80.6" transform="rotate(-90 17.0 17.0)" style="--c:88.0;animation:ring 1.6s cubic-bezier(.2,.8,.2,1) .5s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="Figtree">2</text></svg></span>
+      <span style="position:absolute;left:14px;right:12px;bottom:12px;color:#FFFFFF"><span class="lab" style="display:flex;align-items:center;gap:6px;opacity:.9"><span style="width:6px;height:6px;border-radius:3px;background:var(--rocks);box-shadow:0 0 0 2px rgba(255,255,255,.8)"></span>24</span><span class="d" style="display:block;font-size:21px;line-height:1.02;margin-top:4px">Rocks & minerals</span></span></a><a href="PBrowse.dc.html" class="tap" style="position:relative;display:block;height:150px;border-radius:24px;overflow:hidden;text-decoration:none;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.63s both">
+      <img src="/_blob/bdf8727c23cef8948037a5fd49217ee1" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.05) 30%,rgba(8,12,12,.72))"></span><span class="grain"></span>
+      <span style="position:absolute;right:10px;top:10px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="5 of 68 met"><circle cx="17.0" cy="17.0" r="14.0" fill="rgba(255,255,255,.18)" stroke="rgba(255,255,255,.35)" stroke-width="2"></circle><circle cx="17.0" cy="17.0" r="14.0" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="88.0" stroke-dashoffset="81.5" transform="rotate(-90 17.0 17.0)" style="--c:88.0;animation:ring 1.6s cubic-bezier(.2,.8,.2,1) .5s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF" font-family="Figtree">5</text></svg></span>
+      <span style="position:absolute;left:14px;right:12px;bottom:12px;color:#FFFFFF"><span class="lab" style="display:flex;align-items:center;gap:6px;opacity:.9"><span style="width:6px;height:6px;border-radius:3px;background:var(--places);box-shadow:0 0 0 2px rgba(255,255,255,.8)"></span>68</span><span class="d" style="display:block;font-size:21px;line-height:1.02;margin-top:4px">Places & ice</span></span></a><a href="PBrowse.dc.html" class="tap" style="position:relative;display:block;height:150px;border-radius:24px;overflow:hidden;text-decoration:none;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.70s both">
+      <span class="contour" style="position:absolute;inset:0;background-color:var(--mist)"></span><span style="position:absolute;inset:0;background:none"></span><span class="grain"></span>
+      <span style="position:absolute;right:10px;top:10px"></span>
+      <span style="position:absolute;left:14px;right:12px;bottom:12px;color:var(--ink)"><span class="lab" style="display:flex;align-items:center;gap:6px;opacity:.9"><span style="width:6px;height:6px;border-radius:3px;background:var(--reptiles);box-shadow:0 0 0 2px rgba(255,255,255,.8)"></span>6</span><span class="d" style="display:block;font-size:21px;line-height:1.02;margin-top:4px">Reptiles & frogs</span></span></a></div>
+  </div>
+  <nav aria-label="Main" class="glass" style="position:absolute;left:16px;right:16px;top:1328px;height:64px;border-radius:32px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px -10px rgba(19,24,25,.3)"><a href="PHome.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--ink)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"></path></svg>Explore</a><a href="PMap.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg>Map</a><a href="PLearn.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M6 10v6c3 3 9 3 12 0v-6"></path></svg>Learn</a><a href="PFinds.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"></path></svg>My finds</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1420}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { welcome: true, mood: 'one' }; }
+  renderVals() {
+    const P = {
+      one: { label: '1 minute', kicker: 'Daily guess', title: 'Who lives in burrows and comes out by day?', img: '/_blob/a736856cfafaaf914bebc8466debe409', href: 'PQuiz.dc.html' },
+      five: { label: '5 minutes', kicker: 'Meet one animal', title: 'The snow leopard, and why it is so hard to see', img: '/_blob/48ee53484157f5a41a2296f35952b1ea', href: 'PSpecies.dc.html' },
+      wander: { label: 'Just looking', kicker: 'A story', title: 'When the ice blocked the river', img: '/_blob/0242be4ed849778229b75fb71aa05f51', href: 'PPlace.dc.html' }
+    };
+    const m = this.state.mood;
+    return {
+      welcome: this.state.welcome, dismiss: () => this.setState({ welcome: false }), pick: P[m],
+      moods: Object.keys(P).map((k) => ({ label: P[k].label, on: m === k ? 'true' : 'false', pick: () => this.setState({ mood: k }),
+        style: 'height: 40px; padding: 0 16px; border-radius: 20px; cursor: pointer; font: 600 14px Figtree, sans-serif; transition: all .4s cubic-bezier(.2,.8,.2,1); ' + (m === k ? 'background: var(--ink); color: var(--bg); border: 1px solid var(--ink)' : 'background: transparent; color: var(--ink); border: 1px solid var(--hair)') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

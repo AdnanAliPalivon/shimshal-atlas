@@ -328,6 +328,102 @@
    "h": 844,
    "title": "Fun · Daily guess with hint and kind feedback (interactive)",
    "is_interactive": true
+  },
+  "PDNA.dc.html": {
+   "x": 0,
+   "y": 15460,
+   "w": 1280,
+   "h": 900,
+   "title": "Premium · Design DNA",
+   "is_interactive": false
+  },
+  "PWelcome.dc.html": {
+   "x": 0,
+   "y": 16460,
+   "w": 390,
+   "h": 844,
+   "title": "Premium · Welcome (tap Next)",
+   "is_interactive": true
+  },
+  "PHome.dc.html": {
+   "x": 450,
+   "y": 16460,
+   "w": 390,
+   "h": 1420,
+   "title": "Premium · Home",
+   "is_interactive": true
+  },
+  "PSearch.dc.html": {
+   "x": 900,
+   "y": 16460,
+   "w": 390,
+   "h": 844,
+   "title": "Premium · Search (type)",
+   "is_interactive": true
+  },
+  "PBrowse.dc.html": {
+   "x": 1350,
+   "y": 16460,
+   "w": 390,
+   "h": 970,
+   "title": "Premium · Group: mammals + climber",
+   "is_interactive": true
+  },
+  "PSpecies.dc.html": {
+   "x": 1800,
+   "y": 16460,
+   "w": 390,
+   "h": 1580,
+   "title": "Premium · Entry: snow leopard",
+   "is_interactive": true
+  },
+  "PQuiz.dc.html": {
+   "x": 2250,
+   "y": 16460,
+   "w": 390,
+   "h": 844,
+   "title": "Premium · Daily guess",
+   "is_interactive": true
+  },
+  "PPlace.dc.html": {
+   "x": 0,
+   "y": 18140,
+   "w": 390,
+   "h": 1580,
+   "title": "Premium · Entry: Khurdopin Glacier",
+   "is_interactive": true
+  },
+  "PStone.dc.html": {
+   "x": 450,
+   "y": 18140,
+   "w": 390,
+   "h": 1220,
+   "title": "Premium · Entry: pyrite or gold",
+   "is_interactive": true
+  },
+  "PMap.dc.html": {
+   "x": 900,
+   "y": 18140,
+   "w": 390,
+   "h": 844,
+   "title": "Premium · Map: five zones",
+   "is_interactive": true
+  },
+  "PLearn.dc.html": {
+   "x": 1350,
+   "y": 18140,
+   "w": 390,
+   "h": 1170,
+   "title": "Premium · Learn: Wakhi word cards",
+   "is_interactive": true
+  },
+  "PFinds.dc.html": {
+   "x": 1800,
+   "y": 18140,
+   "w": 390,
+   "h": 1060,
+   "title": "Premium · My finds",
+   "is_interactive": false
   }
  },
  "order": [
@@ -371,7 +467,19 @@
   "FHome.dc.html",
   "FBrowse.dc.html",
   "FSpecies.dc.html",
-  "FQuiz.dc.html"
+  "FQuiz.dc.html",
+  "PDNA.dc.html",
+  "PWelcome.dc.html",
+  "PHome.dc.html",
+  "PSearch.dc.html",
+  "PBrowse.dc.html",
+  "PSpecies.dc.html",
+  "PQuiz.dc.html",
+  "PPlace.dc.html",
+  "PStone.dc.html",
+  "PMap.dc.html",
+  "PLearn.dc.html",
+  "PFinds.dc.html"
  ],
  "notes": {
   "t1": {
@@ -506,6 +614,20 @@
    "w": 420,
    "fill": "orange",
    "text": "Try these:\n· Home: dismiss the welcome-back note; pick 1 minute / 5 minutes / Just looking.\n· Mammals: drag the orange dot up the valley; animals that can't live at that height fade.\n· Snow leopard: tap the orange dots on the photo, tap the trust dots, add or hide the tail, tap 'I've seen signs of one'.\n· Daily guess: pick a wrong answer first, ask for a hint, then get it right.\n\nSample user data: the name Zahra, met counts, 'No. 5', streak."
+  },
+  "t10": {
+   "x": 0,
+   "y": 15200,
+   "text": "10 · The full app, ultra premium (new) · press Play; most screens are interactive",
+   "kind": "title1",
+   "maxW": 3000
+  },
+  "n11": {
+   "x": 1340,
+   "y": 15460,
+   "w": 460,
+   "fill": "purple",
+   "text": "What changed for premium:\n· Full-bleed photos with slow drift, soft vignette and fine film grain.\n· Fraunces at display sizes with tight tracking; italics for Latin and emphasis.\n· Hairline rules, layered soft shadows, frosted-glass controls over photos.\n· Brass used only for moments (stamps, streaks, clue dots).\n· Floating glass tab bar; slow spring motion.\n\nNew screens: welcome, search, a glacier, a mineral, the zone map, learn (Wakhi word cards), my finds.\n\nTry: welcome Next · search 'qarga' · climb the valley · snow leopard clue dots, trust, tail, stamp, Dark · quiz wrong then right · glacier 2015↔2017 slider and 'Light the beacons' · pyrite/gold switch · tap zones · flip Wakhi cards.\n\nSample user data: Zahra, met counts, stamps, contributions, streak."
   }
  },
  "designSystems": []

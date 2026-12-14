@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Premium · Welcome</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="p" style="width:390px;height:844px;background:#0C100F">
+  <sc-for list="{{slides}}" as="s" hint-placeholder-count="3"><img src="{{s.img}}" alt="" style="{{s.style}}"></sc-for>
+  <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,12,.35),rgba(8,12,12,0) 30%,rgba(8,12,12,.2) 50%,rgba(8,12,12,.92) 80%)"></span><span class="grain"></span>
+  <div style="position:absolute;left:24px;right:24px;top:60px;display:flex;justify-content:space-between;color:#fff"><span class="lab">Shimshal Atlas</span><button onClick="{{skip}}" style="border:0;background:transparent;color:#fff;font:600 14px Figtree,sans-serif;cursor:pointer;height:32px">Skip</button></div>
+  <div style="position:absolute;left:24px;right:24px;bottom:48px;color:#fff">
+    <div class="lab" style="color:#E3B98C">{{cur.kicker}}</div>
+    <div class="d" style="font-size:42px;line-height:1;margin-top:10px;animation:up .9s cubic-bezier(.2,.8,.2,1) both">{{cur.title}}</div>
+    <p style="font-size:16px;line-height:1.5;margin:14px 0 0;color:#D5DBD7;max-width:320px">{{cur.text}}</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:28px">
+      <div style="display:flex;gap:6px" aria-hidden="true"><sc-for list="{{dots}}" as="d" hint-placeholder-count="3"><span style="{{d}}"></span></sc-for></div>
+      <button onClick="{{next}}" style="height:56px;padding:0 28px;border-radius:28px;border:0;background:#F4F1EA;color:#131819;font:600 16px Figtree,sans-serif;cursor:pointer">{{nextLabel}}</button>
+    </div>
+  </div>
+  <span style="position:absolute;left:24px;top:96px;font-size:10px;color:#fff;opacity:.6">{{cur.credit}}</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0 }; }
+  renderVals() {
+    const S = [
+      { img: '/_blob/bdf8727c23cef8948037a5fd49217ee1', kicker: 'Welcome', title: 'A valley, recorded with care.', text: 'Birds, animals, plants, stones and places of Shimshal, gathered from surveys, records and the people who live here.', credit: 'Shimshal Pamir lake · Parvaiz Amin · CC BY-SA 4.0' },
+      { img: '/_blob/5a6fb00532784caff9b7906657894418', kicker: 'Honest by design', title: 'Every entry says how sure we are.', text: 'Five dots and a plain word. Confirmed, local knowledge, likely nearby or still unconfirmed. Doubt is allowed here.', credit: 'Shimshal in autumn · Goharanwar14 · CC BY-SA 4.0' },
+      { img: '/_blob/48ee53484157f5a41a2296f35952b1ea', kicker: 'Some things stay secret', title: 'We protect the shy ones.', text: 'For threatened animals we never show exact places. You will always see why.', credit: 'Bernard Landgraf · CC BY-SA 3.0 · not from Shimshal' }
+    ];
+    const i = this.state.i, last = i === S.length - 1;
+    return {
+      cur: S[i],
+      slides: S.map((s, k) => ({ img: s.img, style: 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 1.2s cubic-bezier(.2,.8,.2,1), transform 6s ease-out; opacity: ' + (k === i ? 1 : 0) + '; transform: scale(' + (k === i ? 1.0 : 1.1) + ')' })),
+      dots: S.map((_, k) => 'display: block; height: 4px; border-radius: 2px; transition: all .6s cubic-bezier(.2,.8,.2,1); width: ' + (k === i ? 28 : 8) + 'px; background: ' + (k === i ? '#F4F1EA' : 'rgba(244,241,234,.35)')),
+      next: () => this.setState({ i: last ? 0 : i + 1 }), nextLabel: last ? 'Begin' : 'Next', skip: () => this.setState({ i: S.length - 1 })
+    };
+  }
+}
+</script>
+</body>
+</html>

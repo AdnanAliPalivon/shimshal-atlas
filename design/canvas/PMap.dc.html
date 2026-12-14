@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Premium · Map of the five zones</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="p" style="width:390px;height:844px">
+  <header style="padding:58px 20px 0;display:flex;justify-content:space-between;align-items:flex-end">
+    <div><div class="lab" style="color:var(--soft)">Map</div><div class="d" style="font-size:36px;line-height:1;margin-top:6px">The five zones</div></div>
+    <span style="font-size:11px;color:var(--soft);text-align:right">Schematic<br>not to scale</span>
+  </header>
+  <div class="contour" style="position:relative;margin:16px 16px 0;height:380px;border-radius:28px;background-color:var(--mist);overflow:hidden;box-shadow:inset 0 0 0 1px var(--hair)">
+    <svg width="358" height="380" viewBox="0 0 358 380" style="position:absolute;inset:0" aria-hidden="true">
+      <path d="M150 300 C170 260 210 250 240 290 C270 330 210 370 170 350 Z M250 250 C280 230 330 240 340 290 C330 330 280 320 260 300 Z" fill="var(--rocks)" opacity="{{o.Z5}}" style="transition:opacity .5s"></path>
+      <path d="M230 60 C270 30 330 50 340 100 C340 140 290 150 250 130 C220 110 210 80 230 60 Z" fill="var(--birds)" opacity="{{o.Z3}}" style="transition:opacity .5s"></path>
+      <path d="M300 150 C330 140 356 160 356 200 C350 240 320 230 300 210 Z M200 20 C230 0 260 10 250 40 C230 50 210 45 200 20 Z" fill="var(--mammals)" opacity="{{o.Z4}}" style="transition:opacity .5s"></path>
+      <path d="M0 200 C40 180 80 210 120 205 C170 198 200 170 240 160 C270 150 300 170 320 160 L322 190 C290 200 270 185 240 192 C200 200 170 230 120 236 C80 240 40 222 0 232 Z" fill="var(--plants)" opacity="{{o.Z2}}" style="transition:opacity .5s"></path>
+      <path d="M0 216 C40 200 80 226 120 220 C170 212 200 182 240 175 C270 168 300 178 322 172" fill="none" stroke="#5E9BB8" stroke-width="2.5" stroke-linecap="round"></path>
+      <circle cx="111" cy="214" r="16" fill="var(--places)" opacity="{{o.Z1}}" style="transition:opacity .5s"></circle>
+      <circle cx="111" cy="214" r="4" fill="#FFFFFF"></circle>
+      <text x="111" y="248" text-anchor="middle" font-size="10" letter-spacing="1.4" fill="var(--ink)" font-family="Figtree">SHIMSHAL</text>
+      <text x="8" y="194" font-size="9" letter-spacing="1.2" fill="var(--soft)" font-family="Figtree">TO HUNZA</text>
+    </svg>
+    <sc-for list="{{zones}}" as="z" hint-placeholder-count="5"><button onClick="{{z.pick}}" aria-label="{{z.aria}}" style="{{z.style}}">{{z.id}}</button></sc-for>
+  </div>
+  <div class="card" style="margin:14px 16px 0;padding:18px 20px;animation:up .5s cubic-bezier(.2,.8,.2,1) both">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span class="lab" style="{{zoneLabStyle}}">Zone {{cur.n}}</span><a href="PBrowse.dc.html" style="font-size:13px;font-weight:600;color:var(--juniper);text-decoration:none">See what lives here ›</a></div>
+    <div class="d" style="font-size:26px;margin-top:6px">{{cur.name}}</div>
+    <p style="margin:6px 0 0;font-size:14px;line-height:1.5;color:var(--soft)">{{cur.text}}</p>
+  </div>
+  <nav aria-label="Main" class="glass" style="position:absolute;left:16px;right:16px;top:752px;height:64px;border-radius:32px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px -10px rgba(19,24,25,.3)"><a href="PHome.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"></path></svg>Explore</a><a href="PMap.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--ink)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg>Map</a><a href="PLearn.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M6 10v6c3 3 9 3 12 0v-6"></path></svg>Learn</a><a href="PFinds.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"></path></svg>My finds</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { z: 'Z1' }; }
+  renderVals() {
+    const Z = [{"id": "Z1", "name": "Village and fields", "text": "Shimshal village and its irrigated fields, about 300 hectares at roughly 3,000\u20133,300 m. One crop a year.", "x": 111, "y": 214, "key": "places"}, {"id": "Z2", "name": "Shimshal Valley", "text": "The river valley from the Hunza confluence upstream past the village to the glacier snouts.", "x": 60, "y": 196, "key": "plants"}, {"id": "Z3", "name": "Shimshal Pamir", "text": "The high summer pastures, the Shimshal Pass and its lakes, and the herders\u2019 settlements.", "x": 262, "y": 92, "key": "birds"}, {"id": "Z4", "name": "Grazing lands beyond", "text": "Traditional pastures outside the valley and the Pamir, some near the border. Edges need local checking.", "x": 318, "y": 176, "key": "mammals"}, {"id": "Z5", "name": "Mountains and glaciers", "text": "Ice and rock whose meltwater reaches the valley: Khurdopin, Virjerab, Yazghil and more.", "x": 190, "y": 300, "key": "rocks"}];
+    const cur = Z.find((z) => z.id === this.state.z), o = {};
+    Z.forEach((z) => { o[z.id] = z.id === this.state.z ? 0.55 : 0.16; });
+    return {
+      o, cur: { ...cur, n: cur.id.slice(1) },
+      zoneLabStyle: 'color: var(--' + cur.key + ')',
+      zones: Z.map((z) => ({ id: z.id, aria: 'Zone ' + z.id.slice(1) + ', ' + z.name, pick: () => this.setState({ z: z.id }),
+        style: 'position: absolute; left: ' + (z.x - 22) + 'px; top: ' + (z.y - 22) + 'px; width: 44px; height: 44px; border-radius: 22px; cursor: pointer; font: 700 12px Figtree, sans-serif; transition: all .4s cubic-bezier(.2,.8,.2,1); ' + (z.id === this.state.z ? 'background: var(--ink); color: var(--bg); border: 0; transform: scale(1.08); box-shadow: 0 8px 20px rgba(0,0,0,.25)' : 'background: var(--card); color: var(--ink); border: 1px solid var(--hair)') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

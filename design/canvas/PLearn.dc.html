@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Premium · Learn</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="p" style="width:390px;height:1170px">
+  <header style="padding:58px 20px 0"><div class="lab" style="color:var(--soft)">Learn</div><div class="d" style="font-size:40px;line-height:1;margin-top:6px">A little each day.</div>
+    <div style="display:flex;gap:8px;margin-top:14px" aria-label="This week"><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--gold)"></span><span style="font-size:11px;color:var(--soft)">M</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--gold)"></span><span style="font-size:11px;color:var(--soft)">T</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--hair)"></span><span style="font-size:11px;color:var(--soft)">W</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--hair)"></span><span style="font-size:11px;color:var(--soft)">T</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--gold)"></span><span style="font-size:11px;color:var(--soft)">F</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--hair)"></span><span style="font-size:11px;color:var(--soft)">S</span></span><span style="display:flex;flex-direction:column;align-items:center;gap:6px;flex:1"><span style="width:100%;height:4px;border-radius:2px;background:var(--hair)"></span><span style="font-size:11px;color:var(--soft)">S</span></span></div>
+    <div style="font-size:13px;color:var(--soft);margin-top:8px">Three days this week. Rest days are part of it.</div>
+  </header>
+  <section style="padding:22px 16px 0">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;padding:0 4px"><span class="d" style="font-size:24px">Wakhi words</span><span class="lab" style="color:var(--soft)">{{wPos}}</span></div>
+    <button onClick="{{flip}}" aria-label="Flip card" style="display:block;width:100%;margin-top:12px;height:230px;border:0;padding:0;background:transparent;cursor:pointer;perspective:1200px">
+      <span style="{{inner}}">
+        <span style="position:absolute;inset:0;border-radius:28px;background:#131819;color:#F4F1EA;backface-visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:var(--sh);overflow:hidden"><span class="grain"></span><span class="lab" style="color:#E3B98C">Wakhi · 1995 Shimshal list</span><span class="d" style="font-size:60px;margin-top:10px">{{w.word}}</span><span style="font-size:13px;opacity:.7;margin-top:10px">Tap to turn</span></span>
+        <span style="position:absolute;inset:0;border-radius:28px;background:var(--card);backface-visibility:hidden;transform:rotateY(180deg);display:flex;align-items:center;gap:16px;padding:18px;box-shadow:var(--sh);text-align:left;color:var(--ink)">
+          <span style="{{w.picStyle}}"></span>
+          <span><span class="d" style="display:block;font-size:30px;line-height:1">{{w.en}}</span><span style="display:block;font-size:13px;color:var(--soft);margin-top:8px">{{w.note}}</span><span style="display:block;font-size:12px;color:var(--goldText);margin-top:8px;font-weight:600">To be confirmed by Wakhi speakers</span></span>
+        </span>
+      </span>
+    </button>
+    <div style="display:flex;justify-content:center;gap:10px;margin-top:12px"><button onClick="{{prevW}}" aria-label="Previous word" style="width:44px;height:44px;border-radius:22px;border:1px solid var(--hair);background:transparent;color:var(--ink);cursor:pointer">‹</button><button onClick="{{nextW}}" aria-label="Next word" style="width:44px;height:44px;border-radius:22px;border:1px solid var(--hair);background:transparent;color:var(--ink);cursor:pointer">›</button></div>
+  </section>
+  <section style="padding:22px 16px 0">
+    <a href="PQuiz.dc.html" class="tap" style="position:relative;display:block;height:150px;border-radius:26px;overflow:hidden;text-decoration:none;box-shadow:var(--sh)">
+      <img src="/_blob/a736856cfafaaf914bebc8466debe409" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,12,12,.8),rgba(8,12,12,.1))"></span><span class="grain"></span>
+      <span style="position:absolute;left:20px;top:22px;color:#fff"><span class="lab" style="color:#E3B98C">Daily guess · 1 minute</span><span class="d" style="display:block;font-size:28px;line-height:1.05;margin-top:8px">Who is this?</span></span>
+    </a>
+    <div class="d" style="font-size:24px;margin:24px 4px 0">Short stories</div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:12px">
+      <a href="PPlace.dc.html" class="card tap" style="display:flex;align-items:center;gap:14px;padding:10px;text-decoration:none;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.20s both"><img src="/_blob/0242be4ed849778229b75fb71aa05f51" alt="" style="width:64px;height:64px;border-radius:16px;object-fit:cover"><span style="flex:1"><span class="d" style="display:block;font-size:19px">Why glaciers surge</span><span style="font-size:12px;color:var(--soft)">4 min · story</span></span><span style="color:var(--soft);padding-right:8px" aria-hidden="true">›</span></a><a href="PStone.dc.html" class="card tap" style="display:flex;align-items:center;gap:14px;padding:10px;text-decoration:none;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.27s both"><img src="/_blob/3ec4917c8e82a28ff8ca94ca6523eb98" alt="" style="width:64px;height:64px;border-radius:16px;object-fit:cover"><span style="flex:1"><span class="d" style="display:block;font-size:19px">Gold or fool's gold?</span><span style="font-size:12px;color:var(--soft)">2 min · compare</span></span><span style="color:var(--soft);padding-right:8px" aria-hidden="true">›</span></a><a href="PWelcome.dc.html" class="card tap" style="display:flex;align-items:center;gap:14px;padding:10px;text-decoration:none;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.34s both"><img src="/_blob/5a6fb00532784caff9b7906657894418" alt="" style="width:64px;height:64px;border-radius:16px;object-fit:cover"><span style="flex:1"><span class="d" style="display:block;font-size:19px">Reading the trust mark</span><span style="font-size:12px;color:var(--soft)">1 min · basics</span></span><span style="color:var(--soft);padding-right:8px" aria-hidden="true">›</span></a>
+    </div>
+  </section>
+  <nav aria-label="Main" class="glass" style="position:absolute;left:16px;right:16px;top:1078px;height:64px;border-radius:32px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px -10px rgba(19,24,25,.3)"><a href="PHome.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"></path></svg>Explore</a><a href="PMap.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg>Map</a><a href="PLearn.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--ink)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M6 10v6c3 3 9 3 12 0v-6"></path></svg>Learn</a><a href="PFinds.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"></path></svg>My finds</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1170}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0, flipped: false }; }
+  renderVals() {
+    const W = [{"word": "khirz", "en": "Himalayan Snowcock", "img": "/_blob/338c21babbab306b19a46f9896d967f3", "note": "\u201cram chukor\u201d"}, {"word": "bospur", "en": "Golden Eagle", "img": "/_blob/0608d3889a533082a41805567ecf553b", "note": null}, {"word": "yirgot", "en": "Bearded Vulture", "img": null, "note": null}, {"word": "qarga", "en": "chough", "img": null, "note": "kind not named"}];
+    const s = this.state, w = W[s.i];
+    return {
+      wPos: (s.i + 1) + ' of ' + W.length,
+      w: { ...w, note: w.note ? 'Recorded as ' + w.note : 'As recorded in 1995',
+        picStyle: 'flex-shrink: 0; width: 110px; height: 150px; border-radius: 18px; background: ' + (w.img ? 'url(' + w.img + ') center / cover' : 'var(--mist)') },
+      inner: 'position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .9s cubic-bezier(.2,.8,.2,1); transform: rotateY(' + (s.flipped ? 180 : 0) + 'deg)',
+      flip: () => this.setState({ flipped: !s.flipped }),
+      nextW: () => this.setState({ i: (s.i + 1) % W.length, flipped: false }),
+      prevW: () => this.setState({ i: (s.i + W.length - 1) % W.length, flipped: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
