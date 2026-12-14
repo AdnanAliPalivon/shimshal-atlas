@@ -130,7 +130,7 @@
  "eagle": {
   "media": "M-fauna-0035",
   "subject": "SA-BRD-0038",
-  "creator": "Jarkko J\u00e4rvinen",
+  "creator": "Jarkko Järvinen",
   "license": "CC BY-SA 2.0",
   "role": "identification_reference",
   "source": "https://commons.wikimedia.org/wiki/File:Maakotka_(Aquila_chrysaetos)_by_Jarkko_J%C3%A4rvinen.jpg"
@@ -158,5 +158,14 @@
   "license": "CC BY-SA 4.0",
   "role": "identification_reference",
   "source": "https://commons.wikimedia.org/wiki/File:Andalusite_-_Malacheta,_Minas_Gerais,_Brazil.jpg"
+ },
+ "khurdopin1925": {
+  "media": "M-geography-0022",
+  "subject": "Khurdopin Glacier",
+  "creator": "Ph. C. & J. Visser (Nationaal Archief)",
+  "license": "CC0",
+  "role": "historical_photo",
+  "source": "Commons album page, lower-left panel cropped",
+  "note": "Used in GlacierDetail as the 1925 photo"
  }
 }
