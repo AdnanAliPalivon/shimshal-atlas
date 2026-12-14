@@ -198,12 +198,68 @@ const SCENES: Record<string, Scene> = {
       </>
     ),
   },
+  pamir: {
+    steps: [
+      "In spring, a team goes ahead to mend paths and stone huts.",
+      "From mid-May, yaks, sheep and goats leave the village fields.",
+      "They stop at lower pastures first, then climb as the snow melts.",
+      "All summer they graze high on the Pamir. In autumn they walk home.",
+    ],
+    draw: (s) => {
+      // village low on the left (about 3,000 m), Pamir plateau high on the right (Shuwert about 4,600 m)
+      const herd = [[40, 168], [40, 168], [150, 120], [262, 58]][s];
+      return (
+        <>
+          {sky("#A9CDDA", "#E6EEE8")}
+          <path d="M0 176 L80 172 Q140 150 170 116 Q200 84 240 66 L320 60 L320 200 L0 200 Z" fill="#8A7562" />
+          <path d="M230 66 L320 60 L320 72 L226 76 Z" fill={s >= 3 ? "#9DBB72" : "#E8EEF0"} style={{ transition: "fill 1.6s ease" }} />
+          <path d="M130 140 Q150 130 170 120 L176 128 Q156 140 134 148 Z" fill={s >= 2 ? "#A9C27A" : "#E8EEF0"} style={{ transition: "fill 1.6s ease" }} />
+          <rect x="8" y="166" width="60" height="10" rx="2" fill="#B9C98A" />
+          {[[16, 160], [30, 158], [48, 161]].map(([x, y], i) => <path key={i} d={`M${x} ${y} h10 v6 h-10 z`} fill="#D9CBB2" stroke="#6E5A48" strokeWidth=".8" />)}
+          {[[262, 52], [278, 50], [294, 51]].map(([x, y], i) => <path key={i} d={`M${x} ${y} h9 v6 h-9 z`} fill="#C9B9A0" stroke="#6E5A48" strokeWidth=".8" style={fade(s >= 1)} />)}
+          <g style={{ ...T(2600), transform: `translate(${herd[0]}px, ${herd[1]}px)` }}>
+            {[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={i * 7} cy={i % 2 ? -2 : 0} rx="3.2" ry="2.2" fill={i < 2 ? "#3A2E24" : "#F2EDE2"} stroke="#3A2E24" strokeWidth=".6" />)}
+          </g>
+          <circle cx="250" cy="70" r="3" fill="#B35C3E" style={fade(s === 0)} className="sc-fire" />
+          <text x="8" y="194" style={{ ...LAB, fill: "#F4EFE6" }}>VILLAGE</text>
+          <text x="244" y="92" style={{ ...LAB, fill: "#F4EFE6" }}>PAMIR</text>
+          <text x="236" y="22" style={{ ...LAB, fill: "#1E2A2E" }}>{["SPRING", "MID-MAY", "EARLY SUMMER", "SUMMER"][s]}</text>
+        </>
+      );
+    },
+  },
+  melt: {
+    steps: [
+      "A glacier sits high on the mountain. A stream flows out of its front.",
+      "People dug a narrow channel to lead the stream across the slope.",
+      "In July and August the stream is fullest, and the fields turn green.",
+      "In winter the water stops. The fields rest until spring.",
+    ],
+    draw: (s) => (
+      <>
+        {sky("#BCD5DE", "#ECE6D8")}
+        <path d="M0 40 L120 20 L320 120 L320 200 L0 200 Z" fill="#8A7562" />
+        <path d="M0 36 L100 18 L150 40 L130 52 L0 62 Z" fill="#F2F6F8" stroke="#7FA8B8" strokeWidth="1" />
+        <path d="M140 50 Q170 80 200 96 Q240 120 300 180" stroke="#6FA6B8" strokeWidth={[2, 3, 5, 0.5][s]} fill="none" style={{ transition: "stroke-width 1.6s ease" }} />
+        <path d="M172 78 Q120 104 60 120" stroke="#6FA6B8" strokeWidth={[0, 2, 3, 0][s]} fill="none" strokeDasharray={s >= 1 ? "0" : "4 4"} style={{ transition: "stroke-width 1.6s ease" }} />
+        <path d="M172 78 Q120 104 60 120" stroke="#5B4A3A" strokeWidth="1" fill="none" strokeDasharray="3 3" style={fade(s >= 1)} />
+        {[0, 1, 2].map((i) => (
+          <path key={i} d={`M${14 + i * 8} ${124 + i * 14} h${90 - i * 10} v10 h-${90 - i * 10} z`} fill={s === 2 ? "#8DB25A" : s === 3 ? "#A88F6A" : "#B7A27E"} style={{ transition: "fill 1.6s ease" }} />
+        ))}
+        <g style={fade(s === 3)}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} className="sc-snow" cx={30 + i * 50} cy={0} r="2" fill="#fff" style={{ animationDelay: `${i * 0.4}s` }} />)}</g>
+        <text x="20" y="80" style={{ ...LAB, fill: "#1E2A2E" }}>GLACIER</text>
+        <text x="20" y="190" style={{ ...LAB, fill: "#F4EFE6" }}>FIELDS</text>
+        <text x="236" y="24" style={{ ...LAB, fill: "#1E2A2E" }}>{["SPRING", "SPRING", "JULY–AUGUST", "WINTER"][s]}</text>
+      </>
+    ),
+  },
 };
 
 /** Which scene belongs to which story. Others show still art. */
 export const SCENE_FOR: Record<string, string> = {
   "EDU-001": "collide", "EDU-002": "uplift", "EDU-003": "collide", "EDU-004": "fault", "EDU-005": "uplift",
   "EDU-006": "glacier", "EDU-007": "surge", "EDU-009": "glof", "EDU-010": "river", "EDU-019": "glacier",
+  "EDU-021": "pamir", "EDU-023": "pamir", "EDU-032": "melt", "EDU-043": "glof",
 };
 
 export function StoryScene({ id }: { id: string }) {

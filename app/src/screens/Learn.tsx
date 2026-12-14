@@ -2,20 +2,21 @@ import { useState } from "react";
 import { loadEntry, nameText, useAsync, useIndex, useMedia, useSources, useTopics } from "@/lib/data";
 import { href } from "@/lib/router";
 import { today, usePersonal } from "@/lib/store";
-import type { Level, Source } from "@/lib/types";
+import type { IndexEntry, Level, Media, Source, Topic } from "@/lib/types";
 import { clean, mohsRange } from "@/lib/format";
 import { t } from "@/strings/en";
 import { ThemeArt } from "@/screens/LearnArt";
 import { StoryScene, sceneId } from "@/screens/StoryScenes";
 import { BackButton, E, Failed, Loading, Photo, Section, Thumb, Trust } from "@/ui/parts";
 
-const THEME_LABEL: Record<string, string> = { geology: "Rocks and mountains", glaciers: "Ice", glaciology: "Ice", ecology: "Living things", climate: "Weather and climate", hydrology: "Water", culture: "People and land", biogeography: "Where things live" };
+const THEME_LABEL: Record<string, string> = { biology: "Animals and plants", geology: "Rocks and mountains", glaciers: "Ice", glaciology: "Ice", ecology: "Living things", climate: "Weather and climate", hydrology: "Water", culture: "People and land", biogeography: "Where things live" };
 
 export function Learn() {
   const idx = useIndex(), med = useMedia(), top = useTopics();
   const p = usePersonal();
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
+  const [shelf, setShelf] = useState("all");
   const err = idx.error || med.error || top.error;
   if (err) return <Failed error={err} />;
   if (!idx.data || !med.data || !top.data) return <Loading />;
@@ -106,12 +107,16 @@ export function Learn() {
           </span>
         </a>
 
-        <h2 className="d" style={{ fontSize: 24, margin: "26px 4px 0" }}>Stories of the valley</h2>
+        <h2 className="d" style={{ fontSize: 24, margin: "26px 4px 0" }}>Stories of the valley <span className="small soft" style={{ fontFamily: "inherit" }}>{top.data.length}</span></h2>
+        <div className="chips" role="tablist" aria-label="Story topics" style={{ marginTop: 10, overflowX: "auto", flexWrap: "nowrap", paddingBottom: 4 }}>
+          {SHELVES.map(([k, l]) => <button key={k} role="tab" aria-selected={shelf === k} className="pill" style={{ height: 34, fontSize: 13, flexShrink: 0 }} onClick={() => setShelf(k)}>{l}</button>)}
+        </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 12 }}>
-          {top.data.map((tp, k) => (
+          {top.data.filter(SHELVES.find(([k]) => k === shelf)![2]).map((tp, k) => (
             <a key={tp.id} href={href.topic(tp.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: 10, textDecoration: "none", animation: `up .7s ${E} ${(Math.min(k, 10) * 0.04).toFixed(2)}s both` }}>
-              <span style={{ width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}><ThemeArt theme={tp.theme} /></span>
-              <span style={{ flex: 1, minWidth: 0 }}><span className="d" style={{ display: "block", fontSize: 18, lineHeight: 1.15 }}>{short(tp.title)}</span><span className="tiny soft">{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</span></span>
+              <span style={{ position: "relative", width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}>{(() => { const ph = storyPhoto(tp, idx.data!.entries, media); return ph ? <Thumb m={ph} /> : <ThemeArt theme={tp.theme} />; })()}
+                {sceneId(tp.id) && <span aria-label="animated" style={{ position: "absolute", right: 4, bottom: 4, width: 18, height: 18, borderRadius: 9, background: "rgba(0,0,0,.55)", color: "#fff", display: "grid", placeItems: "center" }}><svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z" /></svg></span>}</span>
+              <span style={{ flex: 1, minWidth: 0 }}><span className="d" style={{ display: "block", fontSize: 18, lineHeight: 1.15 }}>{titleOf(tp)}</span><span className="tiny soft">{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</span></span>
               <span className="soft" aria-hidden="true">›</span>
             </a>
           ))}
@@ -128,6 +133,24 @@ const SHORT = [
 ];
 /** Story titles without the technical tail after a colon. */
 const short = (s: string) => s.split(":")[0];
+const titleOf = (tp: Topic) => tp.title_plain || short(tp.title);
+/** A real photo for a story: the first related catalogue page that has one. */
+function storyPhoto(tp: Topic, entries: IndexEntry[], media: Record<string, Media>): Media | undefined {
+  for (const h of tp.related_entry_hints || []) {
+    const k = h.toLowerCase();
+    const e = entries.find((x) => x.img && media[x.img] && (x.n.toLowerCase() === k || x.a.some((y) => y.toLowerCase() === k)));
+    if (e) return media[e.img!];
+  }
+  return undefined;
+}
+const SHELVES: [string, string, (tp: Topic) => boolean][] = [
+  ["all", "All", () => true],
+  ["animals", "Animals & plants", (tp) => ["biology", "ecology", "biogeography"].includes(tp.theme)],
+  ["people", "People", (tp) => tp.theme === "culture"],
+  ["ice", "Ice & water", (tp) => ["glaciology", "glaciers", "hydrology"].includes(tp.theme)],
+  ["rocks", "Rocks & mountains", (tp) => tp.theme === "geology"],
+  ["sky", "Sky & weather", (tp) => tp.theme === "climate"],
+];
 
 export function TopicPage({ id }: { id: string }) {
   if (id === "trust") return <TrustPage />;
@@ -136,6 +159,7 @@ export function TopicPage({ id }: { id: string }) {
 }
 
 function Story({ id }: { id: string }) {
+  const sidx = useIndex(), smed = useMedia();
   const top = useTopics(), src = useSources();
   if (top.error || src.error) return <Failed error={(top.error || src.error)!} />;
   if (!top.data || !src.data) return <Loading />;
@@ -152,14 +176,15 @@ function Story({ id }: { id: string }) {
         </div>
       ) : (
         <div className="hero" style={{ height: 260, background: "var(--bg)" }}>
-          <span style={{ position: "absolute", inset: 0 }}><ThemeArt theme={tp.theme} big /></span>
+          {(() => { const ph = sidx.data && smed.data ? storyPhoto(tp, sidx.data.entries, smed.data) : undefined; return <span style={{ position: "absolute", inset: 0 }}>{ph ? <Photo m={ph} alt="" priority /> : <ThemeArt theme={tp.theme} big />}</span>; })()}
           <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(0,0,0,0) 50%,var(--bg))" }} />
           <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
         </div>
       )}
       <header style={{ padding: "0 20px", marginTop: sceneId(tp.id) ? 18 : -30, position: "relative" }}>
         <div className="lab" style={{ color: "var(--goldText)" }}>{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</div>
-        <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8, animation: `up .9s ${E} both` }}>{short(tp.title)}</h1>
+        <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8, animation: `up .9s ${E} both` }}>{titleOf(tp)}</h1>
+        {tp.title_plain && <p className="small soft" style={{ marginTop: 6 }}>{short(tp.title)}</p>}
       </header>
       <div className="pad">
         <div className="prose" style={{ marginTop: 14, fontSize: 17, lineHeight: 1.6, animation: `up .9s ${E} .15s both` }}>{tp.levels.child.split(/\n\n+/).map((para, k) => <p key={k}>{para}</p>)}</div>
@@ -202,7 +227,7 @@ function Story({ id }: { id: string }) {
         </details>
         <a href={href.topic(next.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: 10, marginTop: 20, textDecoration: "none" }}>
           <span style={{ width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}><ThemeArt theme={next.theme} /></span>
-          <span style={{ flex: 1 }}><span className="lab soft" style={{ fontSize: 10 }}>Next story</span><span className="d" style={{ display: "block", fontSize: 18 }}>{short(next.title)}</span></span>
+          <span style={{ flex: 1 }}><span className="lab soft" style={{ fontSize: 10 }}>Next story</span><span className="d" style={{ display: "block", fontSize: 18 }}>{titleOf(next)}</span></span>
           <span className="soft" aria-hidden="true">›</span>
         </a>
       </div>

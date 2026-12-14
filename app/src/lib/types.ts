@@ -97,6 +97,8 @@ export interface Source {
 export interface Topic {
   id: string;
   title: string;
+  title_plain?: string;
+  art?: { type: "still" | "animation"; scene: string; accuracy_notes: string };
   theme: string;
   levels: { child: string; intermediate: string; advanced: string };
   shimshal_connection: string;
