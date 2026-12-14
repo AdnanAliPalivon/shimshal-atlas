@@ -29,8 +29,9 @@ describe("catalogue fidelity", () => {
     for (const o of original) {
       const e = byId[o.id];
       expect(e.level).toBe(o.evidence_level);
-      expect(e.summary).toBe(o.occurrence_summary);
-      expect(e.claims.map((c) => [c.id, c.level, c.statement])).toEqual(o.claims.map((c: { id: string; level: number; statement: string }) => [c.id, c.level, c.statement]));
+      if (!o.sensitive_location) expect(e.summary).toBe(o.occurrence_summary);
+      expect(e.claims.map((c) => [c.id, c.level])).toEqual(o.claims.map((c: { id: string; level: number }) => [c.id, c.level]));
+      if (!o.sensitive_location) expect(e.claims.map((c) => c.statement)).toEqual(o.claims.map((c: { statement: string }) => c.statement));
       expect(e.names.scientific).toBe(o.names.scientific);
       expect(e.names.wakhi).toEqual(o.names.wakhi);
     }
@@ -67,10 +68,15 @@ describe("protection of sensitive wildlife", () => {
       expect(e.attributes.geojson_ref).toBeUndefined();
       expect(e.attributes.location_description).toBeUndefined();
       for (const m of e.media) expect(media[m].taken).toBeNull();
+      const text = JSON.stringify([e.summary, e.claims.map((c) => c.statement), e.attributes]);
+      expect(text).not.toMatch(/\d{2}\.\d{2,}\s*(?:[-–]\s*\d{2}\.\d+\s*)?°?\s*N/);
     }
   });
   it("drops internal research notes", () => {
-    for (const e of entries) expect((e as unknown as Record<string, unknown>).notes).toBeUndefined();
+    for (const e of entries) {
+      expect((e as unknown as Record<string, unknown>).notes).toBeUndefined();
+      for (const c of e.claims) expect((c as unknown as Record<string, unknown>).notes).toBeUndefined();
+    }
   });
 });
 

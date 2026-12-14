@@ -124,9 +124,15 @@ for (const f of list("sources")) {
 
 // ---------- sanitise ----------
 const SENSITIVE_ATTRS = ["coordinates", "geojson_ref", "location_description"];
+// Latitude/longitude written inside sentences, e.g. "(c. 36.49-36.50 N, 75.58-75.62 E)".
+export const COORD_TEXT = /\(?\s*(?:c\.\s*)?\d{2}\.\d+(?:\s*[-–]\s*\d{2}\.\d+)?\s*°?\s*N,?\s*\d{2}\.\d+(?:\s*[-–]\s*\d{2}\.\d+)?\s*°?\s*E\s*\)?/g;
+const redact = (t) => (typeof t === "string" ? t.replace(COORD_TEXT, " (location withheld)").replace(/\s+\(location withheld\)/g, " (location withheld)") : t);
 function clean(e) {
   const attributes = { ...e.attributes };
-  if (e.sensitive_location) for (const k of SENSITIVE_ATTRS) delete attributes[k];
+  if (e.sensitive_location) {
+    for (const k of SENSITIVE_ATTRS) delete attributes[k];
+    for (const k of Object.keys(attributes)) attributes[k] = redact(attributes[k]);
+  }
   const out = {
     id: e.id,
     group: groupOf(e),
@@ -136,8 +142,8 @@ function clean(e) {
     names: e.names,
     taxonomy: e.taxonomy || null,
     level: e.evidence_level,
-    summary: e.occurrence_summary,
-    claims: e.claims.map((c) => ({ id: c.id, field: c.field, statement: c.statement, level: c.level, sources: c.sources, notes: c.notes || "" })),
+    summary: e.sensitive_location ? redact(e.occurrence_summary) : e.occurrence_summary,
+    claims: e.claims.map((c) => ({ id: c.id, field: c.field, statement: e.sensitive_location ? redact(c.statement) : c.statement, level: c.level, sources: c.sources })), // research notes stay private
     attributes,
     conservation: e.conservation || null,
     sensitive: !!e.sensitive_location,

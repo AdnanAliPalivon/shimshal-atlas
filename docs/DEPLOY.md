@@ -2,7 +2,22 @@
 
 The app is a folder of static files (`app/dist/` after `npm run build`). It needs no server, database or paid API. Hosting it publicly is the owner's decision and uses the owner's own account, so the owner keeps control of the domain and data.
 
-## Options (all have a free tier that fits this app)
+## Where it is published now
+
+**GitHub Pages**, from the public repository `AdnanAliPalivon/shimshal-atlas-site`, which holds only the built website. This source repository stays private.
+
+Address: https://adnanalipalivon.github.io/shimshal-atlas-site/
+
+To publish a new version:
+
+```bash
+cd app
+npm run publish    # builds, runs the data tests, and pushes dist/ to the site repository
+```
+
+GitHub Pages updates within a minute or two.
+
+## Other options (all have a free tier that fits this app)
 
 | Host | Cost for this app | Notes |
 |---|---|---|

@@ -30,7 +30,7 @@ export interface Index {
 }
 
 export interface SourceRef { source: string; locator?: string | null }
-export interface Claim { id: string; field: string; statement: string; level: Level; sources: SourceRef[]; notes: string }
+export interface Claim { id: string; field: string; statement: string; level: Level; sources: SourceRef[] }
 
 export interface Entry {
   id: string;
