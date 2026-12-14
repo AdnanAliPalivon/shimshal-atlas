@@ -297,6 +297,15 @@ svg .grow { transform-box: fill-box; }
 @keyframes scice { from { transform: translate(70px, 44px); opacity: 0; } 20% { opacity: 1; } to { transform: translate(210px, 116px); opacity: 0; } }
 .sc-fire { animation: breathe 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 .sc-drip { animation: scdrip 1.6s ease-in infinite; }
+.sc-in { animation: scin .7s ease both; }
+.sc-drop { animation: scdrop 1.3s cubic-bezier(.5,0,1,1) .9s both; }
+@keyframes scdrop { from { transform: translateY(-112px); } to { transform: translateY(0); } }
+@keyframes scin { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: scale(1); } }
+.sc-in { transform-box: fill-box; transform-origin: center; }
+.sc-cool { animation: sccool 3.2s ease .3s both; }
+@keyframes sccool { from { fill: #E0763A; } to { fill: #8E8A86; } }
+.sc-whiten { animation: scwhiten 3s ease .4s both; }
+@keyframes scwhiten { from { fill: #9A9890; } to { fill: #F2EFEA; } }
 @keyframes scdrip { from { transform: translateY(0); opacity: 1; } to { transform: translateY(40px); opacity: 0; } }
 
 
@@ -312,6 +321,6 @@ svg .grow { transform-box: fill-box; }
   @keyframes pindrop { from { opacity: 0; } to { opacity: 1; } }
   @keyframes dotfill { from { background: var(--hair); } }
   @keyframes sheen { 0%, 100% { opacity: 0; transform: translateX(80%) skewX(-18deg); } 40% { opacity: 1; } }
-  .sc-fall, .sc-flow, .sc-snow, .sc-ice path, .sc-drip { animation: none !important; }
+  .sc-fall, .sc-flow, .sc-snow, .sc-ice path, .sc-drip, .sc-in, .sc-cool, .sc-whiten, .sc-drop { animation: none !important; }
   .tap:active { transform: none; opacity: .75; }
 }
