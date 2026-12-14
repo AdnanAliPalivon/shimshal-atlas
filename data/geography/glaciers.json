@@ -1,0 +1,2450 @@
+{
+  "collection": "glaciers",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-GLA-0001",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier (surge-type)",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Khurdopin Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Peer-reviewed studies (Steiner et al. 2018; Quincey & Luckman 2014) and RGI 6.0/7.0 document Khurdopin Glacier in the Shimshal Valley as a surge-type glacier that dammed lakes in 2000 and 2017.",
+      "claims": [
+        {
+          "id": "SA-GLA-0001/C1",
+          "field": "occurrence",
+          "statement": "Khurdopin Glacier is located in the Shimshal Valley, northern Pakistan; it is a surge-type glacier whose tongue has repeatedly blocked the river and formed an ice-dammed lake.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 1 (location 36 20'18\" N, 75 28'3\" E) and Sect. 3"
+            },
+            {
+              "source": "S-GEO-0503",
+              "locator": "Sect. 2, p. 572"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21665 ('Khurdopin Glacier', GLIMS ID G075492E36141N): area 189.65 km2, elevation 3326-7706 m (median 5335 m), maximum length 38258 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.3613 N, 75.4436 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21665"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0001/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.04404 (GLIMS ID G075438E36192N): area 203.336 km2, elevation 3314-7718 m (median 5391 m), maximum length 31640 m, SURGING code 3; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.04404"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        },
+        {
+          "id": "SA-GLA-0001/C4",
+          "field": "measurement",
+          "statement": "Khurdopin Glacier is approximately 41 km long and 1.5 km wide, with an elevation range from 3300 m a.s.l. in the Shimshal Valley to 7760 m a.s.l.; the lower 10 km of the tongue is heavily debris covered.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 3"
+            },
+            {
+              "source": "S-GEO-0503",
+              "locator": "Sect. 2 (41 km, 1.5 km, debris-covered lowermost 10 km)"
+            }
+          ],
+          "notes": "Measurement date not stated. Conflicts with RGI maximum length (38.3 km RGI 7.0; 31.6 km RGI 6.0), which follow different centreline methods. Steiner et al. also refer to a '25 km long main tongue'."
+        },
+        {
+          "id": "SA-GLA-0001/C5",
+          "field": "measurement",
+          "statement": "During the 2017 surge, surface velocities increased up to 5200 m/a between early 2017 and the beginning of June, falling below 200 m/a in most parts by September 2017; quiescent-phase velocities on the main tongue are below 5 m/a.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 3; Fig. 1"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C6",
+          "field": "measurement",
+          "statement": "In the 1979 surge velocities peaked in July-August 1979 at >5 km/a at a point 5-6 km from the terminus, two orders of magnitude faster than during quiescence.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0503",
+              "locator": "Sect. 2; Figs. 2-3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C7",
+          "field": "measurement",
+          "statement": "Between 2015 and 2017 the glacier surface between km 3 and km 12 rose by 50-160 m, a net volume gain of 2485x10^6 m3 (from DEM differencing).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 4"
+            }
+          ],
+          "notes": "Uncertainty value is missing in the published text."
+        },
+        {
+          "id": "SA-GLA-0001/C8",
+          "field": "history",
+          "statement": "Surges are documented since the late 1800s; the most recent surges before 2017 were in 1979 and 1999, giving a return period of about 20 years.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 1, Sect. 3"
+            },
+            {
+              "source": "S-GEO-0503",
+              "locator": "Abstract; Sect. 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C9",
+          "field": "history",
+          "statement": "Floods possibly caused by lake drainage after surges were recorded in 1901 or 1904, 1923, 1944 and 1960 (as cited from Hewitt and Liu 2010).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 3"
+            },
+            {
+              "source": "S-GEO-0508",
+              "locator": "cited by S-GEO-0502; original not seen"
+            }
+          ],
+          "notes": "Secondary citation; original paper read only as abstract."
+        },
+        {
+          "id": "SA-GLA-0001/C10",
+          "field": "history",
+          "statement": "A surge began in the mid-1970s and peaked in summer 1979; it involved the lowermost 15 km of the glacier and is documented in Landsat MSS imagery.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0503",
+              "locator": "Sect. 2; Fig. 1b-e"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C11",
+          "field": "history",
+          "statement": "In 2017 an ice-dammed lake formed in late April at the same location as the lake of 2000; it grew from ~72,000 m3 in early May to ~1x10^6 m3 a month later and peaked at ~2x10^6 m3 on 28 June 2017; drainage began around 21 July and the lake had disappeared by 5 August 2017, washing away road sections and at least one main bridge.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 5; Fig. 3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C12",
+          "field": "history",
+          "statement": "NASA Earth Observatory reported that Khurdopin began a rapid advance in October 2016, reaching roughly 20 m per day by spring 2017; a lake pooled from March 2017, shrank from about 100,000 m2 to about 40,000 m2 within a few days in late July 2017 and was completely drained by 3 August 2017.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0514",
+              "locator": "article text; Landsat 8 OLI image 13 May 2017"
+            }
+          ],
+          "notes": "Outreach article (fact-checked by L. Iturrizaga and J. Steiner); dates differ slightly from Steiner et al. 2018 (lake start March vs late April; drained 3 vs 5 August). Conflict preserved."
+        },
+        {
+          "id": "SA-GLA-0001/C13",
+          "field": "history",
+          "statement": "An analysis of Landsat imagery 1999-2017 and ground observations reported surges in 2000 and 2017, each blocking the Shimshal River, and a ~20-year surge periodicity.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0511",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Abstract only; full text not read."
+        },
+        {
+          "id": "SA-GLA-0001/C14",
+          "field": "history",
+          "statement": "A GLOF inventory study identified Khurdopin (with Kyagar) as among the most hazardous Karakoram glaciers for ice-dammed lake outbursts, with a surge cycle of c. 15-20 years and mid-2010s surge velocities higher than in the late 1990s.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0513",
+              "locator": "abstract text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C15",
+          "field": "history",
+          "statement": "Khurdopin is mapped as a surge-type glacier in a Karakoram-wide multimission satellite study (1976-2012) and appears on its 2007-2011 velocity mosaic.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0505",
+              "locator": "Fig. 3 (label Kh); Fig. 5 (label Khv)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C16",
+          "field": "cultural_significance",
+          "statement": "Sudden drainage of the Khurdopin lake has caused destruction downstream, which led to an early-warning system of bonfires along the slopes of the Shimshal Valley (as cited from Iturrizaga 2005).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 1"
+            },
+            {
+              "source": "S-GEO-0509",
+              "locator": "cited by S-GEO-0502; not seen"
+            }
+          ],
+          "notes": "Community warning practice reported through secondary citation; original not read."
+        },
+        {
+          "id": "SA-GLA-0001/C17",
+          "field": "cultural_significance",
+          "statement": "Villagers of Pasu and Shimshal set up a beacon warning system with more than 30 outposts along a 90-km span of the gorge; it has since been replaced by mobile phones with patchy coverage.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0514",
+              "locator": "article text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C18",
+          "field": "drainage",
+          "statement": "During surges the lower tongue is pushed into the valley and has blocked the Virjerab ('Vijerab') River on several occasions, forming an ice-dammed lake; earlier reports refer to ice dams blocking the Shimshal River and outbursts from 'Virjerab Lake'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 3"
+            },
+            {
+              "source": "S-GEO-0503",
+              "locator": "Sect. 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C19",
+          "field": "flow_direction",
+          "statement": "Surge features move down-glacier towards the north.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0503",
+              "locator": "Fig. 1 caption"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0001/C20",
+          "field": "name",
+          "statement": "Spelled 'Khurdopin' in peer-reviewed literature and RGI; the 2025 climbing report uses 'Khurdopin Sar' / 'Khudopin Sar' for the peak above it.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0502",
+              "locator": "title"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21665"
+            },
+            {
+              "source": "S-GEO-0535",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Khurdopin",
+            "sources": [
+              "S-GEO-0502",
+              "S-GEO-0500"
+            ],
+            "claim": "SA-GLA-0001/C20"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.3613,
+          "lon": 75.4436,
+          "precision": "approximate",
+          "claim": "SA-GLA-0001/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "South-east of Shimshal village; tongue reaches the Shimshal/Virjerab valley floor (RGI 7.0 terminus ~36.36 N, 75.44 E).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0002 Virjerab Glacier",
+          "SA-GLA-0007 Yukshin Gardan Glacier",
+          "SA-PEA-0007 Kanjut Sar",
+          "SA-PEA-0018 Khurdopin Sar"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 189.65,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0001/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 203.336,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0001/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 38258,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0001/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 31640,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0001/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 3326,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0001/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 7706,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0001/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5335,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0001/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 3314,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0001/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 7718,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0001/C3"
+          },
+          {
+            "quantity": "length",
+            "value": 41,
+            "unit": "km",
+            "date_measured": "not stated (published 2014/2018)",
+            "claim": "SA-GLA-0001/C4"
+          },
+          {
+            "quantity": "width",
+            "value": 1.5,
+            "unit": "km",
+            "date_measured": "not stated (published 2014/2018)",
+            "claim": "SA-GLA-0001/C4"
+          },
+          {
+            "quantity": "minimum elevation",
+            "value": 3300,
+            "unit": "m",
+            "date_measured": "not stated (published 2014/2018)",
+            "claim": "SA-GLA-0001/C4"
+          },
+          {
+            "quantity": "maximum elevation",
+            "value": 7760,
+            "unit": "m",
+            "date_measured": "not stated (published 2014/2018)",
+            "claim": "SA-GLA-0001/C4"
+          },
+          {
+            "quantity": "peak surface velocity (2017 surge)",
+            "value": 5200,
+            "unit": "m/a",
+            "date_measured": "2017 (early 2017 to beginning of June)",
+            "claim": "SA-GLA-0001/C5"
+          },
+          {
+            "quantity": "quiescent surface velocity (main tongue)",
+            "value": "<5",
+            "unit": "m/a",
+            "date_measured": "quiescent phase (Landsat 2000-2016)",
+            "claim": "SA-GLA-0001/C5"
+          },
+          {
+            "quantity": "peak surface velocity (1979 surge)",
+            "value": ">5",
+            "unit": "km/a",
+            "date_measured": "1979-07/1979-08",
+            "claim": "SA-GLA-0001/C6"
+          },
+          {
+            "quantity": "surface elevation gain km 3-12",
+            "value": "50-160",
+            "unit": "m",
+            "date_measured": "2015-2017",
+            "claim": "SA-GLA-0001/C7"
+          },
+          {
+            "quantity": "net volume gain",
+            "value": 2485000000.0,
+            "unit": "m3",
+            "date_measured": "2015-2017",
+            "claim": "SA-GLA-0001/C7"
+          },
+          {
+            "quantity": "ice-dammed lake volume (peak)",
+            "value": 2000000.0,
+            "unit": "m3",
+            "date_measured": "2017-06-28",
+            "claim": "SA-GLA-0001/C11"
+          },
+          {
+            "quantity": "ice-dammed lake volume",
+            "value": 72000,
+            "unit": "m3",
+            "date_measured": "2017-05 (beginning of May)",
+            "claim": "SA-GLA-0001/C11"
+          },
+          {
+            "quantity": "lake area",
+            "value": 100000,
+            "unit": "m2",
+            "date_measured": "2017-07 (late July, before drainage)",
+            "claim": "SA-GLA-0001/C12"
+          },
+          {
+            "quantity": "lake area",
+            "value": 40000,
+            "unit": "m2",
+            "date_measured": "2017-07 (late July, after partial drainage)",
+            "claim": "SA-GLA-0001/C12"
+          }
+        ],
+        "history": [
+          "SA-GLA-0001/C8",
+          "SA-GLA-0001/C9",
+          "SA-GLA-0001/C10",
+          "SA-GLA-0001/C11",
+          "SA-GLA-0001/C12",
+          "SA-GLA-0001/C13",
+          "SA-GLA-0001/C14",
+          "SA-GLA-0001/C15"
+        ],
+        "cultural_significance": [
+          "SA-GLA-0001/C16",
+          "SA-GLA-0001/C17"
+        ],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0001",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21665",
+          "rgi6": "RGI60-14.04404",
+          "glims_id_rgi7": "G075492E36141N",
+          "glims_id_rgi6": "G075438E36192N"
+        },
+        "glacier_type": "surge-type valley glacier, debris-covered tongue",
+        "flow_direction": "north (towards the Shimshal/Virjerab valley)",
+        "drainage": "Shimshal River system; tongue can dam the Virjerab River (claim SA-GLA-0001/C18)",
+        "associated_peaks": [
+          "Kanjut Sar (summit on the RGI outline boundary - derived)",
+          "Yukshin Gardan Sar",
+          "Khurdopin Sar"
+        ],
+        "satellite_scenes": [
+          "Landsat 8 OLI 2017-05-13 (S-GEO-0514)",
+          "Landsat OLI 2013-07-06 (S-GEO-0503 Fig. 1a)",
+          "Planet 2017-06-28 (S-GEO-0502 Fig. 3)"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.area (peer-reviewed, dated)",
+        "attributes.history (Iturrizaga 2005 original not read)",
+        "attributes.history (2017 surge details in Bazai et al. 2022 not read)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Key open questions: confirm the Iturrizaga (1997, 2005) and Hewitt & Liu (2010) histories from the originals; read Bazai et al. 2022 and Imran & Ahmad 2021 full texts."
+    },
+    {
+      "id": "SA-GLA-0002",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Virjerab Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "RGI 6.0/7.0 record Virjerab Glacier east of Khurdopin; climbing reports document travel up it from Shimshal; it is the river impounded by Khurdopin surges.",
+      "claims": [
+        {
+          "id": "SA-GLA-0002/C1",
+          "field": "occurrence",
+          "statement": "Virjerab Glacier is recorded in RGI 6.0 and RGI 7.0 with a terminus at about 36.34 N, 75.53 E, east of the Khurdopin terminus in the upper Shimshal valley system.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21595"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.04291"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0002/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21595 ('Virjerab Glacier', GLIMS ID G075589E36252N): area 151.48 km2, elevation 3631-6420 m (median 5180 m), maximum length 39079 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.3353 N, 75.534 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21595"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0002/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.04291 (GLIMS ID G075653E36149N): area 167.43 km2, elevation 3592-6368 m (median 5241 m), maximum length 40178 m, SURGING code 2; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.04291"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        },
+        {
+          "id": "SA-GLA-0002/C4",
+          "field": "occurrence",
+          "statement": "A 2024 expedition left Shimshal, ascended the Virjerab Glacier to its head (base camp 5,353 m on the upper east branch; Virjerab Pass c. 6,000 m) and returned down the glacier to Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0534",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0002/C5",
+          "field": "history",
+          "statement": "G. K. Cockerill surveyed the Virjerab Glacier in 1892, and C. & J. Visser surveyed its upper part in 1925 (as summarised by the Yokohama Alpine Club).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0518",
+              "locator": "survey history paragraph"
+            }
+          ],
+          "notes": "Secondary summary of survey history; originals not read."
+        },
+        {
+          "id": "SA-GLA-0002/C6",
+          "field": "history",
+          "statement": "Outbursts from 'Virjerab Lake', impounded when Khurdopin Glacier blocks the valley, have been reported since the late 19th century.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0503",
+              "locator": "Sect. 2, p. 572"
+            },
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 3 ('Vijerab River')"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0002/C7",
+          "field": "glacier_type",
+          "statement": "RGI 6.0 codes Virjerab as a probable surge-type glacier (SURGING=2) and RGI 7.0 as observed surge-type (surge_type=3); no peer-reviewed description of a Virjerab surge was read.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.04291"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21595"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0002/C8",
+          "field": "name",
+          "statement": "Spellings: 'Virjerab' (RGI; AAJ; Quincey & Luckman 2014), 'Vijerab' (Steiner et al. 2018).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21595"
+            },
+            {
+              "source": "S-GEO-0502",
+              "locator": "Sect. 3"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Vijerab",
+            "sources": [
+              "S-GEO-0502"
+            ],
+            "claim": "SA-GLA-0002/C8"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.3353,
+          "lon": 75.534,
+          "precision": "approximate",
+          "claim": "SA-GLA-0002/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "Upper Shimshal valley system, east of Khurdopin; head at Virjerab Pass towards the Sim Gang / Snow Lake side.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0001 Khurdopin Glacier",
+          "SA-PEA-0017 Virjerab Sar",
+          "SA-PEA-0018 Khurdopin Sar"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 151.48,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0002/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 167.43,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0002/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 39079,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0002/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 40178,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0002/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 3631,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0002/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 6420,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0002/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5180,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0002/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 3592,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0002/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 6368,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0002/C3"
+          },
+          {
+            "quantity": "elevation of expedition base camp on upper east branch",
+            "value": 5353,
+            "unit": "m",
+            "date_measured": "2024-07",
+            "claim": "SA-GLA-0002/C4"
+          }
+        ],
+        "history": [
+          "SA-GLA-0002/C5",
+          "SA-GLA-0002/C6"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0002",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21595",
+          "rgi6": "RGI60-14.04291",
+          "glims_id_rgi7": "G075589E36252N",
+          "glims_id_rgi6": "G075653E36149N"
+        },
+        "glacier_type": "valley glacier; surge status coded probable/observed in RGI (SA-GLA-0002/C7)",
+        "flow_direction": "north to north-west (RGI 7.0 aspect ~20 deg)",
+        "drainage": "Virjerab River -> Shimshal River; its valley is dammed when Khurdopin surges (SA-GLA-0002/C6)"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.history (surge dates)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0003",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier (surge-type)",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazghil Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "RGI 6.0/7.0 and a peer-reviewed surge inventory (Bhambri et al. 2017) document Yazghil Glacier, which terminates near Shimshal village.",
+      "claims": [
+        {
+          "id": "SA-GLA-0003/C1",
+          "field": "occurrence",
+          "statement": "Yazghil Glacier is recorded in RGI 6.0/7.0 ('Yazgil Glacier'), with a terminus at about 36.41 N, 75.40 E close to Shimshal village; NASA Earth Observatory names it among the four Shimshal Valley glaciers most prone to blocking the river.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21865"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03334"
+            },
+            {
+              "source": "S-GEO-0514",
+              "locator": "article text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0003/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21865 ('Yazgil Glacier', GLIMS ID G075270E36240N): area 115.6 km2, elevation 3187-7802 m (median 5871 m), maximum length 30476 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.4087 N, 75.3991 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21865"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0003/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.03334 (GLIMS ID G075308E36242N): area 133.753 km2, elevation 3234-7709 m (median 5910 m), maximum length 31403 m, SURGING code 0; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03334"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        },
+        {
+          "id": "SA-GLA-0003/C4",
+          "field": "history",
+          "statement": "Yazghil Glacier (inventory ID 42) shows surge peaks in 1990, 1998 and 2006, suggesting an ~8-year cycle; an implied 2014 surge had not occurred by the end of 2016. Velocities were greater in 1997-1998 than in 1989-90 and 2005-2006.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0504",
+              "locator": "Results; Fig. 3"
+            }
+          ],
+          "notes": "Conflicts with RGI 6.0 SURGING=0 (no evidence); RGI 7.0 codes it surge_type=3."
+        },
+        {
+          "id": "SA-GLA-0003/C5",
+          "field": "history",
+          "statement": "In 1974 an Austrian party reported that 'because of the rapid flow' the Yazghil could only be ascended on the friable rock slopes along its side.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0538",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0003/C6",
+          "field": "history",
+          "statement": "In June 2008 the lower Yazghil was observed to be 'significantly more broken' than in 1999, and the glacier above Parigoz meadow had disintegrated and was impassable.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0526",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0003/C7",
+          "field": "history",
+          "statement": "Yazghil appears on a 2007-2011 Karakoram velocity mosaic (label 'Ya').",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0505",
+              "locator": "Fig. 5"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0003/C8",
+          "field": "location",
+          "statement": "Expeditions reach the Yazghil Glacier two days from Shimshal village; base camp has been placed on its right moraine at 4000 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0519",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0538",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0003/C9",
+          "field": "name",
+          "statement": "Spellings: Yazghil (AAJ, HJ, Bhambri et al. 2017), Yazgil (RGI 6.0/7.0; AAJ 2003).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0504",
+              "locator": "Fig. 3"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21865"
+            },
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Yazgil",
+            "sources": [
+              "S-GEO-0500",
+              "S-GEO-0501",
+              "S-GEO-0518"
+            ],
+            "claim": "SA-GLA-0003/C9"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4087,
+          "lon": 75.3991,
+          "precision": "approximate",
+          "claim": "SA-GLA-0003/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "Flows north-east from the Hispar Muztagh crest (Kunyang Chhish - Pumari Chhish) to the Shimshal valley near Shimshal village.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0002 Kunyang Chhish",
+          "SA-PEA-0004 Pumari Chhish",
+          "SA-PEA-0005 Yazghil Dome South",
+          "SA-PEA-0008 Yukshin Gardan Sar",
+          "SA-GLA-0004 Malangutti Glacier"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 115.6,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0003/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 133.753,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0003/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 30476,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0003/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 31403,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0003/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 3187,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0003/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 7802,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0003/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5871,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0003/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 3234,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0003/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 7709,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0003/C3"
+          },
+          {
+            "quantity": "elevation of base camp on right moraine",
+            "value": 4000,
+            "unit": "m",
+            "date_measured": "1984-05-28 (year inferred)",
+            "claim": "SA-GLA-0003/C8"
+          }
+        ],
+        "history": [
+          "SA-GLA-0003/C4",
+          "SA-GLA-0003/C5",
+          "SA-GLA-0003/C6",
+          "SA-GLA-0003/C7"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0003",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21865",
+          "rgi6": "RGI60-14.03334",
+          "glims_id_rgi7": "G075270E36240N",
+          "glims_id_rgi6": "G075308E36242N"
+        },
+        "glacier_type": "surge-type valley glacier (Bhambri et al. 2017); RGI codes conflict",
+        "flow_direction": "north-east (RGI 7.0 aspect ~52 deg)",
+        "drainage": "Shimshal River (terminus near Shimshal village)",
+        "associated_peaks": [
+          "Kunyang Chhish",
+          "Pumari Chhish",
+          "Yazghil Domes",
+          "Yukshin Gardan Sar"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.history (river-blocking events)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0004",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Malangutti Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "RGI 6.0/7.0 record the glacier; a 1984 first-hand account places it a few miles west of Shimshal with its snout across the valley.",
+      "claims": [
+        {
+          "id": "SA-GLA-0004/C1",
+          "field": "occurrence",
+          "statement": "Malangutti Glacier ('Mulungutti Glacier' in RGI) lies a few miles west of Shimshal village; in September 1984 its snout had advanced right across the main valley so that travellers to Shimshal had to cross the glacier.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21842"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03893"
+            },
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0004/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21842 ('Mulungutti Glacier', GLIMS ID G075202E36377N): area 90.13 km2, elevation 2939-7806 m (median 5653 m), maximum length 23933 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.4973 N, 75.2131 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21842"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0004/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.03893 (GLIMS ID G075206E36338N): area 97.75 km2, elevation 2911-7799 m (median 5664 m), maximum length 23889 m, SURGING code 0; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03893"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        },
+        {
+          "id": "SA-GLA-0004/C4",
+          "field": "history",
+          "statement": "In September 1984 the snout of the Malangutti glacier had advanced right across the main (Shimshal) valley.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section, approach"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0004/C5",
+          "field": "structure",
+          "statement": "The glacier has three upper branches: the east branch curves up towards Yazghil Domes North and South, the central branch to the foot of Disteghil Sar's north face, and the west branch towards Malangutti Sar.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0004/C6",
+          "field": "history",
+          "statement": "Expeditions have placed base camp on the Malangutti Glacier at 3600 m (late-1980s season) and describe the glacier as 'badly convoluted', protecting the north side of Disteghil Sar.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0524",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0526",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0004/C7",
+          "field": "history",
+          "statement": "NASA Earth Observatory names 'Malungutti' among the four glaciers most prone to blocking the Shimshal River.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0514",
+              "locator": "article text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0004/C8",
+          "field": "name",
+          "statement": "Spellings: Malangutti (HJ 1986; AAJ 1986, 1989, 2009), Mulungutti (RGI 6.0/7.0), Malungutti (NASA EO 2017; AAJ 2025), Melangutti (Alpine Journal 2007).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21842"
+            },
+            {
+              "source": "S-GEO-0514",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0545",
+              "locator": "p. 308"
+            },
+            {
+              "source": "S-GEO-0536",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Mulungutti",
+            "sources": [
+              "S-GEO-0500",
+              "S-GEO-0501"
+            ],
+            "claim": "SA-GLA-0004/C8"
+          },
+          {
+            "name": "Malungutti",
+            "sources": [
+              "S-GEO-0514",
+              "S-GEO-0536"
+            ],
+            "claim": "SA-GLA-0004/C8"
+          },
+          {
+            "name": "Melangutti",
+            "sources": [
+              "S-GEO-0545"
+            ],
+            "claim": "SA-GLA-0004/C8"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4973,
+          "lon": 75.2131,
+          "precision": "approximate",
+          "claim": "SA-GLA-0004/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "West of Shimshal village; drains the north side of Distaghil Sar to the Shimshal River (SA-GLA-0004/C5).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0001 Distaghil Sar",
+          "SA-PEA-0011 Malangutti Sar",
+          "SA-PEA-0006 Yazghil Dome North",
+          "SA-PEA-0013 Shimshal Whitehorn"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 90.13,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0004/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 97.75,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0004/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 23933,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0004/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 23889,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0004/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 2939,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0004/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 7806,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0004/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5653,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0004/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 2911,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0004/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 7799,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0004/C3"
+          },
+          {
+            "quantity": "elevation of base camp on glacier",
+            "value": 3600,
+            "unit": "m",
+            "date_measured": "June (season reported in AAJ 1989)",
+            "claim": "SA-GLA-0004/C6"
+          }
+        ],
+        "history": [
+          "SA-GLA-0004/C4",
+          "SA-GLA-0004/C6",
+          "SA-GLA-0004/C7"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0004",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21842",
+          "rgi6": "RGI60-14.03893",
+          "glims_id_rgi7": "G075202E36377N",
+          "glims_id_rgi6": "G075206E36338N"
+        },
+        "glacier_type": "valley glacier; RGI 7.0 surge_type=3, RGI 6.0 SURGING=0 (conflict)",
+        "flow_direction": "north (RGI 7.0 aspect ~22 deg)",
+        "drainage": "Shimshal River",
+        "associated_peaks": [
+          "Distaghil Sar (north face)",
+          "Yazghil Domes",
+          "Malangutti Sar",
+          "Shimshal Whitehorn"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.history (dated snout positions)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0005",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Momhil Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "RGI 6.0/7.0 and Bhambri et al. 2017 document Momhil Glacier; its tongue ends in the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-GLA-0005/C1",
+          "field": "occurrence",
+          "statement": "Momhil Glacier is recorded in RGI 6.0/7.0 with a terminus at about 36.51 N, 75.05 E in the lower Shimshal valley; climbing parties approach Trivor's north side 'up the Momhil Valley' and the Momhil Glacier.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21955"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03405"
+            },
+            {
+              "source": "S-GEO-0533",
+              "locator": "text"
+            }
+          ],
+          "notes": "Drainage to the Shimshal River inferred from terminus coordinates and expedition approaches; no source states it in one sentence."
+        },
+        {
+          "id": "SA-GLA-0005/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21955 ('Momhil Glacier', GLIMS ID G075110E36318N): area 66.94 km2, elevation 2887-7730 m (median 5537 m), maximum length 29641 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.5067 N, 75.05 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21955"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0005/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.03405 (GLIMS ID G075145E36324N): area 73.262 km2, elevation 2881-7506 m (median 5630 m), maximum length 30252 m, SURGING code 0; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03405"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        },
+        {
+          "id": "SA-GLA-0005/C4",
+          "field": "history",
+          "statement": "Momhil (inventory ID 41) is listed among surge-type glaciers whose active phase did not reach the terminus.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0504",
+              "locator": "Results (surge-modified behaviour paragraph)"
+            }
+          ],
+          "notes": "Surge dates not given in the main text; Supplementary Table S1 not accessed."
+        },
+        {
+          "id": "SA-GLA-0005/C5",
+          "field": "history",
+          "statement": "The second ascent of Trivor (1991) was made by a Japanese expedition that approached up the Momhil Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0533",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.5067,
+          "lon": 75.05,
+          "precision": "approximate",
+          "claim": "SA-GLA-0005/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0009 Momhil Sar",
+          "SA-PEA-0010 Trivor",
+          "SA-PEA-0012 Bularung Sar",
+          "SA-GLA-0006 Lupghar Yaz Glacier"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 66.94,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0005/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 73.262,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0005/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 29641,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0005/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 30252,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0005/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 2887,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0005/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 7730,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0005/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5537,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0005/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 2881,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0005/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 7506,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0005/C3"
+          }
+        ],
+        "history": [
+          "SA-GLA-0005/C4",
+          "SA-GLA-0005/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0005",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21955",
+          "rgi6": "RGI60-14.03405",
+          "glims_id_rgi7": "G075110E36318N",
+          "glims_id_rgi6": "G075145E36324N"
+        },
+        "glacier_type": "valley glacier; surge-type per Bhambri et al. 2017 (RGI 6.0 SURGING=0 conflicts)",
+        "flow_direction": "north (RGI 7.0 aspect ~14 deg)",
+        "drainage": "Shimshal River (inferred)",
+        "associated_peaks": [
+          "Trivor",
+          "Momhil Sar",
+          "Bularung Sar",
+          "Distaghil Sar (west side - derived)"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.history (surge dates)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0006",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Lupghar Yaz Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from the RGI inventory (named record); in scope by terminus location, which needs confirmation.",
+      "claims": [
+        {
+          "id": "SA-GLA-0006/C1",
+          "field": "occurrence",
+          "statement": "RGI 6.0/7.0 record a 'Lupghar Yaz Glacier' descending north from the Lupghar Sar massif to a terminus at about 36.48 N, 75.02 E, immediately west of the Momhil terminus in the lower Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21947"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03869"
+            }
+          ],
+          "notes": "Existence and location from the inventory; drainage into the Shimshal River is inferred from terminus coordinates and needs confirmation from a map or local source."
+        },
+        {
+          "id": "SA-GLA-0006/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21947 ('Lupghar Yaz Glacier', GLIMS ID G075010E36381N): area 18.87 km2, elevation 3461-7065 m (median 5044 m), maximum length 15628 m, surge_type code 0; outline source date 1997-08-10; terminus point 36.4803 N, 75.0199 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21947"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0006/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.03869 (GLIMS ID G075000E36362N): area 16.951 km2, elevation 3446-7157 m (median 5175 m), maximum length 15288 m, SURGING code 0; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03869"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.4803,
+          "lon": 75.0199,
+          "precision": "approximate",
+          "claim": "SA-GLA-0006/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0014 Lupghar Sar",
+          "SA-GLA-0005 Momhil Glacier"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 18.87,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0006/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 16.951,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0006/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 15628,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0006/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 15288,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0006/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 3461,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0006/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 7065,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0006/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5044,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0006/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 3446,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0006/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 7157,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0006/C3"
+          }
+        ],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0006",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21947",
+          "rgi6": "RGI60-14.03869",
+          "glims_id_rgi7": "G075010E36381N",
+          "glims_id_rgi6": "G075000E36362N"
+        },
+        "glacier_type": "valley glacier (no surge evidence in RGI)",
+        "flow_direction": "north (RGI 7.0 aspect ~353 deg)",
+        "drainage": "presumably Shimshal River (inferred)",
+        "associated_peaks": [
+          "Lupghar Sar"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.history",
+        "attributes.drainage (confirmation)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0007",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yukshin Gardan Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Named by NASA Earth Observatory as a river-blocking Shimshal glacier; not found as a separate named RGI 7.0 outline.",
+      "claims": [
+        {
+          "id": "SA-GLA-0007/C1",
+          "field": "occurrence",
+          "statement": "NASA Earth Observatory (fact-checked by L. Iturrizaga and J. Steiner) names Yukshin Gardan, with Khurdopin, Yazghil and Malungutti, as the four Shimshal Valley glaciers most prone to blocking the river.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0514",
+              "locator": "article text"
+            }
+          ],
+          "notes": "No separately named Yukshin Gardan outline was returned by the RGI 7.0 queries (filter area >2 km2); it may be included in the Khurdopin outline - not verified."
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "Between Yazghil and Khurdopin glaciers (position not verified from a primary map).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0001 Khurdopin Glacier",
+          "SA-PEA-0008 Yukshin Gardan Sar"
+        ],
+        "measurements": [],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "general_sources": [],
+        "glacier_type": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.measurements",
+        "attributes.glacier_type",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0008",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shuwert Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Named RGI record in the Shimshal Pamir area, matching the Shuwert Glacier of a 2002 survey report.",
+      "claims": [
+        {
+          "id": "SA-GLA-0008/C1",
+          "field": "occurrence",
+          "statement": "A 'Shuwart I Yaz Glacier' is recorded in RGI 6.0/7.0 (terminus about 36.46 N, 75.71 E), and the Yokohama Alpine Club's 2002 survey of the Shimshal Pass area refers to the Shuwert Glacier and peaks of c. 6,150 m on the ridge between the East Shuijerab and Shuwert glaciers.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-12537"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03154"
+            },
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            }
+          ],
+          "notes": "Identification of the AAJ 'Shuwert Glacier' with RGI 'Shuwart I Yaz Glacier' is by name similarity and location; not stated by either source."
+        },
+        {
+          "id": "SA-GLA-0008/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-12537 ('Shuwart I Yaz Glacier', GLIMS ID G075730E36489N): area 24.92 km2, elevation 4897-6078 m (median 5571 m), maximum length 9350 m, surge_type code 3; outline source date 1997-08-10; terminus point 36.4601 N, 75.7133 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-12537"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0008/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.03154 (GLIMS ID G075730E36489N): area 23.741 km2, elevation 4858-6067 m (median 5540 m), maximum length 9364 m, SURGING code 0; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.03154"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        },
+        {
+          "id": "SA-GLA-0008/C4",
+          "field": "name",
+          "statement": "Spellings: Shuwert (AAJ 2003), Shuwart I Yaz (RGI), Shuwart-i-Yaz (Wikidata pointer).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-12537"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Shuwart I Yaz",
+            "sources": [
+              "S-GEO-0500",
+              "S-GEO-0501"
+            ],
+            "claim": "SA-GLA-0008/C4"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4601,
+          "lon": 75.7133,
+          "precision": "approximate",
+          "claim": "SA-GLA-0008/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0016 Mingligh Sar (derived proximity)"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 24.92,
+            "unit": "km2",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0008/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 23.741,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0008/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 9350,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0008/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 9364,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0008/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 4897,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0008/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 6078,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0008/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5571,
+            "unit": "m",
+            "date_measured": "1997-08-10",
+            "claim": "SA-GLA-0008/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 4858,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0008/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 6067,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0008/C3"
+          }
+        ],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0008",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-12537",
+          "rgi6": "RGI60-14.03154",
+          "glims_id_rgi7": "G075730E36489N",
+          "glims_id_rgi6": "G075730E36489N"
+        },
+        "glacier_type": "valley glacier; RGI 7.0 surge_type=3 vs RGI 6.0 SURGING=0 (conflict)",
+        "flow_direction": "north-west (RGI 7.0 aspect ~325 deg)",
+        "drainage": "not verified (Shimshal Pamir; may drain to the Shimshal or the Braldu/Shaksgam side)"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.drainage",
+        "attributes.history"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0009",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Braldu Glacier (Shaksgam side)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Context entry (Z6): RGI record of the Braldu Glacier beyond the Shimshal catchment.",
+      "claims": [
+        {
+          "id": "SA-GLA-0009/C1",
+          "field": "occurrence",
+          "statement": "RGI 6.0/7.0 record a 'Braldu Glacier' flowing north to a terminus at about 36.27 N, 75.81 E, east of the Virjerab head, on the Braldu/Shaksgam side outside the Shimshal River catchment.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21584"
+            },
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.04411"
+            }
+          ],
+          "notes": "Z6 (Braldu/Shaksgam side) - context only. Not to be confused with the Braldu River/Biafo area of Baltistan. Whether Shimshali herders use this glacier's valley was not verified."
+        },
+        {
+          "id": "SA-GLA-0009/C2",
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-21584 ('Braldu Glacier', GLIMS ID G075780E36040N): area 163.73 km2, elevation 3976-6524 m (median 5172 m), maximum length 35800 m, surge_type code 3; outline source date 2002-07-10; terminus point 36.2748 N, 75.8123 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-21584"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (elevations from COPDEM90). surge_type codes: 0 not surge-type, 1 possible, 2 probable, 3 observed (RGI 7.0 convention as understood; verify against RGI 7.0 documentation)."
+        },
+        {
+          "id": "SA-GLA-0009/C3",
+          "field": "dataset_record",
+          "statement": "RGI 6.0 record RGI60-14.04411 (GLIMS ID G075780E36040N): area 175.981 km2, elevation 3990-6461 m (median 5195 m), maximum length 35951 m, SURGING code 2; image date 1998-08-13.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0501",
+              "locator": "RGI 6.0 record RGI60-14.04411"
+            }
+          ],
+          "notes": "RGI 6.0 SURGING codes: 0 no evidence, 1 possible, 2 probable, 3 observed."
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.2748,
+          "lon": 75.8123,
+          "precision": "approximate",
+          "claim": "SA-GLA-0009/C2",
+          "note": "RGI 7.0 terminus point (termlat/termlon) used as reference location; not a surveyed point."
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0017 Virjerab Sar (summit at outline junction - derived)"
+        ],
+        "measurements": [
+          {
+            "quantity": "area (RGI 7.0)",
+            "value": 163.73,
+            "unit": "km2",
+            "date_measured": "2002-07-10",
+            "claim": "SA-GLA-0009/C2"
+          },
+          {
+            "quantity": "area (RGI 6.0)",
+            "value": 175.981,
+            "unit": "km2",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0009/C3"
+          },
+          {
+            "quantity": "maximum length (RGI 7.0)",
+            "value": 35800,
+            "unit": "m",
+            "date_measured": "2002-07-10",
+            "claim": "SA-GLA-0009/C2"
+          },
+          {
+            "quantity": "maximum length (RGI 6.0)",
+            "value": 35951,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0009/C3"
+          },
+          {
+            "quantity": "minimum elevation (RGI 7.0)",
+            "value": 3976,
+            "unit": "m",
+            "date_measured": "2002-07-10",
+            "claim": "SA-GLA-0009/C2"
+          },
+          {
+            "quantity": "maximum elevation (RGI 7.0)",
+            "value": 6524,
+            "unit": "m",
+            "date_measured": "2002-07-10",
+            "claim": "SA-GLA-0009/C2"
+          },
+          {
+            "quantity": "median elevation (RGI 7.0)",
+            "value": 5172,
+            "unit": "m",
+            "date_measured": "2002-07-10",
+            "claim": "SA-GLA-0009/C2"
+          },
+          {
+            "quantity": "minimum elevation (RGI 6.0)",
+            "value": 3990,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0009/C3"
+          },
+          {
+            "quantity": "maximum elevation (RGI 6.0)",
+            "value": 6461,
+            "unit": "m",
+            "date_measured": "1998-08-13",
+            "claim": "SA-GLA-0009/C3"
+          }
+        ],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z6",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-GLA-0009",
+        "general_sources": [],
+        "rgi_ids": {
+          "rgi7": "RGI2000-v7.0-G-14-21584",
+          "rgi6": "RGI60-14.04411",
+          "glims_id_rgi7": "G075780E36040N",
+          "glims_id_rgi6": "G075780E36040N"
+        },
+        "glacier_type": "valley glacier; probable/observed surge-type in RGI",
+        "flow_direction": "north (RGI 7.0 aspect ~22 deg)",
+        "drainage": "Braldu River -> Shaksgam (not Shimshal)"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "attributes.history",
+        "attributes.cultural_significance"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Bhambri et al. (2017) describe a surge of 'Braldu (ID 69)'; it was not verified that this is the same glacier, so the claim is not attached here."
+    },
+    {
+      "id": "SA-GLA-0010",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "East Joi-Dur Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Known from a single 2002 expedition survey report near Shimshal Pass; not matched to an RGI record.",
+      "claims": [
+        {
+          "id": "SA-GLA-0010/C1",
+          "field": "occurrence",
+          "statement": "In July 2002 the Yokohama Alpine Club followed the East Joi-Dur Glacier from base camp at Shimshal Pass; the Joi-Dur valley (named by Shimshalis but not on maps) divides 4 km from the main valley into two parallel north-flowing glaciers; the east glacier is about 8 km long, from the south icefall below a 5,930 m peak.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0010/C2",
+          "field": "name",
+          "statement": "The name Joi-Dur is not on maps; Shimshalis refer to a valley of that name.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Joi-Dur",
+            "sources": [
+              "S-GEO-0518"
+            ],
+            "claim": "SA-GLA-0010/C2"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "Near Shimshal Pass, south side of the pass valley (from expedition description; no coordinates).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [
+          {
+            "quantity": "length",
+            "value": 8,
+            "unit": "km",
+            "date_measured": "2002-07 (field estimate)",
+            "claim": "SA-GLA-0010/C1"
+          }
+        ],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null,
+        "general_sources": [],
+        "flow_direction": "north"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.area",
+        "attributes.drainage",
+        "names.wakhi",
+        "rgi_id"
+      ],
+      "needs_local_confirmation": [
+        "names.english (Joi-Dur as used by Shimshalis)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0011",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "West Joi-Dur Glacier",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Known from a single 2002 expedition survey report near Shimshal Pass; not matched to an RGI record.",
+      "claims": [
+        {
+          "id": "SA-GLA-0011/C1",
+          "field": "occurrence",
+          "statement": "In July 2002 the Yokohama Alpine Club followed the West Joi-Dur Glacier from base camp at Shimshal Pass; the Joi-Dur valley (named by Shimshalis but not on maps) divides 4 km from the main valley into two parallel north-flowing glaciers; the west glacier is about 5 km long, joined by overflow from the east glacier of Phurzin-i-Dur.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-GLA-0011/C2",
+          "field": "name",
+          "statement": "The name Joi-Dur is not on maps; Shimshalis refer to a valley of that name.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0518",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Joi-Dur",
+            "sources": [
+              "S-GEO-0518"
+            ],
+            "claim": "SA-GLA-0011/C2"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": null,
+        "location_description": "Near Shimshal Pass, south side of the pass valley (from expedition description; no coordinates).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [
+          {
+            "quantity": "length",
+            "value": 5,
+            "unit": "km",
+            "date_measured": "2002-07 (field estimate)",
+            "claim": "SA-GLA-0011/C1"
+          }
+        ],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null,
+        "general_sources": [],
+        "flow_direction": "north"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.area",
+        "attributes.drainage",
+        "names.wakhi",
+        "rgi_id"
+      ],
+      "needs_local_confirmation": [
+        "names.english (Joi-Dur as used by Shimshalis)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

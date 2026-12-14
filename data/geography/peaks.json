@@ -1,0 +1,2659 @@
+{
+  "collection": "peaks",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-PEA-0001",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Distaghil Sar",
+        "english_alt": [
+          "Disteghil Sar"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "First-hand expedition reports place Distaghil Sar's north face at the head of the Malangutti Glacier above Shimshal.",
+      "claims": [
+        {
+          "id": "SA-PEA-0001/C1",
+          "field": "occurrence",
+          "statement": "The north face/north ridge of Distaghil Sar rises at the head of the central branch of the Malangutti Glacier, west of Shimshal; expeditions have attempted it from the Malangutti and Yazghil glaciers starting at Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section"
+            },
+            {
+              "source": "S-GEO-0524",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0526",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0525",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.3258, 75.1883.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row 'Disteghil Sar' (36 19'33\"N 075 11'18\"E)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C3",
+          "field": "elevation",
+          "statement": "Elevation 7885 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Disteghil Sar"
+            },
+            {
+              "source": "S-GEO-0527",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0532",
+              "locator": "photo caption"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C4",
+          "field": "elevation",
+          "statement": "Summit height given as 25,868 ft by the first-ascent party.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0539",
+              "locator": "summit paragraph"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C5",
+          "field": "prominence",
+          "statement": "Prominence 2525 m (key saddle 5360 m).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Disteghil Sar"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C6",
+          "field": "history",
+          "statement": "First ascent 9 June 1960 by Gunther Starker and Diether Marchart of an Austrian expedition led by Wolfgang Stefan, from the Hispar (Kunyang) side.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0539",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C7",
+          "field": "history",
+          "statement": "Second ascent (Spanish, Club Muntanyenc de Terrassa) via the southeast face from the Kunyang Glacier, summit reached 31 July (year not printed; 1982 inferred).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0527",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C8",
+          "field": "history",
+          "statement": "Attempts on the north side from Shimshal: a German expedition (season reported 1989) found the approach below the north faces of Trivor and Bularung swept by ice avalanches; a Japanese team failed on the Malangutti Glacier at 4200 m; a 2008 attempt via the Yazghil side and Peak 6,247 m was abandoned. The north aspect had been reached once in three attempts, by a New Zealand expedition in which three climbers were lost.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0525",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0524",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0526",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0001/C9",
+          "field": "name",
+          "statement": "Spellings 'Disteghil Sar' (HJ 1960; AAJ; peaklist) and 'Distaghil Sar' (AAJ 1983; peaklist note B4).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0539",
+              "locator": "title"
+            },
+            {
+              "source": "S-GEO-0527",
+              "locator": "title"
+            },
+            {
+              "source": "S-GEO-0516",
+              "locator": "note B4"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [
+          {
+            "name": "Disteghil Sar",
+            "sources": [
+              "S-GEO-0539",
+              "S-GEO-0516"
+            ],
+            "claim": "SA-PEA-0001/C9"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.3258,
+          "lon": 75.1883,
+          "precision": "approximate",
+          "claim": "SA-PEA-0001/C2"
+        },
+        "elevation_m": {
+          "value": 7885,
+          "source_claim": "SA-PEA-0001/C3",
+          "date": null
+        },
+        "prominence_m": {
+          "value": 2525,
+          "claim": "SA-PEA-0001/C5"
+        },
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": "Highest peak of the Hispar Muztagh; north side drains to the Malangutti Glacier and the Shimshal valley, south side to the Kunyang/Hispar glaciers. Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Result: summit within 0.25 km of the Mulungutti, Hispar and Momhil outlines.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0004 Malangutti Glacier",
+          "SA-GLA-0005 Momhil Glacier",
+          "SA-PEA-0002 Kunyang Chhish",
+          "SA-PEA-0006 Yazghil Dome North"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0001/C6",
+          "SA-PEA-0001/C7",
+          "SA-PEA-0001/C8"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0001",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.cultural_significance"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0002",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Kunyang Chhish",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Bounding peak: expedition reports link its north ridge to the upper Yazghil Glacier; RGI outline check agrees.",
+      "claims": [
+        {
+          "id": "SA-PEA-0002/C1",
+          "field": "occurrence",
+          "statement": "Kunyang Chhish's north ridge rises from the col between the Kunyang Glacier (Hispar side) and the upper Yazghil Glacier (Shimshal side); its north summit was climbed by that ridge.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0520",
+              "locator": "text (col to the Yazghil Glacier)"
+            },
+            {
+              "source": "S-GEO-0521",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0523",
+              "locator": "text (col between Yazghil Dome and Kunyang Chhish North)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0002/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.205, 75.2075.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row 'Kunyang Chhish' (36 12'18\"N 075 12'27\"E)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0002/C3",
+          "field": "elevation",
+          "statement": "Elevation 7852 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Kunyang Chhish"
+            },
+            {
+              "source": "S-GEO-0540",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0002/C4",
+          "field": "prominence",
+          "statement": "Prominence 1765 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Kunyang Chhish"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0002/C5",
+          "field": "history",
+          "statement": "First ascent 26 August 1971 by Andrzej Zawada, Jan Stryczynski, Andrzej Heinrich and Ryszard Szafirski (Polish expedition) via the south ridge from the Pumarikish (Hispar) side.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0540",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0002/C6",
+          "field": "name",
+          "statement": "Spelled 'Khinyang Chhish' by the 1971 Polish expedition; 'Kunyang Chhish' in AAJ and peaklist.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0540",
+              "locator": "title"
+            },
+            {
+              "source": "S-GEO-0516",
+              "locator": "row"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [
+          {
+            "name": "Khinyang Chhish",
+            "sources": [
+              "S-GEO-0540"
+            ],
+            "claim": "SA-PEA-0002/C6"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.205,
+          "lon": 75.2075,
+          "precision": "approximate",
+          "claim": "SA-PEA-0002/C2"
+        },
+        "elevation_m": {
+          "value": 7852,
+          "source_claim": "SA-PEA-0002/C3",
+          "date": null
+        },
+        "prominence_m": {
+          "value": 1765,
+          "claim": "SA-PEA-0002/C4"
+        },
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": "On the Hispar-Shimshal watershed. Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Result: summit inside/at the edge of the Yazgil outline and 0.6 km from the Hispar outline.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0003 Yazghil Glacier",
+          "SA-PEA-0003 Kunyang Chhish North",
+          "SA-PEA-0004 Pumari Chhish"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0002/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0002",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0003",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "subsidiary summit",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Kunyang Chhish North",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Subsidiary summit of Kunyang Chhish on the Yazghil-Kunyang divide, documented in AAJ reports.",
+      "claims": [
+        {
+          "id": "SA-PEA-0003/C1",
+          "field": "occurrence",
+          "statement": "Kunyang Chhish North was first climbed by its north ridge from the 'north col', the col reached from the Kunyang Glacier that gives access to the upper Yazghil Glacier; a French party (season reported in AAJ 1989) camped on the col between Yazghil Dome and Kunyang Chhish North.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0521",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0520",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0523",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0003/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.2508, 75.2225.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q20190978"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0003/C3",
+          "field": "elevation",
+          "statement": "Height given as 23,321 ft (about 7108 m).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0521",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0003/C4",
+          "field": "history",
+          "statement": "First ascent 11 July (1979, inferred) by all eight members of a Hokkaido University expedition led by Kohei Echizenya.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0521",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.2508,
+          "lon": 75.2225,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0003/C2"
+        },
+        "elevation_m": {
+          "value": 7108,
+          "source_claim": "SA-PEA-0003/C3",
+          "date": null,
+          "note": "converted from 23,321 ft"
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [
+          "SA-PEA-0002 Kunyang Chhish"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0003/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0003",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "prominence_m",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0004",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Pumari Chhish",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Expedition reports show Pumari Chhish's north ridge rising from the upper Yazghil Glacier.",
+      "claims": [
+        {
+          "id": "SA-PEA-0004/C1",
+          "field": "occurrence",
+          "statement": "Pumari Chhish was first climbed by its north ridge from Camp III at the foot of the ridge on the upper Yazghil Glacier; a 1974 Austrian party approached it from Pasu up the Shimshal valley and the Yazghil Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0520",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0538",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0004/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.2111, 75.2528.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q1857756"
+            }
+          ],
+          "notes": "Pointer only; Wikipedia marks its coordinates 'citation needed'."
+        },
+        {
+          "id": "SA-PEA-0004/C3",
+          "field": "history",
+          "statement": "First ascent on 15 July (1979, inferred) by Yokoyama, Minami, Ohashi and H. Chiba of the Japan Hokkaido Alpine Association, followed on 17 July by five more members; route from the Kunyang Glacier over a col to the upper Yazghil Glacier and up the north ridge.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0520",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0004/C4",
+          "field": "history",
+          "statement": "A 1974 Austrian attempt from the Yazghil Glacier gave up two miles short of the peak on 5 August because of the broken glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0538",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0004/C5",
+          "field": "name",
+          "statement": "Also written 'Pumarikish' (Kus 1971, for the glacier; Noyce 1961).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0540",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0544",
+              "locator": "summit view paragraph"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [
+          {
+            "name": "Pumarikish",
+            "sources": [
+              "S-GEO-0540",
+              "S-GEO-0544"
+            ],
+            "claim": "SA-PEA-0004/C5"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.2111,
+          "lon": 75.2528,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0004/C2"
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0003 Yazghil Glacier",
+          "SA-PEA-0002 Kunyang Chhish"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0004/C3",
+          "SA-PEA-0004/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0004",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m (7492 m commonly quoted; no primary source read)",
+        "prominence_m",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0005",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazghil Dome South",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Expedition reports place the Yazghil Domes at the head of the Malangutti Glacier's east branch.",
+      "claims": [
+        {
+          "id": "SA-PEA-0005/C1",
+          "field": "occurrence",
+          "statement": "The east branch of the Malangutti Glacier curves up towards Yazghil Domes North and South; Yazghil Dome South is reached from the col between Yazghil Dome and Kunyang Chhish North.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section"
+            },
+            {
+              "source": "S-GEO-0523",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0005/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.30804, 75.23171.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q31786961"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0005/C3",
+          "field": "elevation",
+          "statement": "Height 7400 m (24,279 ft).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0522",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0523",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0005/C4",
+          "field": "elevation",
+          "statement": "Height of the Yazghil domes given as 7324 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0545",
+              "locator": "p. 308 caption"
+            }
+          ],
+          "notes": "Conflicts with 7400 m."
+        },
+        {
+          "id": "SA-PEA-0005/C5",
+          "field": "history",
+          "statement": "First ascent on 25 July by its southwest face by a Polish expedition (leader Ryszard Kowalewski) from the upper Kunyang Glacier; the season is inferred as 1980 from the AAJ 1981 report.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0522",
+              "locator": "text"
+            }
+          ],
+          "notes": "Some secondary sources give 1981; the report itself does not print the year."
+        },
+        {
+          "id": "SA-PEA-0005/C6",
+          "field": "history",
+          "statement": "A French attempt (season reported in AAJ 1989) reached 7250 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0523",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.30804,
+          "lon": 75.23171,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0005/C2"
+        },
+        "elevation_m": {
+          "value": 7400,
+          "source_claim": "SA-PEA-0005/C3",
+          "date": null,
+          "conflicts": [
+            "SA-PEA-0005/C4"
+          ]
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0004 Malangutti Glacier",
+          "SA-GLA-0003 Yazghil Glacier",
+          "SA-PEA-0006 Yazghil Dome North"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0005/C5",
+          "SA-PEA-0005/C6"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0005",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0006",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazghil Dome North",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Named in a 1984 first-hand account at the head of the Malangutti Glacier.",
+      "claims": [
+        {
+          "id": "SA-PEA-0006/C1",
+          "field": "occurrence",
+          "statement": "The east branch of the Malangutti Glacier curves up towards Yazghil Domes North and South.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0006/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.31281, 75.2433.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q31786952"
+            }
+          ],
+          "notes": "Pointer only."
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.31281,
+          "lon": 75.2433,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0006/C2"
+        },
+        "elevation_m": null,
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PEA-0005 Yazghil Dome South",
+          "SA-GLA-0004 Malangutti Glacier",
+          "SA-GLA-0003 Yazghil Glacier"
+        ],
+        "measurements": [],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0006",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m",
+        "prominence_m",
+        "attributes.history",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0007",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Kanjut Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "On the Shimshal-Hispar watershed according to peaklist coordinates checked against RGI 7.0 outlines; climbing history is from the Hispar side.",
+      "claims": [
+        {
+          "id": "SA-PEA-0007/C1",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.205, 75.4183.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row 'Kanjut Sar I' (36 12'18\"N 075 25'06\"E)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0007/C2",
+          "field": "occurrence",
+          "statement": "Using peaklist summit coordinates, the summit lies on the boundary between the RGI 7.0 Khurdopin Glacier and Hispar Glacier outlines, i.e. on the Shimshal-Hispar watershed.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Kanjut Sar I"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "outline proximity: Khurdopin 0.00 km, Hispar 0.01 km"
+            }
+          ],
+          "notes": "Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Steiner et al. (2018) give Khurdopin's upper elevation as 7760 m, equal to Kanjut Sar's height, consistent with this."
+        },
+        {
+          "id": "SA-PEA-0007/C3",
+          "field": "elevation",
+          "statement": "Elevation 7760 m (peaklist); 25,460 ft (AAJ 1960).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Kanjut Sar I"
+            },
+            {
+              "source": "S-GEO-0529",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0007/C4",
+          "field": "prominence",
+          "statement": "Prominence 1660 m (saddle approximate).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Kanjut Sar I; note B22"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0007/C5",
+          "field": "history",
+          "statement": "First ascent on 19 July (1959) by Camillo Pellissier of an Italian expedition led by Guido Monzino, by the southern side above a tributary of the Hispar Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0529",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.205,
+          "lon": 75.4183,
+          "precision": "approximate",
+          "claim": "SA-PEA-0007/C1"
+        },
+        "elevation_m": {
+          "value": 7760,
+          "source_claim": "SA-PEA-0007/C3",
+          "date": null
+        },
+        "prominence_m": {
+          "value": 1660,
+          "claim": "SA-PEA-0007/C4"
+        },
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0001 Khurdopin Glacier"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0007/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0007",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "attributes.history (Shimshal-side ascents)"
+      ],
+      "needs_local_confirmation": [
+        "names (reported local swap of the names Kanjut Sar / Yukshin Gardan Sar)"
+      ],
+      "merged_ids": [],
+      "notes": "Wikipedia (pointer only) reports that many Shimshalis apply the name Yukshin Gardan Sar to this peak and vice versa; no primary source seen - flagged for local confirmation."
+    },
+    {
+      "id": "SA-PEA-0008",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yukshin Gardan Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "A first-hand AAJ report documents the peak being climbed from Shimshal via the Yazghil Glacier.",
+      "claims": [
+        {
+          "id": "SA-PEA-0008/C1",
+          "field": "occurrence",
+          "statement": "The first-ascent expedition travelled from Pasu through the Shimshal valley to Shimshal village and set base camp on the Yazghil Glacier, climbing the peak from that glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0519",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0008/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.25, 75.375.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q1552106 (rounded values)"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0008/C3",
+          "field": "elevation",
+          "statement": "Height 7530 m (24,705 ft).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0519",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0008/C4",
+          "field": "history",
+          "statement": "First ascent on 26 June (1984) by Willi Bauer, Walter Bergmayr, Willi Brandecker and Reinhard Streif of a Pakistani-Austrian expedition led by Rudolf Wurzer, via the Yazghil Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0519",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.25,
+          "lon": 75.375,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0008/C2"
+        },
+        "elevation_m": {
+          "value": 7530,
+          "source_claim": "SA-PEA-0008/C3",
+          "date": null
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0003 Yazghil Glacier",
+          "SA-GLA-0007 Yukshin Gardan Glacier",
+          "SA-PEA-0007 Kanjut Sar"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0008/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0008",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [
+        "names (reported local swap of the names Kanjut Sar / Yukshin Gardan Sar)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0009",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Momhil Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Expedition report documents an attempt on its northeast ridge from the Shimshal side.",
+      "claims": [
+        {
+          "id": "SA-PEA-0009/C1",
+          "field": "occurrence",
+          "statement": "A German expedition approached up the Shimshal gorge and attempted Momhil Sar's northeast ridge, reaching 6700 m (season reported in AAJ 1989).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0525",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0009/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.3179, 75.0352.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q685488"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0009/C3",
+          "field": "elevation",
+          "statement": "Height 24,090 ft (about 7343 m).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0528",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0543",
+              "locator": "title"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0009/C4",
+          "field": "elevation",
+          "statement": "Height 7345 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0525",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0009/C5",
+          "field": "elevation",
+          "statement": "Height 7,414 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0532",
+              "locator": "photo caption (E)"
+            }
+          ],
+          "notes": "Conflicts with 7343/7345 m."
+        },
+        {
+          "id": "SA-PEA-0009/C6",
+          "field": "history",
+          "statement": "First ascent on 29 June (1964) by an Austrian (Styrian) expedition led by Hans (Hanns) Schell with Rudolf Pischinger, Horst Schindlbacher, Leo Schlommer and Rolf Widerhofer, via the south ridge from the Trivor col (Gharesa/Hispar side).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0528",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0543",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.3179,
+          "lon": 75.0352,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0009/C2"
+        },
+        "elevation_m": {
+          "value": 7343,
+          "source_claim": "SA-PEA-0009/C3",
+          "date": null,
+          "conflicts": [
+            "SA-PEA-0009/C4",
+            "SA-PEA-0009/C5"
+          ]
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0005 Momhil Glacier",
+          "SA-PEA-0010 Trivor"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0009/C6"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0009",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0010",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Trivor",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Expedition reports place Trivor's north side above the Momhil Glacier/Valley.",
+      "claims": [
+        {
+          "id": "SA-PEA-0010/C1",
+          "field": "occurrence",
+          "statement": "Trivor's north face is approached up the Momhil Valley; the 1991 second ascent approached up the Momhil Glacier; its north face lies on the Shimshal-side approach to Distaghil Sar's north face.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0533",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0525",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0010/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.2875, 75.0861.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q2344946"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0010/C3",
+          "field": "elevation",
+          "statement": "Height fixed by survey officer Sahib Shah as 25,370 ft (about 7733 m); earlier map value 25,330 ft.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0544",
+              "locator": "p. 9"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0010/C4",
+          "field": "elevation",
+          "statement": "Height 7,728 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0533",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0532",
+              "locator": "caption (F)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0010/C5",
+          "field": "history",
+          "statement": "First ascent in August 1960 by Wilfrid Noyce and Jack Sadler from the Trivor Glacier (south-west) via the col at the foot of the north-west ridge; second ascent 1991 by Atsushi Endo and Toshifumi Onuki of a Japanese expedition approaching up the Momhil Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0533",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0544",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.2875,
+          "lon": 75.0861,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0010/C2"
+        },
+        "elevation_m": {
+          "value": 7728,
+          "source_claim": "SA-PEA-0010/C4",
+          "date": null,
+          "conflicts": [
+            "SA-PEA-0010/C3"
+          ]
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0005 Momhil Glacier",
+          "SA-PEA-0009 Momhil Sar",
+          "SA-PEA-0012 Bularung Sar"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0010/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0010",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "A value of 7577 m (from a Russian 1:100,000 map) is quoted on Wikipedia; primary map not seen."
+    },
+    {
+      "id": "SA-PEA-0011",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Malangutti Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "A first-hand 1984 account places Malangutti Sar at the head of the Malangutti Glacier's west branch.",
+      "claims": [
+        {
+          "id": "SA-PEA-0011/C1",
+          "field": "occurrence",
+          "statement": "The west branch of the Malangutti Glacier curves up in an icefall towards Malangutti Sar.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "Shimshal section"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0011/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.3633, 75.1483.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q11766721 is 36.3642/75.1311; value here from Wikipedia infobox 36 21'48\"N 75 08'54\"E"
+            }
+          ],
+          "notes": "Pointer only; the two pointer values differ by ~1.5 km."
+        },
+        {
+          "id": "SA-PEA-0011/C3",
+          "field": "elevation",
+          "statement": "Height c. 7025 m (23,048 ft).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0530",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0011/C4",
+          "field": "elevation",
+          "statement": "Described in 1984 as 'a virgin 7000 m peak'.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0541",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0011/C5",
+          "field": "history",
+          "statement": "First ascent on 12 August (1985) by Tadao Sugimoto, Kengo Nakahara, Yasushi Muranaka and Ang Nima Sherpa (Japanese expedition).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0530",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0011/C6",
+          "field": "name",
+          "statement": "Also 'Mulungutti Sar' (glacier spelling in RGI).",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata label variants"
+            }
+          ],
+          "notes": "Pointer only."
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.3633,
+          "lon": 75.1483,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0011/C2"
+        },
+        "elevation_m": {
+          "value": 7025,
+          "source_claim": "SA-PEA-0011/C3",
+          "date": null
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0004 Malangutti Glacier"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0011/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0011",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "7207 m is quoted on Wikipedia (pointer only)."
+    },
+    {
+      "id": "SA-PEA-0012",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Bularung Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Expedition report places its north face on the Shimshal-side approach to Distaghil Sar.",
+      "claims": [
+        {
+          "id": "SA-PEA-0012/C1",
+          "field": "occurrence",
+          "statement": "The Shimshal-side approach to Distaghil Sar's north face passes below the north faces of Trivor and Bularung.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0525",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0012/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.3019, 75.135.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikipedia infobox 36 18'07\"N 75 08'06\"E (Wikidata Q18410939 gives 36.3000/75.1285)"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0012/C3",
+          "field": "elevation",
+          "statement": "Height 7200 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0542",
+              "locator": "note 18"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0012/C4",
+          "field": "history",
+          "statement": "First ascent by a Swiss expedition (Neuchatel Section, SAC): three members on 25 July 1990 and the remaining six three days later.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0542",
+              "locator": "note 18"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.3019,
+          "lon": 75.135,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0012/C2"
+        },
+        "elevation_m": {
+          "value": 7200,
+          "source_claim": "SA-PEA-0012/C3",
+          "date": null
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0005 Momhil Glacier (derived)",
+          "SA-PEA-0010 Trivor",
+          "SA-PEA-0001 Distaghil Sar"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0012/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0012",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0013",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Whitehorn",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Alpine Journal report documents the peak and its 1986 first ascent from the Malangutti glacier.",
+      "claims": [
+        {
+          "id": "SA-PEA-0013/C1",
+          "field": "occurrence",
+          "statement": "Shimshal Whitehorn (6303 m) was first climbed in 1986 by a party that approached via the lower Melangutti (Malangutti) glacier; it is visible from Yazghil Sar in the Shimshal region.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0545",
+              "locator": "pp. 308-309"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0013/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.36877, 75.27489.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q31786928"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0013/C3",
+          "field": "elevation",
+          "statement": "Height 6303 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0545",
+              "locator": "p. 308"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0013/C4",
+          "field": "history",
+          "statement": "First ascent 1986 by Paul Allison, Chris Clark, John Burslem, Paul Metcalfe and Dave Robbins via an ice face to the west col and the north-west ridge; Robbins died on the descent. A 2006 German party (A. and M. Robl, M. Tannheimer) made perhaps the second complete ascent to the highest point.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0545",
+              "locator": "p. 309"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.36877,
+          "lon": 75.27489,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0013/C2"
+        },
+        "elevation_m": {
+          "value": 6303,
+          "source_claim": "SA-PEA-0013/C3",
+          "date": null
+        },
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0004 Malangutti Glacier"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0013/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0013",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "range",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [
+        "names.local_alt (reported 'Adver Sar')"
+      ],
+      "merged_ids": [],
+      "notes": "The local name 'Adver Sar' appears in web pages (SummitPost) that could not be accessed; not recorded. HJ 42 informally named a c. 6400 m peak 'Shimshal Weisshorn' in 1984 - possibly the same peak, unverified."
+    },
+    {
+      "id": "SA-PEA-0014",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Lupghar Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 5,
+      "occurrence_summary": "Likely a bounding peak (north side feeds the Lupghar Yaz Glacier) but attribution rests on pointer coordinates plus an RGI overlay: Level 5.",
+      "claims": [
+        {
+          "id": "SA-PEA-0014/C1",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.3483, 75.0258.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikipedia infobox 36 20'54\"N 75 01'33\"E (Wikidata Q1632800)"
+            }
+          ],
+          "notes": "Pointer only."
+        },
+        {
+          "id": "SA-PEA-0014/C2",
+          "field": "occurrence",
+          "statement": "Using pointer coordinates, the summit lies within 0.2 km of the RGI 7.0 'Lupghar Yaz Glacier' outline, which drains north to the lower Shimshal valley, and on the Gharesa (Hispar) outline boundary.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Q1632800"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "outline proximity: Gharesa 0.00 km, Lupghar Yaz 0.16 km, Momhil 0.63 km"
+            }
+          ],
+          "notes": "Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement."
+        },
+        {
+          "id": "SA-PEA-0014/C3",
+          "field": "elevation",
+          "statement": "Lupghar Sar (central) 7,215 m; Lupghar Sar West 7,157 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0532",
+              "locator": "caption (B, C)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0014/C4",
+          "field": "elevation",
+          "statement": "Western summit 23,619 ft (about 7199 m), described in 1979 as the highest of three summits of nearly equal height.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0531",
+              "locator": "text"
+            }
+          ],
+          "notes": "Conflicts with the 2019 note that the central summit is usually quoted as highest."
+        },
+        {
+          "id": "SA-PEA-0014/C5",
+          "field": "history",
+          "statement": "Lupghar Sar West first climbed on 18 June 1979 by Hans and Sepp Gloggner via the southwest ridge from the Gharesa Glacier; the central (main) summit was first climbed in 1979 by a Japanese party (Tatsuo Nazuka, Hitoshi Shimizu and a third member printed as 'Yuichi Wanantabe'); the east summit in 1987 by Lukas Cestmir, Edi Furrer and Ruth Steinmann; first solo ascent of the west face by Hansjorg Auer on 7 July 2018 from the upper Baltbar Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0531",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0532",
+              "locator": "text and historical notes"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.3483,
+          "lon": 75.0258,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0014/C1"
+        },
+        "elevation_m": {
+          "value": 7215,
+          "source_claim": "SA-PEA-0014/C3",
+          "date": null,
+          "conflicts": [
+            "SA-PEA-0014/C4"
+          ]
+        },
+        "prominence_m": null,
+        "range": "Hispar Muztagh, Karakoram",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0006 Lupghar Yaz Glacier",
+          "SA-GLA-0005 Momhil Glacier"
+        ],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0014/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0014",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)",
+        "occurrence (primary statement of Shimshal-side drainage)"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0015",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazghil Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Named only in an Alpine Journal photo caption; position not located.",
+      "claims": [
+        {
+          "id": "SA-PEA-0015/C1",
+          "field": "occurrence",
+          "statement": "Yazghil Sar (5964 m) is described as being in the Shimshal region, with views west to the Yazghil domes and Disteghil Sar.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0545",
+              "locator": "p. 308 caption"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0015/C2",
+          "field": "elevation",
+          "statement": "Height 5964 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0545",
+              "locator": "p. 308 caption"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 5964,
+          "source_claim": "SA-PEA-0015/C2",
+          "date": null
+        },
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "history": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.history",
+        "prominence_m",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0016",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Mingligh Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Documented (AAJ 2011, Express Tribune 2011) as a peak at the Shimshal Pass used in Shimshal Mountaineering School climbs.",
+      "claims": [
+        {
+          "id": "SA-PEA-0016/C1",
+          "field": "occurrence",
+          "statement": "Mingligh Sar (6,050 m) is a previously climbed peak close to the Shimshal Pass.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0537",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0016/C2",
+          "field": "occurrence",
+          "statement": "The peak 'straddles the Shimshal Pass bordering China'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0546",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0016/C3",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.478258, 75.695325.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0517",
+              "locator": "Wikidata Q6864751 (Wikipedia value sourced to Wikimapia)"
+            }
+          ],
+          "notes": "Pointer only; lies ~0.1 km from the RGI Shuwart I Yaz outline (derived)."
+        },
+        {
+          "id": "SA-PEA-0016/C4",
+          "field": "elevation",
+          "statement": "Height 6,050 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0537",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0546",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0016/C5",
+          "field": "cultural_significance",
+          "statement": "On 3 January 2011 eight young women from Shimshal (Dur Begum, Farzana Faisal, Tokht Bika, Shakila Numa, Mera Jabeen, Gohar Nigar, Hafiza Bano, Hamida Bibi) and four instructors of the Shimshal Mountaineering School (Qudrat Ali, Shaheen Baig, Wahab Ali Shah, Rehmatullah Baig) made a winter ascent; summit temperature -38 C.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0537",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0546",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0016/C6",
+          "field": "cultural_significance",
+          "statement": "Samina Baig of Shimshal attempted a quasi-winter ascent in early December 2010 and retreated 150 m below the summit.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0537",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0546",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0016/C7",
+          "field": "cultural_significance",
+          "statement": "The Shimshal Mountaineering School was established by local instructors with their own resources; Simone Moro donated equipment and trained students in Shimshal.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0546",
+              "locator": "text"
+            }
+          ],
+          "notes": "Founding year not stated in the source."
+        },
+        {
+          "id": "SA-PEA-0016/C8",
+          "field": "name",
+          "statement": "Spellings: Mingligh Sar (AAJ 2011; Express Tribune 2011); 'Minglik Sar'/'Mingli Sar' appear in web sources (pointer only).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0537",
+              "locator": "text"
+            },
+            {
+              "source": "S-GEO-0517",
+              "locator": "Q6864751 label"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [
+          {
+            "name": "Minglik Sar / Mingli Sar",
+            "sources": [
+              "S-GEO-0517"
+            ],
+            "claim": "SA-PEA-0016/C8"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.478258,
+          "lon": 75.695325,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0016/C3"
+        },
+        "elevation_m": {
+          "value": 6050,
+          "source_claim": "SA-PEA-0016/C4",
+          "date": null
+        },
+        "prominence_m": null,
+        "range": "Shimshal Pamir (exact sub-range not stated)",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "history": [],
+        "cultural_significance": [
+          "SA-PEA-0016/C5",
+          "SA-PEA-0016/C6",
+          "SA-PEA-0016/C7"
+        ],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0016",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.history (first ascent - a 1988 Nazir Sabir ascent is claimed on Wikipedia without source)",
+        "prominence_m",
+        "names.wakhi",
+        "attributes.coordinates (primary)"
+      ],
+      "needs_local_confirmation": [
+        "names (Mingligh / Minglik / Mungarig / Lupjoi Sar)"
+      ],
+      "merged_ids": [],
+      "notes": "The Yokohama Alpine Club (AAJ 2003) climbed 'Mungarig-Sar (Lupjoi-Sar)' 6,034/6,050 m near Shimshal Pass in 2001-2002; whether this is the same peak as Mingligh Sar is unresolved."
+    },
+    {
+      "id": "SA-PEA-0017",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Virjerab Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "AAJ 2025 documents the peak at the head of the Virjerab Glacier, climbed from Shimshal.",
+      "claims": [
+        {
+          "id": "SA-PEA-0017/C1",
+          "field": "occurrence",
+          "statement": "Virjerab Sar stands at the head of the Virjerab Glacier near Virjerab Pass; it was first climbed in 2024 by a team that approached and descended via the Virjerab Glacier from Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0534",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0017/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.071133, 75.725311.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0534",
+              "locator": "text (36 4'16.08\"N 75 43'31.12\"E)"
+            }
+          ],
+          "notes": "Coordinates as printed in the AAJ report (source of fix not stated). Lies at the junction of the RGI 7.0 Braldu, Biafo and Virjerab outlines (derived)."
+        },
+        {
+          "id": "SA-PEA-0017/C3",
+          "field": "elevation",
+          "statement": "6,601 m (Russian and Japanese maps); 6,601 m / 6,635 m and 'Peak 122' (Wala map); 6,616 m by GPS on the 2024 ascent.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0534",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0017/C4",
+          "field": "history",
+          "statement": "First ascent on 9 August 2024 by Phil de-Beger, Lorenzo Heis and Aleksi Mujirishvili via the west flank and north-northwest ridge; a 2022 attempt from the south (Braldu and Sim Gang glaciers) failed.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0534",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.071133,
+          "lon": 75.725311,
+          "precision": "approximate",
+          "claim": "SA-PEA-0017/C2"
+        },
+        "elevation_m": {
+          "value": 6616,
+          "source_claim": "SA-PEA-0017/C3",
+          "date": "2024-08-09"
+        },
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0002 Virjerab Glacier",
+          "SA-GLA-0009 Braldu Glacier"
+        ],
+        "measurements": [
+          {
+            "quantity": "summit elevation (GPS)",
+            "value": 6616,
+            "unit": "m",
+            "date_measured": "2024-08-09",
+            "claim": "SA-PEA-0017/C3"
+          }
+        ],
+        "history": [
+          "SA-PEA-0017/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0017",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "range",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0018",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Khurdopin Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "AAJ 2026 documents the peak above the Khurdopin Glacier, climbed from Shimshal.",
+      "claims": [
+        {
+          "id": "SA-PEA-0018/C1",
+          "field": "occurrence",
+          "statement": "Khurdopin Sar was approached from Shimshal up the main valley and the lower Khurdopin Glacier to Shereerin (3,800 m), then up a glaciated side valley below its west face; first climbed in October 2025.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0535",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0018/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.257039, 75.559161.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0535",
+              "locator": "text (36 15'25.34\"N 75 33'32.98\"E)"
+            }
+          ],
+          "notes": "As printed in AAJ; on the RGI 7.0 Virjerab outline boundary (derived)."
+        },
+        {
+          "id": "SA-PEA-0018/C3",
+          "field": "elevation",
+          "statement": "6,310 m (Wala map), 6,477 m (Japanese/Miyamori map), 6,458 m measured with inReach on the summit.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0535",
+              "locator": "text and editor's note"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0018/C4",
+          "field": "history",
+          "statement": "First ascent 14 October 2025 by Gaetan Navarrete and Julien Priour via the south couloir and northwest ridge; earlier attempts in 2013, 2017, 2023 and 2025.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0535",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0018/C5",
+          "field": "name",
+          "statement": "Also printed 'Khudopin Sar'.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0535",
+              "locator": "photo caption"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [
+          {
+            "name": "Khudopin Sar",
+            "sources": [
+              "S-GEO-0535"
+            ],
+            "claim": "SA-PEA-0018/C5"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.257039,
+          "lon": 75.559161,
+          "precision": "approximate",
+          "claim": "SA-PEA-0018/C2"
+        },
+        "elevation_m": {
+          "value": 6458,
+          "source_claim": "SA-PEA-0018/C3",
+          "date": "2025-10-14"
+        },
+        "prominence_m": null,
+        "range": null,
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0001 Khurdopin Glacier",
+          "SA-GLA-0002 Virjerab Glacier"
+        ],
+        "measurements": [
+          {
+            "quantity": "summit elevation (inReach GPS)",
+            "value": 6458,
+            "unit": "m",
+            "date_measured": "2025-10-14",
+            "claim": "SA-PEA-0018/C3"
+          }
+        ],
+        "history": [
+          "SA-PEA-0018/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0018",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "prominence_m",
+        "range",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [
+        "place name Shereerin (spellings vary; cf. 'Shiririn' in AAJ 2003)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0019",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Karun Koh",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Ultra-prominent Ghujerab peak whose south-east glacier is reached from the Shimshal Valley at Ziarat (AAJ 2025).",
+      "claims": [
+        {
+          "id": "SA-PEA-0019/C1",
+          "field": "occurrence",
+          "statement": "Karun Koh (Ghujerab Mountains) has a Southeast Karun Glacier reached from the Shimshal Valley: a valley north of the bridge at the Shams Sar shrine at Ziarat leads towards it, and the 2024 party used the West Kuk Dur valley starting opposite the Malungutti Glacier, crossing a c. 5,000 m pass.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0536",
+              "locator": "text"
+            }
+          ],
+          "notes": "Indicates the south-east flank drains to the Shimshal Valley; the north side drains to the Ghujerab (Z6)."
+        },
+        {
+          "id": "SA-PEA-0019/C2",
+          "field": "coordinates",
+          "statement": "Summit coordinates 36.61, 75.0808.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row 'Karun Kuh' (36 36'36\"N 075 04'51\"E)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0019/C3",
+          "field": "elevation",
+          "statement": "Elevation 6977 m (corrected from an older figure of 7164 m).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Karun Kuh; note B8"
+            },
+            {
+              "source": "S-GEO-0536",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0019/C4",
+          "field": "prominence",
+          "statement": "Prominence 2240 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row Karun Kuh"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0019/C5",
+          "field": "history",
+          "statement": "In July 2024 a team (M. Gordon and others) set base camp at 4,250 m in the Southeast Karun valley and ruled out the unclimbed southeast ridge; they made first ascents of nearby Pozeve Sar (Peak 144, 5,750 m) and Shams Sar (Peak 143, 5,859 m GPS).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0536",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PEA-0019/C6",
+          "field": "name",
+          "statement": "Spelled 'Karun Kuh' (peaklist) and 'Karun Koh' (AAJ 2025).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0516",
+              "locator": "row"
+            },
+            {
+              "source": "S-GEO-0536",
+              "locator": "text"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [
+          {
+            "name": "Karun Kuh",
+            "sources": [
+              "S-GEO-0516"
+            ],
+            "claim": "SA-PEA-0019/C6"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.61,
+          "lon": 75.0808,
+          "precision": "approximate",
+          "claim": "SA-PEA-0019/C2"
+        },
+        "elevation_m": {
+          "value": 6977,
+          "source_claim": "SA-PEA-0019/C3",
+          "date": null
+        },
+        "prominence_m": {
+          "value": 2240,
+          "claim": "SA-PEA-0019/C4"
+        },
+        "range": "Ghujerab Mountains",
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "history": [
+          "SA-PEA-0019/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/peaks-glaciers.geojson#SA-PEA-0019",
+        "general_sources": []
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.history (first ascent)",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "type": "FeatureCollection",
+  "name": "peaks-glaciers",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1883,
+          36.3258
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0001",
+        "name": "Distaghil Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-PEA-0001/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2075,
+          36.205
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0002",
+        "name": "Kunyang Chhish",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-PEA-0002/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2225,
+          36.2508
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0003",
+        "name": "Kunyang Chhish North",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0003/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2528,
+          36.2111
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0004",
+        "name": "Pumari Chhish",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0004/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.23171,
+          36.30804
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0005",
+        "name": "Yazghil Dome South",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0005/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2433,
+          36.31281
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0006",
+        "name": "Yazghil Dome North",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0006/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4183,
+          36.205
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0007",
+        "name": "Kanjut Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-PEA-0007/C1",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.375,
+          36.25
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0008",
+        "name": "Yukshin Gardan Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0008/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0352,
+          36.3179
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0009",
+        "name": "Momhil Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0009/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0861,
+          36.2875
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0010",
+        "name": "Trivor",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0010/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1483,
+          36.3633
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0011",
+        "name": "Malangutti Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0011/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.135,
+          36.3019
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0012",
+        "name": "Bularung Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0012/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.27489,
+          36.36877
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0013",
+        "name": "Shimshal Whitehorn",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0013/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0258,
+          36.3483
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0014",
+        "name": "Lupghar Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 5,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0014/C1",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.695325,
+          36.478258
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0016",
+        "name": "Mingligh Sar",
+        "category": "peak",
+        "scope_zone": "Z3",
+        "evidence_level": 2,
+        "coordinate_precision": "uncertain",
+        "coordinate_claim": "SA-PEA-0016/C3",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.725311,
+          36.071133
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0017",
+        "name": "Virjerab Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-PEA-0017/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.559161,
+          36.257039
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0018",
+        "name": "Khurdopin Sar",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-PEA-0018/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0808,
+          36.61
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0019",
+        "name": "Karun Koh",
+        "category": "peak",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-PEA-0019/C2",
+        "point_meaning": "summit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4436,
+          36.3613
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0001",
+        "name": "Khurdopin Glacier",
+        "category": "glacier",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0001/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.534,
+          36.3353
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0002",
+        "name": "Virjerab Glacier",
+        "category": "glacier",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0002/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3991,
+          36.4087
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0003",
+        "name": "Yazghil Glacier",
+        "category": "glacier",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0003/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.2131,
+          36.4973
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0004",
+        "name": "Malangutti Glacier",
+        "category": "glacier",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0004/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.05,
+          36.5067
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0005",
+        "name": "Momhil Glacier",
+        "category": "glacier",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0005/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0199,
+          36.4803
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0006",
+        "name": "Lupghar Yaz Glacier",
+        "category": "glacier",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0006/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7133,
+          36.4601
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0008",
+        "name": "Shuwert Glacier",
+        "category": "glacier",
+        "scope_zone": "Z3",
+        "evidence_level": 1,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0008/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8123,
+          36.2748
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0009",
+        "name": "Braldu Glacier (Shaksgam side)",
+        "category": "glacier",
+        "scope_zone": "Z6",
+        "evidence_level": 4,
+        "coordinate_precision": "approximate",
+        "coordinate_claim": "SA-GLA-0009/C2",
+        "point_meaning": "glacier terminus point from RGI 7.0 (reference location, not an outline)"
+      }
+    }
+  ]
+}
