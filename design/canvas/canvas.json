@@ -4,7 +4,7 @@
   "v": 1,
   "at": "2026-12-14T10:49:16Z"
  },
- "title": "Shimshal Atlas — design exploration",
+ "title": "Shimshal Atlas \u2014 design exploration",
  "launch": {
   "view": "canvas"
  },
@@ -15,21 +15,21 @@
    "y": 300,
    "w": 390,
    "h": 1480,
-   "title": "A · Field Journal — Discover"
+   "title": "A \u00b7 Field Journal \u2014 Discover"
   },
   "DirB.dc.html": {
    "x": 470,
    "y": 300,
    "w": 390,
    "h": 844,
-   "title": "B · Glacial Night — Discover"
+   "title": "B \u00b7 Glacial Night \u2014 Discover"
   },
   "DirC.dc.html": {
    "x": 940,
    "y": 300,
    "w": 390,
    "h": 844,
-   "title": "C · Altitude Atlas — Discover"
+   "title": "C \u00b7 Altitude Atlas \u2014 Discover"
   },
   "Collections.dc.html": {
    "x": 0,
@@ -44,21 +44,21 @@
    "y": 1524,
    "w": 390,
    "h": 2400,
-   "title": "Species detail — Snow leopard"
+   "title": "Species detail \u2014 Snow leopard"
   },
   "Evidence.dc.html": {
    "x": 940,
    "y": 1524,
    "w": 390,
    "h": 844,
-   "title": "Credibility & sources — How we know"
+   "title": "Credibility & sources \u2014 How we know"
   },
   "MineralDetail.dc.html": {
    "x": 1410,
    "y": 1524,
    "w": 390,
    "h": 1780,
-   "title": "Mineral detail — Placer gold"
+   "title": "Mineral detail \u2014 Placer gold"
   },
   "Atlas.dc.html": {
    "x": 1880,
@@ -73,7 +73,7 @@
    "y": 1524,
    "w": 390,
    "h": 1940,
-   "title": "Geographical feature — Khurdopin (interactive compare)",
+   "title": "Geographical feature \u2014 Khurdopin (interactive compare)",
    "is_interactive": true
   },
   "Lesson.dc.html": {
@@ -81,7 +81,7 @@
    "y": 1524,
    "w": 390,
    "h": 2240,
-   "title": "Lesson — three reading levels (interactive)",
+   "title": "Lesson \u2014 three reading levels (interactive)",
    "is_interactive": true
   },
   "IdChallenge.dc.html": {
@@ -112,21 +112,21 @@
    "y": 4360,
    "w": 390,
    "h": 844,
-   "title": "Dark appearance — Species detail"
+   "title": "Dark appearance \u2014 Species detail"
   },
   "Tablet.dc.html": {
    "x": 900,
    "y": 4360,
    "w": 1180,
    "h": 820,
-   "title": "Tablet — Atlas with detail panel"
+   "title": "Tablet \u2014 Atlas with detail panel"
   },
   "IdWizard.dc.html": {
    "x": 0,
    "y": 5560,
    "w": 390,
    "h": 844,
-   "title": "Identify a bird — step by step (interactive)",
+   "title": "Identify a bird \u2014 step by step (interactive)",
    "is_interactive": true
   },
   "OfflinePack.dc.html": {
@@ -142,7 +142,7 @@
    "y": 5560,
    "w": 390,
    "h": 844,
-   "title": "Look around — name the peaks (interactive)",
+   "title": "Look around \u2014 name the peaks (interactive)",
    "is_interactive": true
   },
   "PlayHome.dc.html": {
@@ -190,7 +190,7 @@
    "y": 8000,
    "w": 390,
    "h": 844,
-   "title": "Mockup 1 · Cabinet of plates — home",
+   "title": "Mockup 1 \u00b7 Cabinet of plates \u2014 home",
    "is_interactive": false
   },
   "M1Plate.dc.html": {
@@ -198,7 +198,7 @@
    "y": 8000,
    "w": 390,
    "h": 1180,
-   "title": "Mockup 1 · A plate opened (interactive)",
+   "title": "Mockup 1 \u00b7 A plate opened (interactive)",
    "is_interactive": true
   },
   "M2Valley.dc.html": {
@@ -206,7 +206,7 @@
    "y": 8000,
    "w": 390,
    "h": 844,
-   "title": "Mockup 2 · Living valley — home (interactive)",
+   "title": "Mockup 2 \u00b7 Living valley \u2014 home (interactive)",
    "is_interactive": true
   },
   "M2Surge.dc.html": {
@@ -214,7 +214,7 @@
    "y": 8000,
    "w": 390,
    "h": 844,
-   "title": "Mockup 2 · The ice story (interactive)",
+   "title": "Mockup 2 \u00b7 The ice story (interactive)",
    "is_interactive": true
   },
   "M3Sketch.dc.html": {
@@ -222,7 +222,7 @@
    "y": 8000,
    "w": 390,
    "h": 844,
-   "title": "Mockup 3 · Sketchbook — a journal page",
+   "title": "Mockup 3 \u00b7 Sketchbook \u2014 a journal page",
    "is_interactive": false
   },
   "M3Compare.dc.html": {
@@ -230,7 +230,7 @@
    "y": 8000,
    "w": 390,
    "h": 844,
-   "title": "Mockup 3 · Which chough? (interactive)",
+   "title": "Mockup 3 \u00b7 Which chough? (interactive)",
    "is_interactive": true
   },
   "XHome.dc.html": {
@@ -238,7 +238,7 @@
    "y": 9700,
    "w": 390,
    "h": 844,
-   "title": "Mixed · Home (interactive)",
+   "title": "Mixed \u00b7 Home (interactive)",
    "is_interactive": true
   },
   "XSpecies.dc.html": {
@@ -246,7 +246,7 @@
    "y": 9700,
    "w": 390,
    "h": 1340,
-   "title": "Mixed · Species page (interactive)",
+   "title": "Mixed \u00b7 Species page (interactive)",
    "is_interactive": true
   },
   "TTheme.dc.html": {
@@ -254,7 +254,7 @@
    "y": 11560,
    "w": 1180,
    "h": 800,
-   "title": "Theme · design DNA",
+   "title": "Theme \u00b7 design DNA",
    "is_interactive": false
   },
   "THome.dc.html": {
@@ -262,7 +262,7 @@
    "y": 11560,
    "w": 390,
    "h": 844,
-   "title": "Theme · Home",
+   "title": "Theme \u00b7 Home",
    "is_interactive": false
   },
   "TBrowse.dc.html": {
@@ -270,7 +270,7 @@
    "y": 11560,
    "w": 390,
    "h": 940,
-   "title": "Theme · Browse a group (interactive)",
+   "title": "Theme \u00b7 Browse a group (interactive)",
    "is_interactive": true
   },
   "TSpecies.dc.html": {
@@ -278,7 +278,7 @@
    "y": 11560,
    "w": 390,
    "h": 1440,
-   "title": "Theme · Species page, light and dark (interactive)",
+   "title": "Theme \u00b7 Species page, light and dark (interactive)",
    "is_interactive": true
   },
   "TQuiz.dc.html": {
@@ -286,7 +286,7 @@
    "y": 11560,
    "w": 390,
    "h": 844,
-   "title": "Theme · Daily guess (interactive)",
+   "title": "Theme \u00b7 Daily guess (interactive)",
    "is_interactive": true
   },
   "FComponents.dc.html": {
@@ -294,7 +294,7 @@
    "y": 13820,
    "w": 1180,
    "h": 1180,
-   "title": "Fun · 12 components and the voice",
+   "title": "Fun \u00b7 12 components and the voice",
    "is_interactive": false
   },
   "FHome.dc.html": {
@@ -302,7 +302,7 @@
    "y": 13820,
    "w": 390,
    "h": 844,
-   "title": "Fun · Home: greeting, time chooser, met rings (interactive)",
+   "title": "Fun \u00b7 Home: greeting, time chooser, met rings (interactive)",
    "is_interactive": true
   },
   "FBrowse.dc.html": {
@@ -310,7 +310,7 @@
    "y": 13820,
    "w": 390,
    "h": 830,
-   "title": "Fun · Mammals with the valley climber (interactive)",
+   "title": "Fun \u00b7 Mammals with the valley climber (interactive)",
    "is_interactive": true
   },
   "FSpecies.dc.html": {
@@ -318,7 +318,7 @@
    "y": 13820,
    "w": 390,
    "h": 1310,
-   "title": "Fun · Species: clue dots, trust explained, size, met stamp (interactive)",
+   "title": "Fun \u00b7 Species: clue dots, trust explained, size, met stamp (interactive)",
    "is_interactive": true
   },
   "FQuiz.dc.html": {
@@ -326,7 +326,7 @@
    "y": 13820,
    "w": 390,
    "h": 844,
-   "title": "Fun · Daily guess with hint and kind feedback (interactive)",
+   "title": "Fun \u00b7 Daily guess with hint and kind feedback (interactive)",
    "is_interactive": true
   },
   "PDNA.dc.html": {
@@ -334,7 +334,7 @@
    "y": 15460,
    "w": 1280,
    "h": 900,
-   "title": "Premium · Design DNA",
+   "title": "Premium \u00b7 Design DNA",
    "is_interactive": false
   },
   "PWelcome.dc.html": {
@@ -342,7 +342,7 @@
    "y": 16460,
    "w": 390,
    "h": 844,
-   "title": "Premium · Welcome (tap Next)",
+   "title": "Premium \u00b7 Welcome (tap Next)",
    "is_interactive": true
   },
   "PHome.dc.html": {
@@ -350,7 +350,7 @@
    "y": 16460,
    "w": 390,
    "h": 1420,
-   "title": "Premium · Home",
+   "title": "Premium \u00b7 Home",
    "is_interactive": true
   },
   "PSearch.dc.html": {
@@ -358,7 +358,7 @@
    "y": 16460,
    "w": 390,
    "h": 844,
-   "title": "Premium · Search (type)",
+   "title": "Premium \u00b7 Search (type)",
    "is_interactive": true
   },
   "PBrowse.dc.html": {
@@ -366,7 +366,7 @@
    "y": 16460,
    "w": 390,
    "h": 970,
-   "title": "Premium · Group: mammals + climber",
+   "title": "Premium \u00b7 Group: mammals + climber",
    "is_interactive": true
   },
   "PSpecies.dc.html": {
@@ -374,7 +374,7 @@
    "y": 16460,
    "w": 390,
    "h": 1580,
-   "title": "Premium · Entry: snow leopard",
+   "title": "Premium \u00b7 Entry: snow leopard",
    "is_interactive": true
   },
   "PQuiz.dc.html": {
@@ -382,7 +382,7 @@
    "y": 16460,
    "w": 390,
    "h": 844,
-   "title": "Premium · Daily guess",
+   "title": "Premium \u00b7 Daily guess",
    "is_interactive": true
   },
   "PPlace.dc.html": {
@@ -390,7 +390,7 @@
    "y": 18140,
    "w": 390,
    "h": 1580,
-   "title": "Premium · Entry: Khurdopin Glacier",
+   "title": "Premium \u00b7 Entry: Khurdopin Glacier",
    "is_interactive": true
   },
   "PStone.dc.html": {
@@ -398,7 +398,7 @@
    "y": 18140,
    "w": 390,
    "h": 1220,
-   "title": "Premium · Entry: pyrite or gold",
+   "title": "Premium \u00b7 Entry: pyrite or gold",
    "is_interactive": true
   },
   "PMap.dc.html": {
@@ -406,7 +406,7 @@
    "y": 18140,
    "w": 390,
    "h": 844,
-   "title": "Premium · Map: five zones",
+   "title": "Premium \u00b7 Map: five zones",
    "is_interactive": true
   },
   "PLearn.dc.html": {
@@ -414,7 +414,7 @@
    "y": 18140,
    "w": 390,
    "h": 1170,
-   "title": "Premium · Learn: Wakhi word cards",
+   "title": "Premium \u00b7 Learn: Wakhi word cards",
    "is_interactive": true
   },
   "PFinds.dc.html": {
@@ -422,8 +422,72 @@
    "y": 18140,
    "w": 390,
    "h": 1060,
-   "title": "Premium · My finds",
+   "title": "Premium \u00b7 My finds",
    "is_interactive": false
+  },
+  "RHome.dc.html": {
+   "x": 0,
+   "y": 19900,
+   "w": 390,
+   "h": 844,
+   "title": "Row 11 \u00b7 Explore hero, animated greeting",
+   "is_interactive": true
+  },
+  "RMap.dc.html": {
+   "x": 450,
+   "y": 19900,
+   "w": 390,
+   "h": 844,
+   "title": "Row 11 \u00b7 Map in a card \u00b7 satellite (interactive)",
+   "is_interactive": true
+  },
+  "RMapLayers.dc.html": {
+   "x": 900,
+   "y": 19900,
+   "w": 390,
+   "h": 844,
+   "title": "Row 11 \u00b7 Map \u00b7 altitude rings + layers drawer",
+   "is_interactive": true
+  },
+  "RMapRelief.dc.html": {
+   "x": 1350,
+   "y": 19900,
+   "w": 390,
+   "h": 844,
+   "title": "Row 11 \u00b7 Map \u00b7 relief",
+   "is_interactive": true
+  },
+  "RPlaces.dc.html": {
+   "x": 1800,
+   "y": 19900,
+   "w": 390,
+   "h": 1180,
+   "title": "Row 11 \u00b7 Places & ice",
+   "is_interactive": true
+  },
+  "RSpecies.dc.html": {
+   "x": 2250,
+   "y": 19900,
+   "w": 390,
+   "h": 1640,
+   "title": "Row 11 \u00b7 Species, chunked with art",
+   "is_interactive": true
+  },
+  "RStory.dc.html": {
+   "x": 2700,
+   "y": 19900,
+   "w": 390,
+   "h": 1240,
+   "title": "Row 11 \u00b7 Story, illustrated, one level",
+   "is_interactive": true
+  },
+  "RMotion.dc.html": {
+   "x": 0,
+   "y": 21660,
+   "w": 1280,
+   "h": 820,
+   "title": "Row 11 \u00b7 Micro-animations",
+   "is_interactive": true
   }
  },
  "order": [
@@ -479,13 +543,21 @@
   "PStone.dc.html",
   "PMap.dc.html",
   "PLearn.dc.html",
-  "PFinds.dc.html"
+  "PFinds.dc.html",
+  "RHome.dc.html",
+  "RMap.dc.html",
+  "RMapLayers.dc.html",
+  "RMapRelief.dc.html",
+  "RPlaces.dc.html",
+  "RSpecies.dc.html",
+  "RStory.dc.html",
+  "RMotion.dc.html"
  ],
  "notes": {
   "t1": {
    "x": 0,
    "y": 0,
-   "text": "1 · Three visual directions (home)",
+   "text": "1 \u00b7 Three visual directions (home)",
    "kind": "title1",
    "maxW": 1330
   },
@@ -499,14 +571,14 @@
   "t2": {
    "x": 0,
    "y": 1264,
-   "text": "2 · Proposed direction A — key screens (tap through in Play)",
+   "text": "2 \u00b7 Proposed direction A \u2014 key screens (tap through in Play)",
    "kind": "title1",
    "maxW": 4600
   },
   "t3": {
    "x": 0,
    "y": 4100,
-   "text": "3 · Dark appearance and tablet",
+   "text": "3 \u00b7 Dark appearance and tablet",
    "kind": "title1",
    "maxW": 2080
   },
@@ -527,7 +599,7 @@
   "t4": {
    "x": 0,
    "y": 5300,
-   "text": "4 · Patterns from the Tier 1 references",
+   "text": "4 \u00b7 Patterns from the Tier 1 references",
    "kind": "title1",
    "maxW": 1800
   },
@@ -536,12 +608,12 @@
    "y": 5560,
    "w": 380,
    "fill": "green",
-   "text": "What each Tier 1 reference changed:\n• Merlin: step-by-step bird finder; offline Shimshal pack\n• Seek: the finder stops at genus or family instead of guessing\n• iNaturalist: sightings near a sensitive site are blurred too (species page)\n• Birds of the World: species page in fixed sections, with an 'About this account' footer and review date\n• swisstopo: Khurdopin 2015 and 2017 compare slider\n• PeakVisor: Look around, peaks named from the village\n• Mindat: mineral properties panel, locality path, numbered references\n• IUCN Red List: full category scale with the current one highlighted"
+   "text": "What each Tier 1 reference changed:\n\u2022 Merlin: step-by-step bird finder; offline Shimshal pack\n\u2022 Seek: the finder stops at genus or family instead of guessing\n\u2022 iNaturalist: sightings near a sensitive site are blurred too (species page)\n\u2022 Birds of the World: species page in fixed sections, with an 'About this account' footer and review date\n\u2022 swisstopo: Khurdopin 2015 and 2017 compare slider\n\u2022 PeakVisor: Look around, peaks named from the village\n\u2022 Mindat: mineral properties panel, locality path, numbered references\n\u2022 IUCN Red List: full category scale with the current one highlighted"
   },
   "t5": {
    "x": 0,
    "y": 6520,
-   "text": "5 · Exploration: warm, playful, a little addictive",
+   "text": "5 \u00b7 Exploration: warm, playful, a little addictive",
    "kind": "title1",
    "maxW": 2750
   },
@@ -550,7 +622,7 @@
    "y": 6780,
    "w": 400,
    "fill": "orange",
-   "text": "Emotional rules for this direction:\n• Greets by time and season, and says what is happening in the valley now\n• One small thing a day, never a wall of content\n• Rest days never break your trail; no guilt messages, no nagging alerts\n• Uncertainty is framed as an invitation ('Ask an elder', 'Help us find it')\n• Calm, never cute, around threatened animals; their places stay hidden\n• Celebrate finds; honour the people who share knowledge\n• Elders choose who may hear their voice (family, language team, or everyone)\n• Animations are switched off when the phone asks for reduced motion"
+   "text": "Emotional rules for this direction:\n\u2022 Greets by time and season, and says what is happening in the valley now\n\u2022 One small thing a day, never a wall of content\n\u2022 Rest days never break your trail; no guilt messages, no nagging alerts\n\u2022 Uncertainty is framed as an invitation ('Ask an elder', 'Help us find it')\n\u2022 Calm, never cute, around threatened animals; their places stay hidden\n\u2022 Celebrate finds; honour the people who share knowledge\n\u2022 Elders choose who may hear their voice (family, language team, or everyone)\n\u2022 Animations are switched off when the phone asks for reduced motion"
   },
   "n6": {
    "x": 2350,
@@ -562,7 +634,7 @@
   "t6": {
    "x": 0,
    "y": 7740,
-   "text": "6 · Three art-led mockups (new) · press Play to see the motion",
+   "text": "6 \u00b7 Three art-led mockups (new) \u00b7 press Play to see the motion",
    "kind": "title1",
    "maxW": 2750
   },
@@ -571,12 +643,12 @@
    "y": 8000,
    "w": 400,
    "fill": "purple",
-   "text": "Where the ideas come from:\n1 · Cabinet of plates: Art of Fauna's historic plates, museum cabinets, Birds of the World accounts. Real hand-coloured lithographs by John Gould and Edward Lear (1830s–1880s, public domain).\n2 · Living valley: PeakVisor's labelled peaks, Snow Fall's chaptered story, swisstopo's time travel. A hand-built illustration that changes with the time of day; the 2015–2017 surge told in four steps.\n3 · Sketchbook: Day One's journal, Merlin's compare-and-confirm, Collins's look-alike pairs. Watercolour washes, tape, pencil notes that write themselves.\n\nThe journal entry (14 Dec, the flock, 'grandmother calls them qarga') is a sample of what a reader might write."
+   "text": "Where the ideas come from:\n1 \u00b7 Cabinet of plates: Art of Fauna's historic plates, museum cabinets, Birds of the World accounts. Real hand-coloured lithographs by John Gould and Edward Lear (1830s\u20131880s, public domain).\n2 \u00b7 Living valley: PeakVisor's labelled peaks, Snow Fall's chaptered story, swisstopo's time travel. A hand-built illustration that changes with the time of day; the 2015\u20132017 surge told in four steps.\n3 \u00b7 Sketchbook: Day One's journal, Merlin's compare-and-confirm, Collins's look-alike pairs. Watercolour washes, tape, pencil notes that write themselves.\n\nThe journal entry (14 Dec, the flock, 'grandmother calls them qarga') is a sample of what a reader might write."
   },
   "t7": {
    "x": 0,
    "y": 9440,
-   "text": "7 · Mixed direction: valley + plates + sketchbook (new)",
+   "text": "7 \u00b7 Mixed direction: valley + plates + sketchbook (new)",
    "kind": "title1",
    "maxW": 2000
   },
@@ -585,12 +657,12 @@
    "y": 9700,
    "w": 420,
    "fill": "green",
-   "text": "How the three combine:\n· The living valley is the home scene. It follows the time of day and gives one true fact for that hour.\n· Plates are how species are shown: Gould's and Lear's paintings, the ink stamp and the witness list keep the evidence visible.\n· The sketchbook is your own layer: pencil field marks drawn on the plate, a 'don't mix it up' scrap, and 'I saw one' pins a page into your journal.\n\nThe surge story, the stone pages and the journal pages from row 6 slot in unchanged; the drawers link to them.\n\nSample content: '7 pages', 'page 8', the journal line."
+   "text": "How the three combine:\n\u00b7 The living valley is the home scene. It follows the time of day and gives one true fact for that hour.\n\u00b7 Plates are how species are shown: Gould's and Lear's paintings, the ink stamp and the witness list keep the evidence visible.\n\u00b7 The sketchbook is your own layer: pencil field marks drawn on the plate, a 'don't mix it up' scrap, and 'I saw one' pins a page into your journal.\n\nThe surge story, the stone pages and the journal pages from row 6 slot in unchanged; the drawers link to them.\n\nSample content: '7 pages', 'page 8', the journal line."
   },
   "t8": {
    "x": 0,
    "y": 11300,
-   "text": "8 · One theme for the whole app (new): photo first, calm paper, trust mark, altitude strip",
+   "text": "8 \u00b7 One theme for the whole app (new): photo first, calm paper, trust mark, altitude strip",
    "kind": "title1",
    "maxW": 2600
   },
@@ -599,12 +671,12 @@
    "y": 11560,
    "w": 400,
    "fill": "blue",
-   "text": "One theme, used on every screen:\n· Real photo leads, credit under it.\n· Paper background, white rounded cards.\n· One colour per group (birds blue, mammals ochre, plants green, rocks garnet, places teal).\n· Trust mark: five dots plus a plain word.\n· Altitude strip: a mountain bar showing how high it lives; the dashed line is the village.\n\nOrganised as Explore → Group → Entry, with Map, Learn and My finds as the other tabs.\n\nCounts are real (14 Dec 2026). '3 day streak' is sample user data."
+   "text": "One theme, used on every screen:\n\u00b7 Real photo leads, credit under it.\n\u00b7 Paper background, white rounded cards.\n\u00b7 One colour per group (birds blue, mammals ochre, plants green, rocks garnet, places teal).\n\u00b7 Trust mark: five dots plus a plain word.\n\u00b7 Altitude strip: a mountain bar showing how high it lives; the dashed line is the village.\n\nOrganised as Explore \u2192 Group \u2192 Entry, with Map, Learn and My finds as the other tabs.\n\nCounts are real (14 Dec 2026). '3 day streak' is sample user data."
   },
   "t9": {
    "x": 0,
    "y": 13560,
-   "text": "9 · Same theme, now fun and kind (new) · press Play and try the interactive parts",
+   "text": "9 \u00b7 Same theme, now fun and kind (new) \u00b7 press Play and try the interactive parts",
    "kind": "title1",
    "maxW": 2800
   },
@@ -613,12 +685,12 @@
    "y": 13820,
    "w": 420,
    "fill": "orange",
-   "text": "Try these:\n· Home: dismiss the welcome-back note; pick 1 minute / 5 minutes / Just looking.\n· Mammals: drag the orange dot up the valley; animals that can't live at that height fade.\n· Snow leopard: tap the orange dots on the photo, tap the trust dots, add or hide the tail, tap 'I've seen signs of one'.\n· Daily guess: pick a wrong answer first, ask for a hint, then get it right.\n\nSample user data: the name Zahra, met counts, 'No. 5', streak."
+   "text": "Try these:\n\u00b7 Home: dismiss the welcome-back note; pick 1 minute / 5 minutes / Just looking.\n\u00b7 Mammals: drag the orange dot up the valley; animals that can't live at that height fade.\n\u00b7 Snow leopard: tap the orange dots on the photo, tap the trust dots, add or hide the tail, tap 'I've seen signs of one'.\n\u00b7 Daily guess: pick a wrong answer first, ask for a hint, then get it right.\n\nSample user data: the name Zahra, met counts, 'No. 5', streak."
   },
   "t10": {
    "x": 0,
    "y": 15200,
-   "text": "10 · The full app, ultra premium (new) · press Play; most screens are interactive",
+   "text": "10 \u00b7 The full app, ultra premium (new) \u00b7 press Play; most screens are interactive",
    "kind": "title1",
    "maxW": 3000
   },
@@ -627,7 +699,7 @@
    "y": 15460,
    "w": 460,
    "fill": "purple",
-   "text": "What changed for premium:\n· Full-bleed photos with slow drift, soft vignette and fine film grain.\n· Fraunces at display sizes with tight tracking; italics for Latin and emphasis.\n· Hairline rules, layered soft shadows, frosted-glass controls over photos.\n· Brass used only for moments (stamps, streaks, clue dots).\n· Floating glass tab bar; slow spring motion.\n\nNew screens: welcome, search, a glacier, a mineral, the zone map, learn (Wakhi word cards), my finds.\n\nTry: welcome Next · search 'qarga' · climb the valley · snow leopard clue dots, trust, tail, stamp, Dark · quiz wrong then right · glacier 2015↔2017 slider and 'Light the beacons' · pyrite/gold switch · tap zones · flip Wakhi cards.\n\nSample user data: Zahra, met counts, stamps, contributions, streak."
+   "text": "What changed for premium:\n\u00b7 Full-bleed photos with slow drift, soft vignette and fine film grain.\n\u00b7 Fraunces at display sizes with tight tracking; italics for Latin and emphasis.\n\u00b7 Hairline rules, layered soft shadows, frosted-glass controls over photos.\n\u00b7 Brass used only for moments (stamps, streaks, clue dots).\n\u00b7 Floating glass tab bar; slow spring motion.\n\nNew screens: welcome, search, a glacier, a mineral, the zone map, learn (Wakhi word cards), my finds.\n\nTry: welcome Next \u00b7 search 'qarga' \u00b7 climb the valley \u00b7 snow leopard clue dots, trust, tail, stamp, Dark \u00b7 quiz wrong then right \u00b7 glacier 2015\u21942017 slider and 'Light the beacons' \u00b7 pyrite/gold switch \u00b7 tap zones \u00b7 flip Wakhi cards.\n\nSample user data: Zahra, met counts, stamps, contributions, streak."
   }
  },
  "designSystems": []

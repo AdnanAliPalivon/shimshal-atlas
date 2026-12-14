@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Row 11 · Places & ice</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(.5em) rotate(2deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes sunarc{0%{transform:rotate(-70deg)}100%{transform:rotate(70deg)}}
+@keyframes underline{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drop{0%{transform:translateY(-14px) scale(.6);opacity:0}70%{transform:translateY(2px) scale(1.05)}100%{transform:none;opacity:1}}
+@keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+@keyframes slideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes plate{0%{transform:translateX(-62px)}60%,100%{transform:translateX(0)}}
+@keyframes crumple{0%,30%{transform:scaleY(.15)}70%,100%{transform:scaleY(1)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes grow{from{width:0}}
+@keyframes tick{from{transform:rotate(-120deg)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.sheenbtn{position:relative;overflow:hidden}
+.sheenbtn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:sheen 3.2s cubic-bezier(.4,0,.2,1) 1s infinite}
+.seg{display:flex;gap:2px;padding:3px;border-radius:16px}
+.seg b{flex:1;text-align:center;font:600 12px Figtree,sans-serif;padding:7px 0;border-radius:13px;cursor:pointer;transition:all .3s}
+</style></helmet>
+<div class="p" style="width:390px;height:1180px">
+  <div style="position:relative;height:300px;overflow:hidden">
+    <img src="/_blob/bdf8727c23cef8948037a5fd49217ee1" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:settle 3s cubic-bezier(.2,.8,.2,1) both">
+    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,0) 40%,var(--bg))"></span><span class="grain"></span>
+    <div style="position:absolute;left:16px;top:54px"><a href="PHome.dc.html" aria-label="Back" class="glass" style="width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;color:var(--ink)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a></div>
+    <div style="position:absolute;left:20px;bottom:18px"><div class="lab" style="color:var(--places)">68 entries</div><div class="d" style="font-size:44px;line-height:1">Places &amp; ice</div></div>
+  </div>
+  <div style="display:flex;gap:8px;overflow:hidden;padding:4px 16px 0"><span style="flex-shrink:0;height:34px;padding:0 14px;border-radius:17px;display:flex;align-items:center;font-size:13px;font-weight:600;background:var(--ink);color:var(--bg)">All</span><span style="flex-shrink:0;height:34px;padding:0 14px;border-radius:17px;display:flex;align-items:center;font-size:13px;font-weight:600;background:var(--card);box-shadow:var(--sh)">Glaciers</span><span style="flex-shrink:0;height:34px;padding:0 14px;border-radius:17px;display:flex;align-items:center;font-size:13px;font-weight:600;background:var(--card);box-shadow:var(--sh)">Peaks</span><span style="flex-shrink:0;height:34px;padding:0 14px;border-radius:17px;display:flex;align-items:center;font-size:13px;font-weight:600;background:var(--card);box-shadow:var(--sh)">Lakes</span><span style="flex-shrink:0;height:34px;padding:0 14px;border-radius:17px;display:flex;align-items:center;font-size:13px;font-weight:600;background:var(--card);box-shadow:var(--sh)">Pastures</span><span style="flex-shrink:0;height:34px;padding:0 14px;border-radius:17px;display:flex;align-items:center;font-size:13px;font-weight:600;background:var(--card);box-shadow:var(--sh)">Passes</span></div>
+  <section style="margin-top:22px;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.00s both"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:0 20px"><span class="d" style="font-size:22px">Glaciers</span><span style="font-size:13px;color:var(--soft)">11 ›</span></div>
+    <div style="display:flex;gap:10px;overflow:hidden;padding:12px 16px 4px"><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.20s both">
+      <img src="/_blob/0242be4ed849778229b75fb71aa05f51" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Glacier</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Khurdopin</span></span></a><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.27s both">
+      <img src="/_blob/783657d8657e413a18bec6bc3b46fa81" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Glacier</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Yazghil</span></span></a><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.34s both">
+      <img src="/_blob/afeeac272838cf345ba5b232c1323eae" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Glacier</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Virjerab</span></span></a></div></section>
+  <section style="margin-top:22px;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.07s both"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:0 20px"><span class="d" style="font-size:22px">Pastures</span><span style="font-size:13px;color:var(--soft)">12 ›</span></div>
+    <div style="display:flex;gap:10px;overflow:hidden;padding:12px 16px 4px"><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.20s both">
+      <img src="/_blob/b64bb19469c7ba259df842b3557c927f" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span><span class="glass" style="position:absolute;left:8px;top:8px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:10px;color:var(--ink)">Satellite</span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Pasture</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Zardgarben</span></span></a><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.27s both">
+      <img src="/_blob/80f8a8a07b38917ffe09e8bfe28c1a5a" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span><span class="glass" style="position:absolute;left:8px;top:8px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:10px;color:var(--ink)">Satellite</span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Settlement</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Shuijerab</span></span></a><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.34s both">
+      <img src="/_blob/5a6fb00532784caff9b7906657894418" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Summer pasture</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Shimshal Pamir</span></span></a></div></section>
+  <section style="margin-top:22px;animation:up .9s cubic-bezier(.2,.8,.2,1) 0.14s both"><div style="display:flex;justify-content:space-between;align-items:baseline;padding:0 20px"><span class="d" style="font-size:22px">Lakes &amp; rivers</span><span style="font-size:13px;color:var(--soft)">9 ›</span></div>
+    <div style="display:flex;gap:10px;overflow:hidden;padding:12px 16px 4px"><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:230px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.20s both">
+      <img src="/_blob/69332c95824f86af12213c982bb8470e" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span><span class="glass" style="position:absolute;left:8px;top:8px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:10px;color:var(--ink)">Satellite</span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">Lake</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Shimshal Pass lakes</span></span></a><a href="PPlace.dc.html" class="tap" style="flex-shrink:0;position:relative;width:150px;height:196px;border-radius:22px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.27s both">
+      <img src="/_blob/73fe47e1fdd3d2c6af883e0a85f77df7" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72))"></span><span class="glass" style="position:absolute;left:8px;top:8px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:10px;color:var(--ink)">Satellite</span>
+      <span style="position:absolute;left:12px;right:10px;bottom:10px"><span class="lab" style="font-size:9px;opacity:.85">River</span><span class="d" style="display:block;font-size:19px;line-height:1.05;margin-top:3px">Pamir-i-Tang</span></span></a></div></section>
+  <p style="font-size:12px;color:var(--soft);margin:18px 20px 0;line-height:1.5">Places without a photo show their satellite view instead (Sentinel-2 cloudless 2016, EOX). Tap a row title to see all of them.</p>
+  <nav aria-label="Main" class="glass" style="position:absolute;left:16px;right:16px;top:1088px;height:64px;border-radius:32px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px -10px rgba(19,24,25,.3)"><a href="PHome.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--ink)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"></path></svg>Explore</a><a href="PMap.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg>Map</a><a href="PLearn.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M6 10v6c3 3 9 3 12 0v-6"></path></svg>Learn</a><a href="PFinds.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"></path></svg>My finds</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

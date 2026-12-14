@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Row 11 · Micro-animations</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(.5em) rotate(2deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes sunarc{0%{transform:rotate(-70deg)}100%{transform:rotate(70deg)}}
+@keyframes underline{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drop{0%{transform:translateY(-14px) scale(.6);opacity:0}70%{transform:translateY(2px) scale(1.05)}100%{transform:none;opacity:1}}
+@keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+@keyframes slideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes plate{0%{transform:translateX(-62px)}60%,100%{transform:translateX(0)}}
+@keyframes crumple{0%,30%{transform:scaleY(.15)}70%,100%{transform:scaleY(1)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes grow{from{width:0}}
+@keyframes tick{from{transform:rotate(-120deg)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.sheenbtn{position:relative;overflow:hidden}
+.sheenbtn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:sheen 3.2s cubic-bezier(.4,0,.2,1) 1s infinite}
+.seg{display:flex;gap:2px;padding:3px;border-radius:16px}
+.seg b{flex:1;text-align:center;font:600 12px Figtree,sans-serif;padding:7px 0;border-radius:13px;cursor:pointer;transition:all .3s}
+</style></helmet>
+<div class="p" style="width:1280px;height:820px;padding:48px 56px;box-sizing:border-box">
+  <div class="lab" style="color:var(--goldText)">Micro-animations · used across the app</div>
+  <div class="d" style="font-size:46px;margin-top:10px">Small things that move</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px">
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><div class="sheenbtn" style="width:200px;height:50px;border-radius:25px;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:600;animation:pulse 2.4s ease-out infinite">I’ve met one</div></div><div><div style="font-weight:600;font-size:15px">“I’ve met one”</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">A light sweeps across every few seconds; a gold ring pulses twice on arrival.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><div style="width:74px;height:74px;border-radius:37px;border:2px solid var(--goldText);color:var(--goldText);display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 10px Figtree;letter-spacing:.1em;animation:stamp 1.2s cubic-bezier(.2,.8,.2,1) infinite alternate">MET<span class="d" style="font-size:20px;letter-spacing:0">No. 7</span></div></div><div><div style="font-weight:600;font-size:15px">Met stamp</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">Stamps down with a slight overshoot and gold confetti.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><svg width="34" height="34" viewBox="0 0 24 24" style="animation:pop 1.2s cubic-bezier(.2,.8,.2,1) infinite alternate"><path d="M6 3h12v18l-6-4-6 4z" fill="var(--goldText)"></path></svg></div><div><div style="font-weight:600;font-size:15px">Save</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">The bookmark fills and pops.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><span style="display:flex;gap:6px"><span style="width:10px;height:10px;border-radius:5px;background:var(--juniper);animation:pop .5s cubic-bezier(.2,.8,.2,1) 0.00s infinite alternate"></span><span style="width:10px;height:10px;border-radius:5px;background:var(--juniper);animation:pop .5s cubic-bezier(.2,.8,.2,1) 0.15s infinite alternate"></span><span style="width:10px;height:10px;border-radius:5px;background:var(--juniper);animation:pop .5s cubic-bezier(.2,.8,.2,1) 0.30s infinite alternate"></span><span style="width:10px;height:10px;border-radius:5px;background:var(--juniper);animation:pop .5s cubic-bezier(.2,.8,.2,1) 0.45s infinite alternate"></span><span style="width:10px;height:10px;border-radius:5px;background:var(--juniper);animation:pop .5s cubic-bezier(.2,.8,.2,1) 0.60s infinite alternate"></span></span></div><div><div style="font-weight:600;font-size:15px">Trust dots</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">Dots fill one by one when a page opens.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><span style="position:relative;width:16px;height:16px"><span style="position:absolute;inset:0;border-radius:8px;background:#A8D672;animation:ping 1.6s ease-out infinite"></span><span style="position:absolute;inset:0;border-radius:8px;background:#A8D672;box-shadow:0 0 0 2px #fff;animation:drop .6s cubic-bezier(.2,.8,.2,1) infinite alternate"></span></span></div><div><div style="font-weight:600;font-size:15px">Map pins</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">Pins drop in one after another; the chosen one gets a soft ping.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><span style="display:flex;gap:8px"><span style="width:44px;height:56px;border-radius:12px;background:var(--card);box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.00s infinite alternate"></span><span style="width:44px;height:56px;border-radius:12px;background:var(--card);box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.12s infinite alternate"></span><span style="width:44px;height:56px;border-radius:12px;background:var(--card);box-shadow:var(--sh);animation:up .9s cubic-bezier(.2,.8,.2,1) 0.24s infinite alternate"></span></span></div><div><div style="font-weight:600;font-size:15px">Cards</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">Press shrinks slightly; lists rise in, a beat apart.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.8" style="animation:bob 1.2s ease-in-out infinite"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg></div><div><div style="font-weight:600;font-size:15px">Tab bar</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">The chosen tab’s icon bobs once and its label brightens.</div></div></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:12px"><div style="height:96px;display:flex;align-items:center;justify-content:center;border-radius:16px;background:var(--mist)"><div style="width:160px;height:8px;border-radius:4px;background:var(--hair);overflow:hidden"><span style="display:block;height:100%;width:70%;background:var(--gold);animation:grow 1.6s cubic-bezier(.2,.8,.2,1) infinite alternate"></span></div></div><div><div style="font-weight:600;font-size:15px">Numbers</div><div style="font-size:12.5px;color:var(--soft);line-height:1.4;margin-top:3px">Counts and gauges fill from zero when they come into view.</div></div></div>
+  </div>
+  <p style="font-size:13px;color:var(--soft);margin-top:20px">All motion stops for people who turn on “Reduce motion” on their phone.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":820}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

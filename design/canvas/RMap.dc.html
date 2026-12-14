@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Row 11 · Map in a card (satellite)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..500,0..100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.p{--bg:#F4F1EA;--card:#FFFFFF;--ink:#131819;--soft:#5B6260;--hair:rgba(19,24,25,.10);--juniper:#1F4A3D;--gold:#B9864F;--goldText:#8C5A23;--mist:#ECEFEA;--glass:rgba(255,255,255,.62);
+ --birds:#2B6488;--mammals:#8E5718;--plants:#356B40;--rocks:#8A3449;--places:#1F6673;--reptiles:#5F5D1A;
+ --sh:0 1px 1px rgba(19,24,25,.04),0 2px 4px rgba(19,24,25,.04),0 18px 40px -16px rgba(19,24,25,.22);
+ background:var(--bg);color:var(--ink);font-family:Figtree,system-ui,sans-serif;font-feature-settings:'tnum' 1;position:relative;overflow:hidden;-webkit-font-smoothing:antialiased}
+.p.dark{--bg:#0C100F;--card:#151B1A;--ink:#EEF0EC;--soft:#A3ACA8;--hair:rgba(238,240,236,.10);--juniper:#8CC8B0;--gold:#D8A877;--goldText:#E3B98C;--mist:#1A2321;--glass:rgba(21,27,26,.62);
+ --birds:#8CC0E2;--mammals:#E2AE70;--plants:#93CD99;--rocks:#E897AB;--places:#7FC8D4;--reptiles:#CFCB7A;--sh:0 1px 0 rgba(255,255,255,.04) inset,0 18px 40px -16px rgba(0,0,0,.7)}
+.d{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 30,'opsz' 144;font-weight:400;letter-spacing:-0.025em}
+.di{font-family:Fraunces,Georgia,serif;font-style:italic;font-variation-settings:'SOFT' 50,'opsz' 96;font-weight:350}
+.lab{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.card{background:var(--card);border-radius:24px;box-shadow:var(--sh)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.45)}
+.hair{height:1px;background:var(--hair)}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Cg fill='none' stroke='%231F4A3D' stroke-opacity='.10' stroke-width='.8'%3E%3Cpath d='M-10 150 C50 110 100 160 160 125 S260 75 320 110'/%3E%3Cpath d='M-10 125 C50 85 100 135 160 100 S260 50 320 85'/%3E%3Cpath d='M-10 100 C50 60 100 110 160 75 S260 25 320 60'/%3E%3Cpath d='M-10 175 C50 135 100 185 160 150 S260 100 320 135'/%3E%3Cpath d='M-10 75 C50 35 100 85 160 50 S260 0 320 35'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .35s cubic-bezier(.2,.8,.2,1)}.tap:active{transform:scale(.975)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1.0)}}
+@keyframes drift{from{transform:scale(1.06) translate(0,0)}to{transform:scale(1.14) translate(-2%,-1%)}}
+@keyframes pop{0%{transform:scale(.7);opacity:0}70%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.94) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes sheen{0%{transform:translateX(-120%) skewX(-18deg)}55%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,134,79,.6)}100%{box-shadow:0 0 0 16px rgba(185,134,79,0)}}
+@keyframes wiggle{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fill{from{width:0}}
+g.unlit .bc{opacity:.12}
+g.lit .bc{opacity:1;animation:flicker 1.4s ease-in-out var(--d) infinite;transform-box:fill-box;transform-origin:center}
+@keyframes flicker{0%,100%{opacity:.85;transform:scale(1)}40%{opacity:1;transform:scale(1.12)}70%{opacity:.7;transform:scale(.95)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:var(--hair)}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:15px;background:var(--card);border:1px solid var(--hair);box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:grab}
+input.search{width:100%;height:52px;border:0;border-radius:18px;padding:0 16px 0 46px;font:500 17px Figtree,sans-serif;color:var(--ink);background:var(--card);box-shadow:var(--sh);outline:none;box-sizing:border-box}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(.5em) rotate(2deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes sunarc{0%{transform:rotate(-70deg)}100%{transform:rotate(70deg)}}
+@keyframes underline{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes drop{0%{transform:translateY(-14px) scale(.6);opacity:0}70%{transform:translateY(2px) scale(1.05)}100%{transform:none;opacity:1}}
+@keyframes ping{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+@keyframes slideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes plate{0%{transform:translateX(-62px)}60%,100%{transform:translateX(0)}}
+@keyframes crumple{0%,30%{transform:scaleY(.15)}70%,100%{transform:scaleY(1)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes grow{from{width:0}}
+@keyframes tick{from{transform:rotate(-120deg)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+.sheenbtn{position:relative;overflow:hidden}
+.sheenbtn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:sheen 3.2s cubic-bezier(.4,0,.2,1) 1s infinite}
+.seg{display:flex;gap:2px;padding:3px;border-radius:16px}
+.seg b{flex:1;text-align:center;font:600 12px Figtree,sans-serif;padding:7px 0;border-radius:13px;cursor:pointer;transition:all .3s}
+</style></helmet>
+<div class="p" style="width:390px;height:844px">
+  <header style="padding:54px 16px 0;display:flex;align-items:center;gap:12px">
+    <a href="PHome.dc.html" aria-label="Back" class="" style="background:var(--card);box-shadow:var(--sh);width:44px;height:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;color:var(--ink)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div style="flex:1"><div class="lab" style="color:var(--soft)">Shimshal</div><div class="d" style="font-size:30px;line-height:1;margin-top:3px">Map</div></div>
+    <button onClick="{{toggleDrawer}}" class="tap" style="{{layersBtn}}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z M3 13l9 5 9-5"></path></svg>Layers<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="{{chev}}" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
+  </header>
+  <div style="position:relative;margin:14px 16px 0;height:440px;border-radius:28px;overflow:hidden;box-shadow:var(--sh);background:#1b2224">
+    <img src="{{viewImg}}" alt="Map of Shimshal" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s">
+    <sc-if value="{{showZones}}"><sc-for list="{{zones}}" as="z" hint-placeholder-count="5"><span style="{{z.style}}">{{z.name}}</span></sc-for></sc-if>
+    <sc-for list="{{pins}}" as="p" hint-placeholder-count="12"><button onClick="{{p.pick}}" aria-label="{{p.n}}" style="{{p.style}}"><span style="{{p.dot}}"></span></button></sc-for>
+    <div class="seg glass" style="position:absolute;left:12px;right:12px;top:12px;box-shadow:0 6px 18px rgba(0,0,0,.18)">
+      <sc-for list="{{views}}" as="v" hint-placeholder-count="3"><b onClick="{{v.pick}}" style="{{v.style}}">{{v.label}}</b></sc-for>
+    </div>
+    <sc-if value="{{altLegend}}"><div class="glass" style="position:absolute;left:12px;bottom:12px;border-radius:14px;padding:8px 10px;font-size:10px;font-weight:600;display:flex;gap:6px;align-items:center">
+      <span style="width:84px;height:8px;border-radius:4px;background:linear-gradient(90deg,#CEB080,#DEC492,#AAB896,#80988C,#96AAB6,#C6D4E0,#FFFFFF)"></span><span>2,300 → 7,800 m · a ring every 500 m</span></div></sc-if>
+    <span style="position:absolute;right:10px;bottom:8px;font-size:8.5px;color:#fff;opacity:.8;text-shadow:0 1px 3px rgba(0,0,0,.6)">{{attr}}</span>
+    <sc-if value="{{drawer}}"><div class="glass" style="position:absolute;right:12px;top:58px;width:220px;border-radius:22px;padding:8px;box-shadow:0 18px 40px -12px rgba(0,0,0,.45);animation:slideIn .35s cubic-bezier(.2,.8,.2,1) both">
+      <div class="lab" style="color:var(--soft);padding:8px 10px 4px">Show on the map</div>
+      <sc-for list="{{layers}}" as="l" hint-placeholder-count="9"><button onClick="{{l.toggle}}" style="display:flex;align-items:center;gap:10px;width:100%;height:42px;border:0;background:none;padding:0 10px;font:500 14px Figtree,sans-serif;color:var(--ink);cursor:pointer;border-radius:12px"><span style="{{l.sw}}"></span><span style="flex:1;text-align:left">{{l.label}}</span><span style="{{l.tog}}"><span style="{{l.knob}}"></span></span></button></sc-for>
+    </div></sc-if>
+  </div>
+  <sc-if value="{{cur}}"><a href="PPlace.dc.html" class="card tap" style="display:flex;align-items:center;gap:12px;margin:12px 16px 0;padding:10px 12px 10px 10px;text-decoration:none;color:var(--ink);animation:slideIn .35s cubic-bezier(.2,.8,.2,1) both">
+    <img src="{{cur.img}}" alt="" style="width:58px;height:58px;border-radius:16px;object-fit:cover;flex-shrink:0">
+    <span style="flex:1;min-width:0"><span class="lab" style="color:var(--soft);font-size:10px">{{cur.kind}}</span><span class="d" style="display:block;font-size:20px;line-height:1.1;margin-top:2px">{{cur.n}}</span><span style="display:block;margin-top:3px"><span style="display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.02em;color:var(--juniper)"><span style="display:inline-flex;gap:3px" aria-hidden="true"><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span><span style="width:5px;height:5px;border-radius:3px;background:var(--juniper)"></span></span>Confirmed</span></span></span>
+    <span style="height:38px;padding:0 16px;border-radius:19px;background:var(--ink);color:var(--bg);display:flex;align-items:center;font-weight:600;font-size:13px">Open</span>
+  </a></sc-if>
+  <p style="font-size:11px;color:var(--soft);margin:10px 22px 0;line-height:1.4">Tap a pin. Dashed rings mean the sources give the position only roughly.</p>
+  <nav aria-label="Main" class="glass" style="position:absolute;left:16px;right:16px;top:752px;height:64px;border-radius:32px;display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 12px 30px -10px rgba(19,24,25,.3)"><a href="PHome.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"></path></svg>Explore</a><a href="PMap.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--ink)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg>Map</a><a href="PLearn.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M6 10v6c3 3 9 3 12 0v-6"></path></svg>Learn</a><a href="PFinds.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.5-7 10-7 10z"></path></svg>My finds</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { view: "sat", drawer: false, pick: "SA-PAS-0004", on: {valley:1,glacier:1,peak:1,pasture:1,settlement:1,lake:1,pass:1,zones:0,fault:0} }; }
+  renderVals() {
+    const PINS = [{"n": "Khurdopin Glacier", "c": "glacier", "L": null, "x": 231.5, "y": 186.0, "id": "SA-GLA-0001", "p": "approximate"}, {"n": "Virjerab Glacier", "c": "glacier", "L": null, "x": 276.2, "y": 202.0, "id": "SA-GLA-0002", "p": "approximate"}, {"n": "Yazghil Glacier", "c": "glacier", "L": null, "x": 209.5, "y": 156.9, "id": "SA-GLA-0003", "p": "approximate"}, {"n": "Malangutti Glacier", "c": "glacier", "L": null, "x": 117.4, "y": 102.3, "id": "SA-GLA-0004", "p": "approximate"}, {"n": "Momhil Glacier", "c": "glacier", "L": null, "x": 36.7, "y": 96.6, "id": "SA-GLA-0005", "p": "approximate"}, {"n": "Lupghar Yaz Glacier", "c": "glacier", "L": null, "x": 21.8, "y": 112.8, "id": "SA-GLA-0006", "p": "approximate"}, {"n": "Shimshal Pass lakes (Shimshal Pamir lakes)", "c": "lake", "L": null, "x": 351.4, "y": 137.9, "id": "SA-LAK-0001", "p": "approximate"}, {"n": "Khurdopin glacier-dammed lake", "c": "lake", "L": null, "x": 243.3, "y": 200.2, "id": "SA-LAK-0002", "p": "uncertain"}, {"n": "Shimshal Pass", "c": "pass", "L": null, "x": 352.3, "y": 141.2, "id": "SA-PSS-0001", "p": "approximate"}, {"n": "Boesam Pass", "c": "pass", "L": null, "x": 180.9, "y": 73.0, "id": "SA-PSS-0005", "p": "approximate"}, {"n": "Zardgarben", "c": "pasture", "L": null, "x": 191.6, "y": 117.6, "id": "SA-PAS-0004", "p": "approximate"}, {"n": "Malangutti", "c": "pasture", "L": null, "x": 108.4, "y": 104.4, "id": "SA-PAS-0005", "p": "approximate"}, {"n": "Distaghil Sar", "c": "peak", "L": null, "x": 105.1, "y": 207.8, "id": "SA-PEA-0001", "p": "approximate"}, {"n": "Kunyang Chhish", "c": "peak", "L": null, "x": 114.6, "y": 282.0, "id": "SA-PEA-0002", "p": "approximate"}, {"n": "Kunyang Chhish North", "c": "peak", "L": null, "x": 122.1, "y": 253.9, "id": "SA-PEA-0003", "p": "uncertain"}, {"n": "Pumari Chhish", "c": "peak", "L": null, "x": 137.1, "y": 278.3, "id": "SA-PEA-0004", "p": "uncertain"}, {"n": "Yazghil Dome South", "c": "peak", "L": null, "x": 126.6, "y": 218.7, "id": "SA-PEA-0005", "p": "uncertain"}, {"n": "Yazghil Dome North", "c": "peak", "L": null, "x": 132.3, "y": 215.8, "id": "SA-PEA-0006", "p": "uncertain"}, {"n": "Kanjut Sar", "c": "peak", "L": null, "x": 219.0, "y": 282.0, "id": "SA-PEA-0007", "p": "approximate"}, {"n": "Yukshin Gardan Sar", "c": "peak", "L": null, "x": 197.5, "y": 254.4, "id": "SA-PEA-0008", "p": "uncertain"}, {"n": "Momhil Sar", "c": "peak", "L": null, "x": 29.3, "y": 212.7, "id": "SA-PEA-0009", "p": "uncertain"}, {"n": "Trivor", "c": "peak", "L": null, "x": 54.5, "y": 231.4, "id": "SA-PEA-0010", "p": "uncertain"}, {"n": "Malangutti Sar", "c": "peak", "L": null, "x": 85.3, "y": 184.8, "id": "SA-PEA-0011", "p": "uncertain"}, {"n": "Bularung Sar", "c": "peak", "L": null, "x": 78.7, "y": 222.5, "id": "SA-PEA-0012", "p": "uncertain"}, {"n": "Shimshal Whitehorn", "c": "peak", "L": null, "x": 148.0, "y": 181.4, "id": "SA-PEA-0013", "p": "uncertain"}, {"n": "Lupghar Sar", "c": "peak", "L": null, "x": 24.7, "y": 194.0, "id": "SA-PEA-0014", "p": "uncertain"}, {"n": "Mingligh Sar", "c": "peak", "L": null, "x": 356.1, "y": 114.1, "id": "SA-PEA-0016", "p": "uncertain"}, {"n": "Khurdopin Sar", "c": "peak", "L": null, "x": 288.7, "y": 250.1, "id": "SA-PEA-0018", "p": "approximate"}, {"n": "Karun Koh", "c": "peak", "L": null, "x": 51.9, "y": 32.9, "id": "SA-PEA-0019", "p": "approximate"}, {"n": "Shimshal", "c": "settlement", "L": null, "x": 168.7, "y": 139.2, "id": "SA-SET-0001", "p": "approximate"}, {"n": "Shuijerab", "c": "settlement", "L": null, "x": 325.5, "y": 117.5, "id": "SA-SET-0002", "p": "approximate"}, {"n": "Shuwert", "c": "settlement", "L": null, "x": 356.5, "y": 148.4, "id": "SA-SET-0003", "p": "approximate"}], IMG = {"SA-PAS-0004": "/_blob/b64bb19469c7ba259df842b3557c927f", "SA-SET-0002": "/_blob/80f8a8a07b38917ffe09e8bfe28c1a5a", "SA-LAK-0001": "/_blob/69332c95824f86af12213c982bb8470e"}, V = {"sat": "/_blob/2522d8c67a85ec6a2cad654864f18e00", "alt": "/_blob/b31b7cd1705e228df63174d0fb457e76", "rel": "/_blob/658c396327c602e25c17ef6c43d72ba1"}, CROPDEF = "/_blob/73fe47e1fdd3d2c6af883e0a85f77df7";
+    const LAYERS = [["zones","Zones","#B9864F"],["valley","Valley outline","#FFD98A"],["glacier","Glaciers","#BFE3F2"],["peak","Peaks","#FFFFFF"],["lake","Lakes & rivers","#6FC3E8"],["pasture","Pastures","#A8D672"],["pass","Passes","#F0A35E"],["settlement","Settlements","#F7E3B5"],["fault","Faults","#E86F5A"]];
+    const COL = {glacier:"#BFE3F2",peak:"#FFFFFF",lake:"#6FC3E8",pasture:"#A8D672",pass:"#F0A35E",settlement:"#F7E3B5"};
+    const KIND = {glacier:"Glacier",peak:"Peak",lake:"Lake",pasture:"Pasture",pass:"Pass",settlement:"Settlement"};
+    const s = this.state, light = s.view !== "sat";
+    const cur = PINS.find((p) => p.id === s.pick);
+    const ZONES = [["Village and fields",169,139],["Shimshal Valley",95,70],["Shimshal Pamir",318,100],["Mountains and glaciers",200,215]];
+    return {
+      viewImg: V[s.view], drawer: s.drawer, showZones: !!s.on.zones, altLegend: s.view === "alt",
+      attr: s.view === "sat" ? "EOxCloudless 2016 · EOX · Copernicus Sentinel" : "Elevation: Mapzen Terrain Tiles (SRTM, GMTED)",
+      toggleDrawer: () => this.setState({ drawer: !s.drawer }),
+      chev: "transition:transform .3s;transform:" + (s.drawer ? "rotate(180deg)" : "none"),
+      layersBtn: "display:flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:20px;border:0;font:600 13px Figtree,sans-serif;cursor:pointer;" + (s.drawer ? "background:var(--ink);color:var(--bg)" : "background:var(--card);color:var(--ink);box-shadow:var(--sh)"),
+      views: [["sat","Satellite"],["alt","Altitude"],["rel","Relief"]].map(([k,l]) => ({ label: l, pick: () => this.setState({ view: k }), style: s.view === k ? "background:var(--ink);color:var(--bg)" : "color:var(--ink)" })),
+      layers: LAYERS.map(([k,l,c]) => ({ label: l, toggle: () => this.setState({ on: { ...s.on, [k]: s.on[k] ? 0 : 1 } }),
+        sw: "width:12px;height:12px;border-radius:6px;background:" + c + ";box-shadow:0 0 0 1px rgba(0,0,0,.25)",
+        tog: "position:relative;width:36px;height:22px;border-radius:11px;transition:background .3s;background:" + (s.on[k] ? "var(--juniper)" : "var(--hair)"),
+        knob: "position:absolute;top:2px;left:" + (s.on[k] ? 16 : 2) + "px;width:18px;height:18px;border-radius:9px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:left .3s cubic-bezier(.2,.8,.2,1)" })),
+      zones: ZONES.map(([n,x,y]) => ({ name: n, style: "position:absolute;left:" + (x-60) + "px;top:" + (y-14) + "px;width:120px;text-align:center;font:600 10px Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.8);padding:6px 0;border-radius:40px;background:radial-gradient(closest-side,rgba(185,134,79,.55),rgba(185,134,79,0))" })),
+      pins: PINS.filter((p) => s.on[p.c]).map((p, i) => {
+        const sel = p.id === s.pick, c = COL[p.c] || "#fff", peak = p.c === "peak";
+        return { n: p.n, pick: () => this.setState({ pick: p.id }),
+          style: "position:absolute;left:" + (p.x - 15) + "px;top:" + (p.y - 15) + "px;width:30px;height:30px;border:0;background:none;padding:0;cursor:pointer;animation:drop .5s cubic-bezier(.2,.8,.2,1) " + (i * 0.03).toFixed(2) + "s both;" + (sel ? "z-index:3" : ""),
+          dot: peak ? "display:block;margin:8px auto 0;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:12px solid " + (light ? "#3A3F3E" : "#fff") + ";filter:drop-shadow(0 0 1.5px rgba(0,0,0,.6))" + (sel ? ";transform:scale(1.5)" : "")
+            : "display:block;margin:8px;width:14px;height:14px;border-radius:7px;background:" + c + ";box-shadow:0 0 0 2px " + (sel ? "#fff" : "rgba(0,0,0,.45)") + ",0 2px 8px rgba(0,0,0,.5)" + (sel ? ";transform:scale(1.35)" : "") + (p.p !== "exact" ? ";outline:1.5px dashed " + c + ";outline-offset:5px" : "") };
+      }),
+      cur: cur ? { n: cur.n.replace(/ \(.*\)/, ""), kind: KIND[cur.c] || cur.c, img: IMG[cur.id] || CROPDEF } : null,
+    };
+  }
+}
+</script>
+</body>
+</html>
