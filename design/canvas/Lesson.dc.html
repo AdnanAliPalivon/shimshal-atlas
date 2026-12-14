@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lesson — Surging glaciers</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2E5B47}a:hover{color:#1E2621}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 2240px; background: #F3EEE3; color: #1E2621; font-family: Inter, system-ui, sans-serif">
+  <header style="padding: 54px 20px 0; display: flex; justify-content: space-between; align-items: center">
+    <a href="Main.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: flex-start; color: #1E2621"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-size: 12px; color: #5B625C">Lesson 7 of 22 · Glaciers</span>
+  </header>
+
+  <div style="padding: 8px 20px 0">
+    <h1 style="margin: 0; font-family: Fraunces, Georgia, serif; font-size: 32px; font-weight: 600; line-height: 1.08">Why Khurdopin suddenly races forward</h1>
+    <div role="radiogroup" aria-label="Reading level" style="margin-top: 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: #E7E0D0; border-radius: 12px; padding: 4px">
+      <sc-for list="{{levels}}" as="l" hint-placeholder-count="3">
+        <button role="radio" aria-checked="{{l.on}}" onClick="{{l.pick}}" style="{{l.style}}">{{l.label}}</button>
+      </sc-for>
+    </div>
+  </div>
+
+  <section style="padding: 20px 20px 0; display: flex; flex-direction: column; gap: 14px">
+    <sc-for list="{{paras}}" as="p" hint-placeholder-count="2">
+      <p style="{{paraStyle}}">{{p}}</p>
+    </sc-for>
+  </section>
+
+  <figure style="margin: 26px 20px 0; padding: 16px; background: #FBF8F1; border: 1px solid #E2D9C6; border-radius: 16px">
+    <svg width="318" height="150" viewBox="0 0 318 150" role="img" aria-label="Diagram: in the quiet phase ice builds up high on the glacier; in a surge it rushes down and the tongue blocks the river">
+      <text x="0" y="12" font-size="11" font-family="Inter, sans-serif" fill="#4A514C">QUIET · about 20 years</text>
+      <path d="M0 60 L60 30 C110 26 130 34 150 50 L150 66 L0 66 Z" fill="#CFE3EC" stroke="#3D6E85"></path>
+      <path d="M0 66 L150 66" stroke="#8B7E68"></path>
+      <text x="40" y="22" font-size="10" font-family="Inter, sans-serif" fill="#3D6E85">ice builds up</text>
+      <text x="170" y="12" font-size="11" font-family="Inter, sans-serif" fill="#4A514C">SURGE · months</text>
+      <path d="M170 60 L230 44 C270 40 290 44 300 52 L314 66 L170 66 Z" fill="#CFE3EC" stroke="#3D6E85"></path>
+      <path d="M170 66 L318 66" stroke="#8B7E68"></path>
+      <path d="M240 30 L285 30" stroke="#8E3F22" stroke-width="2" marker-end="url(#ar)"></path>
+      <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#8E3F22"></path></marker></defs>
+      <text x="230" y="24" font-size="10" font-family="Inter, sans-serif" fill="#8E3F22">10–100× faster</text>
+      <rect x="296" y="70" width="22" height="10" fill="#9EC3D3"></rect>
+      <text x="170" y="96" font-size="10" font-family="Inter, sans-serif" fill="#4A514C">The tongue can block the Virjerab River</text>
+      <text x="170" y="110" font-size="10" font-family="Inter, sans-serif" fill="#4A514C">and a lake forms behind it.</text>
+    </svg>
+  </figure>
+
+  <section style="margin: 26px 20px 0">
+    <h2 style="margin: 0 0 10px; font-family: Fraunces, Georgia, serif; font-size: 20px; font-weight: 600">True or not?</h2>
+    <div style="padding: 16px; border-radius: 16px; background: #EFE4CF">
+      <p style="margin: 0; font-size: 16px; line-height: 1.45; font-family: Fraunces, Georgia, serif">“A surging glacier is growing because of climate change.”</p>
+      <sc-if value="{{notAnswered}}" hint-placeholder-val="{{ true }}">
+        <div style="margin-top: 12px; display: flex; gap: 8px">
+          <button onClick="{{answerTrue}}" style="flex: 1; height: 44px; border-radius: 22px; border: 1px solid #1E2621; background: transparent; font: 600 14px Inter, sans-serif; color: #1E2621; cursor: pointer">True</button>
+          <button onClick="{{answerFalse}}" style="flex: 1; height: 44px; border-radius: 22px; border: 1px solid #1E2621; background: transparent; font: 600 14px Inter, sans-serif; color: #1E2621; cursor: pointer">Not true</button>
+        </div>
+      </sc-if>
+      <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+        <p style="margin: 12px 0 0; font-size: 14px; line-height: 1.5"><b>{{verdict}}</b> A surge does not add ice. It moves ice already stored higher up, and surges can happen while the region warms.</p>
+      </sc-if>
+    </div>
+  </section>
+
+  <section style="margin: 26px 20px 0">
+    <h2 style="margin: 0 0 10px; font-family: Fraunces, Georgia, serif; font-size: 20px; font-weight: 600">See it in Shimshal</h2>
+    <a href="GlacierDetail.dc.html" style="display: flex; gap: 12px; align-items: center; text-decoration: none; color: #1E2621; background: #FBF8F1; border: 1px solid #E2D9C6; border-radius: 14px; padding: 10px">
+      <img src="/_blob/f720c009b3c4cef86d9250812fab8fb5" alt="" style="width: 64px; height: 64px; border-radius: 10px; object-fit: cover">
+      <span style="display: flex; flex-direction: column; gap: 2px"><span style="font-weight: 600">Khurdopin Glacier</span><span style="font-size: 13px; color: #4A514C">Surged 1979 · 1999 · 2017</span></span>
+    </a>
+  </section>
+
+  <footer style="margin: 26px 20px 40px; padding-top: 14px; border-top: 1px solid #D6CDB9; font-size: 12px; line-height: 1.5; color: #4A514C">Sources: Steiner et al. 2018, <i>The Cryosphere</i>; Bhambri et al. 2017, <i>Scientific Reports</i>; Bolch et al. 2019, HKH Assessment; Farinotti et al. 2020. Surge dates differ between sources (1999 or 2000) because some count the start and some the peak.</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2240}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { level: 'child', ans: null }; }
+  renderVals() {
+    const T = {
+      child: ["Most glaciers move very slowly, but some suddenly speed up for a few months, rushing forward much faster than usual. Then they calm down again for many years.", "Khurdopin Glacier near Shimshal is one of these 'surging' glaciers."],
+      student: ["A surge-type glacier switches between long quiet phases and short active phases. During the quiet phase, ice builds up in the upper part while the lower tongue thins.", "Then, in the active phase, the glacier can flow ten to a hundred times faster, moving the stored ice downhill and often pushing its snout forward.", "Surges are not caused directly by a single warm or snowy year; they come from changes in how water and heat behave at the glacier bed. The Karakoram has one of the world's highest concentrations of surge-type glaciers, and Khurdopin and Yazghil in the Shimshal area are well-documented examples."],
+      advanced: ["Surges are recurrent periods of elevated flow at one to two orders of magnitude above quiescent rates (Bolch et al. 2019); Farinotti et al. (2020) describe ten- to hundredfold acceleration lasting months to years.", "Bhambri et al. (2017) inventoried 221 surge-type and surge-like glaciers in the Karakoram, whose basins cover about 43% of the glacierized area. Active phases ranged from months to over 15 years, and recurrence intervals from about a decade to more than a century. The cause of surging is still 'largely unknown' (Bolch et al. 2019).", "Khurdopin surged in 1979, 1999 and 2017, a roughly 20-year cycle. Ice accumulated above a steep section of the tongue after 1999; during 2015–2017 the surface between km 3 and 12 rose 50–160 m, and peak velocity reached 5,200 m a⁻¹ in May 2017 — among the fastest recorded for a mountain glacier (Steiner et al. 2018).", "Yazghil Glacier peaked in 1990, 1998 and 2006, an ~8-year cycle, with no surge by the end of 2016 (Bhambri et al. 2017)."]
+    };
+    const base = 'height: 40px; border: 0; border-radius: 9px; font: 600 14px Inter, sans-serif; cursor: pointer;';
+    const levels = [['child', 'Child'], ['student', 'Student'], ['advanced', 'Advanced']].map(([k, label]) => ({
+      label, on: this.state.level === k ? 'true' : 'false',
+      style: base + (this.state.level === k ? 'background: #FFFDF7; color: #1E2621; box-shadow: 0 1px 2px rgba(0,0,0,0.08)' : 'background: transparent; color: #5B625C'),
+      pick: () => this.setState({ level: k })
+    }));
+    const big = this.state.level === 'child';
+    const a = this.state.ans;
+    return {
+      levels,
+      paras: T[this.state.level],
+      paraStyle: 'margin: 0; line-height: 1.55; ' + (big ? 'font-family: Fraunces, Georgia, serif; font-size: 21px' : 'font-size: 16px'),
+      notAnswered: a === null,
+      answered: a !== null,
+      verdict: a === false ? 'Right — not true.' : 'Not quite.',
+      answerTrue: () => this.setState({ ans: true }),
+      answerFalse: () => this.setState({ ans: false })
+    };
+  }
+}
+</script>
+</body>
+</html>

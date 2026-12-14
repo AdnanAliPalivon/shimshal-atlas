@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Identification challenge — winter birds</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2E5B47}a:hover{color:#1E2621}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3EEE3; color: #1E2621; font-family: Inter, system-ui, sans-serif; position: relative; overflow: hidden">
+  <header style="padding: 54px 20px 0; display: flex; justify-content: space-between; align-items: center">
+    <a href="Main.dc.html" aria-label="Close challenge" style="width: 44px; height: 44px; display: flex; align-items: center; color: #1E2621"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+    <div style="display: flex; gap: 6px" aria-label="{{progressLabel}}">
+      <sc-for list="{{dots}}" as="d" hint-placeholder-count="3"><span style="{{d}}"></span></sc-for>
+    </div>
+    <span style="font-size: 13px; color: #4A514C; width: 44px; text-align: right">{{score}}</span>
+  </header>
+
+  <div style="padding: 10px 20px 0">
+    <span style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #5B625C">Who's here in winter?</span>
+    <h1 style="margin: 4px 0 12px; font-family: Fraunces, Georgia, serif; font-size: 26px; font-weight: 600">Which bird is this?</h1>
+    <img src="{{q.img}}" alt="Photograph of the bird to identify" style="width: 350px; height: 280px; object-fit: cover; border-radius: 16px; display: block">
+  </div>
+
+  <sc-if value="{{asking}}" hint-placeholder-val="{{ true }}">
+    <div style="padding: 16px 20px 0; display: flex; flex-direction: column; gap: 10px">
+      <sc-for list="{{opts}}" as="o" hint-placeholder-count="3">
+        <button onClick="{{o.pick}}" style="height: 54px; border-radius: 14px; border: 1px solid #D6CDB9; background: #FBF8F1; font: 500 16px Inter, sans-serif; color: #1E2621; text-align: left; padding: 0 16px; cursor: pointer">{{o.label}}</button>
+      </sc-for>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{revealed}}" hint-placeholder-val="{{ false }}">
+    <div style="margin: 16px 20px 0; padding: 16px; background: #FBF8F1; border: 1px solid #E2D9C6; border-radius: 16px">
+      <div style="{{resultStyle}}">{{result}}</div>
+      <div style="margin-top: 4px; font-family: Fraunces, Georgia, serif; font-size: 22px; font-weight: 600">{{q.name}}</div>
+      <div style="font-size: 13px; font-style: italic; color: #4A514C">{{q.sci}}</div>
+      <div style="margin-top: 10px; display: flex; align-items: baseline; gap: 8px">
+        <span style="font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #5B625C">Wakhi</span>
+        <span style="font-family: Fraunces, Georgia, serif; font-size: 20px">{{q.wakhi}}</span>
+      </div>
+      <div style="margin-top: 2px; font-size: 12px; line-height: 1.4; color: #4A514C">{{q.wakhiNote}}</div>
+      <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.45">{{q.tip}}</p>
+      <button onClick="{{next}}" style="margin-top: 12px; width: 100%; height: 48px; border-radius: 24px; border: 0; background: #2E5B47; color: #FFFDF7; font: 600 15px Inter, sans-serif; cursor: pointer">{{nextLabel}}</button>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0, picked: null, right: 0 }; }
+  renderVals() {
+    const B = (id) => '/_blob/' + id;
+    const Q = [
+      { img: B('0608d3889a533082a41805567ecf553b'), name: 'Golden eagle', sci: 'Aquila chrysaetos', wakhi: 'bospur', wakhiNote: 'From Shimshal teachers and students, 1995 (tr. J. Mock) · spelling to be confirmed', tip: 'Huge and dark brown, with a golden nape. It stays all year.', options: ['Bearded vulture', 'Golden eagle', 'Himalayan vulture'], answer: 1 },
+      { img: B('338c21babbab306b19a46f9896d967f3'), name: 'Himalayan snowcock', sci: 'Tetraogallus himalayensis', wakhi: 'khirz', wakhiNote: 'From Shimshal teachers and students, 1995 (tr. J. Mock) · spelling to be confirmed', tip: 'A big grey partridge of high slopes. Its whistling call carries across the valley.', options: ['Himalayan snowcock', 'Chukar partridge', 'Snow partridge'], answer: 0 },
+      { img: B('6323fff835463bdc70b71913ecdfb31e'), name: 'Wallcreeper', sci: 'Tichodroma muraria', wakhi: 'Not yet recorded', wakhiNote: 'Do you know its name? Tell us from the species page.', tip: 'Flutters up cliff faces like a butterfly, flashing crimson wings.', options: ['Red-fronted serin', 'Common rosefinch', 'Wallcreeper'], answer: 2 }
+    ];
+    const { i, picked, right } = this.state;
+    const q = Q[i];
+    const correct = picked === q.answer;
+    const dots = Q.map((_, k) => 'width: ' + (k === i ? 20 : 8) + 'px; height: 8px; border-radius: 4px; background: ' + (k <= i ? '#2E5B47' : '#D3CAB6'));
+    const last = i === Q.length - 1;
+    return {
+      dots,
+      progressLabel: 'Question ' + (i + 1) + ' of ' + Q.length,
+      score: right + '/' + Q.length,
+      q,
+      resultStyle: 'font-size: 13px; font-weight: 600; color: ' + (correct ? '#2E5B47' : '#8E3F22'),
+      asking: picked === null,
+      revealed: picked !== null,
+      result: correct ? 'Correct' : 'Not this time — it is the',
+      opts: q.options.map((label, k) => ({ label, pick: () => this.setState({ picked: k, right: right + (k === q.answer ? 1 : 0) }) })),
+      nextLabel: last ? 'Start again' : 'Next bird',
+      next: () => this.setState(last ? { i: 0, picked: null, right: 0 } : { i: i + 1, picked: null })
+    };
+  }
+}
+</script>
+</body>
+</html>

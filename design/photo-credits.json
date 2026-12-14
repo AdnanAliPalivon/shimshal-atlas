@@ -1,0 +1,162 @@
+{
+ "village": {
+  "media": "M-geography-0040",
+  "subject": "SA-SET-0001",
+  "creator": "Parvaiz Amin",
+  "license": "CC BY-SA 4.0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_shimshal.jpg"
+ },
+ "autumn": {
+  "media": "M-geography-0041",
+  "subject": "SA-SET-0001",
+  "creator": "Goharanwar14",
+  "license": "CC BY-SA 4.0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG"
+ },
+ "winter": {
+  "media": "M-geography-0042",
+  "subject": "SA-SET-0001",
+  "creator": "Shimshalee",
+  "license": "CC BY-SA 3.0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Snow_White_Shimshal.jpg"
+ },
+ "pamirlake": {
+  "media": "M-geography-0033",
+  "subject": "SA-LAK-0001",
+  "creator": "Parvaiz Amin",
+  "license": "CC BY-SA 4.0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg"
+ },
+ "pass": {
+  "media": "M-geography-0036",
+  "subject": "SA-PSS-0001",
+  "creator": "Sa Ad Mohamed",
+  "license": "CC BY 3.0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Shimshal_Pass_Hdr_Ib_%2862787607%29.jpeg"
+ },
+ "khurdopin_sat": {
+  "media": "M-geography-0021",
+  "subject": "SA-GLA-0001",
+  "creator": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+  "license": "Public domain",
+  "role": "satellite",
+  "source": "https://commons.wikimedia.org/wiki/File:Khurdopin_Glacier%2C_Pakistan_%28ASTER%29.jpg"
+ },
+ "yazghil1925": {
+  "media": "M-geography-0026",
+  "subject": "SA-GLA-0003",
+  "creator": "Philips Christiaan Visser / Jenny Visser-Hooft (Second Karakoram Expedition, 192",
+  "license": "CC0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_zicht_over_de_Yazghil-gletsjer_met_een_zi%2C_Bestanddeelnr_28_91.jpg"
+ },
+ "finch": {
+  "media": "M-fauna-0104",
+  "subject": "SA-BRD-0046",
+  "creator": "Imran Shah",
+  "license": "CC BY-SA 2.0",
+  "role": "local_evidence",
+  "source": "https://commons.wikimedia.org/wiki/File:Brandt%27s_Mountain_Finch_(Leucosticte_brandti)_(51339963128).jpg"
+ },
+ "leopard": {
+  "media": "M-fauna-0090",
+  "subject": "SA-MAM-0001",
+  "creator": "Bernard Landgraf",
+  "license": "CC BY-SA 3.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg"
+ },
+ "bluesheep": {
+  "media": "M-fauna-0094",
+  "subject": "SA-MAM-0005",
+  "creator": "snowyowls",
+  "license": "CC BY-SA 2.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Rook_goat.jpg"
+ },
+ "ibex": {
+  "media": "M-fauna-0093",
+  "subject": "SA-MAM-0004",
+  "creator": "Quinet",
+  "license": "CC BY 3.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Siberian_Ibex.jpg"
+ },
+ "snowcock": {
+  "media": "M-fauna-0033",
+  "subject": "SA-BRD-0035",
+  "creator": "Griha Hasanov",
+  "license": "CC BY 4.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Tetraogallus_himalayensis_265472283.jpg"
+ },
+ "edelweiss": {
+  "media": "M-flora-0009",
+  "subject": "SA-PLA-0007",
+  "creator": "yakovlev.alexey from Moscow, Russia",
+  "license": "CC BY-SA 2.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Leontopodium_ochroleucum_(Asteraceae)_(27292071754).jpg"
+ },
+ "pyrite": {
+  "media": "M-minerals-0002",
+  "subject": "SA-MIN-0002",
+  "creator": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg"
+ },
+ "gold": {
+  "media": "M-minerals-0001",
+  "subject": "SA-MIN-0001",
+  "creator": "Alchemist-hp (talk) www.pse-mendelejew.de",
+  "license": "CC BY-SA 3.0 de",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg"
+ },
+ "wallcreeper": {
+  "media": "M-fauna-0024",
+  "subject": "SA-BRD-0026",
+  "creator": "Pierre-Marie Epiney",
+  "license": "CC BY-SA 2.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Tichodrome_%C3%A9chelette_Tichodroma_muraria_aDSC_1009_(50997238804).jpg"
+ },
+ "eagle": {
+  "media": "M-fauna-0035",
+  "subject": "SA-BRD-0038",
+  "creator": "Jarkko J\u00e4rvinen",
+  "license": "CC BY-SA 2.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Maakotka_(Aquila_chrysaetos)_by_Jarkko_J%C3%A4rvinen.jpg"
+ },
+ "marmot": {
+  "media": "M-fauna-0099",
+  "subject": "SA-MAM-0010",
+  "creator": "Amit kapil",
+  "license": "CC BY-SA 4.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Himalayan_marmot_(Marmota_caudata).jpg"
+ },
+ "juniper": {
+  "media": "M-flora-0015",
+  "subject": "SA-PLA-0019",
+  "creator": "Zeynel Cebeci",
+  "license": "CC BY-SA 4.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Juniper_berries_-_Ard%C4%B1%C3%A7_tohumlar%C4%B1_01.jpg"
+ },
+ "andalusite": {
+  "media": "M-minerals-0006",
+  "subject": "SA-MIN-0007",
+  "creator": "Ivar Leidus",
+  "license": "CC BY-SA 4.0",
+  "role": "identification_reference",
+  "source": "https://commons.wikimedia.org/wiki/File:Andalusite_-_Malacheta,_Minas_Gerais,_Brazil.jpg"
+ }
+}

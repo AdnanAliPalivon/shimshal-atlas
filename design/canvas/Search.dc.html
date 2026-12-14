@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Search and filtering</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2E5B47}a:hover{color:#1E2621}
+input::placeholder{color:#6B706B}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #F3EEE3; color: #1E2621; font-family: Inter, system-ui, sans-serif; position: relative; overflow: hidden">
+  <header style="padding: 54px 16px 0">
+    <div style="display: flex; gap: 8px; align-items: center">
+      <label style="flex: 1; height: 46px; border-radius: 23px; background: #FBF8F1; border: 1px solid #D6CDB9; display: flex; align-items: center; gap: 8px; padding: 0 14px">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B625C" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input value="{{query}}" onInput="{{onQuery}}" aria-label="Search the atlas" placeholder="English, Latin or Wakhi name" style="flex: 1; border: 0; background: transparent; font: 400 16px Inter, sans-serif; color: #1E2621; outline: none; min-width: 0">
+      </label>
+      <a href="Main.dc.html" style="font-size: 15px; text-decoration: none; min-height: 44px; display: flex; align-items: center">Cancel</a>
+    </div>
+    <div style="margin-top: 12px; display: flex; gap: 6px; flex-wrap: wrap">
+      <sc-for list="{{kinds}}" as="k" hint-placeholder-count="5">
+        <button onClick="{{k.pick}}" aria-pressed="{{k.on}}" style="{{k.style}}">{{k.label}}</button>
+      </sc-for>
+    </div>
+    <label style="margin-top: 10px; display: flex; align-items: center; gap: 10px; font-size: 14px; min-height: 44px; cursor: pointer">
+      <button role="switch" aria-checked="{{confirmedOn}}" onClick="{{toggleConfirmed}}" aria-label="Only confirmed in Shimshal" style="{{switchStyle}}"><span style="{{knobStyle}}"></span></button>
+      Only confirmed in Shimshal
+    </label>
+  </header>
+
+  <p style="margin: 4px 16px 6px; font-size: 13px; color: #4A514C">{{countLine}}</p>
+  <ul style="list-style: none; margin: 0; padding: 0 16px; display: flex; flex-direction: column">
+    <sc-for list="{{results}}" as="r" hint-placeholder-count="6">
+      <li style="border-top: 1px solid #E2D9C6">
+        <a href="{{r.href}}" style="display: flex; align-items: center; gap: 12px; padding: 10px 0; text-decoration: none; color: #1E2621; min-height: 44px">
+          <span style="{{r.sw}}"></span>
+          <span style="flex: 1; display: flex; flex-direction: column; gap: 1px">
+            <span style="font-size: 16px; font-weight: 500">{{r.name}}</span>
+            <span style="font-size: 13px; color: #4A514C">{{r.sub}}</span>
+          </span>
+          <span style="font-size: 12px; color: #4A514C">{{r.ev}}</span>
+        </a>
+      </li>
+    </sc-for>
+  </ul>
+  <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+    <div style="margin: 20px 16px; padding: 16px; border-radius: 14px; border: 1px dashed #BDB29C; font-size: 14px; line-height: 1.5">Nothing in the atlas matches “{{query}}”. If it lives in Shimshal and we have missed it, you can suggest it from the field journal.</div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { q: 'kh', kind: 'all', only: false }; }
+  renderVals() {
+    const EV = { 1: 'Documented', 2: 'Observed', 3: 'Community', 4: 'Likely nearby', 5: 'Unconfirmed' };
+    const COL = { plant: '#5F8A73', animal: '#A8853F', rock: '#8E3F22', place: '#3D6E85', lesson: '#5E584C' };
+    const D = [
+      { k: 'animal', name: 'Himalayan snowcock', sub: 'Tetraogallus himalayensis · Wakhi: khirz', lv: 1, href: 'IdChallenge.dc.html' },
+      { k: 'animal', name: 'Golden eagle', sub: 'Aquila chrysaetos · Wakhi: bospur', lv: 1, href: 'IdChallenge.dc.html' },
+      { k: 'animal', name: 'Eurasian magpie', sub: 'Pica pica · Wakhi: kirzhepch', lv: 1, href: 'SpeciesDetail.dc.html' },
+      { k: 'animal', name: 'Himalayan vulture', sub: 'Gyps himalayensis · Wakhi: kirgus', lv: 1, href: 'SpeciesDetail.dc.html' },
+      { k: 'animal', name: 'Snow leopard', sub: 'Panthera uncia', lv: 1, href: 'SpeciesDetail.dc.html' },
+      { k: 'animal', name: 'Marco Polo sheep', sub: 'Ovis ammon polii', lv: 4, href: 'SpeciesDetail.dc.html' },
+      { k: 'place', name: 'Khurdopin Glacier', sub: 'Surge-type glacier · 38.3 km (1997)', lv: 1, href: 'GlacierDetail.dc.html' },
+      { k: 'place', name: 'Yazghil Glacier', sub: 'Surge-type glacier · 30.5 km (1997)', lv: 1, href: 'Atlas.dc.html' },
+      { k: 'place', name: 'Shuwert', sub: 'Summer settlement · 4,600 m', lv: 1, href: 'Atlas.dc.html' },
+      { k: 'plant', name: 'Edelweiss', sub: 'Leontopodium ochroleucum', lv: 1, href: 'SpeciesDetail.dc.html' },
+      { k: 'plant', name: 'Juniper', sub: 'Juniperus excelsa', lv: 1, href: 'SpeciesDetail.dc.html' },
+      { k: 'rock', name: 'Placer gold', sub: 'Au · in Shimshal River sands', lv: 1, href: 'MineralDetail.dc.html' },
+      { k: 'rock', name: 'Pyrite', sub: 'FeS₂', lv: 1, href: 'MineralDetail.dc.html' },
+      { k: 'lesson', name: 'Why Khurdopin suddenly races forward', sub: 'Lesson · glaciers', lv: 1, href: 'Lesson.dc.html' }
+    ];
+    const { q, kind, only } = this.state;
+    const needle = q.trim().toLowerCase();
+    const hits = D.filter((d) => (kind === 'all' || d.k === kind) && (!only || d.lv <= 2) && (!needle || (d.name + ' ' + d.sub).toLowerCase().includes(needle)));
+    const kinds = [['all', 'All'], ['animal', 'Animals'], ['plant', 'Plants'], ['rock', 'Rocks'], ['place', 'Places']].map(([k, label]) => ({
+      label, on: kind === k ? 'true' : 'false',
+      style: 'height: 34px; padding: 0 12px; border-radius: 17px; font: 500 13px Inter, sans-serif; cursor: pointer; ' + (kind === k ? 'background: #1E2621; color: #FBF8F1; border: 1px solid #1E2621' : 'background: transparent; color: #1E2621; border: 1px solid #D6CDB9'),
+      pick: () => this.setState({ kind: k })
+    }));
+    return {
+      query: q,
+      onQuery: (e) => this.setState({ q: e.target.value }),
+      kinds,
+      confirmedOn: only ? 'true' : 'false',
+      toggleConfirmed: () => this.setState({ only: !only }),
+      switchStyle: 'position: relative; width: 44px; height: 26px; border-radius: 13px; border: 0; padding: 0; cursor: pointer; background: ' + (only ? '#2E5B47' : '#BDB29C'),
+      knobStyle: 'position: absolute; top: 3px; left: ' + (only ? 21 : 3) + 'px; width: 20px; height: 20px; border-radius: 10px; background: #FFFDF7',
+      countLine: hits.length + (hits.length === 1 ? ' result' : ' results') + (needle ? ' for “' + q.trim() + '”' : '') + ' · Wakhi names are searched too',
+      results: hits.map((d) => ({ ...d, ev: EV[d.lv], sw: 'width: 10px; height: 10px; border-radius: 5px; flex-shrink: 0; background: ' + COL[d.k] })),
+      empty: hits.length === 0
+    };
+  }
+}
+</script>
+</body>
+</html>

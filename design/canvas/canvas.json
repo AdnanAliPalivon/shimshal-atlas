@@ -1,0 +1,186 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-14T10:49:16Z"
+ },
+ "title": "Shimshal Atlas — design exploration",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 390,
+   "h": 1480,
+   "title": "A · Field Journal — Discover"
+  },
+  "DirB.dc.html": {
+   "x": 470,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "B · Glacial Night — Discover"
+  },
+  "DirC.dc.html": {
+   "x": 940,
+   "y": 300,
+   "w": 390,
+   "h": 844,
+   "title": "C · Altitude Atlas — Discover"
+  },
+  "Collections.dc.html": {
+   "x": 0,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Collections (interactive)",
+   "is_interactive": true
+  },
+  "SpeciesDetail.dc.html": {
+   "x": 470,
+   "y": 1524,
+   "w": 390,
+   "h": 1960,
+   "title": "Species detail — Snow leopard"
+  },
+  "Evidence.dc.html": {
+   "x": 940,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Credibility & sources — How we know"
+  },
+  "MineralDetail.dc.html": {
+   "x": 1410,
+   "y": 1524,
+   "w": 390,
+   "h": 1500,
+   "title": "Mineral detail — Placer gold"
+  },
+  "Atlas.dc.html": {
+   "x": 1880,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Atlas (interactive)",
+   "is_interactive": true
+  },
+  "GlacierDetail.dc.html": {
+   "x": 2350,
+   "y": 1524,
+   "w": 390,
+   "h": 1820,
+   "title": "Geographical feature — Khurdopin Glacier"
+  },
+  "Lesson.dc.html": {
+   "x": 2820,
+   "y": 1524,
+   "w": 390,
+   "h": 2240,
+   "title": "Lesson — three reading levels (interactive)",
+   "is_interactive": true
+  },
+  "IdChallenge.dc.html": {
+   "x": 3290,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Identification challenge (interactive)",
+   "is_interactive": true
+  },
+  "Search.dc.html": {
+   "x": 3760,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Search & filtering (interactive)",
+   "is_interactive": true
+  },
+  "FieldJournal.dc.html": {
+   "x": 4230,
+   "y": 1524,
+   "w": 390,
+   "h": 844,
+   "title": "Field journal"
+  },
+  "DarkSpecies.dc.html": {
+   "x": 0,
+   "y": 4160,
+   "w": 390,
+   "h": 844,
+   "title": "Dark appearance — Species detail"
+  },
+  "Tablet.dc.html": {
+   "x": 900,
+   "y": 4160,
+   "w": 1180,
+   "h": 820,
+   "title": "Tablet — Atlas with detail panel"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "DirB.dc.html",
+  "DirC.dc.html",
+  "Collections.dc.html",
+  "SpeciesDetail.dc.html",
+  "Evidence.dc.html",
+  "MineralDetail.dc.html",
+  "Atlas.dc.html",
+  "GlacierDetail.dc.html",
+  "Lesson.dc.html",
+  "IdChallenge.dc.html",
+  "Search.dc.html",
+  "FieldJournal.dc.html",
+  "DarkSpecies.dc.html",
+  "Tablet.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": 0,
+   "text": "1 · Three visual directions (home)",
+   "kind": "title1",
+   "maxW": 1330
+  },
+  "n1": {
+   "x": 1440,
+   "y": 300,
+   "w": 340,
+   "text": "All content is real catalogue data: names, counts, evidence levels, dates, Wakhi names and photo credits come from the Step 1 JSON. Photos are openly licensed (Commons); local photos were taken in Shimshal.",
+   "fill": "gray"
+  },
+  "t2": {
+   "x": 0,
+   "y": 1264,
+   "text": "2 · Proposed direction A — key screens (tap through in Play)",
+   "kind": "title1",
+   "maxW": 4600
+  },
+  "t3": {
+   "x": 0,
+   "y": 3900,
+   "text": "3 · Dark appearance and tablet",
+   "kind": "title1",
+   "maxW": 2080
+  },
+  "n2": {
+   "x": 470,
+   "y": 4160,
+   "w": 340,
+   "text": "Dark appearance: the paper turns to night and photographs keep their colour. Evidence colours are lightened to keep 4.5:1 contrast. Follows the phone's setting.",
+   "fill": "gray"
+  },
+  "n3": {
+   "x": 4700,
+   "y": 1524,
+   "w": 340,
+   "text": "Navigation: four tabs (Discover, Collections, Atlas, Learn). Search and the field journal sit in the Discover header. Every species, rock and place page links back to its sources through 'How we know'.",
+   "fill": "blue"
+  }
+ },
+ "designSystems": []
+}
