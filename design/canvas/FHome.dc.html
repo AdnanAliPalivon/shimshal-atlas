@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fun · Home that reads the moment</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.92) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,131,58,.55)}100%{box-shadow:0 0 0 14px rgba(232,131,58,0)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;border-radius:18px;background:var(--apricot);border:4px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.25);cursor:grab}
+input[type=range].climb::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--line)}
+input[type=range].climb::-webkit-slider-thumb{margin-top:-14px}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="app" style="width:390px;height:844px">
+  <div style="position:relative;height:236px;overflow:hidden">
+    <img src="/_blob/afeeac272838cf345ba5b232c1323eae" alt="Shimshal village under snow" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 7s ease-out both">
+    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,16,.45),rgba(10,14,16,.05) 55%,var(--paper))"></span>
+    <div style="position:absolute;left:20px;right:20px;top:56px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)">
+      <div class="cap">Winter in Shimshal · evening</div>
+      <div class="h1" style="font-size:31px;line-height:1.05;margin-top:4px">Good evening, Zahra.</div>
+      <div style="font-size:15px;margin-top:6px;max-width:300px">Alpine choughs come down to the villages in winter. Look out for them.</div>
+    </div>
+    <span style="position:absolute;right:12px;bottom:40px;font-size:10px;color:#1E2427;opacity:.8">Shimshalee, CC BY-SA 3.0</span>
+  </div>
+  <sc-if value="{{showWelcome}}" hint-placeholder-val="{{ true }}">
+    <div class="card" style="position:relative;margin:-26px 16px 0;padding:12px 44px 12px 14px;display:flex;gap:10px;align-items:center;animation:up .5s ease-out .3s both">
+      <span style="flex-shrink:0;width:36px;height:36px;border-radius:18px;background:#FCE9DA;display:flex;align-items:center;justify-content:center" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#A4500E" stroke-width="2"><path d="M12 3c-4 5-6 8-6 11a6 6 0 0012 0c0-3-2-6-6-11z"></path></svg></span>
+      <span style="font-size:14px;line-height:1.35"><b>Welcome back.</b> Your streak took a rest while you were away. It starts again whenever you do.</span>
+      <button onClick="{{dismiss}}" aria-label="Dismiss" style="position:absolute;right:4px;top:4px;width:40px;height:40px;border:0;background:transparent;color:var(--soft);font-size:20px;cursor:pointer">×</button>
+    </div>
+  </sc-if>
+  <div style="padding:16px 16px 0">
+    <div style="font-size:14px;font-weight:600;color:var(--soft)">How much time do you have?</div>
+    <div role="radiogroup" aria-label="Time available" style="display:flex;gap:8px;margin-top:8px">
+      <sc-for list="{{moods}}" as="m" hint-placeholder-count="3"><button role="radio" aria-checked="{{m.on}}" onClick="{{m.pick}}" style="{{m.style}}">{{m.label}}</button></sc-for>
+    </div>
+    <a href="{{pick.href}}" class="card tap" style="margin-top:10px;display:flex;align-items:center;gap:12px;padding:10px;text-decoration:none;animation:up .35s ease-out both">
+      <img src="{{pick.img}}" alt="" style="width:60px;height:60px;border-radius:16px;object-fit:cover">
+      <span style="flex:1"><span class="cap" style="display:block;color:var(--apricotText)">{{pick.kicker}}</span><span class="h1" style="display:block;font-size:17px;line-height:1.15">{{pick.title}}</span></span>
+      <span style="width:40px;height:40px;border-radius:20px;background:var(--apricot);color:#1E2427;display:flex;align-items:center;justify-content:center;font-weight:800;animation:pulse 1.8s ease-out infinite" aria-hidden="true">›</span>
+    </a>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:16px"><span class="h1" style="font-size:20px">Explore</span><span style="font-size:13px;color:var(--soft)">28 met so far</span></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-top:8px">
+      <a href="TBrowse.dc.html" class="tap" style="position:relative;display:block;height:124px;border-radius:20px;overflow:hidden;text-decoration:none;animation:up .5s ease-out 0.00s both">
+        <img src="/_blob/338c21babbab306b19a46f9896d967f3" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(10,14,16,.8))"></span>
+        <span style="position:absolute;right:8px;top:8px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="6 of 84 met"><circle cx="17.0" cy="17.0" r="13.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="17.0" cy="17.0" r="13.0" fill="none" stroke="var(--birds)" stroke-width="4" stroke-linecap="round" stroke-dasharray="81.7" stroke-dashoffset="75.8" transform="rotate(-90 17.0 17.0)" style="--c:81.7;animation:ring 1.2s ease-out .4s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree">6</text></svg></span>
+        <span style="position:absolute;left:10px;right:8px;bottom:9px;color:#FFFFFF"><span class="h1" style="display:block;font-size:17px;line-height:1.05">Birds</span><span style="font-size:12px;font-weight:600;opacity:.95">6 met · 84</span></span>
+      </a><a href="FBrowse.dc.html" class="tap" style="position:relative;display:block;height:124px;border-radius:20px;overflow:hidden;text-decoration:none;animation:up .5s ease-out 0.07s both">
+        <img src="/_blob/b66a5a3478f85fd1e929e95347e1a6ab" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(10,14,16,.8))"></span>
+        <span style="position:absolute;right:8px;top:8px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="4 of 20 met"><circle cx="17.0" cy="17.0" r="13.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="17.0" cy="17.0" r="13.0" fill="none" stroke="var(--mammals)" stroke-width="4" stroke-linecap="round" stroke-dasharray="81.7" stroke-dashoffset="65.3" transform="rotate(-90 17.0 17.0)" style="--c:81.7;animation:ring 1.2s ease-out .4s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree">4</text></svg></span>
+        <span style="position:absolute;left:10px;right:8px;bottom:9px;color:#FFFFFF"><span class="h1" style="display:block;font-size:17px;line-height:1.05">Mammals</span><span style="font-size:12px;font-weight:600;opacity:.95">4 met · 20</span></span>
+      </a><a href="TBrowse.dc.html" class="tap" style="position:relative;display:block;height:124px;border-radius:20px;overflow:hidden;text-decoration:none;animation:up .5s ease-out 0.14s both">
+        <img src="/_blob/a6b157bfdb00288261907acd4df6ecf1" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(10,14,16,.8))"></span>
+        <span style="position:absolute;right:8px;top:8px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="11 of 292 met"><circle cx="17.0" cy="17.0" r="13.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="17.0" cy="17.0" r="13.0" fill="none" stroke="var(--plants)" stroke-width="4" stroke-linecap="round" stroke-dasharray="81.7" stroke-dashoffset="78.6" transform="rotate(-90 17.0 17.0)" style="--c:81.7;animation:ring 1.2s ease-out .4s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree">11</text></svg></span>
+        <span style="position:absolute;left:10px;right:8px;bottom:9px;color:#FFFFFF"><span class="h1" style="display:block;font-size:17px;line-height:1.05">Plants</span><span style="font-size:12px;font-weight:600;opacity:.95">11 met · 292</span></span>
+      </a><a href="TBrowse.dc.html" class="tap" style="position:relative;display:block;height:124px;border-radius:20px;overflow:hidden;text-decoration:none;animation:up .5s ease-out 0.21s both">
+        <img src="/_blob/3ec4917c8e82a28ff8ca94ca6523eb98" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(10,14,16,.8))"></span>
+        <span style="position:absolute;right:8px;top:8px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="2 of 24 met"><circle cx="17.0" cy="17.0" r="13.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="17.0" cy="17.0" r="13.0" fill="none" stroke="var(--rocks)" stroke-width="4" stroke-linecap="round" stroke-dasharray="81.7" stroke-dashoffset="74.9" transform="rotate(-90 17.0 17.0)" style="--c:81.7;animation:ring 1.2s ease-out .4s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree">2</text></svg></span>
+        <span style="position:absolute;left:10px;right:8px;bottom:9px;color:#FFFFFF"><span class="h1" style="display:block;font-size:17px;line-height:1.05">Rocks & minerals</span><span style="font-size:12px;font-weight:600;opacity:.95">2 met · 24</span></span>
+      </a><a href="TBrowse.dc.html" class="tap" style="position:relative;display:block;height:124px;border-radius:20px;overflow:hidden;text-decoration:none;animation:up .5s ease-out 0.28s both">
+        <img src="/_blob/bdf8727c23cef8948037a5fd49217ee1" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(10,14,16,.8))"></span>
+        <span style="position:absolute;right:8px;top:8px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="5 of 68 met"><circle cx="17.0" cy="17.0" r="13.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="17.0" cy="17.0" r="13.0" fill="none" stroke="var(--places)" stroke-width="4" stroke-linecap="round" stroke-dasharray="81.7" stroke-dashoffset="75.7" transform="rotate(-90 17.0 17.0)" style="--c:81.7;animation:ring 1.2s ease-out .4s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree">5</text></svg></span>
+        <span style="position:absolute;left:10px;right:8px;bottom:9px;color:#FFFFFF"><span class="h1" style="display:block;font-size:17px;line-height:1.05">Places & ice</span><span style="font-size:12px;font-weight:600;opacity:.95">5 met · 68</span></span>
+      </a><a href="TBrowse.dc.html" class="tap" style="position:relative;display:block;height:124px;border-radius:20px;overflow:hidden;text-decoration:none;animation:up .5s ease-out 0.35s both">
+        <span class="contour" style="position:absolute;inset:0;background-color:var(--tint)"></span><span style="position:absolute;inset:0;background:none"></span>
+        <span style="position:absolute;right:8px;top:8px"><svg width="34" height="34" viewBox="0 0 34 34" aria-label="0 of 6 met"><circle cx="17.0" cy="17.0" r="13.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="17.0" cy="17.0" r="13.0" fill="none" stroke="var(--reptiles)" stroke-width="4" stroke-linecap="round" stroke-dasharray="81.7" stroke-dashoffset="81.7" transform="rotate(-90 17.0 17.0)" style="--c:81.7;animation:ring 1.2s ease-out .4s both"></circle><text x="17.0" y="21.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree">0</text></svg></span>
+        <span style="position:absolute;left:10px;right:8px;bottom:9px;color:var(--ink)"><span class="h1" style="display:block;font-size:17px;line-height:1.05">Reptiles & frogs</span><span style="font-size:12px;font-weight:600;opacity:.95">Start here · 6</span></span>
+      </a>
+    </div>
+  </div>
+  <nav aria-label="Main" style="position:absolute;left:0;right:0;bottom:0;height:76px;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:12px;box-sizing:border-box">
+    <a href="FHome.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:12px;font-weight:600;color:var(--juniper)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9h-6v-6H9v6H3z"></path></svg>Explore</a><a href="Atlas.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:12px;font-weight:600;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4l6 2 6-2v16l-6 2-6-2-6 2V6z M9 4v16 M15 6v16"></path></svg>Map</a><a href="FQuiz.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:12px;font-weight:600;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l10 5-10 5L2 8z M6 10v6c3 3 9 3 12 0v-6"></path></svg>Learn</a><a href="FieldJournal.dc.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:12px;font-weight:600;color:var(--soft)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h11l3 3v13H5z M9 9h6 M9 13h6"></path></svg>My finds</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { welcome: true, mood: 'one' }; }
+  renderVals() {
+    const P = {
+      one: { label: '1 minute', kicker: 'Daily guess', title: 'Who lives in burrows and comes out by day?', img: '/_blob/a736856cfafaaf914bebc8466debe409', href: 'FQuiz.dc.html' },
+      five: { label: '5 minutes', kicker: 'Meet one animal', title: 'The snow leopard: why it is so hard to see', img: '/_blob/48ee53484157f5a41a2296f35952b1ea', href: 'FSpecies.dc.html' },
+      wander: { label: 'Just looking', kicker: 'Wander', title: 'Climb the valley and see who lives at each height', img: '/_blob/b66a5a3478f85fd1e929e95347e1a6ab', href: 'FBrowse.dc.html' }
+    };
+    const m = this.state.mood;
+    return {
+      showWelcome: this.state.welcome, dismiss: () => this.setState({ welcome: false }),
+      pick: P[m],
+      moods: Object.keys(P).map((k) => ({ label: P[k].label, on: m === k ? 'true' : 'false', pick: () => this.setState({ mood: k }),
+        style: 'height: 38px; padding: 0 14px; border-radius: 19px; cursor: pointer; font: 600 14px Figtree, sans-serif; transition: all .2s; ' + (m === k ? 'background: var(--juniper); color: #FFFFFF; border: 1.5px solid var(--juniper)' : 'background: var(--card); color: var(--ink); border: 1.5px solid var(--line)') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fun · Components and voice</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.92) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,131,58,.55)}100%{box-shadow:0 0 0 14px rgba(232,131,58,0)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;border-radius:18px;background:var(--apricot);border:4px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.25);cursor:grab}
+input[type=range].climb::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--line)}
+input[type=range].climb::-webkit-slider-thumb{margin-top:-14px}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="app" style="width:1180px;height:1180px;padding:40px 44px;box-sizing:border-box">
+  <div class="cap" style="color:var(--juniper)">Same theme, now with feeling</div>
+  <div class="h1" style="font-size:40px;line-height:1.05;margin-top:6px">Twelve parts that make it fun and kind</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px"><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="text-align:left"><span class="cap" style="color:var(--soft)">Winter · evening</span><br><span class="h1" style="font-size:20px">Good evening, Zahra.</span></span></div>
+      <div class="h1" style="font-size:18px">Moment greeting</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Opens with the season and time of day, and one thing to notice right now.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="display:flex;gap:6px"><span class="chip" style="background:var(--juniper);color:#fff">1 minute</span><span class="chip" style="background:var(--card);border:1.5px solid var(--line)">5 minutes</span><span class="chip" style="background:var(--card);border:1.5px solid var(--line)">Just looking</span></span></div>
+      <div class="h1" style="font-size:18px">Time chooser</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Asks how much time you have and offers something that fits, so a short visit still feels complete.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="display:flex;gap:12px;align-items:center"><svg width="54" height="54" viewBox="0 0 54 54" aria-label="4 of 20 met"><circle cx="27.0" cy="27.0" r="23.0" fill="rgba(255,255,255,.9)" stroke="var(--line)" stroke-width="4"></circle><circle cx="27.0" cy="27.0" r="23.0" fill="none" stroke="var(--mammals)" stroke-width="4" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="115.6" transform="rotate(-90 27.0 27.0)" style="--c:144.5;animation:ring 1.2s ease-out .4s both"></circle><text x="27.0" y="31.0" text-anchor="middle" font-size="12" font-weight="800" fill="#1E2427" font-family="Figtree"></text></svg><span style="font-weight:700">4 of 20 met</span></span></div>
+      <div class="h1" style="font-size:18px">Met ring</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Counts what you have met, never what you have missed. Fills in the group colour.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="width:64px;height:64px;border-radius:32px;border:3px solid var(--apricot);color:var(--apricotText);display:flex;align-items:center;justify-content:center;text-align:center;font:800 12px/1.1 Figtree,sans-serif;text-transform:uppercase;transform:rotate(-8deg);animation:stamp .6s ease-out .4s both">Met<br>No. 5</span></div>
+      <div class="h1" style="font-size:18px">Met stamp</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Tap "I've seen one" and the entry is stamped into your collection, with a warm word.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="display:flex;flex-direction:column;gap:6px;align-items:flex-start"><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span><span style="font-size:12px;padding:6px 8px;border-radius:10px;background:var(--tint)">How sure are we? Very.</span></span></div>
+      <div class="h1" style="font-size:18px">Trust mark, explained</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Tap the dots and it says in plain words how we know, and why it is fine to be unsure.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="display:flex;flex-direction:column;align-items:center;gap:4px"><span style="font-size:20px;font-weight:800;color:var(--mammals)">3,100 m</span><span style="width:200px;height:8px;border-radius:4px;background:var(--line);position:relative"><span style="position:absolute;left:46%;top:-9px;width:26px;height:26px;border-radius:13px;background:var(--apricot);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)"></span></span></span></div>
+      <div class="h1" style="font-size:18px">Valley climber</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Drag up the mountain and watch who lives at each height. The village is always marked.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="display:flex;gap:10px"><span style="width:28px;height:28px;border-radius:14px;background:#E8833A;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;font-weight:800;animation:pulse 1.8s infinite">1</span><span style="width:28px;height:28px;border-radius:14px;background:#fff;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;font-weight:800">2</span></span></div>
+      <div class="h1" style="font-size:18px">Clue dots</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Pulsing dots on the real photo. Tap one to learn a field mark where you can see it.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><svg width="120" height="64" viewBox="0 0 120 64" aria-hidden="true"><g fill="var(--soft)" opacity=".55"><circle cx="14" cy="9" r="6"></circle><rect x="8" y="16" width="12" height="46" rx="5"></rect></g><path d="M30 62 L32 46 C32 40 36 38 42 38 L80 37 C88 37 90 42 90 46 L92 62 Z M88 42 C92 34 98 32 102 34 C104 38 100 42 92 44 Z" fill="var(--mammals)"></path><path d="M32 42 C22 44 18 52 22 58" fill="none" stroke="var(--mammals)" stroke-width="5" stroke-linecap="round"></path></svg></div>
+      <div class="h1" style="font-size:18px">Size against you</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">A person beside the animal, to scale. Add or hide the tail to see the surprise.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="font-size:14px;line-height:1.35;text-align:left"><b style="color:var(--apricotText)">Easy mix-up.</b> A pika is only 17–22 cm long. Try again.</span></div>
+      <div class="h1" style="font-size:18px">Kind feedback</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">A wrong answer explains the mix-up and lets you try again. A hint is always one tap away.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span class="chip" style="background:#FCE9DA;color:#8A3E0B">Fresh start · day 1</span></div>
+      <div class="h1" style="font-size:18px">A streak that rests</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Missing a day never breaks anything. It rests, and starts again when you do.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--juniper)" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg>Why we don't show where</span></div>
+      <div class="h1" style="font-size:18px">Private, and why</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">For threatened animals we hide exact places and say why, so the gap feels caring, not broken.</div></div><div class="card" style="padding:16px;display:flex;flex-direction:column;gap:10px">
+      <div style="min-height:86px;border-radius:16px;background:var(--paper);display:flex;align-items:center;justify-content:center;padding:12px"><span style="font-size:14px">Wakhi name not yet recorded. <b style="color:var(--juniper)">Do you know it?</b></span></div>
+      <div class="h1" style="font-size:18px">Ask the valley</div><div style="font-size:13px;line-height:1.4;color:var(--soft)">Gaps become invitations: "Do you know its Wakhi name?" "Have a photo? Share it."</div></div></div>
+  <div class="card" style="margin-top:18px;padding:16px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px">
+    <div><div class="h1" style="font-size:17px">Say it plainly</div><div style="font-size:13px;line-height:1.4;color:var(--soft);margin-top:4px">Short sentences, everyday words, Wakhi names beside English ones.</div></div><div><div class="h1" style="font-size:17px">Never shame</div><div style="font-size:13px;line-height:1.4;color:var(--soft);margin-top:4px">No red crosses, no lost streaks, no "wrong!". Mix-ups are normal.</div></div><div><div class="h1" style="font-size:17px">Celebrate small wins</div><div style="font-size:13px;line-height:1.4;color:var(--soft);margin-top:4px">A stamp, a ring that fills, a burst of colour on a right answer.</div></div><div><div class="h1" style="font-size:17px">Invite, don't demand</div><div style="font-size:13px;line-height:1.4;color:var(--soft);margin-top:4px">Every gap is a question the valley can help answer.</div></div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1180,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

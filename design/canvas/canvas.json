@@ -288,6 +288,46 @@
    "h": 844,
    "title": "Theme · Daily guess (interactive)",
    "is_interactive": true
+  },
+  "FComponents.dc.html": {
+   "x": 0,
+   "y": 13820,
+   "w": 1180,
+   "h": 1180,
+   "title": "Fun · 12 components and the voice",
+   "is_interactive": false
+  },
+  "FHome.dc.html": {
+   "x": 1240,
+   "y": 13820,
+   "w": 390,
+   "h": 844,
+   "title": "Fun · Home: greeting, time chooser, met rings (interactive)",
+   "is_interactive": true
+  },
+  "FBrowse.dc.html": {
+   "x": 1700,
+   "y": 13820,
+   "w": 390,
+   "h": 830,
+   "title": "Fun · Mammals with the valley climber (interactive)",
+   "is_interactive": true
+  },
+  "FSpecies.dc.html": {
+   "x": 2160,
+   "y": 13820,
+   "w": 390,
+   "h": 1310,
+   "title": "Fun · Species: clue dots, trust explained, size, met stamp (interactive)",
+   "is_interactive": true
+  },
+  "FQuiz.dc.html": {
+   "x": 2620,
+   "y": 13820,
+   "w": 390,
+   "h": 844,
+   "title": "Fun · Daily guess with hint and kind feedback (interactive)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -326,7 +366,12 @@
   "THome.dc.html",
   "TBrowse.dc.html",
   "TSpecies.dc.html",
-  "TQuiz.dc.html"
+  "TQuiz.dc.html",
+  "FComponents.dc.html",
+  "FHome.dc.html",
+  "FBrowse.dc.html",
+  "FSpecies.dc.html",
+  "FQuiz.dc.html"
  ],
  "notes": {
   "t1": {
@@ -447,6 +492,20 @@
    "w": 400,
    "fill": "blue",
    "text": "One theme, used on every screen:\n· Real photo leads, credit under it.\n· Paper background, white rounded cards.\n· One colour per group (birds blue, mammals ochre, plants green, rocks garnet, places teal).\n· Trust mark: five dots plus a plain word.\n· Altitude strip: a mountain bar showing how high it lives; the dashed line is the village.\n\nOrganised as Explore → Group → Entry, with Map, Learn and My finds as the other tabs.\n\nCounts are real (14 Dec 2026). '3 day streak' is sample user data."
+  },
+  "t9": {
+   "x": 0,
+   "y": 13560,
+   "text": "9 · Same theme, now fun and kind (new) · press Play and try the interactive parts",
+   "kind": "title1",
+   "maxW": 2800
+  },
+  "n10": {
+   "x": 3080,
+   "y": 13820,
+   "w": 420,
+   "fill": "orange",
+   "text": "Try these:\n· Home: dismiss the welcome-back note; pick 1 minute / 5 minutes / Just looking.\n· Mammals: drag the orange dot up the valley; animals that can't live at that height fade.\n· Snow leopard: tap the orange dots on the photo, tap the trust dots, add or hide the tail, tap 'I've seen signs of one'.\n· Daily guess: pick a wrong answer first, ask for a hint, then get it right.\n\nSample user data: the name Zahra, met counts, 'No. 5', streak."
   }
  },
  "designSystems": []

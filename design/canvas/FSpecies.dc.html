@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fun · Species page with clues, size and a met stamp</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.92) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,131,58,.55)}100%{box-shadow:0 0 0 14px rgba(232,131,58,0)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;border-radius:18px;background:var(--apricot);border:4px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.25);cursor:grab}
+input[type=range].climb::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--line)}
+input[type=range].climb::-webkit-slider-thumb{margin-top:-14px}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="{{cls}}" style="width:390px;height:1310px">
+  <div style="position:relative;height:460px;overflow:hidden">
+    <img src="/_blob/48ee53484157f5a41a2296f35952b1ea" alt="Snow leopard walking through snow towards the camera" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%;animation:zoom 5s ease-out both">
+    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,16,.4),rgba(10,14,16,0) 28%)"></span>
+    <div style="position:absolute;left:16px;right:16px;top:54px;display:flex;justify-content:space-between">
+      <a href="FBrowse.dc.html" aria-label="Back" style="width:44px;height:44px;border-radius:22px;background:rgba(255,255,255,.92);color:#1E2427;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <button onClick="{{toggleDark}}" style="height:44px;padding:0 14px;border-radius:22px;border:0;background:rgba(255,255,255,.92);color:#1E2427;font:600 13px Figtree,sans-serif;cursor:pointer">{{darkLabel}}</button>
+    </div>
+    <div style="position:absolute;left:16px;top:124px;padding:6px 12px;border-radius:14px;background:rgba(255,255,255,.92);color:#1E2427;font-size:13px;font-weight:700;animation:up .5s ease-out 1s both">Tap the dots to spot the clues</div>
+    <sc-for list="{{pins}}" as="p" hint-placeholder-count="2">
+      <button onClick="{{p.tap}}" aria-label="{{p.aria}}" style="{{p.style}}"><span style="{{p.dot}}">{{p.n}}</span></button>
+    </sc-for>
+    <sc-if value="{{pinOpen}}" hint-placeholder-val="{{ false }}">
+      <div style="position:absolute;left:16px;right:16px;bottom:44px;padding:12px 14px;border-radius:16px;background:rgba(255,255,255,.96);color:#1E2427;font-size:15px;line-height:1.35;animation:pop .3s ease-out both"><b>Clue {{pinN}}.</b> {{pinText}}</div>
+    </sc-if>
+    <span style="position:absolute;right:16px;top:104px;font-size:10px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)">Bernard Landgraf, CC BY-SA 3.0 · reference photo, not from Shimshal</span>
+  </div>
+  <div class="card" style="position:relative;margin:-22px 14px 0;padding:16px 18px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span class="chip" style="background:var(--tint);color:var(--mammals)"><span style="width:8px;height:8px;border-radius:4px;background:var(--mammals)"></span>Mammal</span>
+      <button onClick="{{toggleTrust}}" aria-expanded="{{trustOpen}}" style="border:0;background:transparent;cursor:pointer;padding:6px 0"><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></button></div>
+    <sc-if value="{{trustOpen}}" hint-placeholder-val="{{ false }}">
+      <div style="margin-top:8px;padding:10px 12px;border-radius:14px;background:var(--tint);font-size:14px;line-height:1.4;animation:up .3s ease-out both"><b>How sure are we?</b> Very. A 2010 survey found its tracks, scent marks and droppings here, and local people know it well. Nobody saw the cat itself during the survey.</div>
+    </sc-if>
+    <div class="h1" style="font-size:34px;line-height:1;margin-top:10px">Snow leopard</div>
+    <div style="font-size:15px;color:var(--soft);margin-top:4px"><i>Panthera uncia</i> · Wakhi name not yet recorded. <a href="PlayElder.dc.html" style="color:var(--juniper);font-weight:600">Do you know it?</a></div>
+    <div style="display:flex;gap:10px;margin-top:14px">
+      <sc-if value="{{notMet}}" hint-placeholder-val="{{ true }}">
+        <button onClick="{{meet}}" style="flex:1;height:50px;border-radius:25px;border:0;background:var(--juniper);color:#FFFFFF;font:700 16px Figtree,sans-serif;cursor:pointer">I've seen signs of one</button>
+      </sc-if>
+      <sc-if value="{{met}}" hint-placeholder-val="{{ false }}">
+        <div style="flex:1;display:flex;align-items:center;gap:12px">
+          <span style="flex-shrink:0;width:64px;height:64px;border-radius:32px;border:3px solid var(--apricot);color:var(--apricotText);display:flex;align-items:center;justify-content:center;text-align:center;font:800 12px/1.1 Figtree,sans-serif;text-transform:uppercase;animation:stamp .55s cubic-bezier(.2,.9,.3,1.3) both">Met<br>No. 5</span>
+          <span style="font-size:14px;line-height:1.35;animation:up .4s ease-out .3s both">Lucky you! <b>Where was it?</b> We'll keep the place private.</span>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+
+  <section style="padding:18px 16px 0">
+    <div class="card" style="padding:14px 16px">
+      <div style="display:flex;justify-content:space-between;align-items:center"><span class="h1" style="font-size:19px">How big is it?</span>
+        <button onClick="{{toggleTail}}" aria-pressed="{{tail}}" style="height:34px;padding:0 12px;border-radius:17px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 13px Figtree,sans-serif;cursor:pointer">{{tailLabel}}</button></div>
+      <svg width="326" height="160" viewBox="0 0 326 160" style="display:block;margin-top:8px" role="img" aria-label="A snow leopard is about as tall as a person's knee, and with its tail longer than a person is tall">
+        <line x1="0" y1="152" x2="326" y2="152" stroke="var(--line)" stroke-width="2"></line>
+        <g fill="var(--soft)" opacity=".55"><circle cx="34" cy="26" r="11"></circle><rect x="22" y="40" width="24" height="56" rx="10"></rect><rect x="23" y="88" width="9" height="64" rx="4"></rect><rect x="36" y="88" width="9" height="64" rx="4"></rect></g>
+        <text x="34" y="10" text-anchor="middle" font-size="11" fill="var(--soft)" font-family="Figtree">person 1.7 m</text>
+        <g fill="var(--mammals)">
+          <path d="M80 152 L84 122 C84 112 92 106 104 106 L170 104 C182 104 188 110 190 118 L192 152 L184 152 L182 128 L176 130 L174 152 L166 152 L164 128 L106 128 L102 152 L94 152 L92 130 L88 152 Z"></path>
+          <path d="M184 112 C190 98 200 94 208 96 C214 98 216 104 214 110 C210 116 200 118 190 118 Z"></path>
+          <path d="M201 94 L204 88 L208 95 Z"></path>
+          <path d="M84 116 C70 118 60 126 56 138 C54 144 58 148 64 146" fill="none" stroke="var(--mammals)" stroke-width="9" stroke-linecap="round" style="{{tailStyle}}"></path>
+        </g>
+        <text x="146" y="88" text-anchor="middle" font-size="11" fill="var(--soft)" font-family="Figtree">{{catLabel}}</text>
+      </svg>
+      <p style="margin:6px 0 0;font-size:14px;line-height:1.4">Its shoulder is about as high as your knee (56 cm), but its tail is almost as long as its body. It uses it for balance.</p>
+    </div>
+  </section>
+
+  <section style="padding:14px 16px 0">
+    <div class="card" style="padding:14px 16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="h1" style="font-size:19px">How high it lives</span><span style="font-size:13px;color:var(--soft)">900–5,500 m</span></div>
+      <div style="margin-top:8px"><svg width="326" height="46" viewBox="0 0 326 46" role="img" aria-label="Lives from 900 to 5,500 metres">
+      <defs><clipPath id="mt9005500"><path d="M0 42 L59 36 L114 28 L163 22 L202 14 L235 18 L274 6 L300 12 L326 4 L326 42 Z"></path></clipPath></defs>
+      <path d="M0 42 L59 36 L114 28 L163 22 L202 14 L235 18 L274 6 L300 12 L326 4 L326 42 Z" fill="var(--line)"></path>
+      <rect x="49" y="0" width="250" height="46" fill="var(--mammals)" clip-path="url(#mt9005500)" style="animation: fill 1s ease-out both"></rect>
+      <line x1="167" y1="0" x2="167" y2="42" stroke="var(--ink)" stroke-dasharray="2 3"></line>
+    </svg></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--soft)"><span>0 m</span><span>- - Shimshal village</span><span>6,000 m</span></div>
+    </div>
+  </section>
+
+  <section style="padding:14px 16px 0">
+    <div class="card" style="padding:14px 16px;display:flex;gap:12px;align-items:flex-start">
+      <span style="flex-shrink:0;width:40px;height:40px;border-radius:20px;background:var(--tint);display:flex;align-items:center;justify-content:center;color:var(--juniper)" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg></span>
+      <span><span class="h1" style="display:block;font-size:18px">Why we don't show where</span><span style="display:block;font-size:14px;line-height:1.4;margin-top:4px">Snow leopards are Vulnerable worldwide and Critically Endangered in Pakistan. Hiding their exact places keeps them safe. Everything else, we share.</span></span>
+    </div>
+  </section>
+
+  <section style="padding:14px 16px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div class="card" style="padding:14px"><div style="font-size:12px;font-weight:700;color:var(--soft)">Best time to look</div><div style="font-size:16px;font-weight:700;margin-top:4px">Dawn, dusk and early evening</div></div>
+    <div class="card" style="padding:14px"><div style="font-size:12px;font-weight:700;color:var(--soft)">Listen for</div><div style="font-size:16px;font-weight:700;margin-top:4px">A soft "chuff". It never roars.</div></div>
+  </section>
+
+  <section style="padding:20px 0 0 16px">
+    <div class="h1" style="font-size:21px">Its neighbours on the slopes</div>
+    <div style="display:flex;gap:12px;margin-top:10px;overflow:hidden">
+      <a href="FSpecies.dc.html" class="card tap" style="flex-shrink:0;width:150px;overflow:hidden;text-decoration:none"><img src="/_blob/1763d9602026dbe685d2e821fb502616" alt="" style="display:block;width:100%;height:96px;object-fit:cover"><span style="display:block;padding:8px 10px 10px"><span class="h1" style="display:block;font-size:16px">Blue sheep</span><span style="font-size:12px;font-weight:700;color:var(--juniper)">You have met it</span></span></a><a href="FSpecies.dc.html" class="card tap" style="flex-shrink:0;width:150px;overflow:hidden;text-decoration:none"><img src="/_blob/b66a5a3478f85fd1e929e95347e1a6ab" alt="" style="display:block;width:100%;height:96px;object-fit:cover"><span style="display:block;padding:8px 10px 10px"><span class="h1" style="display:block;font-size:16px">Siberian ibex</span><span style="font-size:12px;font-weight:700;color:var(--juniper)">You have met it</span></span></a><a href="FSpecies.dc.html" class="card tap" style="flex-shrink:0;width:150px;overflow:hidden;text-decoration:none"><img src="/_blob/a736856cfafaaf914bebc8466debe409" alt="" style="display:block;width:100%;height:96px;object-fit:cover"><span style="display:block;padding:8px 10px 10px"><span class="h1" style="display:block;font-size:16px">Long-tailed marmot</span><span style="font-size:12px;font-weight:700;color:var(--juniper)">You have met it</span></span></a>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1310}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { dark: false, pin: 0, trust: false, met: false, tail: true }; }
+  renderVals() {
+    const s = this.state;
+    const P = [
+      { n: 1, x: 186, y: 270, text: 'Pale grey to cream coat with dark rosettes and spots.' },
+      { n: 2, x: 140, y: 418, text: 'Very large paws, covered in fur.' }
+    ];
+    const open = P.find((p) => p.n === s.pin);
+    return {
+      cls: s.dark ? 'app dark' : 'app', darkLabel: s.dark ? 'Light mode' : 'Dark mode', toggleDark: () => this.setState({ dark: !s.dark }),
+      pins: P.map((p) => ({ n: String(p.n), aria: 'Clue ' + p.n, tap: () => this.setState({ pin: s.pin === p.n ? 0 : p.n }),
+        style: 'position: absolute; left: ' + (p.x - 22) + 'px; top: ' + (p.y - 22) + 'px; width: 44px; height: 44px; border: 0; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center',
+        dot: 'width: 28px; height: 28px; border-radius: 14px; border: 3px solid #FFFFFF; display: flex; align-items: center; justify-content: center; font: 800 13px Figtree, sans-serif; color: #1E2427; box-shadow: 0 2px 8px rgba(0,0,0,.35); ' + (s.pin === p.n ? 'background: #FFFFFF' : 'background: #E8833A; animation: pulse 1.8s ease-out infinite') })),
+      pinOpen: !!open, pinN: open ? String(open.n) : '', pinText: open ? open.text : '',
+      trustOpen: s.trust, toggleTrust: () => this.setState({ trust: !s.trust }),
+      notMet: !s.met, met: s.met, meet: () => this.setState({ met: true }),
+      tail: s.tail, toggleTail: () => this.setState({ tail: !s.tail }), tailLabel: s.tail ? 'Hide the tail' : 'Add the tail',
+      tailStyle: 'transition: opacity .4s; opacity: ' + (s.tail ? 1 : 0),
+      catLabel: s.tail ? 'snow leopard with tail, up to 2.5 m' : 'snow leopard body, up to 1.5 m'
+    };
+  }
+}
+</script>
+</body>
+</html>

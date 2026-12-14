@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fun · Daily guess with kind feedback</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@keyframes stamp{0%{transform:scale(2.2) rotate(-18deg);opacity:0}60%{transform:scale(.92) rotate(-8deg);opacity:1}100%{transform:scale(1) rotate(-8deg)}}
+@keyframes ring{from{stroke-dashoffset:var(--c)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-4deg)}75%{transform:rotate(4deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,131,58,.55)}100%{box-shadow:0 0 0 14px rgba(232,131,58,0)}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+input[type=range].climb{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range].climb::-webkit-slider-thumb{-webkit-appearance:none;width:36px;height:36px;border-radius:18px;background:var(--apricot);border:4px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.25);cursor:grab}
+input[type=range].climb::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--line)}
+input[type=range].climb::-webkit-slider-thumb{margin-top:-14px}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="app" style="width:390px;height:844px">
+  <header style="padding:56px 16px 0;display:flex;align-items:center;gap:12px">
+    <a href="FHome.dc.html" aria-label="Close" style="width:44px;height:44px;border-radius:22px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 var(--line)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div style="flex:1;height:10px;border-radius:5px;background:var(--line);overflow:hidden" aria-hidden="true"><span style="{{progress}}"></span></div>
+    <span class="chip" style="background:#FCE9DA;color:#8A3E0B">Fresh start · day 1</span>
+  </header>
+  <div style="padding:16px 16px 0">
+    <div class="cap" style="color:var(--mammals)">Mammals · question 3 of 5</div>
+    <div class="h1" style="font-size:27px;line-height:1.1;margin-top:6px">Who is this?</div>
+    <div style="position:relative;margin-top:12px;border-radius:22px;overflow:hidden;height:230px">
+      <img src="/_blob/a736856cfafaaf914bebc8466debe409" alt="A large golden-brown animal lying on stony ground near a hole" style="{{imgFx}}">
+      <span style="position:absolute;left:10px;bottom:8px;font-size:10px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.8)">Amit kapil, CC BY-SA 4.0 · reference photo</span>
+      <sc-if value="{{showHint}}" hint-placeholder-val="{{ false }}">
+        <span style="position:absolute;right:10px;top:10px;max-width:200px;padding:8px 10px;border-radius:12px;background:rgba(255,255,255,.95);color:#1E2427;font-size:13px;line-height:1.3;animation:pop .3s ease-out both"><b>Hint:</b> look at the hole behind it.</span>
+      </sc-if>
+      <sc-if value="{{right}}" hint-placeholder-val="{{ false }}">
+        <span aria-hidden="true" style="position:absolute;left:50%;top:50%">
+          <span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#E8833A;--dx:-120px;--dy:-80px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#2E5E4E;--dx:110px;--dy:-90px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#E8833A;--dx:130px;--dy:40px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#2F6F96;--dx:-130px;--dy:50px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#F2C744;--dx:0px;--dy:-100px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#2E5E4E;--dx:-60px;--dy:90px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#E8833A;--dx:70px;--dy:90px;animation:burst .9s ease-out both"></span>
+        </span>
+      </sc-if>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:9px;margin-top:12px">
+      <sc-for list="{{opts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button></sc-for>
+    </div>
+    <sc-if value="{{canHint}}" hint-placeholder-val="{{ true }}">
+      <button onClick="{{hint}}" style="margin-top:10px;height:40px;padding:0 14px;border-radius:20px;border:0;background:transparent;color:var(--juniper);font:700 14px Figtree,sans-serif;cursor:pointer">Give me a hint</button>
+    </sc-if>
+    <sc-if value="{{feedback}}" hint-placeholder-val="{{ false }}">
+      <div class="card" style="margin-top:10px;padding:12px 14px;animation:pop .35s ease-out both">
+        <div class="h1" style="{{fbTitleStyle}}">{{fbTitle}}</div>
+        <p style="margin:4px 0 0;font-size:14px;line-height:1.4">{{fbText}}</p>
+      </div>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { wrong: [], done: false, hint: false, last: null }; }
+  renderVals() {
+    const s = this.state, R = 'Long-tailed marmot';
+    const O = ["Royle's pika", R, 'Siberian ibex'];
+    const why = {
+      "Royle's pika": 'Easy mix-up: both live among rocks. But a pika is only 17–22 cm long. This one is much bigger. Try again.',
+      'Siberian ibex': 'Good guess for the slopes, but an ibex is a wild goat with big curved horns. This one has no horns. Try again.'
+    };
+    const base = 'height: 54px; border-radius: 18px; font: 600 17px Figtree, sans-serif; cursor: pointer; text-align: left; padding: 0 18px; transition: all .25s; ';
+    return {
+      opts: O.map((o) => {
+        const isWrong = s.wrong.includes(o), isRight = s.done && o === R;
+        return { label: o + (isRight ? '  ✓' : ''), pick: () => { if (s.done || isWrong) return; o === R ? this.setState({ done: true, last: o }) : this.setState({ wrong: [...s.wrong, o], last: o }); },
+          style: base + (isRight ? 'background: #2E5E4E; color: #FFFFFF; border: 1.5px solid #2E5E4E' : isWrong ? 'background: var(--card); color: var(--soft); border: 1.5px dashed var(--line); text-decoration: line-through; animation: wiggle .3s ease-in-out 2' : s.done ? 'background: var(--card); color: var(--soft); border: 1.5px solid var(--line); opacity: .6' : 'background: var(--card); color: var(--ink); border: 1.5px solid var(--line)') };
+      }),
+      right: s.done, canHint: !s.done && !s.hint, showHint: s.hint && !s.done, hint: () => this.setState({ hint: true }),
+      feedback: s.last !== null,
+      fbTitle: s.done ? (s.wrong.length ? 'You got there. A long-tailed marmot!' : 'First try! A long-tailed marmot.') : 'Not this one',
+      fbTitleStyle: 'font-size: 18px; color: ' + (s.done ? 'var(--juniper)' : 'var(--apricotText)'),
+      fbText: s.done ? 'A big, box-shaped burrowing rodent with short legs and small ears. Marmots live in colonies and come out by day.' : why[s.last] || '',
+      imgFx: 'width: 100%; height: 100%; object-fit: cover; ' + (s.done ? 'animation: zoom 1.2s ease-out both' : ''),
+      progress: 'display: block; height: 100%; background: var(--apricot); border-radius: 5px; transition: width .5s; width: ' + (s.done ? '60%' : '40%')
+    };
+  }
+}
+</script>
+</body>
+</html>
