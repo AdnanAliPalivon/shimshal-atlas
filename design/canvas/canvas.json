@@ -232,6 +232,22 @@
    "h": 844,
    "title": "Mockup 3 · Which chough? (interactive)",
    "is_interactive": true
+  },
+  "XHome.dc.html": {
+   "x": 0,
+   "y": 9700,
+   "w": 390,
+   "h": 844,
+   "title": "Mixed · Home (interactive)",
+   "is_interactive": true
+  },
+  "XSpecies.dc.html": {
+   "x": 470,
+   "y": 9700,
+   "w": 390,
+   "h": 1340,
+   "title": "Mixed · Species page (interactive)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -263,7 +279,9 @@
   "M2Valley.dc.html",
   "M2Surge.dc.html",
   "M3Sketch.dc.html",
-  "M3Compare.dc.html"
+  "M3Compare.dc.html",
+  "XHome.dc.html",
+  "XSpecies.dc.html"
  ],
  "notes": {
   "t1": {
@@ -356,6 +374,20 @@
    "w": 400,
    "fill": "purple",
    "text": "Where the ideas come from:\n1 · Cabinet of plates: Art of Fauna's historic plates, museum cabinets, Birds of the World accounts. Real hand-coloured lithographs by John Gould and Edward Lear (1830s–1880s, public domain).\n2 · Living valley: PeakVisor's labelled peaks, Snow Fall's chaptered story, swisstopo's time travel. A hand-built illustration that changes with the time of day; the 2015–2017 surge told in four steps.\n3 · Sketchbook: Day One's journal, Merlin's compare-and-confirm, Collins's look-alike pairs. Watercolour washes, tape, pencil notes that write themselves.\n\nThe journal entry (14 Dec, the flock, 'grandmother calls them qarga') is a sample of what a reader might write."
+  },
+  "t7": {
+   "x": 0,
+   "y": 9440,
+   "text": "7 · Mixed direction: valley + plates + sketchbook (new)",
+   "kind": "title1",
+   "maxW": 2000
+  },
+  "n8": {
+   "x": 940,
+   "y": 9700,
+   "w": 420,
+   "fill": "green",
+   "text": "How the three combine:\n· The living valley is the home scene. It follows the time of day and gives one true fact for that hour.\n· Plates are how species are shown: Gould's and Lear's paintings, the ink stamp and the witness list keep the evidence visible.\n· The sketchbook is your own layer: pencil field marks drawn on the plate, a 'don't mix it up' scrap, and 'I saw one' pins a page into your journal.\n\nThe surge story, the stone pages and the journal pages from row 6 slot in unchanged; the drawers link to them.\n\nSample content: '7 pages', 'page 8', the journal line."
   }
  },
  "designSystems": []

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mixed direction · Species page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6B3A1A}a:hover{color:#2A1D10}
+@keyframes stampIn{0%{transform:scale(2.4) rotate(-30deg);opacity:0}55%{transform:scale(0.9) rotate(-11deg);opacity:0.95}100%{transform:scale(1) rotate(-12deg);opacity:0.9}}
+@keyframes pencil{from{stroke-dashoffset:400}to{stroke-dashoffset:0}}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes tapeIn{from{transform:rotate(2deg) translateY(-16px);opacity:0}to{transform:rotate(2deg);opacity:1}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 1340px; background: #F1E6CF; color: #2A1D10; font-family: 'EB Garamond', Georgia, serif; position: relative; overflow: hidden">
+  <svg width="390" height="1340" style="position: absolute; inset: 0; opacity: 0.45; mix-blend-mode: multiply" aria-hidden="true">
+    <filter id="g2"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0 0.25  0 0 0 0.35 0"></feColorMatrix></filter>
+    <rect width="390" height="1340" filter="url(#g2)"></rect>
+  </svg>
+  <div style="position: absolute; inset: 0; box-shadow: inset 0 0 90px rgba(120,80,30,0.35)" aria-hidden="true"></div>
+
+  <header style="position: relative; padding: 54px 18px 0; display: flex; justify-content: space-between; align-items: center">
+    <a href="XHome.dc.html" aria-label="Back to home" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid #B89A62; display: flex; align-items: center; justify-content: center; color: #2A1D10"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-family: 'IM Fell English SC', serif; font-size: 14px; letter-spacing: 0.2em; color: #6B4A22">Birds · Today's plate</span>
+    <span style="width: 44px"></span>
+  </header>
+
+  <div style="position: relative; margin: 14px 0 0; display: flex; justify-content: center">
+    <button aria-pressed="{{marksOn}}" onClick="{{toggleMarks}}" style="{{marksStyle}}">{{marksLabel}}</button>
+  </div>
+
+  <figure style="position: relative; margin: 14px 16px 0; padding: 10px; background: #FBF5E6; box-shadow: 0 1px 0 #D9C59A, 0 14px 30px rgba(90,60,20,0.25)">
+    <img src="/_blob/304b6d7877ad2a2519b7ebd39ccca220" alt="Hand-coloured lithograph of an alpine chough on a rock, by John Gould" style="display: block; width: 100%; height: 330px; object-fit: cover; object-position: 50% 40%">
+    <sc-if value="{{marksOn}}" hint-placeholder-val="{{ true }}">
+      <svg width="338" height="330" viewBox="0 0 338 330" style="position: absolute; left: 10px; top: 10px" aria-hidden="true">
+        <defs><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3"></feDisplacementMap></filter></defs>
+        <g fill="none" stroke="#2B4C7E" stroke-width="2" stroke-linecap="round" filter="url(#wob)">
+          <ellipse cx="30" cy="62" rx="18" ry="10" stroke="#C2452D" stroke-dasharray="400" style="animation: pencil 1s ease-out .3s both"></ellipse>
+          <path d="M40 24 C36 34 32 42 30 50" stroke-dasharray="400" style="animation: pencil .6s ease-out .9s both"></path>
+          <path d="M120 270 C134 258 144 242 150 226" stroke-dasharray="400" style="animation: pencil .7s ease-out 1.6s both"></path>
+          <path d="M300 280 C312 268 320 254 322 238" stroke-dasharray="400" style="animation: pencil .7s ease-out 2.4s both"></path>
+        </g>
+      </svg>
+      <span style="position: absolute; left: 44px; top: 12px; font-family: Caveat, cursive; font-size: 21px; color: #2B4C7E; transform: rotate(-4deg); animation: write .8s steps(14) 1s both">short yellow bill</span>
+      <span style="position: absolute; left: 66px; top: 282px; font-family: Caveat, cursive; font-size: 21px; color: #2B4C7E; transform: rotate(-3deg); animation: write .6s steps(8) 2s both">red legs</span>
+      <span style="position: absolute; left: 232px; top: 290px; font-family: Caveat, cursive; font-size: 21px; color: #2B4C7E; transform: rotate(3deg); animation: write .7s steps(10) 2.8s both">longer tail</span>
+    </sc-if>
+    <figcaption style="margin-top: 8px; font-size: 12px; font-style: italic; color: #5E4A2C; text-align: center">John Gould, The Birds of Europe (1832–37). Public domain. Pencil notes added.</figcaption>
+    <div style="position: absolute; right: -14px; top: -20px; width: 116px; height: 116px; animation: stampIn 0.8s cubic-bezier(.2,.9,.3,1.25) 0.4s both" aria-label="Documented in Shimshal">
+      <svg width="116" height="116" viewBox="0 0 116 116" aria-hidden="true">
+        <defs><path id="circ" d="M58 58 m-42 0 a42 42 0 1 1 84 0 a42 42 0 1 1 -84 0"></path>
+        <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="2.5"></feDisplacementMap></filter></defs>
+        <g filter="url(#ink)" fill="none" stroke="#8E2B1E" opacity="0.88">
+          <circle cx="58" cy="58" r="54" stroke-width="3"></circle><circle cx="58" cy="58" r="31" stroke-width="1.5"></circle>
+          <text font-family="IM Fell English SC, serif" font-size="13" letter-spacing="3" fill="#8E2B1E" stroke="none"><textPath href="#circ">Documented · in · Shimshal ·</textPath></text>
+          <text x="58" y="55" text-anchor="middle" font-family="IM Fell English, serif" font-size="13" fill="#8E2B1E" stroke="none">2010</text>
+          <text x="58" y="70" text-anchor="middle" font-family="IM Fell English, serif" font-size="11" fill="#8E2B1E" stroke="none">survey</text>
+        </g>
+      </svg>
+    </div>
+  </figure>
+
+  <section style="position: relative; margin: 30px 22px 0; padding: 14px 16px; border: 1px solid #8C6A2E; outline: 1px solid #8C6A2E; outline-offset: 3px; background: rgba(251,245,230,0.7)">
+    <div style="font-family: 'IM Fell English SC', serif; font-size: 13px; letter-spacing: 0.16em; color: #6B4A22">SA-BRD-0015 · Passeriformes · Corvidae</div>
+    <div style="font-family: 'IM Fell English', serif; font-style: italic; font-size: 25px; line-height: 1.1; margin-top: 2px">Pyrrhocorax graculus</div>
+    <div style="font-size: 17px">Alpine Chough</div>
+    <div style="margin-top: 6px; display: flex; gap: 8px; align-items: baseline"><span style="font-family: 'IM Fell English SC', serif; font-size: 13px; letter-spacing: 0.12em; color: #6B4A22">Wakhi</span><span style="font-family: 'IM Fell English', serif; font-size: 24px">qarga</span><span style="font-size: 13px; font-style: italic; color: #5E4A2C">“chough”, kind not named · 1995 · to be confirmed</span></div>
+  </section>
+
+  <article style="position: relative; margin: 20px 22px 0; font-size: 17px; line-height: 1.5">
+    <p style="margin: 0"><span style="float: left; font-family: 'IM Fell English', serif; font-size: 62px; line-height: 0.8; padding: 6px 8px 0 0; color: #8E2B1E">A</span> crow of the high mountains, from Spain to Central Asia and the Himalaya. It may nest higher than any other bird, and its eggs are adapted to the thin air.</p>
+    <p style="margin: 12px 0 0">It nests in cracks in rock faces no one can reach and feeds on alpine meadows and scree. In winter it often comes down <i>around the villages</i>.</p>
+  </article>
+
+  <a href="M3Compare.dc.html" style="position: relative; display: block; margin: 26px 26px 0; padding: 14px 14px 10px; background-color: #FBF6EA; background-image: repeating-linear-gradient(180deg, transparent 0 25px, #D9E2EC 25px 26px); box-shadow: 0 6px 14px rgba(60,40,10,0.22); text-decoration: none; color: #1B2430; transform: rotate(2deg); animation: tapeIn .6s ease-out both">
+    <span aria-hidden="true" style="position: absolute; left: -14px; top: -8px; width: 70px; height: 20px; background: repeating-linear-gradient(45deg, rgba(120,170,200,0.75) 0 6px, rgba(170,205,225,0.75) 6px 12px); transform: rotate(-24deg)"></span>
+    <span style="display: block; font-family: Caveat, cursive; font-size: 26px; font-weight: 700; line-height: 1">Don't mix it up</span>
+    <svg width="300" height="96" viewBox="0 0 500 160" aria-hidden="true" style="display: block; margin-top: 4px">
+      <defs><filter id="wc2" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="9"></feDisplacementMap></filter></defs>
+      <g transform="translate(0 10)">
+        <path d="M4 96 L72 82 C95 60 125 46 152 40 C168 34 184 38 190 50 C192 56 190 62 186 66 C178 84 166 100 140 110 C118 116 96 112 76 102 L6 106 Z" fill="#2A2C33" filter="url(#wc2)"></path>
+        <path d="M189 48 C200 50 210 53 214 57 C206 60 196 61 188 62 Z" fill="#F2C744" filter="url(#wc2)"></path>
+        <path d="M128 108 L124 134 M142 106 L144 134" stroke="#C2452D" stroke-width="3"></path>
+      </g>
+      <g transform="translate(250 10)">
+        <path d="M30 96 L72 82 C95 60 125 46 152 40 C168 34 184 38 190 50 C192 56 190 62 186 66 C178 84 166 100 140 110 C118 116 96 112 76 102 L32 106 Z" fill="#2A2C33" filter="url(#wc2)"></path>
+        <path d="M189 48 C206 50 226 60 240 78 C222 68 204 63 188 62 Z" fill="#D9472E" filter="url(#wc2)"></path>
+        <path d="M128 108 L124 134 M142 106 L144 134" stroke="#C2452D" stroke-width="3"></path>
+      </g>
+    </svg>
+    <span style="display: grid; grid-template-columns: 1fr 1fr; font-family: Kalam, cursive; font-size: 15px; line-height: 1.25">
+      <span><b>Alpine</b>: short yellow bill</span><span><b>Red-billed</b>: long red bill</span>
+    </span>
+    <span style="display: block; margin-top: 6px; font-family: Kalam, cursive; font-size: 14px; color: #2B4C7E">Both are <b>qarga</b> in the 1995 word list. Tap to test yourself ›</span>
+  </a>
+
+  <svg width="346" height="22" viewBox="0 0 346 22" style="position: relative; display: block; margin: 18px auto 0" aria-hidden="true"><path d="M0 11 H150 M196 11 H346" stroke="#8C6A2E"></path><path d="M158 11 C164 2 182 2 188 11 C182 20 164 20 158 11 Z" fill="none" stroke="#8C6A2E"></path></svg>
+
+  <section style="position: relative; margin: 12px 22px 0">
+    <div style="font-family: 'IM Fell English SC', serif; font-size: 14px; letter-spacing: 0.16em; color: #6B4A22; text-align: center">The witnesses</div>
+    <ol style="margin: 10px 0 0; padding-left: 22px; font-size: 15px; line-height: 1.45">
+      <li>34 counted between the village and the Pamir lake, July 2010. <i>Khan et al. 2012.</i></li>
+      <li>Four seen at the Shimshal Pass, 16 July 2023. <i>eBird checklist.</i></li>
+      <li>Listed by the teachers and students of Shimshal among birds that stay all year, as <i>qarga</i>. <i>SNRP report, 1995.</i></li>
+    </ol>
+    <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.4; color: #5E4A2C">Eight more records sit at a generic “Khunjerab National Park” map point, so we do not count them for Shimshal.</p>
+  </section>
+  <div style="position: relative; margin: 26px 22px 0">
+    <sc-if value="{{notAdded}}" hint-placeholder-val="{{ true }}">
+      <button onClick="{{add}}" style="width: 100%; height: 56px; border-radius: 28px; border: 0; background: #2A1D10; color: #F3EAD6; font: 600 18px EB Garamond, serif; cursor: pointer">I saw one · add to my journal</button>
+    </sc-if>
+    <sc-if value="{{added}}" hint-placeholder-val="{{ false }}">
+      <div style="position: relative; padding: 14px 16px; background-color: #FBF6EA; background-image: repeating-linear-gradient(180deg, transparent 0 25px, #D9E2EC 25px 26px); box-shadow: 0 6px 14px rgba(60,40,10,0.22); animation: tapeIn .5s ease-out both; transform: rotate(2deg)">
+        <span aria-hidden="true" style="position: absolute; left: 50%; top: -10px; width: 76px; height: 20px; margin-left: -38px; background: repeating-linear-gradient(45deg, rgba(232,154,120,0.75) 0 6px, rgba(240,190,160,0.75) 6px 12px)"></span>
+        <span style="display: block; font-family: Caveat, cursive; font-size: 24px; line-height: 26px; color: #1B2430">Pinned to page 8. Add a note or a sketch when you're ready.</span>
+        <a href="M3Sketch.dc.html" style="display: inline-block; margin-top: 6px; font-family: Kalam, cursive; font-size: 15px; color: #2B4C7E">Open my journal ›</a>
+      </div>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1340}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { marks: true, added: false }; }
+  renderVals() {
+    const m = this.state.marks;
+    return {
+      marksOn: m,
+      marksLabel: m ? 'Hide field marks' : 'Show field marks',
+      marksStyle: 'height: 40px; padding: 0 18px; border-radius: 20px; border: 1px solid #8C6A2E; font: 500 16px EB Garamond, serif; cursor: pointer; ' + (m ? 'background: #2A1D10; color: #F1E6CF' : 'background: transparent; color: #2A1D10'),
+      toggleMarks: () => this.setState({ marks: !m }),
+      notAdded: !this.state.added, added: this.state.added,
+      add: () => this.setState({ added: true })
+    };
+  }
+}
+</script>
+</body>
+</html>

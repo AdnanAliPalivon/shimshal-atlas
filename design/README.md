@@ -26,3 +26,7 @@ Made after feedback that rows 1–5 looked generic. Each uses real art and motio
 3. **Sketchbook** (`M3Sketch`, `M3Compare`): a journal page with watercolour washes, tape and pencil notes that draw themselves, and a hand-drawn "which chough?" check. Inspired by Day One, Merlin and Collins.
 
 The journal entry and "#24 in my field book" are sample user content.
+
+## Row 7 · Mixed direction (chosen)
+
+The three row-6 directions combined: the living valley is the home scene (`XHome`), species are shown as plates with pencil field marks, a "don't mix it up" scrap and the witness list (`XSpecies`), and the sketchbook is the reader's own layer ("I saw one" pins a page). Row-6 screens (surge story, journal, compare) link in unchanged.
