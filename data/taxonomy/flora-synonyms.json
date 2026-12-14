@@ -1,0 +1,850 @@
+{
+  "synonyms": [
+    {
+      "name_in_source": "Hammada thomsonii (Bunge ex Boiss.) Iljin",
+      "source": "S-FLO-0012",
+      "accepted_name": "Haloxylon thomsonii Bunge ex Boiss.",
+      "entry": "SA-PLA-0017",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "Both names are unplaced in WFO 2026-06; treated as the same species (Hammada is based on Haloxylon thomsonii); "
+    },
+    {
+      "name_in_source": "Allium filifolium Regel",
+      "source": "S-FLO-0008",
+      "accepted_name": "Allium kokanicum Regel",
+      "entry": "SA-PLA-0051",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Apocynum venetum subsp. scabrum (Russanov)",
+      "source": "S-FLO-0008",
+      "accepted_name": "Poacynum scabrum (Russanov) Mavrodiev, Laktionov & Yu.E.Alexeev",
+      "entry": "SA-PLA-0060",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Astragalus candolleanus Royle ex Benth.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Astragalus rhizanthus Benth.",
+      "entry": "SA-PLA-0137",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Carex alexeenkoana Litv.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Carex haematostoma Nees",
+      "entry": "SA-PLA-0130",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Christolea himalayensis (Cambess.) Jafri",
+      "source": "S-FLO-0008",
+      "accepted_name": "Solms-laubachia himalayensis (Cambess.) J.P.Yue, Al-Shehbaz & H.Sun",
+      "entry": "SA-PLA-0111",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Colpodium leucolepis Nevski",
+      "source": "S-FLO-0008",
+      "accepted_name": "Paracolpodium altaicum (Trin.) Tzvelev",
+      "entry": "SA-PLA-0183",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Comastoma azureum (Bunge) Zuev",
+      "source": "S-FLO-0008",
+      "accepted_name": "Gentianella azurea (Bunge) Holub",
+      "entry": "SA-PLA-0151",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Danthonia cachemyriana Jaub. & Spach",
+      "source": "S-FLO-0008",
+      "accepted_name": "Tenaxia cachemyriana (Jaub. & Spach) N.P.Barker & H.P.Linder",
+      "entry": "SA-PLA-0193",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Elymus canaliculatus (Nevski) Tzvelev",
+      "source": "S-FLO-0008",
+      "accepted_name": "Elymus longearistatus (Boiss.) Tzvelev",
+      "entry": "SA-PLA-0174",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Elymus schrenkianus (Fisch. & C.A.Mey. ex Schrenk) Tzvelev",
+      "source": "S-FLO-0008",
+      "accepted_name": "Campeiostachys schrenkiana (Fisch. & C.A.Mey. ex Schrenk) Drobow",
+      "entry": "SA-PLA-0172",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Epilobium latifolium f. latifolium",
+      "source": "S-FLO-0008",
+      "accepted_name": "Epilobium latifolium L.",
+      "entry": "SA-PLA-0254",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Eutrema septigerum Bunge",
+      "source": "S-FLO-0008",
+      "accepted_name": "Eutrema edwardsii R.Br.",
+      "entry": "SA-PLA-0109",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Gentianopsis vvedenskyi (Grossh.) Pissjauk.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Gentianopsis barbata (Froel.) Ma",
+      "entry": "SA-PLA-0153",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Gentianella stoliczkae (C.B.Clarke) Holub",
+      "source": "S-FLO-0008",
+      "accepted_name": "Gentianella turkestanorum (Gand.) Holub",
+      "entry": "SA-PLA-0152",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "WFO spelling 'stoliczka'; synonym of G. turkestanorum; printed as a misspelling of Gentianella stoliczka, itself a synonym of Gentianella turkestanorum; "
+    },
+    {
+      "name_in_source": "Heteropappus altaicus (Willd.) Novopokr.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Kalimeris altaica (Willd.) Nees ex Fisch.Mey. & Avé-Lall.",
+      "entry": "SA-PLA-0080",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "Heteropappus altaicus is unplaced in WFO; its basionym Aster altaicus Willd. is a WFO synonym of Kalimeris altaica; "
+    },
+    {
+      "name_in_source": "Hordeum brevisubulatum subsp. turkestanicum (Nevski) Tzvelev",
+      "source": "S-FLO-0008",
+      "accepted_name": "Hordeum brevisubulatum (Trin.) Link",
+      "entry": "SA-PLA-0259",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Kobresia karakorumensis Dickoré",
+      "source": "S-FLO-0008",
+      "accepted_name": "Carex coninux (F.T.Wang & Tang) S.R.Zhang",
+      "entry": "SA-PLA-0128",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Kobresia royleana (Nees) Boeckeler",
+      "source": "S-FLO-0008",
+      "accepted_name": "Carex kokanica (Regel) S.R.Zhang",
+      "entry": "SA-PLA-0131",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Kobresia schoenoides (C.A.Mey.) Steud.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Carex deasyi (C.B.Clarke) O.Yano & S.R.Zhang",
+      "entry": "SA-PLA-0129",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Koeleria cristata Pers.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Koeleria pyramidata (Lam.) P.Beauv.",
+      "entry": "SA-PLA-0180",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Krascheninnikovia pungens (Pazij) Podlech",
+      "source": "S-FLO-0008",
+      "accepted_name": "Krascheninnikovia ceratoides (L.) Gueldenst.",
+      "entry": "SA-PLA-0018",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Lloydia serotina (L.) Rchb.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Gagea serotina (L.) Ker Gawl.",
+      "entry": "SA-PLA-0031",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Neotorularia humilis (C.A.Mey.) Hedge & J.Léonard",
+      "source": "S-FLO-0008",
+      "accepted_name": "Braya humilis (C.A.Mey.) B.L.Rob.",
+      "entry": "SA-PLA-0103",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Oxytropis pagobia Bunge",
+      "source": "S-FLO-0008",
+      "accepted_name": "Oxytropis globiflora Bunge",
+      "entry": "SA-PLA-0029",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Papaver nudicaule L.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Oreomecon nudicaulis (L.) Banfi, Bartolucci, J.-M.Tison & Galasso",
+      "entry": "SA-PLA-0163",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Pleurospermum lindleyanum (Klotzsch) B.Fedtsch.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Hymenidium lindleyanum (Klotzsch) Pimenov & Kljuykov",
+      "entry": "SA-PLA-0055",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Potentilla bifurca subsp. orientalis (Juz.) Soják",
+      "source": "S-FLO-0008",
+      "accepted_name": "Sibbaldianthe orientalis (Juz. ex Soják) Mosyakin & Shiyan",
+      "entry": "SA-PLA-0274",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Puccinellia humilis Litv. ex V.I.Krecz., 1934",
+      "source": "S-FLO-0008",
+      "accepted_name": "Puccinellia hackeliana (V.I.Krecz.) V.I.Krecz. ex Drobov",
+      "entry": "SA-PLA-0188",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Saccharum ravennae Bleb.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Tripidium ravennae (L.) H.Scholz",
+      "entry": "SA-PLA-0194",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Saxifraga flagellaris subsp. crassiflagellata Hulten",
+      "source": "S-FLO-0008",
+      "accepted_name": "Saxifraga stenophylla Royle",
+      "entry": "SA-PLA-0216",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Saxifraga oppositifolia subsp. asiatica (Hayek) Engl. & Irmsch.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Saxifraga oppositifolia L.",
+      "entry": "SA-PLA-0049",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Saxifraga prorepens Fisch. ex Sternb.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Saxifraga hirculus L.",
+      "entry": "SA-PLA-0048",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Stipa caucasica subsp. glareosa (P.A.Smirn.) Tzvelev",
+      "source": "S-FLO-0008",
+      "accepted_name": "Stipa glareosa P.A.Smirn.",
+      "entry": "SA-PLA-0037",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Stipa caucasica subsp. caucasica",
+      "source": "S-FLO-0008",
+      "accepted_name": "Stipa caucasica Schmalh.",
+      "entry": "SA-PLA-0190",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Stipa jacquemontii Jaub. & Spach",
+      "source": "S-FLO-0008",
+      "accepted_name": "Achnatherum jacquemontii (Jaub. & Spach) P.C.Kuo & S.L.Lu",
+      "entry": "SA-PLA-0165",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Stipa splendens Trin.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Neotrinia splendens (Trin.) M.Nobis, P.D.Gudkova & A.Nowak",
+      "entry": "SA-PLA-0182",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Tanacetum pyrethroides (Kar. & Kir.) Sch.Bip.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Richteria pyrethroides Kar. & Kir.",
+      "entry": "SA-PLA-0084",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Viola kunawurensis Royle",
+      "source": "S-FLO-0008",
+      "accepted_name": "Viola kunawarensis Royle",
+      "entry": "SA-PLA-0218",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "spelling variant; "
+    },
+    {
+      "name_in_source": "Isopterygiopsis pulchella (Hedw.) Z.Iwats.",
+      "source": "S-FLO-0011",
+      "accepted_name": "Isopterygiella pulchella (Hedw.) Ignatov & Ignatova",
+      "entry": "SA-BRY-0002",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Syntrichia ruraliformis (Besch.) Mans.",
+      "source": "S-FLO-0010",
+      "accepted_name": "Syntrichia ruralis (Hedw.) F.Weber & D.Mohr",
+      "entry": "SA-BRY-0008",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson",
+      "source": "S-FLO-0010",
+      "accepted_name": "Husnotiella asperifolia (Mitt.) J.A.Jiménez & M.J.Cano",
+      "entry": "SA-BRY-0005",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Kobresia capillifolia (Decne.) C.B.Clarke",
+      "source": "S-FLO-0008",
+      "accepted_name": "Carex capillifolia (Decne.) S.R.Zhang",
+      "entry": "SA-PLA-0127",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Kobresia nitens C.B.Clarke",
+      "source": "S-FLO-0008",
+      "accepted_name": "Carex ovoidispica O.Yano",
+      "entry": "SA-PLA-0133",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Chenopodium foliosum Moench ex Asch.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Blitum virgatum L.",
+      "entry": "SA-PLA-0118",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Seseli mucronatum (Schrenk) Pimenov & Sdobnina",
+      "source": "S-FLO-0008",
+      "accepted_name": "Ligusticum mucronatum (Schrenk) Wittr. & Juel",
+      "entry": "SA-PLA-0056",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Elymus thomsonii (Hook.f.) Melderis",
+      "source": "S-FLO-0008",
+      "accepted_name": "Agropyron thomsonii Hook.f.",
+      "entry": "SA-PLA-0166",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Stellaria turkestanica Schischk.",
+      "source": "S-FLO-0008",
+      "accepted_name": "Schizotechium turkestanicum (Schischk.) Arabi, Rabeler & Zarre",
+      "entry": "SA-PLA-0113",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Youngia tenuifolia subsp. diversifolia (Ledeb. ex Spreng.) Babc. & Stebbins",
+      "source": "S-FLO-0008",
+      "accepted_name": "Crepidiastrum diversifolium (Ledeb. ex Spreng.) J.W.Zhang & N.Kilian",
+      "entry": "SA-PLA-0074",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Eritrichium strictum Decne.",
+      "source": "S-FLO-0010",
+      "accepted_name": "Eritrichium canum (Benth.) Kitam.",
+      "entry": "SA-PLA-0100",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Agropyron semicostatum Nees",
+      "source": "S-FLO-0010",
+      "accepted_name": "Elymus semicostatus (Steud.) Melderis",
+      "entry": "SA-PLA-0176",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Allium stoliczkii Regel",
+      "source": "S-FLO-0009",
+      "accepted_name": "Allium przewalskianum Regel",
+      "entry": "SA-PLA-0052",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "WFO lists 'Allium stoliczki Regel' as a synonym of A. przewalskianum; printed as a misspelling of Allium stoliczki, itself a synonym of Allium przewalskianum; "
+    },
+    {
+      "name_in_source": "Potentilla dryadenthoides",
+      "source": "S-FLO-0001",
+      "accepted_name": "Dasiphora dryadanthoides Juz.",
+      "entry": "SA-PLA-0044",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "printed as a misspelling of Potentilla dryadanthoides, itself a synonym of Dasiphora dryadanthoides; "
+    },
+    {
+      "name_in_source": "Sibbaldia tetrandra",
+      "source": "S-FLO-0001",
+      "accepted_name": "Potentilla tetrandra (Bunge) Hook.f.",
+      "entry": "SA-PLA-0047",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Saxifraga hirculis alpine",
+      "source": "S-FLO-0001",
+      "accepted_name": "Saxifraga hirculus L.",
+      "entry": "SA-PLA-0048",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Lioydia serotina",
+      "source": "S-FLO-0001",
+      "accepted_name": "Gagea serotina (L.) Ker Gawl.",
+      "entry": "SA-PLA-0031",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "printed as a misspelling of Lloydia serotina, itself a synonym of Gagea serotina; "
+    },
+    {
+      "name_in_source": "Carex psychrophilla",
+      "source": "S-FLO-0001",
+      "accepted_name": "Carex psychrophila Nees",
+      "entry": "SA-PLA-0020",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Pedicularis oedorei",
+      "source": "S-FLO-0001",
+      "accepted_name": "Pedicularis oederi Vahl",
+      "entry": "SA-PLA-0033",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Pleurospermum stellatum",
+      "source": "S-FLO-0001",
+      "accepted_name": "Hymenidium stellatum (D.Don) Pimenov & Kljuykov",
+      "entry": "SA-PLA-0002",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Leontopodium leontopodinum",
+      "source": "S-FLO-0001",
+      "accepted_name": "Leontopodium ochroleucum Beauverd",
+      "entry": "SA-PLA-0007",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Chenopodium botrys L.",
+      "source": "S-FLO-0002",
+      "accepted_name": "Dysphania botrys (L.) Mosyakin & Clemants",
+      "entry": "SA-PLA-0237",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Elaeagnus aungustifolia L.",
+      "source": "S-FLO-0002",
+      "accepted_name": "Elaeagnus angustifolia L.",
+      "entry": "SA-PLA-0241",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Ephedera gerardiana Wall. ex Decne.",
+      "source": "S-FLO-0002",
+      "accepted_name": "Ephedra gerardiana Wall. ex Klotzsch & Garcke",
+      "entry": "SA-PLA-0242",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Melilotus alba L.",
+      "source": "S-FLO-0002",
+      "accepted_name": "Melilotus albus Medik.",
+      "entry": "SA-PLA-0247",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Comarum salesovianum (Stephan) Asch. & Graebner",
+      "source": "S-FLO-0002",
+      "accepted_name": "Farinopsis salesoviana (Stephan) Chrtek & Soják",
+      "entry": "SA-PLA-0272",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Potentila eriocarpa Wall. ex Lehmann",
+      "source": "S-FLO-0002",
+      "accepted_name": "Potentilla eriocarpa Wall. ex Lehm.",
+      "entry": "SA-PLA-0045",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Potentila microphylla D. Don",
+      "source": "S-FLO-0002",
+      "accepted_name": "Argentina microphylla (D.Don) Soják",
+      "entry": "SA-PLA-0043",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "matched with author D.Don as printed by Khan et al. 2011; printed as a misspelling of Potentilla microphylla, itself a synonym of Argentina microphylla; "
+    },
+    {
+      "name_in_source": "Myricaria squamosa Desvaux",
+      "source": "S-FLO-0002",
+      "accepted_name": "Myricaria germanica (L.) Desv.",
+      "entry": "SA-PLA-0050",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Valeriana wallichi DC.",
+      "source": "S-FLO-0002",
+      "accepted_name": "Valeriana jatamansi Jones",
+      "entry": "SA-PLA-0236",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "printed as a misspelling of Valeriana wallichii, itself a synonym of Valeriana jatamansi; "
+    },
+    {
+      "name_in_source": "Crepis flexuosa (DC.) Bth. & Hk. f.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Askellia flexuosa (Ledeb.) W.A.Weber",
+      "entry": "SA-PLA-0227",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Taraxicum officinale F. H. Wiggers",
+      "source": "S-FLO-0003",
+      "accepted_name": "Taraxacum officinale F.H.Wigg.",
+      "entry": "SA-PLA-0229",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Waldheimia tomentosa (Dene.) Regel",
+      "source": "S-FLO-0003",
+      "accepted_name": "Allardia tomentosa Decne.",
+      "entry": "SA-PLA-0065",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Lapula patula (Lehm.) Nels. & Macbr.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Lappula patula Asch.",
+      "entry": "SA-PLA-0230",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Lindelofia stylosua (Kar. & Kir.) Brand",
+      "source": "S-FLO-0003",
+      "accepted_name": "Lindelofia stylosa (Kar. & Kir.) Brand",
+      "entry": "SA-PLA-0231",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Draba altacia (C.A.M.) Bunge",
+      "source": "S-FLO-0003",
+      "accepted_name": "Draba altaica (C.A.Mey.) Bunge",
+      "entry": "SA-PLA-0106",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Sisymbrium loeselli L.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Sisymbrium loeselii L.",
+      "entry": "SA-PLA-0234",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "C. foliosum (Moench) Aschers",
+      "source": "S-FLO-0003",
+      "accepted_name": "Blitum virgatum L.",
+      "entry": "SA-PLA-0118",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "J. communis L. var. saxatilis",
+      "source": "S-FLO-0003",
+      "accepted_name": "Juniperus communis L.",
+      "entry": "SA-PLA-0240",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Kobresia septatonodosa T. Koyama",
+      "source": "S-FLO-0003",
+      "accepted_name": "Carex deasyi (C.B.Clarke) O.Yano & S.R.Zhang",
+      "entry": "SA-PLA-0129",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Ephedera intermedia (Regel) Stapf.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Ephedra intermedia Schrenk & C.A.Mey.",
+      "entry": "SA-PLA-0243",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Poa balbusa L.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Poa bulbosa L.",
+      "entry": "SA-PLA-0261",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "A. rotundifolia Hardw. var. glandulosa",
+      "source": "S-FLO-0003",
+      "accepted_name": "Androsace rotundifolia Hardw.",
+      "entry": "SA-PLA-0267",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Primula denticulate Sm.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Primula denticulata Sm.",
+      "entry": "SA-PLA-0269",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "P. macrophylla var. macrophylla D. Don",
+      "source": "S-FLO-0003",
+      "accepted_name": "Primula macrophylla D.Don",
+      "entry": "SA-PLA-0039",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "P. macrophylla var. moorcroftiana Wall. ex Klatt",
+      "source": "S-FLO-0003",
+      "accepted_name": "Primula macrophylla D.Don",
+      "entry": "SA-PLA-0039",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Rananculus arvensis L.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Ranunculus arvensis L.",
+      "entry": "SA-PLA-0270",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Fragaria nubiola Lindl. Ex Lacaita",
+      "source": "S-FLO-0003",
+      "accepted_name": "Fragaria nubicola (Lindl. ex Hook.f.) Lacaita",
+      "entry": "SA-PLA-0273",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "P. dryadanthoides Juz.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Dasiphora dryadanthoides Juz.",
+      "entry": "SA-PLA-0044",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Populus pamirica Kom.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Populus macrocarpa (Schrenk) Pavlov & Lipsch.",
+      "entry": "SA-PLA-0275",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Salix alba L. ssp. alba",
+      "source": "S-FLO-0003",
+      "accepted_name": "Salix alba L.",
+      "entry": "SA-PLA-0213",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Myricaria squamosa Desv.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Myricaria germanica (L.) Desv.",
+      "entry": "SA-PLA-0050",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "M. germanica ssp. alopecuroides Schrenk.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Myricaria germanica (L.) Desv.",
+      "entry": "SA-PLA-0050",
+      "relationship": "lumped",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": "infraspecific taxon as printed; catalogued at species rank"
+    },
+    {
+      "name_in_source": "Peganum hermala L.",
+      "source": "S-FLO-0003",
+      "accepted_name": "Peganum harmala L.",
+      "entry": "SA-PLA-0032",
+      "relationship": "misspelling",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    },
+    {
+      "name_in_source": "Oxytropis pagobia",
+      "source": "S-FLO-0004",
+      "accepted_name": "Oxytropis globiflora Bunge",
+      "entry": "SA-PLA-0029",
+      "relationship": "synonym",
+      "authority": "World Flora Online Plant List 2026-06 (S-FLO-0016)",
+      "notes": ""
+    }
+  ]
+}

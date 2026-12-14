@@ -1,0 +1,792 @@
+{
+  "collection": "bryophytes",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-BRY-0001",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Drepanocladus turgescens",
+        "authority": "(T.Jensen) Broth.",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Hypnales",
+        "family": "Amblystegiaceae",
+        "genus": "Drepanocladus",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "1 herbarium/voucher specimen record from Shimshal: Shimshal (Pamir) Pass area (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0001/C1",
+          "field": "occurrence",
+          "statement": "1 herbarium/voucher specimen record from Shimshal: Shimshal (Pamir) Pass area (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0011",
+              "locator": "GBIF occurrence 1052494527"
+            }
+          ],
+          "notes": "GBIF 1052494527 [Drepanocladus turgescens (T.Jensen) Broth.]: 'Pakistan. N. Pakistan, Pamir Pass, 4700 m a.s.l., Vegetation record no.: 650-652' (36.417, 75.667); G. & S. Miehe, 1991; cat. B141888; zone Z3"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area (see SA-BRY-0001/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0002",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Isopterygiella pulchella",
+        "authority": "(Hedw.) Ignatov & Ignatova",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Hypnales",
+        "family": "Plagiotheciaceae",
+        "genus": "Isopterygiella",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: synonym",
+        "synonyms": [
+          {
+            "name": "Isopterygiopsis pulchella (Hedw.) Z.Iwats.",
+            "note": "name used in GBIF records"
+          }
+        ]
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "1 herbarium/voucher specimen record from Shimshal: Shimshal (Pamir) Pass area (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0002/C1",
+          "field": "occurrence",
+          "statement": "1 herbarium/voucher specimen record from Shimshal: Shimshal (Pamir) Pass area (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0011",
+              "locator": "GBIF occurrence 1052472250"
+            }
+          ],
+          "notes": "GBIF 1052472250 [Isopterygiopsis pulchella (Hedw.) Z.Iwats.]: 'Pakistan, Pamir [Shimshal] Pass, plot 633, 4810 m a.s.l.' (36.433, 75.667); G. & S.Miehe 6263:2, 1991; cat. B119592; zone Z3"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area (see SA-BRY-0002/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0003",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Bryoerythrophyllum recurvirostrum",
+        "authority": "(Hedw.) P.C.Chen",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Bryoerythrophyllum",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "1 herbarium/voucher specimen record from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0003/C1",
+          "field": "occurrence",
+          "statement": "1 herbarium/voucher specimen record from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513295230"
+            }
+          ],
+          "notes": "GBIF 2513295230 [Bryoerythrophyllum recurvirostrum (Hedw.) P.C.Chen]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0758497; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0003/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0004",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Didymodon tectorum",
+        "authority": "(Müll.Hal.) K.Saito",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Didymodon",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "1 herbarium/voucher specimen record from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0004/C1",
+          "field": "occurrence",
+          "statement": "1 herbarium/voucher specimen record from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513295578"
+            }
+          ],
+          "notes": "GBIF 2513295578 [Didymodon tectorum (Müll.Hal.) K.Saito]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0757761; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0004/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0005",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Husnotiella asperifolia",
+        "authority": "(Mitt.) J.A.Jiménez & M.J.Cano",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Husnotiella",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: synonym",
+        "synonyms": [
+          {
+            "name": "Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson",
+            "note": "name used in GBIF records"
+          }
+        ]
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "5 herbarium/voucher specimen records from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1990-1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0005/C1",
+          "field": "occurrence",
+          "statement": "5 herbarium/voucher specimen records from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1990-1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513295141, 2513295610, 2513296213, 2513296566, 2513293486"
+            }
+          ],
+          "notes": "GBIF 2513295141 [Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0757763; zone Z3 (coordinates only, no locality text) | GBIF 2513295610 [Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0757776; zone Z3 (coordinates only, no locality text) | GBIF 2513296213 [Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0757762; zone Z3 (coordinates only, no locality text) | GBIF 2513296566 [Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0757764; zone Z3 (coordinates only, no locality text) | GBIF 2513293486 [Didymodon asperifolius (Mitt.) H.A.Crum, Steere & L.E.Anderson]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1990; cat. L  0755365; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0005/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0006",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Stegonia latifolia",
+        "authority": "(Schwägr.) Venturi ex Broth.",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Stegonia",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "4 herbarium/voucher specimen records from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0006/C1",
+          "field": "occurrence",
+          "statement": "4 herbarium/voucher specimen records from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513292296, 2513294663, 2513295931, 2513296406"
+            }
+          ],
+          "notes": "GBIF 2513292296 [Stegonia latifolia (Schwägr.) Venturi ex Broth.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0755601; zone Z3 (coordinates only, no locality text) | GBIF 2513294663 [Stegonia latifolia (Schwägr.) Venturi ex Broth.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0755606; zone Z3 (coordinates only, no locality text) | GBIF 2513295931 [Stegonia latifolia (Schwägr.) Venturi ex Broth.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0755605; zone Z3 (coordinates only, no locality text) | GBIF 2513296406 [Stegonia latifolia (Schwägr.) Venturi ex Broth.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0755598; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0006/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0007",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Syntrichia caninervis",
+        "authority": "Mitt.",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Syntrichia",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "1 herbarium/voucher specimen record from Shimshal: Pamir-tang (between Shachmirk Pass and Shujerab) (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0007/C1",
+          "field": "occurrence",
+          "statement": "1 herbarium/voucher specimen record from Shimshal: Pamir-tang (between Shachmirk Pass and Shujerab) (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513257840"
+            }
+          ],
+          "notes": "GBIF 2513257840 [Syntrichia caninervis Mitt.]: 'N Pakistan: Pamir-tang between Shachmirk Pass and Shujerab' (36.467, 75.483); Miehe G; Miehe S, 1991; cat. L  0621917; zone Z3"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab) (see SA-BRY-0007/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0008",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Syntrichia ruralis",
+        "authority": "(Hedw.) F.Weber & D.Mohr",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Syntrichia",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: synonym",
+        "synonyms": [
+          {
+            "name": "Syntrichia ruraliformis (Besch.) Mans.",
+            "note": "name used in GBIF records"
+          }
+        ]
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "3 herbarium/voucher specimen records from Shimshal: Shimshal (Pamir) Pass area, Shimshal Pass area (coordinates 36.42, 75.67; no locality text), near Shuwart (Shimshal Pamir) (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0008/C1",
+          "field": "occurrence",
+          "statement": "3 herbarium/voucher specimen records from Shimshal: Shimshal (Pamir) Pass area, Shimshal Pass area (coordinates 36.42, 75.67; no locality text), near Shuwart (Shimshal Pamir) (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513256122, 2513295074, 2513295361"
+            }
+          ],
+          "notes": "GBIF 2513256122 [Syntrichia ruraliformis (Besch.) Mans.]: 'N Pakistan: Pamir Pass' (36.433, 75.667); Miehe G; Miehe S, 1991; cat. L  0621921; zone Z3 | GBIF 2513295074 [Syntrichia ruraliformis (Besch.) Mans.]: 'S side of Pamir Pass : near Shuwart' (36.383, 75.683); Miehe G; Miehe S, 1991; cat. L  0757760; zone Z3 | GBIF 2513295361 [Syntrichia ruraliformis (Besch.) Mans.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0757862; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, Shimshal Pass area (coordinates 36.42, 75.67; no locality text), near Shuwart (Shimshal Pamir) (see SA-BRY-0008/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0009",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Tortella fragilis",
+        "authority": "(Drumm.) Limpr.",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Tortella",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "2 herbarium/voucher specimen records from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1990-1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0009/C1",
+          "field": "occurrence",
+          "statement": "2 herbarium/voucher specimen records from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1990-1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513295237, 2513296271"
+            }
+          ],
+          "notes": "GBIF 2513295237 [Tortella fragilis (Drumm.) Limpr.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0758535; zone Z3 (coordinates only, no locality text) | GBIF 2513296271 [Tortella fragilis (Drumm.) Limpr.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1990; cat. L  0758527; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0009/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-BRY-0010",
+      "domain": "flora",
+      "category": "moss",
+      "subcategory": null,
+      "names": {
+        "scientific": "Tortula mucronifolia",
+        "authority": "Schwägr.",
+        "rank": "species",
+        "english": null,
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Plantae",
+        "phylum": "Bryophyta",
+        "class": "Bryopsida",
+        "order": "Pottiales",
+        "family": "Pottiaceae",
+        "genus": "Tortula",
+        "accepted_name_authority": "World Flora Online Plant List, classification 2026-06 (S-FLO-0016); status of the name: accepted",
+        "synonyms": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "1 herbarium/voucher specimen record from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+      "claims": [
+        {
+          "id": "SA-BRY-0010/C1",
+          "field": "occurrence",
+          "statement": "1 herbarium/voucher specimen record from Shimshal: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (1991).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-FLO-0010",
+              "locator": "GBIF occurrence 2513295565"
+            }
+          ],
+          "notes": "GBIF 2513295565 [Tortula mucronifolia Schwägr.]: '(no locality text)' (36.417, 75.667); Miehe G; Miehe S, 1991; cat. L  0755581; zone Z3 (coordinates only, no locality text)"
+        }
+      ],
+      "attributes": {
+        "life_form": null,
+        "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0010/C1).",
+        "traditional_uses": [],
+        "general_sources": [
+          "S-FLO-0016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.english",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.flowering",
+        "attributes.ecological_significance",
+        "attributes.toxicity_safety",
+        "conservation.iucn",
+        "media",
+        "attributes.life_form"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}
