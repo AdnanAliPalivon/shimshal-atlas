@@ -56,6 +56,7 @@ export interface Entry {
   conservation: { iucn?: string | null; iucn_assessed?: string | null; national?: string | null; cites?: string | null } | null;
   sensitive: boolean;
   media: string[];
+  maps?: { url: string; note: string | null; attribution: string }[];
   missing: string[];
   needsLocal: string[];
   zones: string[];

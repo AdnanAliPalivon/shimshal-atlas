@@ -105,6 +105,20 @@ for (const m of mediaRaw) {
   };
 }
 
+// Pictures can be linked from the entry (its media list) or from the picture (its subject).
+// Map sheets are not pictures of the place: they become a link instead of a photo.
+const bySubject = {};
+const mapsBySubject = {};
+for (const m of mediaRaw) {
+  if (!m.subject) continue;
+  if (m.role === "map" || m.kind === "map") (mapsBySubject[m.subject] ||= []).push({ url: m.source_url, note: m.subject_identification || null, attribution: m.attribution });
+  else if (media[m.id]) (bySubject[m.subject] ||= []).push(m.id);
+}
+for (const e of entries) {
+  const own = (e.media || []).filter((id) => media[id] && media[id].role !== "map" && media[id].kind !== "map");
+  e.media = [...new Set([...own, ...(bySubject[e.id] || [])])];
+}
+
 const sources = {};
 for (const f of list("sources")) {
   if (f.endsWith("registry.json")) continue;
@@ -146,11 +160,13 @@ function clean(e) {
     taxonomy: e.taxonomy || null,
     level: e.evidence_level,
     summary: e.sensitive_location ? redact(e.occurrence_summary) : e.occurrence_summary,
+    plain: e.summary_plain ? (e.sensitive_location ? redact(e.summary_plain) : e.summary_plain) : null,
     claims: e.claims.map((c) => ({ id: c.id, field: c.field, statement: e.sensitive_location ? redact(c.statement) : c.statement, level: c.level, sources: c.sources })), // research notes stay private
     attributes,
     conservation: e.conservation || null,
     sensitive: !!e.sensitive_location,
     media: (e.media || []).filter((id) => media[id]),
+    maps: e.sensitive_location ? [] : mapsBySubject[e.id] || [],
     missing: e.missing || [],
     needsLocal: e.needs_local_confirmation || [],
     zones: zonesOf(e),

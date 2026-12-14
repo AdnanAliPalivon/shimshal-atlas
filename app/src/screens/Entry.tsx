@@ -451,6 +451,14 @@ function Evidence({ e, sources, photos, sounds }: { e: Entry; sources: Record<st
             })}
           </ol>
           {photos.length > 0 && <CreditList photos={photos} />}
+          {(e.maps?.length ?? 0) > 0 && (
+            <div style={{ marginTop: 14 }}>
+              <h3 className="lab soft">On old maps</h3>
+              <ul style={{ listStyle: "none", padding: 0, margin: "6px 0 0", fontSize: 13, lineHeight: 1.5 }}>
+                {e.maps!.map((m, i) => <li key={i}>{m.note ? clean(m.note) : "Named on a map"} · <a className="link" href={m.url} target="_blank" rel="noopener noreferrer">Open the full map</a></li>)}
+              </ul>
+            </div>
+          )}
           {sounds.length > 0 && (
             <div style={{ marginTop: 14 }}>
               <h3 className="lab soft">Sounds</h3>
