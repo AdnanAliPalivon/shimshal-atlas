@@ -1,0 +1,103 @@
+{
+  "synonyms": [
+    {
+      "name_in_source": "Canis lupus chanco",
+      "source": "S-FAU-0500",
+      "accepted_name": "Canis lupus",
+      "entry": "SA-MAM-0002",
+      "relationship": "lumped",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Subspecies-level name; the catalogue treats wolves at species level."
+    },
+    {
+      "name_in_source": "Vulpes vulpes montana",
+      "source": "S-FAU-0500",
+      "accepted_name": "Vulpes vulpes",
+      "entry": "SA-MAM-0003",
+      "relationship": "lumped",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Capra ibex",
+      "source": "S-FAU-0500",
+      "accepted_name": "Capra sibirica",
+      "entry": "SA-MAM-0004",
+      "relationship": "split",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Asian ibex now treated as a separate species from the Alpine ibex."
+    },
+    {
+      "name_in_source": "Capra ibex sibirica",
+      "source": "S-FAU-0503",
+      "accepted_name": "Capra sibirica",
+      "entry": "SA-MAM-0004",
+      "relationship": "split",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Subspecies of Capra ibex in older treatments."
+    },
+    {
+      "name_in_source": "Pseudios nayaur",
+      "source": "S-FAU-0504",
+      "accepted_name": "Pseudois nayaur",
+      "entry": "SA-MAM-0005",
+      "relationship": "misspelling",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Misspelling in title of S-FAU-0504 and text of S-FAU-0505."
+    },
+    {
+      "name_in_source": "Lepus capensis",
+      "source": "S-FAU-0500",
+      "accepted_name": "Lepus (genus; probably L. tibetanus)",
+      "entry": "SA-MAM-0012",
+      "relationship": "lumped",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Former broad Cape hare concept; regional populations now in L. tibetanus (see S-FAU-0543)."
+    },
+    {
+      "name_in_source": "Cricetulus migratorius",
+      "source": "S-FAU-0500",
+      "accepted_name": "Nothocricetulus migratorius",
+      "entry": "SA-MAM-0017",
+      "relationship": "synonym",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Generic reassignment (Lebedev et al. 2018)."
+    },
+    {
+      "name_in_source": "Laudakia himalayana",
+      "source": "S-FAU-0501",
+      "accepted_name": "Paralaudakia himalayana",
+      "entry": "SA-HER-0001",
+      "relationship": "synonym",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Generic reassignment to Paralaudakia."
+    },
+    {
+      "name_in_source": "Laudakia badakhshana",
+      "source": "S-FAU-0501",
+      "accepted_name": "Paralaudakia badakhshana",
+      "entry": "SA-HER-0004",
+      "relationship": "synonym",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Generic reassignment to Paralaudakia."
+    },
+    {
+      "name_in_source": "Bufotes pseudoraddei",
+      "source": "S-FAU-0520",
+      "accepted_name": "Bufotes baturae",
+      "entry": "SA-HER-0005",
+      "relationship": "split",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Batura toad described as B. pseudoraddei baturae and later treated as a species; check current treatment."
+    },
+    {
+      "name_in_source": "Cyrtopodion baturense",
+      "source": "S-FAU-0521",
+      "accepted_name": "Altiphylax baturensis",
+      "entry": "SA-HER-0006",
+      "relationship": "synonym",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Generic reassignment."
+    }
+  ]
+}

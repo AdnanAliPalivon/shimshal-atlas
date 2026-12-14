@@ -1,0 +1,693 @@
+{
+  "collection": "herpetofauna",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-HER-0001",
+      "domain": "fauna",
+      "category": "reptile",
+      "subcategory": "lizard",
+      "names": {
+        "scientific": "Paralaudakia himalayana",
+        "authority": "(Steindachner, 1867)",
+        "rank": "species",
+        "english": "Himalayan agama",
+        "english_alt": [
+          "Himalayan rock agama"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Agamidae",
+        "genus": "Paralaudakia",
+        "accepted_name_authority": "Reptile Database",
+        "synonyms": [
+          {
+            "name": "Laudakia himalayana",
+            "note": "S-FAU-0500, S-FAU-0501"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Five voucher specimens collected in Shimshal valley (3,090-4,082 m); abundant on rocks near Shimshal village.",
+      "claims": [
+        {
+          "id": "SA-HER-0001/C1",
+          "field": "occurrence",
+          "statement": "Five specimens collected 3,090-4,082 m, from stream banks near Shimshal village up to near Arbab Purrein on the trek to Shimshal Lake.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "Table 1 nos 1-5, p. 80; species account pp. 80-81"
+            },
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 6, p. 7"
+            }
+          ],
+          "notes": "Specimen coordinates from S-FAU-0501 Table 1 / S-FAU-0500 Table 6; locality text 'Shimshal Pamir'. Points between 75.33 and 75.60 E lie in the Shimshal valley between Shimshal village and the Shujerab/Shimshal Pamir trek (Z1-Z3). Survey year conflict: S-FAU-0501 says July 2009; S-FAU-0500 gives 12-27 July 2010 for the expedition. Vouchers in Zoological Survey Department, Karachi. Points: 36.4410,75.3337 (3,090 m) to 36.4695,75.4912 (4,082 m)."
+        },
+        {
+          "id": "SA-HER-0001/C2",
+          "field": "local_elevation",
+          "statement": "Highest Shimshal record 4,082 m, above previously reported maximum of 3,353 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "Abstract; sec. 2.3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-HER-0001/C3",
+          "field": "occurrence",
+          "statement": "Earlier recorded from Qarchenai, Dhee and Shimshal valleys of KNP at 3,048-3,353 m.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0512",
+              "locator": "as cited in S-FAU-0501 p. 80"
+            }
+          ],
+          "notes": "Cited only; not seen."
+        }
+      ],
+      "attributes": {
+        "description": "Grey to olive dorsum with light spots; small spinose scales on head sides and neck; tail depressed at base.",
+        "identification": null,
+        "size": "Shimshal specimens SVL 98-104 mm, tail 130-141 mm (S-FAU-0501 Table 2).",
+        "weight": null,
+        "sex_differences": "Males with 2-3 rows of thickened pre-anal scales; male throat marbled blackish.",
+        "habitat": "Rocks in seasonal stream beds and stream banks.",
+        "elevation_m": {
+          "min": 3090,
+          "max": 4082
+        },
+        "diet": "Described as a diurnal herbivore in S-FAU-0501 (diet not studied).",
+        "behaviour": "Diurnal; basks on rocks.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Breeds May-June; juveniles July-August (S-FAU-0501).",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0547",
+          "S-FAU-0501"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.weight",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-HER-0002",
+      "domain": "fauna",
+      "category": "reptile",
+      "subcategory": "lizard",
+      "names": {
+        "scientific": "Laudakia pakistanica",
+        "authority": "Baig, 1989",
+        "rank": "species",
+        "english": "Pakistani agama",
+        "english_alt": [
+          "Pakistan rock agama"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Agamidae",
+        "genus": "Laudakia",
+        "accepted_name_authority": "Reptile Database",
+        "synonyms": [
+          {
+            "name": "Laudakia pakistanica auffenbergi",
+            "note": "subspecies heading used in S-FAU-0501 species account"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Seven voucher specimens collected in Shimshal valley (3,090-4,172 m); common on rocks.",
+      "claims": [
+        {
+          "id": "SA-HER-0002/C1",
+          "field": "occurrence",
+          "statement": "Seven specimens collected 3,090-4,172 m along streams near Shimshal village up to near the Arbab Purein trek; often in pairs.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "Table 1 nos 6-12, p. 80; species account p. 81"
+            },
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 6, p. 7"
+            }
+          ],
+          "notes": "Specimen coordinates from S-FAU-0501 Table 1 / S-FAU-0500 Table 6; locality text 'Shimshal Pamir'. Points between 75.33 and 75.60 E lie in the Shimshal valley between Shimshal village and the Shujerab/Shimshal Pamir trek (Z1-Z3). Survey year conflict: S-FAU-0501 says July 2009; S-FAU-0500 gives 12-27 July 2010 for the expedition. Vouchers in Zoological Survey Department, Karachi. Points: 36.4410,75.3337 to 36.4721,75.5814."
+        },
+        {
+          "id": "SA-HER-0002/C2",
+          "field": "local_elevation",
+          "statement": "Highest Shimshal record 4,172 m, well above the previous maximum of 2,438 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "sec. 2.4.2"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "description": "Brownish-grey with white spots in longitudinal rows; smooth head scales; spinose flank scales.",
+        "identification": null,
+        "size": "Shimshal specimens SVL 118-124 mm, tail 121-132 mm.",
+        "weight": null,
+        "sex_differences": "Male slightly larger, with a patch of spinose flank scales and orange spinose scales behind the ear.",
+        "habitat": "Rocks along streams.",
+        "elevation_m": {
+          "min": 3090,
+          "max": 4172
+        },
+        "diet": null,
+        "behaviour": "Basks; chases conspecifics.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": "Endemic to Pakistan (and adjacent disputed areas).",
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0548",
+          "S-FAU-0501"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.weight",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Subspecies identity not stated for the Shimshal specimens."
+    },
+    {
+      "id": "SA-HER-0003",
+      "domain": "fauna",
+      "category": "reptile",
+      "subcategory": "lizard",
+      "names": {
+        "scientific": "Laudakia tuberculata",
+        "authority": "(Hardwicke & Gray, 1827)",
+        "rank": "species",
+        "english": "Kashmir rock agama",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Agamidae",
+        "genus": "Laudakia",
+        "accepted_name_authority": "Reptile Database",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Two voucher specimens collected near Parien Sar, Shimshal valley (3,942-4,005 m); new record for the area.",
+      "claims": [
+        {
+          "id": "SA-HER-0003/C1",
+          "field": "occurrence",
+          "statement": "Two male specimens collected under stones at 3,942 and 4,005 m near Parien Sar in Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "Table 1 nos 13-14, p. 80; species account p. 81"
+            },
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 6, p. 7"
+            }
+          ],
+          "notes": "Specimen coordinates from S-FAU-0501 Table 1 / S-FAU-0500 Table 6; locality text 'Shimshal Pamir'. Points between 75.33 and 75.60 E lie in the Shimshal valley between Shimshal village and the Shujerab/Shimshal Pamir trek (Z1-Z3). Survey year conflict: S-FAU-0501 says July 2009; S-FAU-0500 gives 12-27 July 2010 for the expedition. Vouchers in Zoological Survey Department, Karachi. Points 36.4738,75.5558 and 36.4731,75.5520. Remarkable altitude/range extension (previous max 2,500 m); re-examination of vouchers advisable."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Shimshal specimens SVL 147-149 mm, tail 153-157 mm.",
+        "weight": null,
+        "sex_differences": "Males with callose pre-anal and abdominal scales; adult males with pale head and bluish throat and chest.",
+        "habitat": null,
+        "elevation_m": {
+          "min": 3942,
+          "max": 4005
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0501"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.weight",
+        "attributes.habitat",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [
+        "voucher re-identification"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-HER-0004",
+      "domain": "fauna",
+      "category": "reptile",
+      "subcategory": "lizard",
+      "names": {
+        "scientific": "Paralaudakia badakhshana",
+        "authority": "(Anderson & Leviton, 1969)",
+        "rank": "species",
+        "english": "Badakhshan rock agama",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Agamidae",
+        "genus": "Paralaudakia",
+        "accepted_name_authority": "Reptile Database",
+        "synonyms": [
+          {
+            "name": "Laudakia badakhshana",
+            "note": "S-FAU-0500, S-FAU-0501"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "One voucher specimen collected at 4,240 m near Shujerab on the trek to Shimshal Lake; new record for the area.",
+      "claims": [
+        {
+          "id": "SA-HER-0004/C1",
+          "field": "occurrence",
+          "statement": "Single male specimen collected at 4,240 m at Shujerab along the trek to Shimshal Lake; 'not so common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "Table 1 no 15, p. 80; species account pp. 81-83"
+            },
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 6, p. 7"
+            }
+          ],
+          "notes": "Specimen coordinates from S-FAU-0501 Table 1 / S-FAU-0500 Table 6; locality text 'Shimshal Pamir'. Points between 75.33 and 75.60 E lie in the Shimshal valley between Shimshal village and the Shujerab/Shimshal Pamir trek (Z1-Z3). Survey year conflict: S-FAU-0501 says July 2009; S-FAU-0500 gives 12-27 July 2010 for the expedition. Vouchers in Zoological Survey Department, Karachi. Point 36.4678,75.5957 (Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "Olive-grey above, greyish-white below; tail with dark cross bars; large keeled thigh scales.",
+        "identification": null,
+        "size": "Shimshal specimen SVL 102 mm (tail broken).",
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": {
+          "min": 4240,
+          "max": 4240
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0501"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-HER-0005",
+      "domain": "fauna",
+      "category": "amphibian",
+      "subcategory": "toad",
+      "names": {
+        "scientific": "Bufotes baturae",
+        "authority": "(Stöck, Schmid, Steinlein & Grosse, 1999)",
+        "rank": "species",
+        "english": "Batura toad",
+        "english_alt": [
+          "Hunza green toad"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Amphibia",
+        "order": "Anura",
+        "family": "Bufonidae",
+        "genus": "Bufotes",
+        "accepted_name_authority": "Amphibian Species of the World",
+        "synonyms": [
+          {
+            "name": "Bufotes pseudoraddei",
+            "note": "identification on MVZ Pasu specimens in GBIF"
+          }
+        ]
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "No amphibian found in Shimshal surveys; this green toad is recorded at Passu at the mouth of the valley system.",
+      "claims": [
+        {
+          "id": "SA-HER-0005/C1",
+          "field": "occurrence",
+          "statement": "Museum specimens and a 2025 research-grade photo record from Pasu/Gojal on the Hunza River.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 3346327466, 3968783275, 4094274356, 6218473642 (Pasu, 36.49-36.5,74.87-74.88); 5147078360 etc. (MVZ, as B. pseudoraddei)"
+            },
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 292327712 (36.4266,74.8640, 2025-06-14)"
+            }
+          ],
+          "notes": "Z6."
+        },
+        {
+          "id": "SA-HER-0005/C2",
+          "field": "local_absence",
+          "statement": "No frog or toad was seen during the herpetological survey of the Shimshal Pamir area.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0501",
+              "locator": "p. 83, Discussion"
+            }
+          ],
+          "notes": "Survey focused on high altitudes."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": []
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.general_sources",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-HER-0006",
+      "domain": "fauna",
+      "category": "reptile",
+      "subcategory": "lizard",
+      "names": {
+        "scientific": "Altiphylax baturensis",
+        "authority": "(Khan & Baig, 1992)",
+        "rank": "species",
+        "english": "Batura bent-toed gecko",
+        "english_alt": [
+          "Batura gecko"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Reptilia",
+        "order": "Squamata",
+        "family": "Gekkonidae",
+        "genus": "Altiphylax",
+        "accepted_name_authority": "Reptile Database",
+        "synonyms": [
+          {
+            "name": "Cyrtopodion baturense",
+            "note": "name in Auffenberg et al. 2010 (cited in iNaturalist record)"
+          }
+        ]
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; a high-altitude gecko recorded near Dih in the adjacent Khunjerab valley.",
+      "claims": [
+        {
+          "id": "SA-HER-0006/C1",
+          "field": "occurrence",
+          "statement": "Recorded near Dih, about 25 km NNE of Khaibar, at 3,078 m (1990), per a literature-derived iNaturalist record citing Auffenberg et al. (2010, Zootaxa 2636).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 2630407 (casual; 36.8833,75.0)"
+            }
+          ],
+          "notes": "Z6. Underlying paper not seen."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": []
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.general_sources",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,2208 @@
+{
+  "collection": "mammals",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-MAM-0001",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Panthera uncia",
+        "authority": "(Schreber, 1775)",
+        "rank": "species",
+        "english": "Snow leopard",
+        "english_alt": [
+          "Ounce"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae",
+        "genus": "Panthera",
+        "accepted_name_authority": "MDD / IUCN",
+        "synonyms": [
+          {
+            "name": "Uncia uncia",
+            "note": "name used in S-FAU-0500 Table 4"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal valley-Shimshal Pamir area in a 2010 WWF-Pakistan survey from pug marks, scent marks, scats and interviews (not seen directly).",
+      "claims": [
+        {
+          "id": "SA-MAM-0001/C1",
+          "field": "occurrence",
+          "statement": "Snow leopard presence recorded in the Shimshal Pamir survey area (Shimshal village to Shimshal Pamir Lake) from pug marks, scent, scats and local respondents; not observed directly.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 4, p. 6; text p. 5"
+            }
+          ],
+          "notes": "Zones Z2-Z3 (study area 3,078-4,731 m). Indirect signs only. Locality deliberately generalised."
+        },
+        {
+          "id": "SA-MAM-0001/C2",
+          "field": "local_status",
+          "statement": "Local respondents reported that snow leopard and wolf numbers had increased over the previous two decades, and that livestock predation, particularly of yaks, by snow leopard and wolf is an emerging livelihood concern.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 5, Large mammals text"
+            }
+          ],
+          "notes": "Published community testimony; not independently verified."
+        },
+        {
+          "id": "SA-MAM-0001/C3",
+          "field": "occurrence",
+          "statement": "Regional survey describes the Askoli-Biafo-Hispar area 'covering Shimshal valley and up to Khunjerab National Park' as the core snow leopard area of the central Karakoram.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0508",
+              "locator": "p. 28, study area description (Area D)"
+            }
+          ],
+          "notes": "Regional statement (Z5-Z7); context only."
+        }
+      ],
+      "attributes": {
+        "description": "Large, stocky, long-tailed cat with thick pale grey fur with dark rosettes.",
+        "identification": null,
+        "size": "Head-body 75-150 cm; tail 80-105 cm; shoulder height c. 56 cm.",
+        "weight": "Males average 45-55 kg, females 35-40 kg (extremes 25-75 kg).",
+        "sex_differences": "Males larger than females.",
+        "habitat": "Steep, rocky alpine terrain.",
+        "elevation_m": null,
+        "diet": "Carnivore; preferred wild prey blue sheep, ibex, argali; also marmots, pikas, voles and domestic livestock.",
+        "behaviour": "Solitary; mainly active at dawn, dusk and early evening.",
+        "seasonality": "Resident.",
+        "migration": null,
+        "breeding": "Gestation 90-100 days; cubs born April-June; litter usually 2-3.",
+        "ecological_importance": null,
+        "distribution_shimshal": "Signs recorded between Shimshal village and Shimshal Pamir (S-FAU-0500); precise localities withheld.",
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0530"
+        ]
+      },
+      "conservation": {
+        "iucn": "VU",
+        "iucn_assessed": null,
+        "national": "Critically Endangered in Pakistan (Sheikh & Molur 2005, as cited in S-FAU-0500 p.5)",
+        "cites": "I"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.elevation_m",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Never publish den, scrape or camera locations. No Shimshal camera-trap study was found."
+    },
+    {
+      "id": "SA-MAM-0002",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Canis lupus",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Grey wolf",
+        "english_alt": [
+          "Himalayan wolf",
+          "Tibetan wolf",
+          "Indian wolf (as in S-FAU-0500)"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Canidae",
+        "genus": "Canis",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Canis lupus chanco",
+            "note": "subspecies name used in S-FAU-0500 Table 4 (English name given as 'Indian Wolf')"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010 from scats and interviews.",
+      "claims": [
+        {
+          "id": "SA-MAM-0002/C1",
+          "field": "occurrence",
+          "statement": "Wolf presence recorded in the Shimshal Pamir survey area from scats and local respondents.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 4, p. 6; text p. 5"
+            }
+          ],
+          "notes": "Z2-Z3. Indirect evidence only. Subspecies/lineage (Himalayan wolf) not confirmed genetically."
+        },
+        {
+          "id": "SA-MAM-0002/C2",
+          "field": "local_status",
+          "statement": "Respondents reported increasing wolf numbers and livestock (especially yak) predation by wolf and snow leopard; retaliatory killing of predators by farmers is reported for the region.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 5 and Discussion p. 8"
+            }
+          ],
+          "notes": "Community testimony as published."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Head-body 105-160 cm; tail 29-50 cm; shoulder 80-85 cm (species-wide).",
+        "weight": "Females typically 2.3-4.5 kg lighter than males within a population.",
+        "sex_differences": "Males larger than females.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Carnivore; ungulates and livestock.",
+        "behaviour": "Social, territorial; packs; howling for communication.",
+        "seasonality": "Resident.",
+        "migration": null,
+        "breeding": "Gestation 62-75 days; pups born in spring/early summer in dens among rocks or overhangs.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": "Hind feet 220-250 mm long (species-wide; track dimensions not given in source).",
+        "general_sources": [
+          "S-FAU-0531"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": "Endangered in Pakistan (Sheikh & Molur 2005, as cited in S-FAU-0500 p.5)",
+        "cites": "I (populations of Bhutan, India, Nepal and Pakistan)"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Himalayan wolf taxonomy unsettled; entry kept at species level."
+    },
+    {
+      "id": "SA-MAM-0003",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Vulpes vulpes",
+        "authority": "(Linnaeus, 1758)",
+        "rank": "species",
+        "english": "Red fox",
+        "english_alt": [
+          "Common red fox"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Canidae",
+        "genus": "Vulpes",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Vulpes vulpes montana",
+            "note": "subspecies name used in S-FAU-0500 Table 4"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Seen directly, and its scats recorded, in the Shimshal Pamir survey area in 2010.",
+      "claims": [
+        {
+          "id": "SA-MAM-0003/C1",
+          "field": "occurrence",
+          "statement": "Red fox observed directly and recorded from scats and respondents in the Shimshal Pamir survey area.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 4, p. 6; text p. 5"
+            }
+          ],
+          "notes": "Z2-Z3."
+        },
+        {
+          "id": "SA-MAM-0003/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist observations of red fox near Passu/Gojal (2023) and in Khunjerab National Park (2017).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 179813863 (36.4566,74.8723, Gojal, 2023-08-14); obs 328456703 (36.5034,75.6206, 'Khunjerab National Park', 2017-03-20)"
+            },
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrence 4405072143; 5908888102"
+            }
+          ],
+          "notes": "Passu record Z6. The 'Khunjerab NP' record's coordinates (36.503,75.621) fall in the upper Shimshal/Shimshal Pamir direction, but the place label says Khunjerab; the identical coordinates are used by an unrelated 2025 hare record (obs 417448474), suggesting a generic place pin. Zone uncertain, treated as Z6; worth checking with the observer."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Shoulder 35-50 cm; body 45-90 cm; tail 30-55.5 cm.",
+        "weight": "2.2-14 kg; vixens 15-20% lighter.",
+        "sex_differences": "Vixens smaller, with smaller skulls.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": "Resident.",
+        "migration": null,
+        "breeding": "Gestation 49-58 days; litters typically 4-6.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": "Walking stride 25-35 cm; hind feet 12-18.5 cm long.",
+        "general_sources": [
+          "S-FAU-0532"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": "Near Threatened in Pakistan (Sheikh & Molur 2005, as cited in S-FAU-0500 p.5)",
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0004",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "ungulate",
+      "names": {
+        "scientific": "Capra sibirica",
+        "authority": "(Pallas, 1776)",
+        "rank": "species",
+        "english": "Siberian ibex",
+        "english_alt": [
+          "Himalayan ibex",
+          "Asiatic ibex"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Capra",
+        "accepted_name_authority": "MDD / IUCN",
+        "synonyms": [
+          {
+            "name": "Capra ibex",
+            "note": "S-FAU-0500 Table 4"
+          },
+          {
+            "name": "Capra ibex sibirica",
+            "note": "S-FAU-0503 and S-FAU-0505"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Repeatedly counted in Shimshal by direct surveys (2009-2010, 2010-2011, 2023-24); Shimshal is a community controlled hunting area for ibex.",
+      "claims": [
+        {
+          "id": "SA-MAM-0004/C1",
+          "field": "occurrence",
+          "statement": "Ibex observed directly and body parts (e.g. horns) recorded in the Shimshal Pamir survey area.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 4, p. 6; text p. 5"
+            }
+          ],
+          "notes": "Z2-Z3."
+        },
+        {
+          "id": "SA-MAM-0004/C2",
+          "field": "local_abundance",
+          "statement": "Fixed-point direct counts in 2010-2011 recorded 254 ibex in the Shimshal study zone (71 males, 92 females, 35 yearlings, 40 kids; 38 trophy-size males), the highest of seven zones (28.25%); Table 2 gives 127 animals and density 0.243/km2 over 522.09 km2.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0502",
+              "locator": "Table 1; Table 2; sec. 3.1-3.2"
+            }
+          ],
+          "notes": "Internal inconsistency between Table 1 (254) and Table 2 (127); text gives overall Shimshal density 0.305/km2. Both preserved."
+        },
+        {
+          "id": "SA-MAM-0004/C3",
+          "field": "occurrence",
+          "statement": "Double-observer rut-season survey (Dec 2023-Feb 2024) counted 269 Himalayan ibex in Shimshal CCHA (71 females, 43 young, 38 yearlings, 117 males of classes I-IV; 46 trophy animals).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0506",
+              "locator": "Table 4, p. 10; sec. 2.1 p. 7"
+            }
+          ],
+          "notes": "Z1-Z5 (CCHA boundary not mapped here)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Males 88-110 cm at shoulder; females 67-92 cm. Male horns typically c. 115 cm (to 148 cm).",
+        "weight": "Males 60-130 kg; females 34-56 kg.",
+        "sex_differences": "Females much smaller with short horns; males have long scimitar horns and pronounced beards.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Alpine grasses, sedges and herbs; more browse in winter.",
+        "behaviour": "Herds of c. 5-30, mostly single-sex outside the rut; crepuscular feeding.",
+        "seasonality": "Resident; altitudinal movements.",
+        "migration": null,
+        "breeding": "Rut late October-early January; gestation 170-180 days; usually one kid.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0533"
+        ]
+      },
+      "conservation": {
+        "iucn": "NT",
+        "iucn_assessed": null,
+        "national": "Least Concern in Pakistan (Sheikh & Molur 2005, as cited in S-FAU-0500 p.5)",
+        "cites": null
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Kidding areas should not be published."
+    },
+    {
+      "id": "SA-MAM-0005",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "ungulate",
+      "names": {
+        "scientific": "Pseudois nayaur",
+        "authority": "(Hodgson, 1833)",
+        "rank": "species",
+        "english": "Blue sheep",
+        "english_alt": [
+          "Bharal"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Pseudois",
+        "accepted_name_authority": "MDD / IUCN",
+        "synonyms": [
+          {
+            "name": "Pseudios nayaur",
+            "note": "misspelling in S-FAU-0504 title and S-FAU-0505"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Shimshal holds Pakistan's main (and the species' westernmost) blue sheep population, documented by repeated direct counts.",
+      "claims": [
+        {
+          "id": "SA-MAM-0005/C1",
+          "field": "occurrence",
+          "statement": "Blue sheep observed directly and body parts recorded in the Shimshal Pamir survey area.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 4, p. 6; text p. 5"
+            }
+          ],
+          "notes": "Z2-Z3."
+        },
+        {
+          "id": "SA-MAM-0005/C2",
+          "field": "distribution_shimshal",
+          "statement": "Shimshal valley is described as holding the westernmost population of blue sheep in its range.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 8, Discussion"
+            },
+            {
+              "source": "S-FAU-0511",
+              "locator": "cited in S-FAU-0500 p.8 and S-FAU-0505 p.8"
+            }
+          ],
+          "notes": "Primary source (Wegge 1988) not seen."
+        },
+        {
+          "id": "SA-MAM-0005/C3",
+          "field": "local_abundance",
+          "statement": "2010-2011 direct counts: 64 blue sheep in Shimshal (95.52% of all blue sheep counted in the Karakoram-Pamir study); only 3 elsewhere (Barkhon). Table 2 gives 32 animals, 0.061/km2.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0502",
+              "locator": "Table 1; Table 2; Abstract; Discussion"
+            }
+          ],
+          "notes": "Internal inconsistency (64 vs 32; text gives D=0.063)."
+        },
+        {
+          "id": "SA-MAM-0005/C4",
+          "field": "local_abundance",
+          "statement": "Double-observer surveys in the Ganj Dur, Yazgill and Maidur watersheds of Shimshal: 307-308 sighted in 24 herds in the lambing survey (estimate 541 +/- 397) and 625 in the winter survey.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0505",
+              "locator": "Tables 7-8, pp. 20-22"
+            }
+          ],
+          "notes": "Survey dates for these counts not stated in the parts read."
+        },
+        {
+          "id": "SA-MAM-0005/C5",
+          "field": "local_abundance",
+          "statement": "Rut-season double-observer survey 23-30 Nov 2023 counted 1,251 blue sheep in Shimshal CCHA (206 trophy males); density 2.08/km2.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0506",
+              "locator": "Table 3, p. 8; sec. 3.2.1; Plate 8 p. 9"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-MAM-0005/C6",
+          "field": "local_abundance",
+          "statement": "Capture-mark-recapture (double-observer) estimate of c. 834 blue sheep (c. 0.6/km2) for Shimshal and Sockterabad CCHAs; female-biased sex ratio (c. 80 males:100 females).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0504",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Abstract only seen; survey year not confirmed."
+        },
+        {
+          "id": "SA-MAM-0005/C7",
+          "field": "occurrence",
+          "statement": "Shimshal Pass area named as home of bharal in Pakistan; herds readily seen according to Shipton's 1937 account.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0503",
+              "locator": "p. 354"
+            }
+          ],
+          "notes": "Author did not visit Shimshal; secondary report."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Head-body 115-165 cm; tail 10-20 cm; shoulder 69-91 cm.",
+        "weight": "35-75 kg.",
+        "sex_differences": "Males slightly larger, with heavy outward-curving horns.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Grazer; diet overlaps strongly with livestock.",
+        "behaviour": "Herds; usually near cliffs for escape.",
+        "seasonality": "Resident.",
+        "migration": null,
+        "breeding": "Rut late November-mid January.",
+        "ecological_importance": "Favoured prey of snow leopard.",
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0534"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": "Endangered in Pakistan (Sheikh & Molur 2005, as cited in S-FAU-0500 p.5)",
+        "cites": null
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.migration",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Counts differ widely between surveys (season, area and method differ); figures are not a trend series."
+    },
+    {
+      "id": "SA-MAM-0006",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "ungulate",
+      "names": {
+        "scientific": "Equus kiang",
+        "authority": "Moorcroft, 1841",
+        "rank": "species",
+        "english": "Kiang",
+        "english_alt": [
+          "Tibetan wild ass"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Perissodactyla",
+        "family": "Equidae",
+        "genus": "Equus",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 3,
+      "occurrence_summary": "Only a villagers' report (published 1976) of occasional visits to the upper Shimshal Valley; no confirmed record.",
+      "claims": [
+        {
+          "id": "SA-MAM-0006/C1",
+          "field": "occurrence",
+          "statement": "Villagers told G. B. Schaller that the kiang is an occasional visitor to the upper Shimshal Valley.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0503",
+              "locator": "p. 354"
+            }
+          ],
+          "notes": "Published community testimony from the early 1970s; no confirmed record found in any later survey. Khan et al. (S-FAU-0502 sec. 2.1) note that wild ass once occurred along the upper Yarkand and Oprang rivers on the Chinese side."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Shoulder 132-142 cm; body 182-214 cm.",
+        "weight": "Males 350-400 kg; females 250-300 kg.",
+        "sex_differences": "Slight dimorphism.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": "Temporary herds; older males territorial.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Mating late July-August; single foal.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0535"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": "II"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Needs verification; treat as historical report."
+    },
+    {
+      "id": "SA-MAM-0007",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "ungulate",
+      "names": {
+        "scientific": "Ovis ammon polii",
+        "authority": "Blyth, 1841",
+        "rank": "subspecies",
+        "english": "Marco Polo sheep",
+        "english_alt": [
+          "Pamir argali",
+          "Marco Polo argali"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Ovis",
+        "accepted_name_authority": "MDD (species Ovis ammon) / IUCN",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal by any survey found; occurs as a summer immigrant in adjacent Khunjerab NP (Qarchanai), so Level 4.",
+      "claims": [
+        {
+          "id": "SA-MAM-0007/C1",
+          "field": "occurrence",
+          "statement": "Marco Polo sheep visit Pakistan as immigrants from China, regularly counted in Qarchanai (Karchanai) Nallah of Khunjerab National Park (1,069 animals over 1992-2012).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0507",
+              "locator": "Abstract; study area text"
+            },
+            {
+              "source": "S-FAU-0502",
+              "locator": "Table 1 (Qarchanai 97 animals)"
+            }
+          ],
+          "notes": "Z6 (Khunjerab NP, outside Shimshal)."
+        },
+        {
+          "id": "SA-MAM-0007/C2",
+          "field": "local_absence",
+          "statement": "The 2010-2011 Karakoram-Pamir ungulate counts recorded no Marco Polo sheep in the Shimshal study zone.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0502",
+              "locator": "Table 2 (Shimshal: Marco Polo sheep 0)"
+            }
+          ],
+          "notes": "Absence in a limited survey does not prove absence."
+        },
+        {
+          "id": "SA-MAM-0007/C3",
+          "field": "occurrence",
+          "statement": "Historical range in Pakistan given as c. 55 km2 above 4,500 m around Kilik and Khunjerab passes; sporadic visitor by the 1970s.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0503",
+              "locator": "p. 354"
+            }
+          ],
+          "notes": "Z6/Z7."
+        },
+        {
+          "id": "SA-MAM-0007/C4",
+          "field": "occurrence",
+          "statement": "Surveys in Misgar and Khunjerab found no evidence of persistence; a herd of 19 reported in Karchanai Nallah in 2012.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0509",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Z6/Z7."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Species: shoulder 85-135 cm; polii is the largest race, often >180 cm head-body.",
+        "weight": "Species: ewes 43-100 kg, rams 97-328 kg.",
+        "sex_differences": "Rams far larger, with massive spiral horns.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": "Herds segregated by sex outside the rut; seasonal movements.",
+        "seasonality": null,
+        "migration": "Seasonal immigrant into Pakistan from China (S-FAU-0507).",
+        "breeding": "Rut October-mid January; gestation c. 165 days.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0536"
+        ]
+      },
+      "conservation": {
+        "iucn": "NT",
+        "iucn_assessed": null,
+        "national": "Critically Endangered in Pakistan (Sheikh & Molur, as cited in S-FAU-0507)",
+        "cites": "II"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Khunjerab NP was created partly to protect this sheep (S-FAU-0500 p.2). Any Shimshal Pamir report should be verified."
+    },
+    {
+      "id": "SA-MAM-0008",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Ursus arctos",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Brown bear",
+        "english_alt": [
+          "Himalayan brown bear (U. a. isabellinus)"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Ursidae",
+        "genus": "Ursus",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Ursus arctos isabellinus",
+            "note": "subspecies named in iNaturalist record and S-FAU-0502"
+          }
+        ]
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "No Shimshal record found; recorded in adjacent Khunjerab National Park.",
+      "claims": [
+        {
+          "id": "SA-MAM-0008/C1",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist record of Himalayan brown bear in the Khunjerab area (2025-10-26).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 324991396 (coordinates obscured; shown 36.838,75.201)"
+            },
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrence 6130690185"
+            }
+          ],
+          "notes": "Z6; location obscured by iNaturalist."
+        },
+        {
+          "id": "SA-MAM-0008/C2",
+          "field": "occurrence",
+          "statement": "Listed among key mammal species of Khunjerab National Park.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0502",
+              "locator": "sec. 2.1"
+            }
+          ],
+          "notes": "Z6 general statement."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": "80-600 kg (species-wide).",
+        "sex_differences": "Males at least 30% larger.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": "Solitary; dens in winter.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Litters 1-3 cubs, born in the winter den.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": "Rear feet 21-36 cm long; forefeet c. 40% shorter.",
+        "general_sources": [
+          "S-FAU-0537"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": "I (U. a. isabellinus)"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0009",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Lynx lynx",
+        "authority": "(Linnaeus, 1758)",
+        "rank": "species",
+        "english": "Eurasian lynx",
+        "english_alt": [
+          "Himalayan lynx"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Felidae",
+        "genus": "Lynx",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "No Shimshal record found; listed as a key mammal of adjacent Khunjerab National Park.",
+      "claims": [
+        {
+          "id": "SA-MAM-0009/C1",
+          "field": "occurrence",
+          "statement": "Lynx listed among key mammal species of Khunjerab National Park and among sympatric carnivores of the Karakoram-Pamir area.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0502",
+              "locator": "sec. 2.1; sec. 4"
+            }
+          ],
+          "notes": "Z6 general statement; no locality."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Body 73-106 cm; shoulder 55-75 cm; tail 11-24.5 cm.",
+        "weight": "Up to c. 30 kg.",
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Hares, marmots, birds, young ungulates.",
+        "behaviour": "Mainly nocturnal/crepuscular ambush predator.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Mating January-April; gestation 67-74 days; usually two kittens.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0538"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": "II"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0010",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Marmota caudata",
+        "authority": "(Geoffroy, 1844)",
+        "rank": "species",
+        "english": "Long-tailed marmot",
+        "english_alt": [
+          "Golden marmot",
+          "Kashmir marmot"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Sciuridae",
+        "genus": "Marmota",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded as common in the Shimshal Pamir survey area in 2010.",
+      "claims": [
+        {
+          "id": "SA-MAM-0010/C1",
+          "field": "occurrence",
+          "statement": "Long-tailed marmot observed directly in the Shimshal Pamir survey area; status 'Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3. Source places it in 'Pteromydidae' (error; family is Sciuridae)."
+        },
+        {
+          "id": "SA-MAM-0010/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photos along the Khunjerab valley/pass (2025) and a 1992 Florida Museum specimen near the China border.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 292324032, 292324734, 292325412"
+            },
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 5205911732, 5205959804, 5206336775, 1122707815"
+            }
+          ],
+          "notes": "Z6."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Head-body 37-80 cm; tail 16-28 cm.",
+        "weight": "1.5-7.3 kg (lowest after hibernation).",
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Plant material.",
+        "behaviour": "Diurnal; colonial burrows.",
+        "seasonality": "Hibernates about September to April/May.",
+        "migration": null,
+        "breeding": "Mates late April-early May; gestation c. 4.5 weeks; litter c. 4.",
+        "ecological_importance": "Prey of snow leopard and other predators.",
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0539"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": "III (per S-FAU-0500 p.6)"
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.migration",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0011",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "lagomorph",
+      "names": {
+        "scientific": "Ochotona roylei",
+        "authority": "(Ogilby, 1839)",
+        "rank": "species",
+        "english": "Royle's pika",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Lagomorpha",
+        "family": "Ochotonidae",
+        "genus": "Ochotona",
+        "accepted_name_authority": "IUCN spelling roylei; MDD/Wikipedia use roylii (original Lagomys roylii)",
+        "synonyms": [
+          {
+            "name": "Ochotona roylii",
+            "note": "spelling used by Wikipedia (S-FAU-0540)"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded (direct sightings and droppings) in the Shimshal Pamir survey area in 2010; species identification needs confirmation.",
+      "claims": [
+        {
+          "id": "SA-MAM-0011/C1",
+          "field": "occurrence",
+          "statement": "Royle's pika observed directly, and its droppings seen, in the Shimshal Pamir survey area; status 'Less Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3. Identification caveat: Royle's pika is mainly a Himalayan species and can be confused with the large-eared pika (Ochotona macrotis), which occurs in the Karakoram-Pamir; no voucher reported."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "17-22 cm long.",
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Rocky slopes and edges; often near people.",
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": "Crepuscular; mostly solitary.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "2-3 offspring per year.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0540"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [
+        "species identity of pika (O. roylei vs O. macrotis)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0012",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "lagomorph",
+      "names": {
+        "scientific": "Lepus",
+        "authority": "Linnaeus, 1758",
+        "rank": "genus",
+        "english": "Hare (reported as Cape hare)",
+        "english_alt": [
+          "Cape hare (as reported)"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Lagomorpha",
+        "family": "Leporidae",
+        "genus": "Lepus",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Lepus capensis",
+            "note": "name used in S-FAU-0500 Table 5; northern Pakistan hares formerly lumped in L. capensis are now usually referred to L. tibetanus (desert hare); woolly hare L. oiostolus also occurs nearby"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "A hare was recorded (tracks, droppings, sightings) in the Shimshal Pamir area in 2010 as 'Cape hare'; species under current taxonomy uncertain.",
+      "claims": [
+        {
+          "id": "SA-MAM-0012/C1",
+          "field": "occurrence",
+          "statement": "Hare recorded as 'Cape Hare (Lepus capensis)' in the Shimshal Pamir survey area, directly and from tracks and droppings; 'Less Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3. Kept at genus level because Lepus capensis sensu lato in this region is now split; candidates are L. tibetanus and L. oiostolus."
+        },
+        {
+          "id": "SA-MAM-0012/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist records of desert hare (L. tibetanus) near Gojal/Passu (2025) and of woolly hare (L. oiostolus) in the Khunjerab valley (2025).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 292333956 (L. tibetanus, 36.4426,74.8659); obs 417448474 (L. tibetanus, 36.5034,75.6206 labelled Khunjerab NP); obs 292323407, 292323537, 292325136 (L. oiostolus, c. 36.82-36.83, 75.33-75.38)"
+            },
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 5205937790, 5216028974, 5216515933, 5217013986"
+            }
+          ],
+          "notes": "Z6."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": "Desert hare: slender, sandy, black-tipped tufted ears. Woolly hare: thick fur, whitish eye-rings, very large ears.",
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Herbivore (grasses, herbs).",
+        "behaviour": "Mostly crepuscular/nocturnal.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Desert hare: litters of 3-10, up to three per year.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0543",
+          "S-FAU-0544"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": "Lepus capensis listed in First Schedule of the Northern Areas Wildlife Preservation Act 1975 (per S-FAU-0500 p.6)",
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites"
+      ],
+      "needs_local_confirmation": [
+        "which hare species occurs in Shimshal"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0013",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Sicista concolor",
+        "authority": "(Büchner, 1892)",
+        "rank": "species",
+        "english": "Chinese birch mouse",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Sminthidae",
+        "genus": "Sicista",
+        "accepted_name_authority": "MDD (Sminthidae)",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010 (sightings/trapping and burrows).",
+      "claims": [
+        {
+          "id": "SA-MAM-0013/C1",
+          "field": "occurrence",
+          "statement": "Chinese birch mouse recorded in the Shimshal Pamir survey area (direct observation/trapping; burrows seen); 'Less Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3. Source places it in Zapodidae (older classification). No voucher reported; animals were released."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0549"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0014",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Mus musculus",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "House mouse",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Muridae",
+        "genus": "Mus",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded as common in the Shimshal survey area in 2010.",
+      "claims": [
+        {
+          "id": "SA-MAM-0014/C1",
+          "field": "occurrence",
+          "statement": "House mouse recorded (direct/trapping; burrows) in the Shimshal Pamir survey area; 'Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z1-Z3 (exact sites not given)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Head-body 7.5-10 cm; tail 5-10 cm.",
+        "weight": "11-30 g.",
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Omnivorous, mainly plant matter.",
+        "behaviour": "Mostly crepuscular or nocturnal; commensal.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Gestation 19-21 days; litters 3-14.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": "Hind feet 15-19 mm; running stride c. 4.5 cm.",
+        "general_sources": [
+          "S-FAU-0541"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0015",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Alticola roylei",
+        "authority": "(Gray, 1842)",
+        "rank": "species",
+        "english": "Royle's mountain vole",
+        "english_alt": [
+          "High mountain vole (as in S-FAU-0500)"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Cricetidae",
+        "genus": "Alticola",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010; identification uncertain (silver mountain vole is the species collected in adjacent Khunjerab).",
+      "claims": [
+        {
+          "id": "SA-MAM-0015/C1",
+          "field": "occurrence",
+          "statement": "Royle's (high) mountain vole recorded in the Shimshal Pamir survey area.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3. Caveat: all Alticola specimens from adjacent Khunjerab NP in GBIF (Florida Museum, 1992-1994) are A. argentatus; possible misidentification. Source lists family as Muridae."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0550"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": "Source cites it as Near Threatened (IUCN 2012) - S-FAU-0500 p.6",
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites"
+      ],
+      "needs_local_confirmation": [
+        "voucher-based identification of Alticola in Shimshal"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0016",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Microtus juldaschi",
+        "authority": "(Severtzov, 1879)",
+        "rank": "species",
+        "english": "Juldaschi's vole",
+        "english_alt": [
+          "Pamir vole"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Cricetidae",
+        "genus": "Microtus",
+        "accepted_name_authority": "MDD (subgenus Blanfordimys)",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010.",
+      "claims": [
+        {
+          "id": "SA-MAM-0016/C1",
+          "field": "occurrence",
+          "statement": "Pamir vole recorded in the Shimshal Pamir survey area; 'Less Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3. No voucher. Many Microtus specimens from adjacent Khunjerab (GBIF 1638476369 etc.) are identified only to genus."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": []
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.general_sources",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0017",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Nothocricetulus migratorius",
+        "authority": "(Pallas, 1773)",
+        "rank": "species",
+        "english": "Grey dwarf hamster",
+        "english_alt": [
+          "Migratory hamster",
+          "Grey hamster"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Cricetidae",
+        "genus": "Nothocricetulus",
+        "accepted_name_authority": "MDD (Lebedev et al. 2018)",
+        "synonyms": [
+          {
+            "name": "Cricetulus migratorius",
+            "note": "S-FAU-0500 Table 5"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010; also collected in adjacent Khunjerab NP.",
+      "claims": [
+        {
+          "id": "SA-MAM-0017/C1",
+          "field": "occurrence",
+          "statement": "Migratory/grey hamster recorded in the Shimshal Pamir survey area; 'Less Common'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "Table 5, p. 6; text pp. 5-6"
+            }
+          ],
+          "notes": "Z2-Z3."
+        },
+        {
+          "id": "SA-MAM-0017/C2",
+          "field": "occurrence",
+          "statement": "Numerous Florida Museum specimens (1992-1993) from Khunjerab NP along the KKH.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 1122707599, 1122708328 and others (UF), 36.75,75.0"
+            }
+          ],
+          "notes": "Z6."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Head-body 85-120 mm; tail about one third of that.",
+        "weight": "31-58 g.",
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": {
+          "min": null,
+          "max": 4300
+        },
+        "diet": "Roots, green plant parts, seeds, insects.",
+        "behaviour": "Active at dusk and night; deep burrows with food stores.",
+        "seasonality": "Does not hibernate.",
+        "migration": null,
+        "breeding": "Up to three litters a year; usually 6-7 young.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0542"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0018",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Alticola argentatus",
+        "authority": "(Severtzov, 1879)",
+        "rank": "species",
+        "english": "Silver mountain vole",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Cricetidae",
+        "genus": "Alticola",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not yet recorded in Shimshal; the vole collected repeatedly in adjacent Khunjerab NP.",
+      "claims": [
+        {
+          "id": "SA-MAM-0018/C1",
+          "field": "occurrence",
+          "statement": "Many Florida Museum specimens (1992-1994) from Khunjerab NP along the KKH and near the China border.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 1122708186, 1122708193, 1122707349, 1122709084 and others (UF); localities 'Khunjerab N.P., rocks along river' 36.8,75.133 and 36.8,75.45"
+            }
+          ],
+          "notes": "Z6. Included because the Shimshal record of A. roylei (SA-MAM-0015) may refer to this species."
+        }
+      ],
+      "attributes": {
+        "description": "Silver-grey to brown vole with long vibrissae; tail variable, almost hairless.",
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0546"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0019",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Mustela altaica",
+        "authority": "Pallas, 1811",
+        "rank": "species",
+        "english": "Mountain weasel",
+        "english_alt": [
+          "Altai weasel",
+          "Pale weasel"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae",
+        "genus": "Mustela",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; a specimen was collected in adjacent Khunjerab NP in 1992.",
+      "claims": [
+        {
+          "id": "SA-MAM-0019/C1",
+          "field": "occurrence",
+          "statement": "Florida Museum specimen collected 21 July 1992 along the KKH in Khunjerab NP.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrence 1638476388 (36.75,75.0333)"
+            }
+          ],
+          "notes": "Z6."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": "Males head-body 220-280 mm, tail 100-150 mm; females slightly smaller.",
+        "weight": "Males 230-340 g; females 110-230 g.",
+        "sex_differences": "Slight; females smaller.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": "Solitary; dens in rock crevices and burrows.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Mates February-March; young born c. May.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0545"
+        ]
+      },
+      "conservation": {
+        "iucn": "NT",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-MAM-0020",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "rodent",
+      "names": {
+        "scientific": "Apodemus pallipes",
+        "authority": "(Barrett-Hamilton, 1900)",
+        "rank": "species",
+        "english": "Ward's field mouse",
+        "english_alt": [
+          "Pale-footed field mouse"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Rodentia",
+        "family": "Muridae",
+        "genus": "Apodemus",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; collected at Passu and in Khunjerab NP.",
+      "claims": [
+        {
+          "id": "SA-MAM-0020/C1",
+          "field": "occurrence",
+          "statement": "Florida Museum specimens from Passu (1995) and Khunjerab NP (1993).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 1122709187 etc. (Passu, 36.4667,74.8667, 'south edge of town in natural nullah'); 1122708143 (Khunjerab NP, rocks along river, 36.8,75.1333)"
+            }
+          ],
+          "notes": "Z6. Passu lies on the Hunza River a short distance north of the Shimshal River mouth."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": []
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.general_sources",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

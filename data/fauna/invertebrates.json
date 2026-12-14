@@ -1,0 +1,205 @@
+{
+  "collection": "invertebrates",
+  "schema_version": 1,
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-INV-0001",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Nymphalidae",
+      "names": {
+        "scientific": "Vanessa cardui",
+        "authority": "(Linnaeus, 1758)",
+        "rank": "species",
+        "english": "Painted lady",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae",
+        "genus": "Vanessa",
+        "accepted_name_authority": "GBIF backbone",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; this long-distance migrant is recorded at Passu.",
+      "claims": [
+        {
+          "id": "SA-INV-0001/C1",
+          "field": "occurrence",
+          "statement": "Research-grade observations at Passu (1985 and 2022).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0521",
+              "locator": "obs 196970041 (36.4684,74.8922, 2022-07-25); obs 313062632 (36.4610,74.8941, 1985-08-21)"
+            },
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 4516838372, 5828055978"
+            }
+          ],
+          "notes": "Z6. Included because it is a near-cosmopolitan migrant very likely to pass through Shimshal."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Larvae feed on many host plants (over 300 recorded), especially Asteraceae such as thistles and Artemisia.",
+        "behaviour": null,
+        "seasonality": null,
+        "migration": "Strong seasonal migrant; resident only in warmer areas, migrating in spring and sometimes autumn, partly at high altitude.",
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-0551"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.behaviour",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national",
+        "attributes.seasonality"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0002",
+      "domain": "fauna",
+      "category": "invertebrate",
+      "subcategory": "land snail",
+      "names": {
+        "scientific": "Pupilla khunjerabica",
+        "authority": null,
+        "rank": "species",
+        "english": "Khunjerab pupa snail (no established English name)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Mollusca",
+        "class": "Gastropoda",
+        "order": "Stylommatophora",
+        "family": "Pupillidae",
+        "genus": "Pupilla",
+        "accepted_name_authority": "GBIF backbone",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; a land snail described from and collected at Khunjerab Pass.",
+      "claims": [
+        {
+          "id": "SA-INV-0002/C1",
+          "field": "occurrence",
+          "statement": "Florida Museum specimens collected 5 September 1991 at Khunjerab Pass.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0520",
+              "locator": "occurrences 899355382, 899355396, 899355448, 4017944304 (36.8667,75.4167)"
+            }
+          ],
+          "notes": "Z6. High-altitude snail of the Khunjerab area; plausible in Shimshal Pamir."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": null,
+        "elevation_m": null,
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "general_sources": []
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks",
+        "names.wakhi",
+        "names.urdu",
+        "attributes.general_sources",
+        "names.authority",
+        "conservation.iucn",
+        "conservation.cites",
+        "conservation.national"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}
