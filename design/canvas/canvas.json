@@ -248,6 +248,46 @@
    "h": 1340,
    "title": "Mixed · Species page (interactive)",
    "is_interactive": true
+  },
+  "TTheme.dc.html": {
+   "x": 0,
+   "y": 11560,
+   "w": 1180,
+   "h": 800,
+   "title": "Theme · design DNA",
+   "is_interactive": false
+  },
+  "THome.dc.html": {
+   "x": 1240,
+   "y": 11560,
+   "w": 390,
+   "h": 844,
+   "title": "Theme · Home",
+   "is_interactive": false
+  },
+  "TBrowse.dc.html": {
+   "x": 1700,
+   "y": 11560,
+   "w": 390,
+   "h": 940,
+   "title": "Theme · Browse a group (interactive)",
+   "is_interactive": true
+  },
+  "TSpecies.dc.html": {
+   "x": 2160,
+   "y": 11560,
+   "w": 390,
+   "h": 1440,
+   "title": "Theme · Species page, light and dark (interactive)",
+   "is_interactive": true
+  },
+  "TQuiz.dc.html": {
+   "x": 2620,
+   "y": 11560,
+   "w": 390,
+   "h": 844,
+   "title": "Theme · Daily guess (interactive)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -281,7 +321,12 @@
   "M3Sketch.dc.html",
   "M3Compare.dc.html",
   "XHome.dc.html",
-  "XSpecies.dc.html"
+  "XSpecies.dc.html",
+  "TTheme.dc.html",
+  "THome.dc.html",
+  "TBrowse.dc.html",
+  "TSpecies.dc.html",
+  "TQuiz.dc.html"
  ],
  "notes": {
   "t1": {
@@ -388,6 +433,20 @@
    "w": 420,
    "fill": "green",
    "text": "How the three combine:\n· The living valley is the home scene. It follows the time of day and gives one true fact for that hour.\n· Plates are how species are shown: Gould's and Lear's paintings, the ink stamp and the witness list keep the evidence visible.\n· The sketchbook is your own layer: pencil field marks drawn on the plate, a 'don't mix it up' scrap, and 'I saw one' pins a page into your journal.\n\nThe surge story, the stone pages and the journal pages from row 6 slot in unchanged; the drawers link to them.\n\nSample content: '7 pages', 'page 8', the journal line."
+  },
+  "t8": {
+   "x": 0,
+   "y": 11300,
+   "text": "8 · One theme for the whole app (new): photo first, calm paper, trust mark, altitude strip",
+   "kind": "title1",
+   "maxW": 2600
+  },
+  "n9": {
+   "x": 3080,
+   "y": 11560,
+   "w": 400,
+   "fill": "blue",
+   "text": "One theme, used on every screen:\n· Real photo leads, credit under it.\n· Paper background, white rounded cards.\n· One colour per group (birds blue, mammals ochre, plants green, rocks garnet, places teal).\n· Trust mark: five dots plus a plain word.\n· Altitude strip: a mountain bar showing how high it lives; the dashed line is the village.\n\nOrganised as Explore → Group → Entry, with Map, Learn and My finds as the other tabs.\n\nCounts are real (14 Dec 2026). '3 day streak' is sample user data."
   }
  },
  "designSystems": []

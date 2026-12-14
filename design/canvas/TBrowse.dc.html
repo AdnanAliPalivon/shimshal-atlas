@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Theme · Browse a group</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="app" style="width:390px;height:940px">
+  <header class="contour" style="padding:56px 18px 16px;background-color:var(--tint)">
+    <div style="display:flex;align-items:center;gap:10px">
+      <a href="THome.dc.html" aria-label="Back to Explore" style="width:44px;height:44px;border-radius:22px;background:var(--card);display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <span style="width:12px;height:12px;border-radius:6px;background:var(--birds)"></span><span class="cap" style="color:var(--birds)">Birds</span>
+    </div>
+    <div class="h1" style="font-size:30px;line-height:1.05;margin-top:10px">84 birds, 52 confirmed in Shimshal</div>
+    <div role="radiogroup" aria-label="Show" style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
+      <sc-for list="{{filters}}" as="f" hint-placeholder-count="3"><button role="radio" aria-checked="{{f.on}}" onClick="{{f.pick}}" style="{{f.style}}">{{f.label}}</button></sc-for>
+    </div>
+  </header>
+  <div style="padding:14px 18px 0">
+    <div class="card" style="padding:12px 14px">
+      <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:600"><span>Where they live</span><span style="color:var(--soft)">drag to filter by height</span></div>
+      <div style="margin-top:6px"><svg width="326" height="46" viewBox="0 0 326 46" role="img" aria-label="Lives from 3,000 to 5,100 metres">
+      <defs><clipPath id="mt30005100"><path d="M0 42 L59 36 L114 28 L163 22 L202 14 L235 18 L274 6 L300 12 L326 4 L326 42 Z"></path></clipPath></defs>
+      <path d="M0 42 L59 36 L114 28 L163 22 L202 14 L235 18 L274 6 L300 12 L326 4 L326 42 Z" fill="var(--line)"></path>
+      <rect x="163" y="0" width="114" height="46" fill="var(--birds)" clip-path="url(#mt30005100)" style="animation: fill 1s ease-out both"></rect>
+      <line x1="167" y1="0" x2="167" y2="42" stroke="var(--ink)" stroke-dasharray="2 3"></line>
+    </svg></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--soft)"><span>0 m</span><span>3,000–5,100 m selected</span><span>6,000 m</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px">
+      <a href="TSpecies.dc.html" class="card tap" style="display:block;overflow:hidden;text-decoration:none;animation:up .45s ease-out 0.00s both"><img src="/_blob/338c21babbab306b19a46f9896d967f3" alt="" style="display:block;width:100%;height:128px;object-fit:cover">
+        <span style="display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px"><span class="h1" style="font-size:17px;line-height:1.1">Himalayan Snowcock</span><i style="font-size:12px;color:var(--soft)">Tetraogallus himalayensis</i><span style="font-size:13px;color:var(--birds);font-weight:600">Wakhi: khirz</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="display:block;overflow:hidden;text-decoration:none;animation:up .45s ease-out 0.06s both"><img src="/_blob/0608d3889a533082a41805567ecf553b" alt="" style="display:block;width:100%;height:128px;object-fit:cover">
+        <span style="display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px"><span class="h1" style="font-size:17px;line-height:1.1">Golden Eagle</span><i style="font-size:12px;color:var(--soft)">Aquila chrysaetos</i><span style="font-size:13px;color:var(--birds);font-weight:600">Wakhi: bospur</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="display:block;overflow:hidden;text-decoration:none;animation:up .45s ease-out 0.12s both"><img src="/_blob/6323fff835463bdc70b71913ecdfb31e" alt="" style="display:block;width:100%;height:128px;object-fit:cover">
+        <span style="display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px"><span class="h1" style="font-size:17px;line-height:1.1">Wallcreeper</span><i style="font-size:12px;color:var(--soft)">Tichodroma muraria</i><span style="font-size:13px;color:var(--soft)">Wakhi name not recorded</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="display:block;overflow:hidden;text-decoration:none;animation:up .45s ease-out 0.18s both"><img src="/_blob/1f33d1a97593631948a1823d22396fdc" alt="" style="display:block;width:100%;height:128px;object-fit:cover">
+        <span style="display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px"><span class="h1" style="font-size:17px;line-height:1.1">Brandt's Mountain Finch</span><i style="font-size:12px;color:var(--soft)">Leucosticte brandti</i><span style="font-size:13px;color:var(--soft)">Wakhi name not recorded</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="display:block;overflow:hidden;text-decoration:none;animation:up .45s ease-out 0.24s both"><span class="contour" style="display:flex;height:128px;align-items:center;justify-content:center;background-color:var(--tint);color:var(--juniper);font-size:13px;font-weight:700;text-align:center;padding:0 10px">No photo yet<br>Have one? Share it</span>
+        <span style="display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px"><span class="h1" style="font-size:17px;line-height:1.1">Bearded Vulture</span><i style="font-size:12px;color:var(--soft)">Gypaetus barbatus</i><span style="font-size:13px;color:var(--birds);font-weight:600">Wakhi: yirgot</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="display:block;overflow:hidden;text-decoration:none;animation:up .45s ease-out 0.30s both"><span class="contour" style="display:flex;height:128px;align-items:center;justify-content:center;background-color:var(--tint);color:var(--juniper);font-size:13px;font-weight:700;text-align:center;padding:0 10px">No photo yet<br>Have one? Share it</span>
+        <span style="display:flex;flex-direction:column;gap:3px;padding:10px 12px 12px"><span class="h1" style="font-size:17px;line-height:1.1">Alpine Chough</span><i style="font-size:12px;color:var(--soft)">Pyrrhocorax graculus</i><span style="font-size:13px;color:var(--birds);font-weight:600">Wakhi: qarga</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":940}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { f: 'conf' }; }
+  renderVals() {
+    const F = [['all', 'All 84'], ['conf', 'Confirmed 52'], ['wakhi', 'Has a Wakhi name']];
+    return { filters: F.map(([k, label]) => ({ label, on: this.state.f === k ? 'true' : 'false', pick: () => this.setState({ f: k }),
+      style: 'height: 36px; padding: 0 14px; border-radius: 18px; border: 0; cursor: pointer; font: 600 14px Figtree, sans-serif; ' + (this.state.f === k ? 'background: var(--birds); color: #FFFFFF' : 'background: var(--card); color: var(--ink)') })) };
+  }
+}
+</script>
+</body>
+</html>

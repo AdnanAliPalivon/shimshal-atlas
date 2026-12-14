@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Theme · Daily guess</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="app" style="width:390px;height:844px">
+  <header style="padding:56px 18px 0;display:flex;align-items:center;gap:12px">
+    <a href="THome.dc.html" aria-label="Close" style="width:44px;height:44px;border-radius:22px;background:var(--card);display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 var(--line)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+    <div style="flex:1;height:10px;border-radius:5px;background:var(--line);overflow:hidden" aria-label="Question 3 of 5"><span style="{{progress}}"></span></div>
+    <span class="chip" style="background:#FCE9DA;color:#8A3E0B">3 day streak</span>
+  </header>
+  <div style="padding:18px 18px 0">
+    <div class="cap" style="color:var(--mammals)">Mammals · question 3 of 5</div>
+    <div class="h1" style="font-size:28px;line-height:1.1;margin-top:6px">Which animal is this?</div>
+    <div style="position:relative;margin-top:14px;border-radius:22px;overflow:hidden;height:250px">
+      <img src="/_blob/a736856cfafaaf914bebc8466debe409" alt="A large golden-brown rodent lying on stony ground near a burrow" style="width:100%;height:100%;object-fit:cover;animation:zoom 4s ease-out both">
+      <span style="position:absolute;left:10px;bottom:8px;font-size:10px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.7)">Amit kapil, CC BY-SA 4.0 · reference photo</span>
+      <sc-if value="{{right}}" hint-placeholder-val="{{ false }}">
+        <span aria-hidden="true" style="position:absolute;left:50%;top:50%">
+          <span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#E8833A;--dx:-120px;--dy:-80px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#2E5E4E;--dx:110px;--dy:-90px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#E8833A;--dx:130px;--dy:40px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#2F6F96;--dx:-130px;--dy:50px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#F2C744;--dx:0px;--dy:-110px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#2E5E4E;--dx:-60px;--dy:90px;animation:burst .9s ease-out both"></span><span style="position:absolute;width:12px;height:12px;border-radius:6px;background:#E8833A;--dx:70px;--dy:100px;animation:burst .9s ease-out both"></span>
+        </span>
+      </sc-if>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;margin-top:16px">
+      <sc-for list="{{opts}}" as="o" hint-placeholder-count="3"><button onClick="{{o.pick}}" style="{{o.style}}">{{o.label}}</button></sc-for>
+    </div>
+    <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+      <div class="card" style="margin-top:12px;padding:14px 16px;animation:pop .4s ease-out both">
+        <div class="h1" style="{{resultColor}}">{{result}}</div>
+        <p style="margin:4px 0 0;font-size:15px;line-height:1.4">A big, box-shaped burrowing rodent with short legs and small ears. Marmots live in colonies and come out by day.</p>
+      </div>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { a: null }; }
+  renderVals() {
+    const a = this.state.a, O = ["Royle's pika", 'Long-tailed marmot', 'Siberian ibex'], right = 'Long-tailed marmot';
+    const base = 'height: 56px; border-radius: 18px; font: 600 17px Figtree, sans-serif; cursor: pointer; text-align: left; padding: 0 18px; transition: all .25s; ';
+    return {
+      opts: O.map((o) => ({ label: o + (a && o === right ? '  ✓' : ''), pick: () => this.setState({ a: o }),
+        style: base + (a === null ? 'background: var(--card); color: var(--ink); border: 1.5px solid var(--line)' : o === right ? 'background: #2E5E4E; color: #FFFFFF; border: 1.5px solid #2E5E4E' : o === a ? 'background: #F6E1DA; color: #7A2A14; border: 1.5px solid #D9A796' : 'background: var(--card); color: var(--soft); border: 1.5px solid var(--line); opacity: .6') })),
+      answered: a !== null, right: a === right,
+      result: a === right ? 'Yes! A long-tailed marmot.' : 'Not quite. It is a long-tailed marmot.',
+      resultColor: 'font-size: 19px; color: ' + (a === right ? 'var(--juniper)' : '#7A2A14'),
+      progress: 'display: block; height: 100%; background: var(--apricot); border-radius: 5px; transition: width .5s; width: ' + (a === null ? '40%' : '60%')
+    };
+  }
+}
+</script>
+</body>
+</html>

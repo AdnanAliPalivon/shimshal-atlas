@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Theme · Species page (light and dark)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,100&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}
+.app{--paper:#F7F4EE;--card:#FFFFFF;--ink:#1E2427;--soft:#5A605F;--line:#E4DED3;--juniper:#2E5E4E;--apricot:#E8833A;--apricotText:#A4500E;--tint:#EEF3F1;
+ --birds:#2F6F96;--mammals:#9A5F1C;--plants:#3B7446;--rocks:#933A50;--places:#23707F;--reptiles:#6C6A1E;
+ background:var(--paper);color:var(--ink);font-family:Figtree,system-ui,sans-serif;position:relative;overflow:hidden}
+.app.dark{--paper:#111517;--card:#1B2124;--ink:#EEF1EF;--soft:#A9B2AF;--line:#2B3336;--juniper:#7CC2A6;--apricot:#F2A262;--apricotText:#F2A262;--tint:#1F2A27;
+ --birds:#86BCE0;--mammals:#E0A867;--plants:#8CCB92;--rocks:#E591A6;--places:#79C6D3;--reptiles:#C9C772}
+.h1{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:650;letter-spacing:-0.01em}
+.cap{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.card{background:var(--card);border-radius:22px;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(30,36,39,.08)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:15px;font-size:13px;font-weight:600}
+.contour{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160'%3E%3Cg fill='none' stroke='%232E5E4E' stroke-opacity='.13'%3E%3Cpath d='M-10 120 C40 90 80 130 130 100 S210 60 260 90'/%3E%3Cpath d='M-10 100 C40 70 80 110 130 80 S210 40 260 70'/%3E%3Cpath d='M-10 80 C40 50 80 90 130 60 S210 20 260 50'/%3E%3Cpath d='M-10 140 C40 110 80 150 130 120 S210 80 260 110'/%3E%3Cpath d='M-10 60 C40 30 80 70 130 40 S210 0 260 30'/%3E%3C/g%3E%3C/svg%3E")}
+.tap{transition:transform .15s ease}.tap:active{transform:scale(.97)}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes pop{0%{transform:scale(.6);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(.4);opacity:0}}
+@keyframes fill{from{width:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div class="{{cls}}" style="width:390px;height:1440px">
+  <div style="position:relative;height:420px;overflow:hidden">
+    <img src="/_blob/48ee53484157f5a41a2296f35952b1ea" alt="Snow leopard resting on rocks" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:zoom 5s ease-out both">
+    <span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,16,.4),rgba(10,14,16,0) 30%,rgba(10,14,16,0) 75%,rgba(10,14,16,.55))"></span>
+    <div style="position:absolute;left:16px;right:16px;top:54px;display:flex;justify-content:space-between">
+      <a href="TBrowse.dc.html" aria-label="Back" style="width:44px;height:44px;border-radius:22px;background:rgba(255,255,255,.9);color:#1E2427;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <button onClick="{{toggleDark}}" aria-label="{{darkLabel}}" style="height:44px;padding:0 14px;border-radius:22px;border:0;background:rgba(255,255,255,.9);color:#1E2427;font:600 13px Figtree,sans-serif;cursor:pointer">{{darkLabel}}</button>
+    </div>
+    <span style="position:absolute;left:16px;bottom:36px;font-size:11px;color:#fff">Bernard Landgraf, CC BY-SA 3.0 · reference photo, not taken in Shimshal</span>
+  </div>
+  <div class="card" style="position:relative;margin:-26px 14px 0;padding:18px 18px 16px;animation:up .5s ease-out .2s both">
+    <div style="display:flex;justify-content:space-between;align-items:center"><span class="chip" style="background:var(--tint);color:var(--mammals)"><span style="width:8px;height:8px;border-radius:4px;background:var(--mammals)"></span>Mammal</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></div>
+    <div class="h1" style="font-size:36px;line-height:1;margin-top:10px">Snow leopard</div>
+    <div style="font-size:15px;color:var(--soft);margin-top:4px"><i>Panthera uncia</i> · Wakhi name not yet recorded</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)">
+      <div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:var(--soft);font-weight:600">Body</span><span style="font-size:15px;font-weight:700">75–150 cm</span></div><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:var(--soft);font-weight:600">Tail</span><span style="font-size:15px;font-weight:700">80–105 cm</span></div><div style="display:flex;flex-direction:column;gap:2px"><span style="font-size:12px;color:var(--soft);font-weight:600">Weight</span><span style="font-size:15px;font-weight:700">25–75 kg</span></div>
+    </div>
+  </div>
+
+  <section style="padding:22px 18px 0">
+    <div class="h1" style="font-size:22px">How to recognise it</div>
+    <ul style="margin:10px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:16px;line-height:1.4">
+      <li style="display:flex;gap:10px"><span style="flex-shrink:0;width:26px;height:26px;border-radius:13px;background:var(--tint);color:var(--mammals);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px">1</span>Pale grey to cream coat with dark rosettes and spots.</li>
+      <li style="display:flex;gap:10px"><span style="flex-shrink:0;width:26px;height:26px;border-radius:13px;background:var(--tint);color:var(--mammals);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px">2</span>Very large, furry paws.</li>
+      <li style="display:flex;gap:10px"><span style="flex-shrink:0;width:26px;height:26px;border-radius:13px;background:var(--tint);color:var(--mammals);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px">3</span>A very long, thick tail it uses for balance.</li>
+    </ul>
+  </section>
+
+  <section style="padding:22px 18px 0">
+    <div class="card" style="padding:14px 16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span class="h1" style="font-size:19px">How high it lives</span><span style="font-size:13px;color:var(--soft)">900–5,500 m</span></div>
+      <div style="margin-top:8px"><svg width="322" height="46" viewBox="0 0 322 46" role="img" aria-label="Lives from 900 to 5,500 metres">
+      <defs><clipPath id="mt9005500"><path d="M0 42 L58 36 L113 28 L161 22 L200 14 L232 18 L270 6 L296 12 L322 4 L322 42 Z"></path></clipPath></defs>
+      <path d="M0 42 L58 36 L113 28 L161 22 L200 14 L232 18 L270 6 L296 12 L322 4 L322 42 Z" fill="var(--line)"></path>
+      <rect x="48" y="0" width="247" height="46" fill="var(--mammals)" clip-path="url(#mt9005500)" style="animation: fill 1s ease-out both"></rect>
+      <line x1="165" y1="0" x2="165" y2="42" stroke="var(--ink)" stroke-dasharray="2 3"></line>
+    </svg></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--soft)"><span>0 m</span><span>- - Shimshal village</span><span>6,000 m</span></div>
+      <p style="margin:8px 0 0;font-size:13px;color:var(--soft)">Range across all its countries, not a Shimshal measurement.</p>
+    </div>
+  </section>
+
+  <section style="padding:14px 18px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <div class="card" style="padding:14px"><div style="font-size:12px;font-weight:700;color:var(--soft)">When to look</div><div style="font-size:16px;font-weight:700;margin-top:4px">Dawn, dusk and early evening</div></div>
+    <div class="card" style="padding:14px"><div style="font-size:12px;font-weight:700;color:var(--soft)">What it eats</div><div style="font-size:16px;font-weight:700;margin-top:4px">Blue sheep, ibex, marmots</div></div>
+  </section>
+
+  <section style="padding:14px 18px 0">
+    <div class="card" style="padding:14px 16px">
+      <div class="h1" style="font-size:19px">How safe is it?</div>
+      <div style="display:flex;gap:4px;margin-top:10px" aria-label="IUCN Red List: Vulnerable">
+        <span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:var(--tint);color:var(--soft)">LC</span><span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:var(--tint);color:var(--soft)">NT</span><span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:#9A4F14;color:#fff">VU</span><span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:var(--tint);color:var(--soft)">EN</span><span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:var(--tint);color:var(--soft)">CR</span><span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:var(--tint);color:var(--soft)">EW</span><span style="flex:1;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;background:var(--tint);color:var(--soft)">EX</span>
+      </div>
+      <p style="margin:10px 0 0;font-size:14px;line-height:1.45"><b>Vulnerable</b> worldwide (IUCN). <b>Critically Endangered</b> in Pakistan (Sheikh &amp; Molur 2005). Trade banned under CITES Appendix I.</p>
+    </div>
+  </section>
+
+  <section style="padding:14px 18px 0">
+    <div class="card" style="padding:14px 16px">
+      <div style="display:flex;justify-content:space-between;align-items:center"><span class="h1" style="font-size:19px">How we know</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></div>
+      <p style="margin:8px 0 0;font-size:15px;line-height:1.45">Pug marks, scent marks and droppings were found between the village and the Pamir lake, and local people confirmed it. Nobody saw the cat itself.</p>
+      <p style="margin:6px 0 0;font-size:13px;color:var(--soft)">WWF-Pakistan survey, July 2010 · exact places are kept private to protect the cats.</p>
+    </div>
+  </section>
+
+  <section style="padding:22px 0 0 18px">
+    <div class="h1" style="font-size:22px">It hunts</div>
+    <div style="display:flex;gap:12px;margin-top:10px;overflow:hidden">
+      <a href="TSpecies.dc.html" class="card tap" style="flex-shrink:0;width:150px;overflow:hidden;text-decoration:none"><img src="/_blob/1763d9602026dbe685d2e821fb502616" alt="" style="display:block;width:100%;height:100px;object-fit:cover"><span style="display:block;padding:8px 10px 10px"><span class="h1" style="display:block;font-size:16px">Blue sheep</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="flex-shrink:0;width:150px;overflow:hidden;text-decoration:none"><img src="/_blob/b66a5a3478f85fd1e929e95347e1a6ab" alt="" style="display:block;width:100%;height:100px;object-fit:cover"><span style="display:block;padding:8px 10px 10px"><span class="h1" style="display:block;font-size:16px">Siberian ibex</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a><a href="TSpecies.dc.html" class="card tap" style="flex-shrink:0;width:150px;overflow:hidden;text-decoration:none"><img src="/_blob/a736856cfafaaf914bebc8466debe409" alt="" style="display:block;width:100%;height:100px;object-fit:cover"><span style="display:block;padding:8px 10px 10px"><span class="h1" style="display:block;font-size:16px">Long-tailed marmot</span><span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--juniper)"><span style="display:inline-flex;gap:2px" aria-hidden="true"><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span><span style="width:7px;height:7px;border-radius:4px;background:var(--juniper)"></span></span>Confirmed</span></span></a>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1440}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { dark: false }; }
+  renderVals() {
+    const d = this.state.dark;
+    return { cls: d ? 'app dark' : 'app', darkLabel: d ? 'Light mode' : 'Dark mode', toggleDark: () => this.setState({ dark: !d }) };
+  }
+}
+</script>
+</body>
+</html>
