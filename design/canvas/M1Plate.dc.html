@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mockup 1 · Cabinet of plates — a plate opened</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#6B3A1A}a:hover{color:#2A1D10}
+@keyframes stampIn{0%{transform:scale(2.4) rotate(-30deg);opacity:0}55%{transform:scale(0.9) rotate(-11deg);opacity:0.95}100%{transform:scale(1) rotate(-12deg);opacity:0.9}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 1180px; background: #F1E6CF; color: #2A1D10; font-family: 'EB Garamond', Georgia, serif; position: relative; overflow: hidden">
+  <svg width="390" height="1180" style="position: absolute; inset: 0; opacity: 0.45; mix-blend-mode: multiply" aria-hidden="true">
+    <filter id="g2"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix values="0 0 0 0 0.55  0 0 0 0 0.42  0 0 0 0 0.25  0 0 0 0.35 0"></feColorMatrix></filter>
+    <rect width="390" height="1180" filter="url(#g2)"></rect>
+  </svg>
+  <div style="position: absolute; inset: 0; box-shadow: inset 0 0 90px rgba(120,80,30,0.35)" aria-hidden="true"></div>
+
+  <header style="position: relative; padding: 54px 18px 0; display: flex; justify-content: space-between; align-items: center">
+    <a href="M1Cabinet.dc.html" aria-label="Back to the cabinet" style="width: 44px; height: 44px; border-radius: 22px; border: 1px solid #B89A62; display: flex; align-items: center; justify-content: center; color: #2A1D10"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-family: 'IM Fell English SC', serif; font-size: 14px; letter-spacing: 0.2em; color: #6B4A22">Birds · Plate I</span>
+    <span style="width: 44px"></span>
+  </header>
+
+  <div role="radiogroup" aria-label="View" style="position: relative; margin: 14px auto 0; width: 240px; display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #B89A62; border-radius: 22px; padding: 3px">
+    <sc-for list="{{views}}" as="v" hint-placeholder-count="2">
+      <button role="radio" aria-checked="{{v.on}}" onClick="{{v.pick}}" style="{{v.style}}">{{v.label}}</button>
+    </sc-for>
+  </div>
+
+  <figure style="position: relative; margin: 14px 16px 0; padding: 10px; background: #FBF5E6; box-shadow: 0 1px 0 #D9C59A, 0 14px 30px rgba(90,60,20,0.25)">
+    <img src="{{img}}" alt="{{imgAlt}}" style="display: block; width: 100%; height: 236px; object-fit: cover; object-position: 50% 30%; animation: fade 0.6s ease-out">
+    <figcaption style="margin-top: 8px; font-size: 12px; font-style: italic; color: #5E4A2C; text-align: center">{{credit}}</figcaption>
+    <div style="position: absolute; right: -10px; top: 118px; width: 116px; height: 116px; animation: stampIn 0.8s cubic-bezier(.2,.9,.3,1.25) 0.4s both" aria-label="Documented in Shimshal">
+      <svg width="116" height="116" viewBox="0 0 116 116" aria-hidden="true">
+        <defs><path id="circ" d="M58 58 m-42 0 a42 42 0 1 1 84 0 a42 42 0 1 1 -84 0"></path>
+        <filter id="ink"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="2.5"></feDisplacementMap></filter></defs>
+        <g filter="url(#ink)" fill="none" stroke="#8E2B1E" opacity="0.88">
+          <circle cx="58" cy="58" r="54" stroke-width="3"></circle><circle cx="58" cy="58" r="31" stroke-width="1.5"></circle>
+          <text font-family="IM Fell English SC, serif" font-size="13" letter-spacing="3" fill="#8E2B1E" stroke="none"><textPath href="#circ">Documented · in · Shimshal ·</textPath></text>
+          <text x="58" y="55" text-anchor="middle" font-family="IM Fell English, serif" font-size="13" fill="#8E2B1E" stroke="none">2010</text>
+          <text x="58" y="70" text-anchor="middle" font-family="IM Fell English, serif" font-size="11" fill="#8E2B1E" stroke="none">survey</text>
+        </g>
+      </svg>
+    </div>
+  </figure>
+
+  <section style="position: relative; margin: 30px 22px 0; padding: 14px 16px; border: 1px solid #8C6A2E; outline: 1px solid #8C6A2E; outline-offset: 3px; background: rgba(251,245,230,0.7)">
+    <div style="font-family: 'IM Fell English SC', serif; font-size: 13px; letter-spacing: 0.16em; color: #6B4A22">No. 35 · Galliformes · Phasianidae</div>
+    <div style="font-family: 'IM Fell English', serif; font-style: italic; font-size: 25px; line-height: 1.1; margin-top: 2px">Tetraogallus himalayensis</div>
+    <div style="font-size: 17px">Himalayan Snowcock</div>
+    <div style="margin-top: 6px; display: flex; gap: 8px; align-items: baseline"><span style="font-family: 'IM Fell English SC', serif; font-size: 13px; letter-spacing: 0.12em; color: #6B4A22">Wakhi</span><span style="font-family: 'IM Fell English', serif; font-size: 24px">khirz</span><span style="font-size: 13px; font-style: italic; color: #5E4A2C">“ram chukor”, 1995 · to be confirmed</span></div>
+  </section>
+
+  <article style="position: relative; margin: 20px 22px 0; font-size: 17px; line-height: 1.5; column-count: 1">
+    <p style="margin: 0"><span style="float: left; font-family: 'IM Fell English', serif; font-size: 62px; line-height: 0.8; padding: 6px 8px 0 0; color: #8E2B1E">A</span> large grey partridge of the high mountains, with a head pattern like the chukar's. It keeps to alpine pastures and steep, rocky hillsides in open country.</p>
+    <p style="margin: 12px 0 0">Outside the breeding season it goes about in small groups. Disturbed, it <i>runs uphill</i>, then glides down across the valley. Silent through winter, in spring it gives a loud, rising whistle in three parts.</p>
+  </article>
+
+  <svg width="346" height="22" viewBox="0 0 346 22" style="position: relative; display: block; margin: 18px auto 0" aria-hidden="true"><path d="M0 11 H150 M196 11 H346" stroke="#8C6A2E"></path><path d="M158 11 C164 2 182 2 188 11 C182 20 164 20 158 11 Z" fill="none" stroke="#8C6A2E"></path></svg>
+
+  <section style="position: relative; margin: 12px 22px 0">
+    <div style="font-family: 'IM Fell English SC', serif; font-size: 14px; letter-spacing: 0.16em; color: #6B4A22; text-align: center">The witnesses</div>
+    <ol style="margin: 10px 0 0; padding-left: 22px; font-size: 15px; line-height: 1.45">
+      <li>Recorded between the village and the Pamir lake, July 2010. <i>Khan et al. 2012.</i></li>
+      <li>Seen at the Shimshal Pass, 16 July 2023. <i>eBird checklist.</i></li>
+      <li>Listed by the teachers and students of Shimshal among birds that stay all year. <i>SNRP report, 1995.</i></li>
+    </ol>
+  </section>
+  <a href="M1Plate.dc.html" style="position: relative; margin: 22px 22px 0; display: flex; gap: 14px; align-items: center; padding: 10px; border-top: 1px solid #B89A62; border-bottom: 1px solid #B89A62; text-decoration: none; color: #2A1D10">
+    <img src="/_blob/a56af7072046735c04776c2854184d78" alt="" style="width: 64px; height: 84px; object-fit: cover; object-position: 50% 30%; box-shadow: 0 3px 8px rgba(90,60,20,0.3)">
+    <span style="flex: 1; display: flex; flex-direction: column">
+      <span style="font-family: 'IM Fell English SC', serif; font-size: 13px; letter-spacing: 0.16em; color: #6B4A22">Turn to Plate II</span>
+      <span style="font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px">Gypaetus barbatus</span>
+      <span style="font-size: 15px">Bearded vulture · <i>yirgot</i></span>
+    </span>
+    <span aria-hidden="true" style="font-family: 'IM Fell English', serif; font-size: 30px">›</span>
+  </a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1180}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { v: 'plate' }; }
+  renderVals() {
+    const plate = this.state.v === 'plate';
+    const base = 'height: 36px; border: 0; border-radius: 18px; font: 500 16px EB Garamond, serif; cursor: pointer; ';
+    return {
+      views: [['plate', 'The plate'], ['photo', 'A photograph']].map(([k, label]) => ({ label, on: this.state.v === k ? 'true' : 'false', pick: () => this.setState({ v: k }), style: base + (this.state.v === k ? 'background: #2A1D10; color: #F1E6CF' : 'background: transparent; color: #2A1D10') })),
+      img: plate ? '/_blob/22f876afd1089a6f0278e3122ef8b85f' : '/_blob/338c21babbab306b19a46f9896d967f3',
+      imgAlt: plate ? 'Hand-coloured lithograph of two Himalayan snowcocks, by John Gould' : 'Photograph of a Himalayan snowcock on rocks',
+      credit: plate ? 'John Gould, The Birds of Asia (1850–83). Public domain.' : 'Griha Hasanov, CC BY 4.0. Not taken in Shimshal.'
+    };
+  }
+}
+</script>
+</body>
+</html>

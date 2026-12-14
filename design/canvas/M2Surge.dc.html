@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mockup 2 · Living valley — the ice story</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#FFE2B8}a:hover{color:#FFFFFF}
+@keyframes flow{to{stroke-dashoffset:-200}}
+@keyframes rflow{to{stroke-dashoffset:-80}}
+@keyframes pulse{0%{r:6;opacity:.9}100%{r:40;opacity:0}}
+@keyframes kb{from{transform:scale(1.08) translate(0,0)}to{transform:scale(1.22) translate(-3%,2%)}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #0F1722; color: #FFFFFF; font-family: 'Bricolage Grotesque', system-ui, sans-serif; position: relative; overflow: hidden">
+  <div style="position: absolute; inset: 0 0 auto 0; height: 470px; overflow: hidden" role="img" aria-label="{{aria}}">
+    <img src="/_blob/783657d8657e413a18bec6bc3b46fa81" alt="" style="{{img15}}">
+    <img src="/_blob/0242be4ed849778229b75fb71aa05f51" alt="" style="{{img17}}">
+    <div style="position: absolute; left: 14px; bottom: 34px; max-width: 200px; font-size: 11px; line-height: 1.3; color: #E6ECF2; background: rgba(15,23,34,0.6); padding: 4px 8px; border-radius: 8px">{{imgCap}}</div>
+  </div>
+  <div style="position: absolute; right: 14px; top: 300px; width: 132px; padding: 6px 6px 4px; border-radius: 14px; background: rgba(15,23,34,0.78); backdrop-filter: blur(8px); box-shadow: 0 6px 20px rgba(0,0,0,0.4)">
+  <div style="font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #FFE2B8; margin: 0 0 4px 4px">Schematic</div>
+  <svg width="120" height="145" viewBox="0 0 390 470" aria-hidden="true" style="display: block; border-radius: 8px">
+    <defs>
+      <pattern id="rock" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#4A4239"></rect><path d="M0 14 L14 0" stroke="#544A40" stroke-width="2"></path></pattern>
+      <linearGradient id="iceg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8FA9B8"></stop><stop offset="1" stop-color="#F2F8FB"></stop></linearGradient>
+      <filter id="g4"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2"></feTurbulence><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.25 0"></feColorMatrix></filter>
+    </defs>
+    <rect width="390" height="470" fill="url(#rock)"></rect>
+    <path d="M0 190 C80 200 150 170 230 185 S340 205 390 190 L390 250 C330 262 250 238 200 248 S70 258 0 245 Z" fill="#6E6150"></path>
+    <path d="M0 218 C80 226 150 200 230 214 S340 232 390 218" fill="none" stroke="#4F8DB0" stroke-width="7" stroke-linecap="round"></path>
+    <path d="M0 218 C80 226 150 200 230 214" fill="none" stroke="#4F8DB0" stroke-width="7" stroke-linecap="round" opacity="{{downstream}}" style="transition: opacity 1.4s"></path>
+    <path d="M0 218 C80 226 150 200 230 214 S340 232 390 218" fill="none" stroke="#CFEAF6" stroke-width="1.5" stroke-dasharray="3 13" style="animation: rflow 4s linear infinite" opacity="{{downstream}}"></path>
+    <ellipse cx="300" cy="216" rx="80" ry="26" fill="#5FA8CC" style="{{lakeStyle}}"></ellipse>
+    <g style="{{glacierStyle}}">
+      <path d="M150 470 L150 300 C150 250 170 214 196 200 C222 214 240 250 240 300 L240 470 Z" fill="url(#iceg)"></path>
+      <path d="M170 470 L170 300 C170 262 182 232 196 222" fill="none" stroke="#7E98A8" stroke-width="1.4" stroke-dasharray="8 10" style="{{crackStyle}}"></path>
+      <path d="M196 470 L196 230" fill="none" stroke="#6F8A9B" stroke-width="2" stroke-dasharray="10 14" style="{{crackStyle}}"></path>
+      <path d="M222 470 L222 300 C222 262 210 232 196 222" fill="none" stroke="#7E98A8" stroke-width="1.4" stroke-dasharray="8 10" style="{{crackStyle}}"></path>
+      <path d="M150 470 L150 300 C150 250 170 214 196 200" fill="none" stroke="#3D3833" stroke-width="5" opacity="0.6"></path>
+      <path d="M240 470 L240 300 C240 250 222 214 196 200" fill="none" stroke="#3D3833" stroke-width="5" opacity="0.6"></path>
+    </g>
+    <path d="M196 196 L196 236" stroke="#4F8DB0" stroke-width="5" opacity="{{channel}}" style="transition: opacity 1.4s"></path>
+    <circle cx="196" cy="210" r="6" fill="none" stroke="#FFE2B8" stroke-width="2" opacity="{{pulse}}" style="animation: pulse 1.6s ease-out infinite"></circle>
+    <g font-family="Bricolage Grotesque, sans-serif" font-size="30" fill="#FFFFFF" font-weight="700">
+      <text x="14" y="170">River</text>
+      <text x="300" y="290" text-anchor="middle" opacity="{{lakeLabel}}" style="transition: opacity 1s">Lake</text>
+      <text x="250" y="440">Glacier</text>
+    </g>
+    <rect width="390" height="470" filter="url(#g4)" style="mix-blend-mode: multiply"></rect>
+  </svg></div>
+  <div style="position: absolute; top: 0; left: 0; right: 0; height: 470px; background: linear-gradient(180deg, rgba(15,23,34,0.7) 0%, rgba(15,23,34,0) 22%, rgba(15,23,34,0) 75%, #0F1722 100%)" aria-hidden="true"></div>
+
+  <header style="position: absolute; top: 54px; left: 18px; right: 18px; display: flex; justify-content: space-between; align-items: center">
+    <a href="M2Valley.dc.html" aria-label="Back to the valley" style="width: 44px; height: 44px; border-radius: 22px; background: rgba(255,255,255,0.14); display: flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #FFE2B8">The ice story · {{n}} of 4</span>
+    <span style="width: 44px"></span>
+  </header>
+
+  <section style="position: absolute; left: 22px; right: 22px; top: 470px">
+    <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #9FC9DE">{{ch.when}}</div>
+    <h1 style="margin: 6px 0 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 40px; line-height: 1.02; animation: rise .6s ease-out">{{ch.title}}</h1>
+    <p style="margin: 12px 0 0; font-size: 17px; line-height: 1.5; color: #DCE3EC">{{ch.text}}</p>
+    <div style="margin-top: 10px; font-size: 12px; color: #A9B5C4">{{ch.src}}</div>
+  </section>
+
+  <div style="position: absolute; left: 22px; right: 22px; bottom: 28px; display: flex; justify-content: space-between; align-items: center">
+    <button onClick="{{prev}}" aria-label="Previous chapter" style="width: 52px; height: 52px; border-radius: 26px; border: 1px solid rgba(255,255,255,0.3); background: transparent; color: #FFFFFF; cursor: pointer; font-size: 20px">‹</button>
+    <div style="display: flex; gap: 8px" aria-hidden="true">
+      <sc-for list="{{dots}}" as="d" hint-placeholder-count="4"><span style="{{d}}"></span></sc-for>
+    </div>
+    <button onClick="{{next}}" style="height: 52px; padding: 0 22px; border-radius: 26px; border: 0; background: #FFE2B8; color: #1A1410; font: 700 16px Bricolage Grotesque, sans-serif; cursor: pointer">{{nextLabel}}</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0 }; }
+  renderVals() {
+    const CH = [
+      { when: 'August 2015', title: 'Twenty quiet years', text: 'Khurdopin Glacier creeps, as it has since its last surge in 1999. Its tongue stops short of the river.', src: 'Steiner et al. 2018', img: 15, cap: 'NASA ASTER · 20 August 2015', y: 80, lake: 0, down: 1, ch: 0, speed: 24, pulse: 0 },
+      { when: 'October 2016', title: 'The ice wakes', text: 'Ice that piled up high on the glacier starts to rush downhill. Between 2015 and 2017 parts of the surface rose 50 to 160 metres.', src: 'Steiner et al. 2018', img: 15, cap: 'No image from 2016 here · showing August 2015', y: 36, lake: 0, down: 1, ch: 0, speed: 4, pulse: 1 },
+      { when: 'March to May 2017', title: 'A wall across the river', text: 'The tongue pushes across the Virjerab River and a lake fills behind it. In May, parts of the glacier move about 5,200 metres a year, some 14 metres a day.', src: 'Steiner et al. 2018, The Cryosphere', img: 17, cap: 'NASA ASTER · 21 May 2017', y: 0, lake: 1, down: 0.25, ch: 0, speed: 1.5, pulse: 1 },
+      { when: 'August 2017', title: 'The river finds a way', text: 'At the end of June the lake held about 2 million cubic metres. The river carved a path through the ice, and by 5 August the lake had drained.', src: 'Steiner et al. 2018', img: 17, cap: 'Still 21 May 2017 · the lake drained later', y: 0, lake: 0.12, down: 1, ch: 1, speed: 10, pulse: 0 }
+    ];
+    const i = this.state.i, c = CH[i];
+    return {
+      n: String(i + 1),
+      img15: 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: kb 24s ease-in-out infinite alternate; transition: opacity 1.4s; opacity: ' + (c.img === 15 ? 1 : 0),
+      img17: 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: kb 24s ease-in-out infinite alternate; transition: opacity 1.4s, filter 1.4s; opacity: ' + (c.img === 17 ? 1 : 0) + (i === 3 ? '; filter: saturate(0.4) brightness(0.8)' : ''),
+      imgCap: c.cap,
+      ch: c,
+      aria: 'Satellite view of the Khurdopin Glacier area, ' + c.cap,
+      glacierStyle: 'transform: translateY(' + c.y + 'px); transition: transform 1.6s cubic-bezier(.3,.7,.2,1)',
+      crackStyle: 'animation: flow ' + c.speed + 's linear infinite',
+      lakeStyle: 'transform-box: fill-box; transform-origin: 20% 50%; transform: scale(' + c.lake + '); opacity: ' + (c.lake ? 0.95 : 0) + '; transition: transform 1.6s ease, opacity 1.2s',
+      lakeLabel: c.lake > 0.5 ? 1 : 0,
+      downstream: c.down,
+      channel: c.ch,
+      pulse: c.pulse,
+      dots: CH.map((_, k) => 'height: 8px; border-radius: 4px; transition: all .4s; width: ' + (k === i ? 26 : 8) + 'px; background: ' + (k === i ? '#FFE2B8' : 'rgba(255,255,255,0.3)')),
+      prev: () => this.setState({ i: Math.max(0, i - 1) }),
+      next: () => this.setState({ i: i === CH.length - 1 ? 0 : i + 1 }),
+      nextLabel: i === CH.length - 1 ? 'Watch again' : 'What happened next'
+    };
+  }
+}
+</script>
+</body>
+</html>

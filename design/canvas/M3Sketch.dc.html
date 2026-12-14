@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mockup 3 · Sketchbook — a journal page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2B4C7E}a:hover{color:#1B2430}
+@keyframes pencil{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes settle{0%{transform:translateY(-30px) rotate(-9deg);opacity:0}100%{transform:rotate(-3deg);opacity:1}}
+@keyframes pop{0%{transform:scale(0) rotate(8deg)}70%{transform:scale(1.12) rotate(8deg)}100%{transform:scale(1) rotate(8deg)}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background-color: #FBF6EA; background-image: repeating-linear-gradient(180deg, transparent 0 29px, #D9E2EC 29px 30px); color: #1B2430; font-family: Kalam, cursive; position: relative; overflow: hidden">
+  <svg width="390" height="844" style="position: absolute; inset: 0; pointer-events: none" aria-hidden="true">
+    <defs>
+      <filter id="wc" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="4"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="22"></feDisplacementMap><feGaussianBlur stdDeviation="1.2"></feGaussianBlur></filter>
+      <filter id="pap"><feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"></feTurbulence><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.42  0 0 0 0 0.3  0 0 0 0.22 0"></feColorMatrix></filter>
+      <filter id="wob"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="2"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="3"></feDisplacementMap></filter>
+    </defs>
+    <ellipse cx="120" cy="120" rx="120" ry="34" fill="#F2C38B" opacity="0.55" filter="url(#wc)"></ellipse>
+    <ellipse cx="300" cy="610" rx="110" ry="60" fill="#A9CBE0" opacity="0.5" filter="url(#wc)"></ellipse>
+    <ellipse cx="80" cy="700" rx="90" ry="40" fill="#C9D9A6" opacity="0.5" filter="url(#wc)"></ellipse>
+    <rect width="390" height="844" filter="url(#pap)"></rect>
+    <path d="M44 0 V844" stroke="#E7A6A0" stroke-width="1.2"></path>
+  </svg>
+
+  <header style="position: relative; padding: 50px 22px 0 56px; display: flex; justify-content: space-between; align-items: flex-start">
+    <div>
+      <div style="font-family: Caveat, cursive; font-size: 40px; font-weight: 700; line-height: 1">Sat, 14 Dec</div>
+      <div style="font-size: 15px; color: #4A5462">Shimshal village · morning</div>
+    </div>
+    <a href="M1Cabinet.dc.html" aria-label="All journal pages" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #1B2430"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" filter="url(#wob)" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"></path></svg></a>
+  </header>
+
+  <div style="position: relative; margin: 14px 0 0 130px; width: 236px; animation: settle 0.9s cubic-bezier(.2,.8,.2,1) both; transform: rotate(-3deg)">
+    <div style="background: #FFFFFF; padding: 8px 8px 26px; box-shadow: 0 8px 20px rgba(40,30,20,0.22)">
+      <img src="/_blob/304b6d7877ad2a2519b7ebd39ccca220" alt="John Gould's plate of an Alpine Chough on a rock" style="display: block; width: 100%; height: 250px; object-fit: cover; object-position: 50% 40%">
+      <div style="font-family: Caveat, cursive; font-size: 17px; text-align: center; margin-top: 4px; color: #4A5462">Gould's chough, for comparison</div>
+    </div>
+    <span style="position: absolute; left: -18px; top: -10px; width: 86px; height: 24px; background: repeating-linear-gradient(45deg, rgba(232,154,120,0.75) 0 6px, rgba(240,190,160,0.75) 6px 12px); transform: rotate(-28deg)" aria-hidden="true"></span>
+    <span style="position: absolute; right: -16px; top: -6px; width: 80px; height: 24px; background: repeating-linear-gradient(45deg, rgba(120,170,200,0.7) 0 6px, rgba(170,205,225,0.7) 6px 12px); transform: rotate(24deg)" aria-hidden="true"></span>
+  </div>
+
+  <svg width="390" height="844" viewBox="0 0 390 844" style="position: absolute; left: 0; top: 0; pointer-events: none" aria-hidden="true">
+    <g fill="none" stroke="#2B4C7E" stroke-width="2" stroke-linecap="round" filter="url(#wob)">
+      <path d="M104 214 C112 206 122 198 138 196" stroke-dasharray="300" style="animation: pencil 0.9s ease-out 1s both"></path>
+      <path d="M138 196 L128 190 M138 196 L129 203" stroke-dasharray="300" style="animation: pencil .4s ease-out 1.8s both"></path>
+      <ellipse cx="152" cy="193" rx="15" ry="9" stroke="#C2452D" stroke-dasharray="300" style="animation: pencil 1s ease-out 1.4s both"></ellipse>
+      <path d="M104 318 C150 322 200 312 238 300" stroke-dasharray="300" style="animation: pencil 1s ease-out 2.6s both"></path>
+      <path d="M238 300 L226 298 M238 300 L230 309" stroke-dasharray="300" style="animation: pencil .4s ease-out 3.5s both"></path>
+    </g>
+  </svg>
+  <div style="position: absolute; left: 50px; top: 150px; width: 74px; font-family: Caveat, cursive; font-size: 20px; line-height: 1; color: #2B4C7E; transform: rotate(6deg); animation: write 1s steps(16) 1.2s both">short yellow bill!</div>
+  <div style="position: absolute; left: 52px; top: 290px; width: 60px; font-family: Caveat, cursive; font-size: 20px; line-height: 1; color: #2B4C7E; transform: rotate(-4deg); animation: write 1s steps(12) 2.8s both">red legs</div>
+
+  <div style="position: relative; margin: 26px 24px 0 56px; font-family: Caveat, cursive; font-size: 24px; line-height: 30px">
+    <p style="margin: 0; animation: write 2.2s steps(40) 3.6s both">A big flock wheeling over the fields. Yellow bill, so <u>alpine</u> chough, not red-billed.</p>
+    <p style="margin: 0; animation: write 1.6s steps(30) 5.6s both">Grandmother calls them <b>qarga</b>.</p>
+  </div>
+
+  <a href="M3Compare.dc.html" style="position: absolute; right: 22px; bottom: 120px; width: 112px; height: 112px; border-radius: 56px; background: #2B4C7E; color: #FBF6EA; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; text-decoration: none; box-shadow: 0 6px 14px rgba(27,36,48,0.3); animation: pop .6s cubic-bezier(.2,.9,.3,1.4) 7s both; transform: rotate(8deg)">
+    <span style="font-family: Caveat, cursive; font-size: 30px; line-height: 0.9">#24</span>
+    <span style="font-size: 12px; line-height: 1.2">in my field book<br>tap to check</span>
+  </a>
+
+  <nav aria-label="Journal tools" style="position: absolute; left: 18px; right: 18px; bottom: 26px; height: 64px; border-radius: 32px; background: #1B2430; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center">
+    <button style="height: 64px; border: 0; background: transparent; color: #FBF6EA; font: 400 14px Kalam, cursive; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"></path></svg>Write</button>
+    <button style="height: 64px; border: 0; background: transparent; color: #FBF6EA; font: 400 14px Kalam, cursive; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"></rect><circle cx="12" cy="13" r="4"></circle><path d="M8 7l2-3h4l2 3"></path></svg>Photo</button>
+    <button style="height: 64px; border: 0; background: transparent; color: #FBF6EA; font: 400 14px Kalam, cursive; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 17c3-6 5 2 8-4s5-2 7-6"></path><circle cx="18" cy="7" r="2"></circle></svg>Sketch</button>
+    <a href="M3Compare.dc.html" style="height: 64px; color: #F2C38B; font: 700 14px Kalam, cursive; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>Which one?</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

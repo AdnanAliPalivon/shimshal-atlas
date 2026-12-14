@@ -16,3 +16,13 @@ Row 4: patterns taken from the Tier 1 references (see docs/design/INSPIRATION.md
 
 All text, counts, dates, evidence levels and Wakhi names come from the Step 1 catalogue in `data/`.
 Status: awaiting design approval. No production code until approved.
+
+## Row 6 · Three art-led mockups
+
+Made after feedback that rows 1–5 looked generic. Each uses real art and motion:
+
+1. **Cabinet of plates** (`M1Cabinet`, `M1Plate`): John Gould's and Edward Lear's hand-coloured plates (public domain) in gilt frames and wooden drawers, with an animated ink "Documented" stamp. Inspired by Art of Fauna and Birds of the World.
+2. **Living valley** (`M2Valley`, `M2Surge`): a hand-built layered illustration that changes from dawn to night, with a fact for each time of day. The Khurdopin surge is told in four chapters over the NASA ASTER images (2015, 2017), beside a schematic. Inspired by PeakVisor, Snow Fall and swisstopo.
+3. **Sketchbook** (`M3Sketch`, `M3Compare`): a journal page with watercolour washes, tape and pencil notes that draw themselves, and a hand-drawn "which chough?" check. Inspired by Day One, Merlin and Collins.
+
+The journal entry and "#24 in my field book" are sample user content.

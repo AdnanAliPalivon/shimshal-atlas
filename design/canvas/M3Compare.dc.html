@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mockup 3 · Sketchbook — which chough?</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2B4C7E}a:hover{color:#1B2430}
+@keyframes pencil{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}
+@keyframes wash{from{opacity:0}to{opacity:.85}}
+@keyframes stamp{0%{transform:scale(2) rotate(-20deg);opacity:0}100%{transform:scale(1) rotate(-9deg);opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background-color: #FBF6EA; background-image: repeating-linear-gradient(180deg, transparent 0 29px, #D9E2EC 29px 30px); color: #1B2430; font-family: Kalam, cursive; position: relative; overflow: hidden">
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <defs>
+      <filter id="wc2" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="7"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="9"></feDisplacementMap><feGaussianBlur stdDeviation="0.8"></feGaussianBlur></filter>
+      <filter id="wob2"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="3"></feTurbulence><feDisplacementMap in="SourceGraphic" scale="2.5"></feDisplacementMap></filter>
+    </defs>
+  </svg>
+
+  <header style="position: relative; padding: 50px 20px 0; display: flex; justify-content: space-between; align-items: center">
+    <a href="M3Sketch.dc.html" aria-label="Back to the journal page" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #1B2430"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" filter="url(#wob2)" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-family: Caveat, cursive; font-size: 22px; color: #4A5462">Which chough?</span>
+    <span style="width: 44px"></span>
+  </header>
+  <h1 style="position: relative; margin: 2px 24px 0; font-family: Caveat, cursive; font-size: 40px; font-weight: 700; line-height: 1">Two black birds, two bills.</h1>
+
+  <div style="position: relative; margin: 12px 18px 0; display: flex; flex-direction: column; gap: 22px">
+    <sc-for list="{{birds}}" as="b" hint-placeholder-count="2">
+      <div style="{{b.card}}">
+        <svg width="200" height="124" viewBox="0 0 250 155" aria-hidden="true" style="flex-shrink: 0">
+          <path d="{{b.headPath}}" fill="#2A2C33" filter="url(#wc2)" style="animation: wash 1s ease-out 1.4s both"></path>
+          <path d="{{b.billPath}}" fill="{{b.billColor}}" filter="url(#wc2)" style="animation: wash 1s ease-out 1.8s both"></path>
+          <g fill="none" stroke="#1B2430" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#wob2)">
+            <path d="{{b.headPath}}" stroke-dasharray="700" style="animation: pencil 1.6s ease-out both"></path>
+            <path d="{{b.billPath}}" stroke-dasharray="700" style="animation: pencil 1s ease-out .9s both"></path>
+          </g>
+          <path d="M84 80 C108 64 140 60 160 72 C142 92 112 100 86 96 Z" fill="none" stroke="#5A6070" stroke-width="1.6" filter="url(#wob2)" stroke-dasharray="700" style="animation: pencil 1.2s ease-out .6s both"></path>
+          <path d="M128 108 L124 134 L116 138 M124 134 L130 139 M142 106 L144 134 L136 138 M144 134 L151 139" fill="none" stroke="#C2452D" stroke-width="2.4" stroke-linecap="round" filter="url(#wob2)" stroke-dasharray="700" style="animation: pencil 1s ease-out 1.2s both"></path>
+          <circle cx="176" cy="48" r="3.4" fill="#F4EBDA"></circle><circle cx="177" cy="48" r="1.8" fill="#1B2430"></circle>
+          <ellipse cx="{{b.ringX}}" cy="{{b.ringY}}" rx="{{b.ringR}}" ry="22" fill="none" stroke="#C2452D" stroke-width="2.4" stroke-dasharray="700" filter="url(#wob2)" style="animation: pencil 1.2s ease-out 2.4s both"></ellipse>
+        </svg>
+        <div style="display: flex; flex-direction: column; gap: 2px">
+          <span style="font-family: Caveat, cursive; font-size: 27px; font-weight: 700; line-height: 1">{{b.name}}</span>
+          <span style="font-size: 15px; line-height: 1.3">{{b.mark}}</span>
+        </div>
+        <sc-if value="{{b.chosen}}" hint-placeholder-val="{{ false }}">
+          <span style="position: absolute; right: 10px; top: 8px; padding: 2px 10px; border: 2.5px solid #C2452D; border-radius: 8px; color: #C2452D; font-family: Caveat, cursive; font-size: 24px; font-weight: 700; animation: stamp .5s cubic-bezier(.2,.9,.3,1.3) both">That's it</span>
+        </sc-if>
+      </div>
+    </sc-for>
+  </div>
+
+  <sc-if value="{{asking}}" hint-placeholder-val="{{ true }}">
+    <div style="position: absolute; left: 18px; right: 18px; bottom: 30px">
+      <div style="font-family: Caveat, cursive; font-size: 28px; text-align: center; margin-bottom: 10px">What colour was the bill?</div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px">
+        <button onClick="{{pickYellow}}" style="height: 64px; border-radius: 18px; border: 2px solid #1B2430; background: #F7D774; font: 700 18px Kalam, cursive; color: #1B2430; cursor: pointer; transform: rotate(-1.5deg)">Yellow, short</button>
+        <button onClick="{{pickRed}}" style="height: 64px; border-radius: 18px; border: 2px solid #1B2430; background: #F0A08A; font: 700 18px Kalam, cursive; color: #1B2430; cursor: pointer; transform: rotate(1.5deg)">Red, long</button>
+      </div>
+    </div>
+  </sc-if>
+  <sc-if value="{{answered}}" hint-placeholder-val="{{ false }}">
+    <div style="position: absolute; left: 18px; right: 18px; bottom: 26px; padding: 14px 16px; background: #1B2430; color: #FBF6EA; border-radius: 22px">
+      <div style="font-family: Caveat, cursive; font-size: 28px; line-height: 1">{{result}}</div>
+      <p style="margin: 6px 0 0; font-size: 15px; line-height: 1.4">In the 1995 Shimshal word list, both birds are <b>qarga</b>.</p>
+      <button onClick="{{reset}}" style="margin-top: 8px; height: 44px; padding: 0 16px; border-radius: 22px; border: 1px solid #FBF6EA; background: transparent; color: #FBF6EA; font: 700 15px Kalam, cursive; cursor: pointer">Ask again</button>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { a: null }; }
+  renderVals() {
+    const body = (tail) => 'M' + tail + ' 96 L72 82 C95 60 125 46 152 40 C168 34 184 38 190 50 C192 56 190 62 186 66 C178 84 166 100 140 110 C118 116 96 112 76 102 L' + (tail + 2) + ' 106 Z';
+    const B = [
+      { key: 'alpine', name: 'Alpine chough', mark: 'Short yellow bill, red legs, longer tail.', tail: 4, billPath: 'M189 48 C200 50 210 53 214 57 C206 60 196 61 188 62 Z', billColor: '#F2C744', ringX: 204, ringY: 55, ringR: 22 },
+      { key: 'red', name: 'Red-billed chough', mark: 'Long, curved red bill, shorter tail.', tail: 30, billPath: 'M189 48 C206 50 226 60 240 78 C222 68 204 63 188 62 Z', billColor: '#D9472E', ringX: 216, ringY: 64, ringR: 32 }
+    ];
+    const a = this.state.a;
+    return {
+      birds: B.map((b) => ({ ...b, headPath: body(b.tail), chosen: a === b.key,
+        card: 'position: relative; display: flex; align-items: center; gap: 4px; padding: 8px 10px 8px 0; border-radius: 18px; transition: all .4s; ' + (a && a !== b.key ? 'opacity: 0.35; ' : '') + (a === b.key ? 'background: rgba(255,255,255,0.75); box-shadow: 0 6px 18px rgba(27,36,48,0.15)' : 'background: transparent') })),
+      asking: a === null, answered: a !== null,
+      pickYellow: () => this.setState({ a: 'alpine' }),
+      pickRed: () => this.setState({ a: 'red' }),
+      reset: () => this.setState({ a: null }),
+      result: a === 'alpine' ? 'An alpine chough!' : 'A red-billed chough!'
+    };
+  }
+}
+</script>
+</body>
+</html>
