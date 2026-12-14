@@ -84,7 +84,7 @@
       ],
       "attributes": {
         "description": "Grey to olive dorsum with light spots; small spinose scales on head sides and neck; tail depressed at base.",
-        "identification": null,
+        "identification": "Head and body moderately flattened; tail no more than twice snout-vent length; no patch of strongly spiny scales on the flanks; groups of low spiny scales on the neck and sides of the head (Baig et al. 2012, via Reptile Database).",
         "size": "Shimshal specimens SVL 98-104 mm, tail 130-141 mm (S-FAU-0501 Table 2).",
         "weight": null,
         "sex_differences": "Males with 2-3 rows of thickened pre-anal scales; male throat marbled blackish.",
@@ -104,7 +104,8 @@
         "tracks": null,
         "general_sources": [
           "S-FAU-0547",
-          "S-FAU-0501"
+          "S-FAU-0501",
+          "S-FAU-1040"
         ]
       },
       "conservation": {
@@ -120,7 +121,6 @@
         "M-fauna-0085"
       ],
       "missing": [
-        "attributes.identification",
         "attributes.weight",
         "attributes.seasonality",
         "attributes.migration",
@@ -218,14 +218,15 @@
         "behaviour": "Basks; chases conspecifics.",
         "seasonality": null,
         "migration": null,
-        "breeding": null,
+        "breeding": "Egg-laying (oviparous).",
         "ecological_importance": null,
         "distribution_shimshal": "Endemic to Pakistan (and adjacent disputed areas).",
         "calls": null,
         "tracks": null,
         "general_sources": [
           "S-FAU-0548",
-          "S-FAU-0501"
+          "S-FAU-0501",
+          "S-FAU-1041"
         ]
       },
       "conservation": {
@@ -244,7 +245,6 @@
         "attributes.diet",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.breeding",
         "attributes.ecological_importance",
         "attributes.calls",
         "attributes.tracks",
@@ -304,12 +304,12 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Agamid lizard with a strongly flattened head and body; olive-brown above, spotted or speckled with blackish, sometimes with small yellowish spots or a pale stripe along the back.",
+        "identification": "Ear opening fully exposed and larger than the eye; small spiny scales on the sides of the head and neck; enlarged, strongly keeled scales along the spine and on the upper limbs; tail flattened at the base with keeled scales in rings.",
         "size": "Shimshal specimens SVL 147-149 mm, tail 153-157 mm.",
         "weight": null,
         "sex_differences": "Males with callose pre-anal and abdominal scales; adult males with pale head and bluish throat and chest.",
-        "habitat": null,
+        "habitat": "Rocky mountain areas; Wikipedia gives a general elevation range of 790-3,660 m (the Shimshal specimens were found higher).",
         "elevation_m": {
           "min": 3942,
           "max": 4005
@@ -318,13 +318,15 @@
         "behaviour": null,
         "seasonality": null,
         "migration": null,
-        "breeding": null,
+        "breeding": "Egg-laying (oviparous).",
         "ecological_importance": null,
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0501"
+          "S-FAU-0501",
+          "S-FAU-1042",
+          "S-FAU-1050"
         ]
       },
       "conservation": {
@@ -340,15 +342,11 @@
         "M-fauna-0086"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
         "attributes.weight",
-        "attributes.habitat",
         "attributes.diet",
         "attributes.behaviour",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.breeding",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -417,10 +415,10 @@
       ],
       "attributes": {
         "description": "Olive-grey above, greyish-white below; tail with dark cross bars; large keeled thigh scales.",
-        "identification": null,
+        "identification": "Head and body flattened; tail longer than head and body with distinct rings of scales; a patch of enlarged pointed scales on the flanks and very large, strongly keeled scales on the upper thigh.",
         "size": "Shimshal specimen SVL 102 mm (tail broken).",
         "weight": null,
-        "sex_differences": null,
+        "sex_differences": "Mature males have a large patch of thickened (callose) belly scales.",
         "habitat": null,
         "elevation_m": {
           "min": 4240,
@@ -430,13 +428,14 @@
         "behaviour": null,
         "seasonality": null,
         "migration": null,
-        "breeding": null,
+        "breeding": "Egg-laying (oviparous).",
         "ecological_importance": null,
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0501"
+          "S-FAU-0501",
+          "S-FAU-1043"
         ]
       },
       "conservation": {
@@ -452,15 +451,12 @@
         "M-fauna-0087"
       ],
       "missing": [
-        "attributes.identification",
         "attributes.weight",
-        "attributes.sex_differences",
         "attributes.habitat",
         "attributes.diet",
         "attributes.behaviour",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.breeding",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -541,7 +537,7 @@
         }
       ],
       "attributes": {
-        "description": null,
+        "description": "A green toad that is a triploid lineage of hybrid origin (Bufotes turanensis x B. latastii), recognised as a distinct species; occurs from extreme northern Pakistan through north-eastern Afghanistan to eastern Tajikistan.",
         "identification": null,
         "size": null,
         "weight": null,
@@ -557,7 +553,9 @@
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
-        "general_sources": []
+        "general_sources": [
+          "S-FAU-1045"
+        ]
       },
       "conservation": {
         "iucn": "LC",
@@ -570,7 +568,6 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.description",
         "attributes.identification",
         "attributes.size",
         "attributes.weight",
@@ -588,7 +585,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "attributes.general_sources",
         "conservation.cites",
         "conservation.national"
       ],
@@ -646,23 +642,29 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Small high-altitude gecko with a flattened body and tail; the tail is a little longer than the body and breaks easily at its base.",
+        "identification": "Back covered in granular scales mixed with larger, oval tubercles in rough lengthwise rows; no spines on the upper eyelid and no pre-anal or femoral pores in either sex.",
         "size": null,
         "weight": null,
         "sex_differences": null,
         "habitat": null,
-        "elevation_m": null,
+        "elevation_m": {
+          "min": 2438,
+          "max": 3078
+        },
         "diet": null,
         "behaviour": null,
         "seasonality": null,
         "migration": null,
-        "breeding": null,
+        "breeding": "Egg-laying (oviparous).",
         "ecological_importance": null,
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
-        "general_sources": []
+        "general_sources": [
+          "S-FAU-1044"
+        ],
+        "elevation_note": "Known range in the Hunza River valley, northern Pakistan (type localities near Batura Glacier), per Reptile Database; not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "DD",
@@ -677,25 +679,20 @@
         "M-fauna-0088"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
         "attributes.size",
         "attributes.weight",
         "attributes.sex_differences",
         "attributes.habitat",
-        "attributes.elevation_m",
         "attributes.diet",
         "attributes.behaviour",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.breeding",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "attributes.general_sources",
         "conservation.cites",
         "conservation.national"
       ],

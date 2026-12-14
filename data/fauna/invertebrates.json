@@ -50,24 +50,25 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
-        "size": null,
+        "description": "Medium-sized butterfly with orange-brown upperwings that are darker towards the body.",
+        "identification": "Forewing with a white bar near the tip; hindwing with a row of five small black dots; underside patterned brown, black and grey with small eyespots.",
+        "size": "Adults about 5.1-7.3 cm (ADW).",
         "weight": null,
         "sex_differences": null,
-        "habitat": null,
+        "habitat": "Very adaptable; prefers open vegetated areas such as fields and meadows but occurs in almost every habitat from desert to tundra and mountains.",
         "elevation_m": null,
         "diet": "Larvae feed on many host plants (over 300 recorded), especially Asteraceae such as thistles and Artemisia.",
-        "behaviour": null,
+        "behaviour": "Makes huge multi-generation migrations of up to 15,000 km in the Palearctic, using high-altitude winds.",
         "seasonality": null,
         "migration": "Strong seasonal migrant; resident only in warmer areas, migrating in spring and sometimes autumn, partly at high altitude.",
-        "breeding": null,
-        "ecological_importance": null,
+        "breeding": "Females lay about 500 eggs singly on host plants; breeds year-round in warm climates, with several generations a year.",
+        "ecological_importance": "A pollinator, and prey for birds, bats and other insects.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0551"
+          "S-FAU-0551",
+          "S-FAU-1038"
         ]
       },
       "conservation": {
@@ -83,16 +84,9 @@
         "M-fauna-0089"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.size",
         "attributes.weight",
         "attributes.sex_differences",
-        "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.behaviour",
-        "attributes.breeding",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",

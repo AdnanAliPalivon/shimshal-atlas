@@ -80,24 +80,29 @@
       ],
       "attributes": {
         "description": "Large, stocky, long-tailed cat with thick pale grey fur with dark rosettes.",
-        "identification": null,
+        "identification": "Pale grey to cream-yellow coat covered with dark rosettes and spots; very large, fur-covered paws and an extremely long, thick tail (75-90% of head-body length) used for balance.",
         "size": "Head-body 75-150 cm; tail 80-105 cm; shoulder height c. 56 cm.",
         "weight": "Males average 45-55 kg, females 35-40 kg (extremes 25-75 kg).",
         "sex_differences": "Males larger than females.",
         "habitat": "Steep, rocky alpine terrain.",
-        "elevation_m": null,
+        "elevation_m": {
+          "min": 900,
+          "max": 5500
+        },
         "diet": "Carnivore; preferred wild prey blue sheep, ibex, argali; also marmots, pikas, voles and domestic livestock.",
         "behaviour": "Solitary; mainly active at dawn, dusk and early evening.",
         "seasonality": "Resident.",
-        "migration": null,
+        "migration": "Not a long-distance migrant, but may move to lower elevations in winter following its prey.",
         "breeding": "Gestation 90-100 days; cubs born April-June; litter usually 2-3.",
-        "ecological_importance": null,
+        "ecological_importance": "Apex predator that helps regulate prey populations; treated as a flagship and indicator species for high-mountain ecosystems.",
         "distribution_shimshal": "Signs recorded between Shimshal village and Shimshal Pamir (S-FAU-0500); precise localities withheld.",
-        "calls": null,
-        "tracks": null,
+        "calls": "Does not roar; gives a high-pitched yowl (especially females in the breeding season) and a soft nasal 'chuff' as a greeting.",
+        "tracks": "Front footpads average 90-100 mm long and 70-80 mm wide, front paws slightly larger than hind (ADW); track measurements as such are not given.",
         "general_sources": [
-          "S-FAU-0530"
-        ]
+          "S-FAU-0530",
+          "S-FAU-1036"
+        ],
+        "elevation_note": "Species-wide range from ADW (usually 3,000-4,500 m); not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "VU",
@@ -110,12 +115,6 @@
         "M-fauna-0090"
       ],
       "missing": [
-        "attributes.identification",
-        "attributes.elevation_m",
-        "attributes.migration",
-        "attributes.ecological_importance",
-        "attributes.calls",
-        "attributes.tracks",
         "names.wakhi",
         "names.urdu"
       ],
@@ -188,24 +187,25 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "The largest wild member of the dog family; body size and coat colour vary geographically, with southern populations generally smaller than northern ones.",
+        "identification": "Large dog-like canid; upper parts a mix of white with grey, brown, cinnamon and black (some animals almost white or black), underparts whitish.",
         "size": "Head-body 105-160 cm; tail 29-50 cm; shoulder 80-85 cm (species-wide).",
         "weight": "Females typically 2.3-4.5 kg lighter than males within a population.",
         "sex_differences": "Males larger than females.",
-        "habitat": null,
+        "habitat": "One of the most wide-ranging land mammals, using habitats from arctic tundra and forest to grassland, mountains and arid country.",
         "elevation_m": null,
         "diet": "Carnivore; ungulates and livestock.",
         "behaviour": "Social, territorial; packs; howling for communication.",
         "seasonality": "Resident.",
         "migration": null,
         "breeding": "Gestation 62-75 days; pups born in spring/early summer in dens among rocks or overhangs.",
-        "ecological_importance": null,
+        "ecological_importance": "As a top predator it helps regulate the populations of its prey.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Howls to keep pack members in contact, to gather for hunts and to advertise territory boundaries to other packs.",
         "tracks": "Hind feet 220-250 mm long (species-wide; track dimensions not given in source).",
         "general_sources": [
-          "S-FAU-0531"
+          "S-FAU-0531",
+          "S-FAU-1010"
         ]
       },
       "conservation": {
@@ -219,14 +219,9 @@
         "M-fauna-0091"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
-        "attributes.calls",
         "names.wakhi",
         "names.urdu"
       ],
@@ -301,25 +296,30 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Medium-sized fox, pale yellowish-red to deep reddish-brown above and white, ashy or slate-grey below; dark 'cross' and 'silver' colour forms also occur.",
+        "identification": "Lower legs usually black and the tail tip usually white or black; adults have yellow eyes and a dark nose.",
         "size": "Shoulder 35-50 cm; body 45-90 cm; tail 30-55.5 cm.",
         "weight": "2.2-14 kg; vixens 15-20% lighter.",
         "sex_differences": "Vixens smaller, with smaller skulls.",
-        "habitat": null,
-        "elevation_m": null,
-        "diet": null,
-        "behaviour": null,
+        "habitat": "Extremely adaptable: forest, tundra, grassland, desert, mountains, farmland and towns; favours edge habitats and mixed scrub.",
+        "elevation_m": {
+          "min": 0,
+          "max": 4500
+        },
+        "diet": "Omnivore: mainly rodents, rabbits and hares, insects and fruit, plus carrion; caches surplus food. Catches mice with a high pouncing leap.",
+        "behaviour": "Solitary rather than pack-living and at least partly territorial; mainly nocturnal or crepuscular, using earth dens that are often taken over from other animals such as marmots.",
         "seasonality": "Resident.",
-        "migration": null,
+        "migration": "Not migratory; young disperse to their own territories in the autumn after birth.",
         "breeding": "Gestation 49-58 days; litters typically 4-6.",
-        "ecological_importance": null,
+        "ecological_importance": "Helps control rodent and hare populations and may disperse seeds by eating fruit.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Very vocal: some 28 kinds of call have been described; also communicates widely by scent marking.",
         "tracks": "Walking stride 25-35 cm; hind feet 12-18.5 cm long.",
         "general_sources": [
-          "S-FAU-0532"
-        ]
+          "S-FAU-0532",
+          "S-FAU-1039"
+        ],
+        "elevation_note": "Species-wide range from ADW (sea level to 4,500 m); not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "LC",
@@ -332,16 +332,7 @@
         "M-fauna-0092"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
-        "attributes.elevation_m",
-        "attributes.diet",
-        "attributes.behaviour",
-        "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
-        "attributes.calls",
         "names.wakhi",
         "names.urdu",
         "conservation.cites"
@@ -431,25 +422,30 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "The largest member of the goat genus Capra: a stout, thick-bodied wild goat with a short neck and large rib cage.",
+        "identification": "Males carry very large, backward-curving bow-shaped horns (about 100-148 cm) with transverse ridges on the front surface; female horns are much smaller (to c. 38 cm) and thinner. Coat colour is very variable.",
         "size": "Males 88-110 cm at shoulder; females 67-92 cm. Male horns typically c. 115 cm (to 148 cm).",
         "weight": "Males 60-130 kg; females 34-56 kg.",
         "sex_differences": "Females much smaller with short horns; males have long scimitar horns and pronounced beards.",
-        "habitat": null,
-        "elevation_m": null,
+        "habitat": "Rocky mountain zones, especially areas with steep slopes.",
+        "elevation_m": {
+          "min": 500,
+          "max": 5000
+        },
         "diet": "Alpine grasses, sedges and herbs; more browse in winter.",
         "behaviour": "Herds of c. 5-30, mostly single-sex outside the rut; crepuscular feeding.",
         "seasonality": "Resident; altitudinal movements.",
-        "migration": null,
+        "migration": "Moves seasonally as snow accumulates; can travel over 100 km between seasonal ranges and shift up to 2,000 m in elevation.",
         "breeding": "Rut late October-early January; gestation 170-180 days; usually one kid.",
-        "ecological_importance": null,
+        "ecological_importance": "An important prey of snow leopards; its grazing and browsing shape mountain vegetation, and magpies and other birds feed on its ectoparasites.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0533"
-        ]
+          "S-FAU-0533",
+          "S-FAU-1011"
+        ],
+        "elevation_note": "Species-wide range from ADW (500 m to over 5,000 m across Central Asian mountains); not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "NT",
@@ -462,12 +458,6 @@
         "M-fauna-0093"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
-        "attributes.elevation_m",
-        "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",
@@ -611,13 +601,16 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Stocky wild caprid with stout legs, robust shoulders and a broad chest; short greyish-brown to slate-blue coat and no beard, which camouflages it against blue-grey rock.",
+        "identification": "A black stripe separates the back from the white flanks; horns sweep up and out, then curve back. Females have shorter horns and a grey rather than black stripe.",
         "size": "Head-body 115-165 cm; tail 10-20 cm; shoulder 69-91 cm.",
         "weight": "35-75 kg.",
         "sex_differences": "Males slightly larger, with heavy outward-curving horns.",
-        "habitat": null,
-        "elevation_m": null,
+        "habitat": "Tolerates extremes from hot desert mountains to cold, windy slopes; usually stays near cliffs for escape cover and avoids forest.",
+        "elevation_m": {
+          "min": 1200,
+          "max": 6000
+        },
         "diet": "Grazer; diet overlaps strongly with livestock.",
         "behaviour": "Herds; usually near cliffs for escape.",
         "seasonality": "Resident.",
@@ -628,8 +621,10 @@
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0534"
-        ]
+          "S-FAU-0534",
+          "S-FAU-1034"
+        ],
+        "elevation_note": "Species-wide range from ADW; not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "LC",
@@ -642,10 +637,6 @@
         "M-fauna-0094"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
-        "attributes.elevation_m",
         "attributes.migration",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -716,25 +707,30 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "The largest wild ass, about 140 cm at the shoulder and very close genetically to the Asiatic wild ass (Equus hemionus).",
+        "identification": "More horse-like than other asses, with short ears and a large tail tuft; coat reddish and short in summer, dark brown and long in winter.",
         "size": "Shoulder 132-142 cm; body 182-214 cm.",
         "weight": "Males 350-400 kg; females 250-300 kg.",
         "sex_differences": "Slight dimorphism.",
-        "habitat": null,
-        "elevation_m": null,
-        "diet": null,
+        "habitat": "Dry, open alpine grassland, desert, semi-desert and steppe.",
+        "elevation_m": {
+          "min": 4000,
+          "max": 7000
+        },
+        "diet": "Grazer, feeding mainly on grasses and other short plants such as Stipa; overlaps with domestic sheep in summer without strong competition.",
         "behaviour": "Temporary herds; older males territorial.",
         "seasonality": null,
-        "migration": null,
+        "migration": "Groups may travel long distances in search of food; no regular migration is described in the source.",
         "breeding": "Mating late July-August; single foal.",
         "ecological_importance": null,
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0535"
-        ]
+          "S-FAU-0535",
+          "S-FAU-1016"
+        ],
+        "elevation_note": "Species-wide range from ADW; not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "LC",
@@ -747,13 +743,7 @@
         "M-fauna-0095"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
-        "attributes.elevation_m",
-        "attributes.diet",
         "attributes.seasonality",
-        "attributes.migration",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -868,25 +858,30 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Species-level account (argali): the largest wild sheep, 60-185 kg and 90-125 cm at the shoulder; the coat is moulted twice a year, darker in summer and longer in winter.",
+        "identification": "Two-toned coat with dark brown upper parts separated from pale underparts by a dark flank band, a pale rump patch and pale face; males have massive corkscrew horns (up to 190 cm along the curl), females much smaller horns.",
         "size": "Species: shoulder 85-135 cm; polii is the largest race, often >180 cm head-body.",
         "weight": "Species: ewes 43-100 kg, rams 97-328 kg.",
         "sex_differences": "Rams far larger, with massive spiral horns.",
-        "habitat": null,
-        "elevation_m": null,
-        "diet": null,
+        "habitat": "Open, largely treeless mountain landscapes with grassy slopes; all animals move higher in summer as forage becomes available.",
+        "elevation_m": {
+          "min": 1000,
+          "max": 6000
+        },
+        "diet": "Grazer on grasses, herbs and sedges; females and young feed on higher, poorer ground near escape terrain while adult males use lower, richer pasture.",
         "behaviour": "Herds segregated by sex outside the rut; seasonal movements.",
         "seasonality": null,
         "migration": "Seasonal immigrant into Pakistan from China (S-FAU-0507).",
         "breeding": "Rut October-mid January; gestation c. 165 days.",
-        "ecological_importance": null,
+        "ecological_importance": "Its grazing favours grasses over sedges, and it is an important prey of snow leopards.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0536"
-        ]
+          "S-FAU-0536",
+          "S-FAU-1031"
+        ],
+        "elevation_note": "Species-wide argali range from ADW (not specific to O. a. polii); not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "NT",
@@ -899,13 +894,7 @@
         "M-fauna-0096"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
-        "attributes.elevation_m",
-        "attributes.diet",
         "attributes.seasonality",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",
@@ -998,24 +987,25 @@
         }
       ],
       "attributes": {
-        "description": null,
+        "description": "One of the largest living carnivores; fur usually dark brown but varying from cream to almost black.",
         "identification": null,
-        "size": null,
+        "size": "Head-body 1-2.8 m; tail 65-210 mm; 90-150 cm at the shoulder (species-wide, ADW).",
         "weight": "80-600 kg (species-wide).",
         "sex_differences": "Males at least 30% larger.",
-        "habitat": null,
+        "habitat": "Very wide range of habitats from desert edges to high mountain forests, alpine meadows and ice fields; needs dense cover in which to shelter by day.",
         "elevation_m": null,
-        "diet": null,
+        "diet": "Omnivore: grasses, sedges, roots, bulbs, berries, nuts, insects and fungi; also digs marmots and other burrowing rodents out of their burrows.",
         "behaviour": "Solitary; dens in winter.",
         "seasonality": null,
-        "migration": null,
+        "migration": "Not a true migrant, but individuals may travel long distances in autumn to reach seasonal food sources.",
         "breeding": "Litters 1-3 cubs, born in the winter den.",
-        "ecological_importance": null,
+        "ecological_importance": "An important predator and seed disperser.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": "Rear feet 21-36 cm long; forefeet c. 40% shorter.",
         "general_sources": [
-          "S-FAU-0537"
+          "S-FAU-0537",
+          "S-FAU-1037"
         ]
       },
       "conservation": {
@@ -1029,15 +1019,9 @@
         "M-fauna-0097"
       ],
       "missing": [
-        "attributes.description",
         "attributes.identification",
-        "attributes.size",
-        "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.diet",
         "attributes.seasonality",
-        "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "names.wakhi",
@@ -1093,24 +1077,25 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "The largest of the four lynx species (18-36 kg), with a grey, rusty or yellowish coat that may be spotted, striped or plain.",
+        "identification": "Black ear tufts, a prominent flared facial ruff, long legs, large furry paws and a short tail with a solid black tip.",
         "size": "Body 73-106 cm; shoulder 55-75 cm; tail 11-24.5 cm.",
         "weight": "Up to c. 30 kg.",
-        "sex_differences": null,
-        "habitat": null,
+        "sex_differences": "Males larger and more robust than females.",
+        "habitat": "In Central Asia, open, thinly wooded areas and rocky hills and mountains in desert regions; also rocky areas and woodland on the northern slopes of the Himalaya.",
         "elevation_m": null,
         "diet": "Hares, marmots, birds, young ungulates.",
         "behaviour": "Mainly nocturnal/crepuscular ambush predator.",
         "seasonality": null,
         "migration": null,
         "breeding": "Mating January-April; gestation 67-74 days; usually two kittens.",
-        "ecological_importance": null,
+        "ecological_importance": "As a large predator it can influence the numbers, distribution and behaviour of its prey, especially small ungulates.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0538"
+          "S-FAU-0538",
+          "S-FAU-1026"
         ]
       },
       "conservation": {
@@ -1124,14 +1109,9 @@
         "M-fauna-0098"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.sex_differences",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",
@@ -1206,25 +1186,30 @@
         }
       ],
       "attributes": {
-        "description": null,
+        "description": "Large, solid, box-shaped burrowing rodent with short legs, a flattened head, small ears and eyes set high on the head; can weigh up to 8-9 kg.",
         "identification": null,
         "size": "Head-body 37-80 cm; tail 16-28 cm.",
         "weight": "1.5-7.3 kg (lowest after hibernation).",
         "sex_differences": null,
-        "habitat": null,
-        "elevation_m": null,
+        "habitat": "Mountain meadows (often grazed by sheep, goats and yaks), semi-arid plateaus and the edges of nut forests.",
+        "elevation_m": {
+          "min": 1400,
+          "max": 5500
+        },
         "diet": "Plant material.",
         "behaviour": "Diurnal; colonial burrows.",
         "seasonality": "Hibernates about September to April/May.",
-        "migration": null,
+        "migration": "Not migratory; like other marmots it hibernates in winter burrows, often for six months or more (general marmot information in ADW).",
         "breeding": "Mates late April-early May; gestation c. 4.5 weeks; litter c. 4.",
         "ecological_importance": "Prey of snow leopard and other predators.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0539"
-        ]
+          "S-FAU-0539",
+          "S-FAU-1027"
+        ],
+        "elevation_note": "Himalayan-region range from ADW; not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "LC",
@@ -1237,12 +1222,8 @@
         "M-fauna-0099"
       ],
       "missing": [
-        "attributes.description",
         "attributes.identification",
         "attributes.sex_differences",
-        "attributes.habitat",
-        "attributes.elevation_m",
-        "attributes.migration",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",
@@ -1302,24 +1283,25 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Small pika, 15-20 cm long, with long, dense, soft fur.",
+        "identification": "In summer the head, shoulders and fore-body are rufous, the rest of the back dark greyish-rufous and the belly white to dark grey; the winter coat shows little rufous.",
         "size": "17-22 cm long.",
         "weight": null,
         "sex_differences": null,
         "habitat": "Rocky slopes and edges; often near people.",
         "elevation_m": null,
-        "diet": null,
+        "diet": "Grasses, sedges, weeds and woody plants, plus lichens and mosses; unlike many pikas it usually does not store hay for winter.",
         "behaviour": "Crepuscular; mostly solitary.",
         "seasonality": null,
-        "migration": null,
+        "migration": "Neither migrates nor hibernates; tunnels under snow in winter.",
         "breeding": "2-3 offspring per year.",
         "ecological_importance": null,
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0540"
+          "S-FAU-0540",
+          "S-FAU-1030"
         ]
       },
       "conservation": {
@@ -1331,14 +1313,10 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
         "attributes.weight",
         "attributes.sex_differences",
         "attributes.elevation_m",
-        "attributes.diet",
         "attributes.seasonality",
-        "attributes.migration",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -1421,26 +1399,32 @@
         }
       ],
       "attributes": {
-        "description": null,
+        "description": "Genus-level entry. Candidate species: desert hare (L. tibetanus), a sleek, slender, small-headed hare, sandy-yellow above; and woolly hare (L. oiostolus), a relatively large hare with wavy yellowish-white to yellowish-brown back fur and a grey rump.",
         "identification": "Desert hare: slender, sandy, black-tipped tufted ears. Woolly hare: thick fur, whitish eye-rings, very large ears.",
-        "size": null,
-        "weight": null,
-        "sex_differences": null,
-        "habitat": null,
-        "elevation_m": null,
+        "size": "Desert hare 40-76 cm long; woolly hare females average c. 46 cm body length (ADW).",
+        "weight": "Desert hare 1.6-2.5 kg; woolly hare females average c. 2.4 kg (ADW).",
+        "sex_differences": "Woolly hare: females larger than males. Not described for desert hare in the source.",
+        "habitat": "Desert hare: open scrub and grassland in desert, semi-desert and steppe, resting in shallow 'forms'. Woolly hare: high meadow steppe, dry alpine steppe, grassland and shrubland, sometimes farmland.",
+        "elevation_m": {
+          "min": 2500,
+          "max": 5400
+        },
         "diet": "Herbivore (grasses, herbs).",
         "behaviour": "Mostly crepuscular/nocturnal.",
         "seasonality": null,
         "migration": null,
         "breeding": "Desert hare: litters of 3-10, up to three per year.",
-        "ecological_importance": null,
+        "ecological_importance": "Both are important prey for carnivores and birds of prey and disperse seeds in their droppings.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
           "S-FAU-0543",
-          "S-FAU-0544"
-        ]
+          "S-FAU-0544",
+          "S-FAU-1024",
+          "S-FAU-1023"
+        ],
+        "elevation_note": "Woolly hare (L. oiostolus) range from ADW; no elevation given for the desert hare. Not a Shimshal measurement."
       },
       "conservation": {
         "iucn": null,
@@ -1451,15 +1435,8 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.description",
-        "attributes.size",
-        "attributes.weight",
-        "attributes.sex_differences",
-        "attributes.habitat",
-        "attributes.elevation_m",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",
@@ -1614,24 +1591,25 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Small mouse, 65-95 mm head-body, with light brown to black fur and a white or buff belly.",
+        "identification": "Long, nearly hairless tail (60-105 mm) with rings of scales; mice living with people tend to have longer tails and darker fur.",
         "size": "Head-body 7.5-10 cm; tail 5-10 cm.",
         "weight": "11-30 g.",
         "sex_differences": null,
-        "habitat": null,
+        "habitat": "Closely tied to people (houses, barns, grain stores) but also uses fields and field edges near buildings.",
         "elevation_m": null,
         "diet": "Omnivorous, mainly plant matter.",
         "behaviour": "Mostly crepuscular or nocturnal; commensal.",
         "seasonality": null,
-        "migration": null,
+        "migration": "Some move from fields into buildings with the onset of cold autumn weather.",
         "breeding": "Gestation 19-21 days; litters 3-14.",
-        "ecological_importance": null,
+        "ecological_importance": "Can consume large quantities of stored grain, and is important prey for many small predators.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": "Hind feet 15-19 mm; running stride c. 4.5 cm.",
         "general_sources": [
-          "S-FAU-0541"
+          "S-FAU-0541",
+          "S-FAU-1028"
         ]
       },
       "conservation": {
@@ -1645,14 +1623,9 @@
         "M-fauna-0100"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
         "attributes.sex_differences",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.seasonality",
-        "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "names.wakhi",
@@ -1928,12 +1901,12 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Small hamster with grey fur, large ears, a flattened skull and a well-furred tail about one third of head-body length.",
+        "identification": "Sandy brownish-grey above and whitish below (the white hairs often grey at the base); large ears and a short, furred tail.",
         "size": "Head-body 85-120 mm; tail about one third of that.",
         "weight": "31-58 g.",
         "sex_differences": null,
-        "habitat": null,
+        "habitat": "Dry grassland, arid steppe and semi-desert, and now also cultivated land, gardens and sometimes buildings; avoids moist places and dense forest and is commonest where vegetation is sparse.",
         "elevation_m": {
           "min": null,
           "max": 4300
@@ -1941,7 +1914,7 @@
         "diet": "Roots, green plant parts, seeds, insects.",
         "behaviour": "Active at dusk and night; deep burrows with food stores.",
         "seasonality": "Does not hibernate.",
-        "migration": null,
+        "migration": "Not migratory and does not hibernate; stores food in burrow chambers for winter.",
         "breeding": "Up to three litters a year; usually 6-7 young.",
         "ecological_importance": null,
         "distribution_shimshal": null,
@@ -1949,7 +1922,8 @@
         "tracks": null,
         "general_sources": [
           "S-FAU-0542"
-        ]
+        ],
+        "elevation_note": "Mostly above 1,000 m; recorded up to 4,300 m in the Pamir Mountains (Wikipedia, S-FAU-0542). Not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "LC",
@@ -1962,11 +1936,7 @@
         "M-fauna-0101"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
         "attributes.sex_differences",
-        "attributes.habitat",
-        "attributes.migration",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -2024,17 +1994,17 @@
       ],
       "attributes": {
         "description": "Silver-grey to brown vole with long vibrissae; tail variable, almost hairless.",
-        "identification": null,
+        "identification": "Silver-grey coat (varying from yellowish to dark brown with local dryness), long whiskers and an almost hairless tail that is white in pale animals and two-toned in dark ones.",
         "size": null,
         "weight": null,
         "sex_differences": null,
-        "habitat": null,
+        "habitat": "Sub-alpine and alpine zones of high mountains, nesting among talus and rocky scree; less often in foothills and forest.",
         "elevation_m": null,
-        "diet": null,
-        "behaviour": null,
+        "diet": "Mainly roots and seeds in winter and early spring, switching to fresh green plants from spring to autumn; gathers small food stores for winter.",
+        "behaviour": "Active both by day and at night, including under winter snow; lines rock fissures with droppings and plant debris to insulate its nest.",
         "seasonality": null,
         "migration": null,
-        "breeding": null,
+        "breeding": "Breeds March-October in forest and subalpine zones but only May-September in the alpine zone; normally three litters a year.",
         "ecological_importance": null,
         "distribution_shimshal": null,
         "calls": null,
@@ -2052,17 +2022,12 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.identification",
         "attributes.size",
         "attributes.weight",
         "attributes.sex_differences",
-        "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.diet",
-        "attributes.behaviour",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.breeding",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
@@ -2122,25 +2087,30 @@
         }
       ],
       "attributes": {
-        "description": null,
-        "identification": null,
+        "description": "Small weasel resembling the Siberian weasel but smaller, with shorter fur and a less bushy tail; moults in spring and autumn.",
+        "identification": "Winter coat dark yellowish to ruddy brown above with pale yellow to creamy-white throat and belly; summer coat grey to grey-brown; lips white.",
         "size": "Males head-body 220-280 mm, tail 100-150 mm; females slightly smaller.",
         "weight": "Males 230-340 g; females 110-230 g.",
         "sex_differences": "Slight; females smaller.",
-        "habitat": null,
-        "elevation_m": null,
-        "diet": null,
+        "habitat": "Mainly mountains: mixed taiga, highland steppe and stony ground above the treeline; dens in rock crevices, among roots or in rodent burrows.",
+        "elevation_m": {
+          "min": null,
+          "max": 3500
+        },
+        "diet": "Mainly voles and pikas; also ground squirrels, young hares, small birds, lizards and, less often, frogs, fish and insects.",
         "behaviour": "Solitary; dens in rock crevices and burrows.",
         "seasonality": null,
         "migration": null,
         "breeding": "Mates February-March; young born c. May.",
-        "ecological_importance": null,
+        "ecological_importance": "Probably helps regulate populations of small mammals such as voles and mice.",
         "distribution_shimshal": null,
         "calls": null,
         "tracks": null,
         "general_sources": [
-          "S-FAU-0545"
-        ]
+          "S-FAU-0545",
+          "S-FAU-1029"
+        ],
+        "elevation_note": "ADW gives 'up to 3,500 m or more' (species-wide); not a Shimshal measurement."
       },
       "conservation": {
         "iucn": "NT",
@@ -2153,14 +2123,8 @@
         "M-fauna-0102"
       ],
       "missing": [
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
-        "attributes.elevation_m",
-        "attributes.diet",
         "attributes.seasonality",
         "attributes.migration",
-        "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
         "attributes.tracks",

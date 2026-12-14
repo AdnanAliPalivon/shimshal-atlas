@@ -78,3 +78,9 @@ None were found in any source read. All `names.wakhi` are null. The only local n
 3. Ask the Shimshal Nature Trust or the GB Wildlife Department for CCHA survey data and any camera-trap results. Ask about kiang and Marco Polo sheep reports in Shimshal Pamir.
 4. Re-identify the lizard vouchers (ZSD Karachi) and collect small-mammal vouchers.
 5. Record Wakhi animal names from published ethnographies, if any exist.
+
+## Enrichment pass (general attributes, 2026-12-14)
+- Filled 109 general attribute values for mammals, reptiles/amphibians and invertebrates (identification, habitat, elevation_m + `elevation_note`, diet, behaviour, migration, ecological_importance, calls, tracks, etc.). Shimshal-specific claims, existing values (including the Shimshal specimen elevations of the agamids) and `distribution_shimshal` were not changed.
+- New sources (S-FAU-1000 onward in `data/sources/fauna-sources.json`): Animal Diversity Web accounts for 15 mammal/insect taxa (snow leopard as *Uncia uncia*, argali at species level for *O. a. polii*, desert and woolly hare for the *Lepus* entry), The Reptile Database records for 5 reptiles (public page only; the site has withheld detailed descriptions, access `partial_text`), Amphibian Species of the World for *Bufotes baturae*, and Wikipedia (last resort) for *Laudakia tuberculata* (S-FAU-1050) plus reuse of existing Wikipedia sources for grey dwarf hamster and silver mountain vole. These were added alongside, not instead of, the existing Wikipedia sources.
+- ADW elevation ranges are species-wide and are labelled as such; they are not Shimshal measurements.
+- Gaps: no usable open general source for *Sicista concolor*, *Alticola roylei*, *Microtus juldaschi*, *Apodemus pallipes* (Wikipedia stubs only; no ADW account) or *Pupilla khunjerabica* (no account found). IUCN Red List and Mammal Diversity Database pages are JavaScript apps and were not used; AmphibiaWeb presented a bot check and was not used.
