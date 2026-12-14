@@ -137,14 +137,18 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial bulbous herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley; specimen elevations 4121 m (see SA-PLA-0001/C3).",
         "traditional_uses": [
           "SA-PLA-0001/C5"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0100"
+        ],
+        "description": "A wild onion growing from paired, ovoid bulbs with brown, leathery coats. It produces several broad, flat, often sickle-curved leaves and a stem 15-50 cm tall topped by a dense, globe-shaped head of many pink to purplish (occasionally white) flowers.",
+        "identification": "Distinguished by its broad, flat, curved (not hollow) leaves with blunt tips and a dense spherical umbel whose stamens and style project beyond the pink tepals.",
+        "flowering": "Jun-Sep (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -160,15 +164,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [
         "Local name 'Kachpauk' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal.",
@@ -303,12 +303,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial cushion-forming herb",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0101"
+        ],
+        "description": "A very low alpine daisy, only a few centimetres tall, forming tufts from a creeping, woody, branched rootstock with old brown leaf sheaths at the base. The small wedge-shaped leaves are three- to five-lobed at the tip, and each shoot bears a single large flower head 2-3.5 cm across.",
+        "identification": "Recognised by its tiny fan-shaped, 3(-5)-lobed leaves in dense rosettes and solitary, comparatively large flower heads with pink to nearly white rays, a yellow disc and dark brown-edged bracts.",
+        "flowering": "Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -322,17 +326,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
         "media",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -407,12 +407,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial tufted alpine herb (dwarf aromatic sagebrush)",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir); specimen elevations 4570 m (see SA-PLA-0004/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0102"
+        ],
+        "description": "A strongly aromatic, densely tufted alpine wormwood covered in silky hairs, with ascending stems 8-12 cm long arising from a creeping woody rootstock. The small fan-shaped leaves are finely divided twice into narrow segments.",
+        "identification": "Told apart by its silky-villous, finely dissected fan-shaped leaves and a simple, one-sided spike of few (about 6-9) hemispherical flower heads about 7-8 mm across with dark brown-margined bracts."
       },
       "conservation": {
         "iucn": null,
@@ -426,16 +429,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -775,12 +775,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial caespitose herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley; specimen elevations 5033 m (see SA-PLA-0008/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0103"
+        ],
+        "description": "A low, tufted saw-wort 2-12(-25) cm tall with a stout branched base carrying leaf rosettes. Its flowering stem is mostly hidden by leaves, and the many small flower heads are packed into a hemispherical cluster 2-3.5 cm across with purple florets.",
+        "identification": "Characterised by narrow, toothed to pinnately lobed rosette leaves, densely white-woolly reflexed upper leaves surrounding the head cluster, and purple corollas.",
+        "flowering": "Aug-Sep (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -794,16 +798,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -885,14 +885,18 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "biennial herb",
         "distribution_shimshal": null,
         "traditional_uses": [
           "SA-PLA-0009/C2"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0104"
+        ],
+        "description": "A goat's-beard 40-100 cm tall with a straight, mostly unbranched hairless stem and long, narrow, grass-like leaves. The solitary yellow flower heads sit on stalks that become swollen just below the head, and they mature into large, dandelion-like seed heads.",
+        "identification": "Identified by yellow ligules shorter than the 8-14 long, pointed involucral bracts and by the noticeably inflated peduncle beneath each head.",
+        "flowering": "Apr-Jun (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -907,16 +911,12 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [
         "Local name 'Kreel woosh' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -1000,14 +1000,17 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "shrub (semi-deciduous)",
         "distribution_shimshal": null,
         "traditional_uses": [
           "SA-PLA-0010/C2"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0105"
+        ],
+        "description": "An erect, semi-deciduous barberry 2-3(-4) m tall with pale whitish-grey stems armed with three-forked yellowish spines. Pale-yellow flowers hang in racemes of 10-25, followed by small berries.",
+        "identification": "Separated from other local barberries by its larger, oblanceolate leaves (3-6 cm) that are grey or white beneath and its comparatively long, many-flowered racemes."
       },
       "conservation": {
         "iucn": "LC",
@@ -1025,15 +1028,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [
         "Local name 'Zolg' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -1097,12 +1097,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "shrub (small, deciduous, densely spiny)",
         "distribution_shimshal": "Specimen localities: Zardgarbin; specimen elevations 3300 m (see SA-PLA-0011/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0106"
+        ],
+        "description": "A small, much-branched and densely spiny barberry, usually 1-2 m tall, with reddish-brown to purplish stems and three-forked spines. Its orange-yellow flowers are borne in small clusters of 3-6 and develop into small, round, blackish berries.",
+        "identification": "Recognised by its very narrow, linear-lanceolate leaves with a spiny tip and few-flowered clusters that barely exceed the leaves.",
+        "flowering": "May-Jun; fruit Jul-Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -1116,16 +1120,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1233,15 +1233,19 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "tree or shrub",
         "distribution_shimshal": null,
         "traditional_uses": [
           "SA-PLA-0012/C3",
           "SA-PLA-0012/C4"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0107"
+        ],
+        "description": "A birch growing as a tree or, near the treeline, a small shrub 2-15 m tall (taller in China), with bark that peels horizontally in thin papery sheets in white, brownish or reddish tones. The ovate leaves are doubly toothed, and the tiny winged nuts are borne in cylindrical catkin-like cones 2.5-5 cm long.",
+        "identification": "Distinguished by its horizontally peeling papery bark together with doubly serrate, ovate leaves hairy in the vein angles beneath.",
+        "flowering": "Jun-Jul; fruit Jul-Aug (Flora of China)"
       },
       "conservation": {
         "iucn": "LC",
@@ -1258,15 +1262,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [
         "Local name 'Furze' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -1343,12 +1343,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab), west of Shachmirk Pass; specimen elevations 4170-4410 m (see SA-PLA-0013/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0108"
+        ],
+        "description": "A branched, often sprawling perennial crucifer 15-40 cm tall with a woody base and thick, leathery leaves that vary greatly in shape but are usually obovate and toothed near the tip. White flowers with a purple centre are borne in racemes and produce flattened pods 1-3 cm long.",
+        "identification": "Look for the fleshy, usually 3-5-toothed leaves all along the stem and white petals with purplish claws.",
+        "flowering": "Jun-Sep; fruit Jul-Oct (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -1364,15 +1368,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1486,12 +1486,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "shrub",
         "distribution_shimshal": "Specimen localities: Shimshal, Shimshal valley (see SA-PLA-0014/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0109"
+        ],
+        "description": "An erect honeysuckle up to about 1.5 m tall whose branches and small ovate leaves are covered in stiff bristly hairs. The narrow tubular flowers, 1.3-1.8 cm long, are produced in pairs and are followed by orange-red berries about 1 cm long.",
+        "identification": "Told apart by the bristly-hispid indumentum over branches, leaves and corolla, and by paired free, ovoid orange-red berries."
       },
       "conservation": {
         "iucn": null,
@@ -1505,16 +1508,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [
         "Local name 'Shapeen' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal.",
@@ -1631,12 +1631,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "dwarf shrub",
         "distribution_shimshal": "Specimen localities: Zardgarbin; specimen elevations 3900 m (see SA-PLA-0015/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0110"
+        ],
+        "description": "A dwarf, densely branched and almost hairless honeysuckle with small elliptic leaves with recurved, ciliate margins. It bears paired, narrowly tubular yellow flowers about 2-2.5 cm long and red berries.",
+        "identification": "Recognised by its low, compact habit, small nearly glabrous leaves and long, narrow yellow corolla tubes with short rounded lobes.",
+        "flowering": "Jun-Jul; fruit Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -1650,16 +1654,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [
         "Local name 'Shapeen' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal.",
@@ -1711,12 +1711,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0111"
+        ],
+        "description": "A campion up to 50 cm tall growing from a branched woody base, with many hairless stems and narrow leaves that become smaller up the stem. Flowers are carried in a loose panicle and have a long tubular calyx and greenish-yellow petals deeply cut into narrow lobes.",
+        "identification": "Notable for its greenish-yellow, deeply divided petals, a glabrous club-shaped calyx 12-18 mm long, and tufts of sterile leaves in the axils of the lower leaves."
       },
       "conservation": {
         "iucn": null,
@@ -1730,8 +1733,6 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
@@ -1739,8 +1740,7 @@
         "attributes.toxicity_safety",
         "conservation.iucn",
         "media",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1919,12 +1919,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "shrub",
         "distribution_shimshal": "Specimen localities: Shimshal gorge, Zardgarbin; specimen elevations 2600-3940 m (see SA-PLA-0018/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0112"
+        ],
+        "description": "A low shrub 30-100 cm tall that looks greyish-white because it is covered with branched, star-shaped hairs. Its small, narrow leaves have slightly rolled margins, and the tiny flowers are clustered in the leaf axils to form spike-like heads; the fruit is enclosed in woolly bracts.",
+        "identification": "Recognised by the hoary, star-haired grey foliage and the fruiting bracteoles clothed in long white (later reddish) hairs that give the fruiting shoots a fluffy look."
       },
       "conservation": {
         "iucn": null,
@@ -1940,15 +1943,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -2152,12 +2152,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (caespitose)",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0113"
+        ],
+        "description": "A tufted sedge with sharply three-angled, rough-edged stems 30-130 cm tall (30-60 cm in Flora of China) and flat narrow leaves. The stem ends in 2-5 spikes: a club-shaped top spike with male flowers and lower, female spikes with reddish-brown scales.",
+        "identification": "Distinguished by glossy reddish-brown basal sheaths that become fibrous, sheathless leafy bracts, and greenish-yellow utricles with a slender, often curved beak."
       },
       "conservation": {
         "iucn": null,
@@ -2171,8 +2174,6 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
@@ -2180,8 +2181,7 @@
         "attributes.toxicity_safety",
         "conservation.iucn",
         "media",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -2243,12 +2243,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4700-4720 m (see SA-PLA-0021/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0114"
+        ],
+        "description": "A tufted sedge 20-70 cm tall with flat or folded, narrow leaves much shorter than the stems. The inflorescence has one to several brown male spikes above and several female spikes on slender stalks below, with dark reddish-brown scales.",
+        "identification": "Identified by its spindle-shaped, rough or hairy utricles tapering gradually into a beak, and dark chestnut to reddish-brown female glumes with pale margins.",
+        "flowering": "Jul-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -2262,16 +2266,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -2491,15 +2491,19 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "shrub or small tree",
         "distribution_shimshal": null,
         "traditional_uses": [
           "SA-PLA-0023/C3",
           "SA-PLA-0023/C4"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0115"
+        ],
+        "description": "A thorny, many-branched shrub or small tree, typically 1-15 m tall, with stout spines. The narrow, linear leaves are dark grey-green above and silvery beneath with tiny star-shaped scales. Male and female flowers are on separate plants, and female plants bear clusters of small orange to reddish berries.",
+        "identification": "Readily recognised by its spiny branches, narrow silvery-scaled leaves and dense clusters of orange berries along the twigs.",
+        "flowering": "Apr-May; fruit Sep-Oct (Flora of China)"
       },
       "conservation": {
         "iucn": "LC",
@@ -2516,15 +2520,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [
         "Local name 'Zakh' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal.",
@@ -2576,12 +2576,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0116"
+        ],
+        "description": "A milk-vetch 15-35 cm tall with several stems branching from the base, the whole plant covered in pressed-flat white hairs. Leaves have 6-10 pairs of small leaflets, and violet pea-flowers are crowded into short, rounded heads on long stalks.",
+        "identification": "Look for the white, medifixed (T-shaped) appressed hairs, a tubular calyx with black and white hairs, and violet flowers whose keel has a dark violet tip."
       },
       "conservation": {
         "iucn": null,
@@ -2595,8 +2598,6 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
@@ -2604,8 +2605,7 @@
         "attributes.toxicity_safety",
         "conservation.iucn",
         "media",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -2971,12 +2971,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial cushion-forming herb",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0117"
+        ],
+        "description": "A small, stemless locoweed only 2-7 cm tall forming hairy cushions from a branched base. The pinnate leaves have 11-19 tiny, densely silky leaflets, and short stalks carry 2-10 purple to bluish-purple pea-flowers, followed by small inflated hairy pods.",
+        "identification": "Distinguished by its tight cushion habit, very small densely white-haired leaflets, and few-flowered racemes on stalks about as long as the leaves.",
+        "flowering": "Jun-Jul; fruit Jul-Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -2990,17 +2994,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
         "media",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -3071,12 +3071,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial mat- or cushion-forming herb",
         "distribution_shimshal": "Specimen localities: Zardgarbin, near Shuwart (Shimshal Pamir); specimen elevations 3900-4770 m (see SA-PLA-0029/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0118"
+        ],
+        "description": "A stemless, silky-haired locoweed 6-15 cm tall forming mats or cushions. Its leaves have 11-21 narrow leaflets, and dense globe-shaped heads of bluish-purple flowers are held on stalks longer than the leaves.",
+        "identification": "Recognised by its globular, many-flowered racemes, a calyx with black and white appressed hairs, and pendulous, beaked pods 10-12 mm long.",
+        "flowering": "Jun-Jul; fruit Jul-Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -3092,15 +3096,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -3195,14 +3195,17 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley (see SA-PLA-0030/C2).",
         "traditional_uses": [
           "SA-PLA-0030/C3"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0119"
+        ],
+        "description": "A wild mint closely related to horse mint (Mentha longifolia), differing mainly in measurements. It is generally more slender, with narrow oblong-elliptic leaves that are often paler beneath and short-stalked.",
+        "identification": "Separated from Mentha longifolia by its more slender habit, distinctly petiolate leaves (petiole up to 8 mm), slimmer spikes with separated flower whorls, and small calyces of 1.5-2 mm."
       },
       "conservation": {
         "iucn": null,
@@ -3216,16 +3219,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [
         "Local name 'Gudunj' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -3458,14 +3458,18 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal, Shimshal valley (see SA-PLA-0032/C2).",
         "traditional_uses": [
           "SA-PLA-0032/C4"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0120"
+        ],
+        "description": "A bushy, hairless perennial 25-70 cm tall branching from the base, with leaves divided into narrow, linear segments. It bears white to yellowish-white five-petalled flowers about 2-2.5 cm across, followed by round, three-celled capsules containing many small dark-brown seeds.",
+        "identification": "Recognised by its deeply dissected fleshy leaves, white flowers with long narrow sepals, and globose capsules with a persistent style.",
+        "flowering": "May-Jun; fruit Jul-Nov (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -3480,15 +3484,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [
         "Local name 'Spandur' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal.",
@@ -3545,12 +3545,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0121"
+        ],
+        "description": "A small lousewort 5-10(-20) cm tall that turns black when dried, with a woolly, leafless-looking flowering stem and mostly basal, finely pinnately cut leaves. The short dense spike bears yellow flowers over 2 cm long whose upper lip (galea) is purple.",
+        "identification": "Distinguished by its yellow corolla with a contrasting purple, rounded galea, woolly bracts and a curved corolla tube.",
+        "flowering": "Jun-Sep; fruit Jul-Oct (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -3566,16 +3570,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -3689,14 +3689,17 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: west of Shachmirk Pass; specimen elevations 4200 m (see SA-PLA-0034/C2).",
         "traditional_uses": [
           "SA-PLA-0034/C3"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0122"
+        ],
+        "description": "A short, sturdy, hairless and somewhat bluish-grey corydalis 10-20 cm tall from a slender creeping rootstock. Its fleshy, kidney-shaped leaves are three- to five-lobed with rounded lobes, and it bears a dense short raceme of 20-25 large spurred flowers 15-25 mm long.",
+        "identification": "Recognised by the thick, fleshy, rounded-lobed leaves (some in a whorl beneath the flowers) and dense raceme of large flowers with leafy green bracts."
       },
       "conservation": {
         "iucn": null,
@@ -3710,16 +3713,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [
         "Local name 'Sackros' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal.",
@@ -3784,12 +3784,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial grass (densely tufted, dioecious)",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir), west of Shachmirk Pass; specimen elevations 4380-4650 m (see SA-PLA-0035/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0123"
+        ],
+        "description": "A densely tufted fescue 25-85 cm tall without rhizomes, with flat or loosely rolled ribbed leaves. It carries loose, purplish panicles 6-14 cm long; male and female flowers are on separate plants.",
+        "identification": "Notable for being dioecious, with glumes thin and transparent except along the vein, and blunt, awnless lemmas with broad membranous margins."
       },
       "conservation": {
         "iucn": "LC",
@@ -3805,15 +3808,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -3912,14 +3912,18 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "annual grass (cereal crop)",
         "distribution_shimshal": null,
         "traditional_uses": [
           "SA-PLA-0036/C3"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0124"
+        ],
+        "description": "Barley, a cultivated annual cereal grass 50-100 cm tall with broad leaves that have clasping ear-like auricles at their base. The dense spike carries three spikelets at each node, each usually with a long awn, ripening into the familiar barley grain.",
+        "identification": "Told apart from wheat by its long leaf auricles and its spikes with triplets of single-flowered spikelets at each node of the rachis.",
+        "flowering": "Jun-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -3934,16 +3938,12 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [
         "Local name 'York' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -4116,12 +4116,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial grass (densely tufted)",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir); specimen elevations 4420-4580 m (see SA-PLA-0038/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0125"
+        ],
+        "description": "A densely tufted feather grass 15-45 cm tall with fine, needle-like rolled leaves. Its loose, few-flowered panicle has long purple glumes and very long, feathery, twice-bent awns 6-9 cm long.",
+        "identification": "Identified by the deep purple spikelets, the panicle base enclosed in a purple upper leaf sheath, and awns that are plumose throughout their length.",
+        "flowering": "Jun-Oct (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -4135,16 +4139,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -4376,12 +4376,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (rosette)",
         "distribution_shimshal": null,
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0126"
+        ],
+        "description": "A small primrose with a rosette of oblong, spoon-shaped, finely toothed leaves 1.5-3.5 cm long, hairless or with a mealy coating. A slender stalk 2-15 cm tall bears a head of 3-15 lilac to purple flowers with a yellow throat.",
+        "identification": "Characterised by its small toothed spathulate leaves, notched (obcordate) corolla lobes, and a narrow tubular-bell-shaped calyx cleft to the middle."
       },
       "conservation": {
         "iucn": null,
@@ -4395,8 +4398,6 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
@@ -4404,8 +4405,7 @@
         "attributes.toxicity_safety",
         "conservation.iucn",
         "media",
-        "attributes.distribution_shimshal",
-        "attributes.life_form"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -4500,14 +4500,18 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "woody climber (vine)",
         "distribution_shimshal": "Specimen localities: Shimshal, Shimshal gorge; specimen elevations 2800-3500 m (see SA-PLA-0041/C2).",
         "traditional_uses": [
           "SA-PLA-0041/C3"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0127"
+        ],
+        "description": "A woody climbing vine with long slender branches and pinnate leaves made up of narrow, often lobed, bluish-green leaflets. It produces nodding, yellow (sometimes purplish-tinged) flowers with four sepals, followed by fluffy heads of seeds with long feathery tails.",
+        "identification": "Recognised by its climbing habit, glaucous narrow leaflets, yellowish four-sepalled flowers, and achenes with plumose styles up to 3 cm long.",
+        "flowering": "Jun-Aug; fruit Aug-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -4523,15 +4527,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [
         "Local name 'Chindrik' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -4595,12 +4595,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4820 m (see SA-PLA-0042/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0128"
+        ],
+        "description": "A small buttercup 15-20 cm tall with fibrous roots and numerous narrow, elliptic basal leaves that are entire or have a few teeth near the tip. Stems carry a few deeply divided leaves and solitary yellow flowers about 1-1.8 cm across.",
+        "identification": "Distinguished by its undivided, often glaucous basal leaves with few apical teeth and sepals and flower stalks bearing reddish-brown hairs.",
+        "flowering": "Jun-Jul (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -4614,16 +4618,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -5335,14 +5335,18 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4760 m (see SA-PLA-0048/C3).",
         "traditional_uses": [
           "SA-PLA-0048/C4"
         ],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0129"
+        ],
+        "description": "A perennial saxifrage 6.5-21 cm tall whose stems and leaf margins carry curly brown hairs. It has stalked, narrow elliptic to oblong basal leaves and smaller stem leaves, and bears one to four flowers at the top of the stem.",
+        "identification": "Recognised by its undivided, hairless-faced leaves fringed with brown crisped hairs and brown-hairy flower stalks and sepals; the sepals become spreading or reflexed after flowering.",
+        "flowering": "Jun-Sep (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": "LC",
@@ -5359,14 +5363,10 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
-        "attributes.toxicity_safety",
-        "attributes.life_form"
+        "attributes.toxicity_safety"
       ],
       "needs_local_confirmation": [
         "Local name 'Sitbark' (S-FLO-0002): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -5435,12 +5435,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial mat- or cushion-forming herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4750-4860 m (see SA-PLA-0049/C2).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0130"
+        ],
+        "description": "A densely tufted saxifrage, about 6 cm tall, whose much-branched creeping stems are covered in tiny, overlapping, opposite leaves, forming mats or cushions. Single pink to purple flowers sit at the tips of the short shoots.",
+        "identification": "Distinguished by its small, opposite, leathery leaves arranged in four rows, each with a single lime-secreting pit at the tip and a hairy margin, and solitary purple flowers.",
+        "flowering": "Jul-Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -5455,15 +5459,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -5792,12 +5792,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial bulbous herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley, Shujerab; specimen elevations 4000-4104 m (see SA-PLA-0052/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0131"
+        ],
+        "description": "A wild onion with clustered, slender bulbs wrapped in a red (rarely light brown) net-like tunic. The leaves are very narrow, round to angled in section, and a stalk 10-40 cm tall carries a dense, rounded head of pale red to dark purple flowers.",
+        "identification": "Distinguished by its reddish, reticulate bulb tunics, thread-like 4-5-angled leaves and stamens much longer than the tepals, the inner ones toothed on each side.",
+        "flowering": "Jun-Sep (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -5813,15 +5817,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -5870,12 +5870,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial or biennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal (see SA-PLA-0053/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0132"
+        ],
+        "description": "A hairless, branched herb up to about 70 cm tall with a spindle-shaped taproot and finely divided, feathery leaves. Small white or pinkish flowers are borne in umbels with very unequal rays, producing aromatic, ribbed, oblong fruits 3-5 mm long.",
+        "identification": "Recognised by its two- to three-times pinnate leaves with thread-like segments, umbels with few or no bracts, and strongly unequal fruit stalks bearing ridged brownish fruits.",
+        "flowering": "May-Jul; fruit Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -5890,15 +5894,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -5947,12 +5947,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley; specimen elevations 3500 m (see SA-PLA-0054/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0133"
+        ],
+        "description": "A hogweed 30-60 cm tall, covered in soft hairs, with mostly basal, long-stalked pinnate leaves whose leaflets are oval to almost round and toothed. Flowers are in large umbels with 10-25 rays, producing flattened, obovate white fruits 6-7 mm long.",
+        "identification": "Told apart by its simply pinnate, mostly basal leaves with rounded serrate leaflets and its pubescent ovary and fruits."
       },
       "conservation": {
         "iucn": null,
@@ -5966,16 +5969,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6265,12 +6265,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (rosette, nearly stemless)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4700 m (see SA-PLA-0058/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0134"
+        ],
+        "description": "A low, nearly stemless umbellifer 4-10 cm tall with a long, stout taproot and finely two- to three-times divided basal leaves with narrow segments. Small white flowers are borne in umbels surrounded by conspicuous leafy, pinnately divided bracts.",
+        "identification": "Characterised by its acaulescent rosette habit and leaf-like divided bracts and bractlets that are longer than the flowers; the small fruits are warty.",
+        "flowering": "Jul-Oct (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -6284,16 +6288,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6342,12 +6342,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial twining climber",
         "distribution_shimshal": "Specimen localities: Shimshal gorge; specimen elevations 2600 m (see SA-PLA-0059/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0135"
+        ],
+        "description": "A perennial twining vine with heart-shaped to arrow-shaped leaves 2-15 cm long. Small purplish or white flowers grow in stalked clusters from the leaf axils and are followed by long, slender, pointed seed pods 6-16 cm long.",
+        "identification": "Told apart by its twining habit, deeply cordate or auriculate leaves and a five-lobed corona with tailed lobes."
       },
       "conservation": {
         "iucn": "LC",
@@ -6365,14 +6368,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
-        "attributes.toxicity_safety",
-        "attributes.life_form"
+        "attributes.toxicity_safety"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6504,12 +6504,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal gorge; specimen elevations 2600 m (see SA-PLA-0061/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0136"
+        ],
+        "description": "An erect, perennial herb up to 120 cm tall with opposite, ovate to ovate-lanceolate leaves 6-10 cm long. Small white, yellow or greenish flowers are clustered in the leaf axils, followed by narrow spindle-shaped pods 5-7.5 cm long.",
+        "identification": "Recognised by its upright (not twining) stems, axillary clusters of 6-15 small pale flowers, and slender pointed follicles."
       },
       "conservation": {
         "iucn": null,
@@ -6525,15 +6528,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6595,12 +6595,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "subshrub",
         "distribution_shimshal": "Specimen localities: Shimshal gorge, Shimshal valley; specimen elevations 2600-4000 m (see SA-PLA-0062/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0137"
+        ],
+        "description": "A small woody-based subshrub 8-45 cm tall with greyish, pressed hairs and gland-dotted leaves that are deeply divided into narrow segments. The small yellow flower heads, 3-5 mm across, are crowded into flat-topped clusters at the ends of the shoots.",
+        "identification": "Distinguished by its straw-coloured old branches, grey-hairy palmately dissected leaves, and many tiny rayless yellow heads with glossy straw-coloured bracts.",
+        "flowering": "Jun-Oct (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -6614,16 +6618,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6672,12 +6672,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (woody-based, tufted)",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir), north side of Shimshal (Pamir) Pass, west of Shachmirk Pass; specimen elevations 4380-4650 m (see SA-PLA-0063/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0138"
+        ],
+        "description": "A low, densely grey-hairy perennial with tufted leafy stems up to 10-12 cm tall arising from a branched woody rootstock. The small leaves are twice palmately divided into narrow segments, and the rounded yellow flower heads, 8-10 mm across, are borne in terminal clusters.",
+        "identification": "Recognised by its dense grey pubescence, small palmately dissected leaves on long winged stalks, and subglobose yellow heads with light-brown scarious-margined bracts."
       },
       "conservation": {
         "iucn": null,
@@ -6691,16 +6694,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6749,12 +6749,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (woody rhizome, tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, Shujerab; specimen elevations 4000-4820 m (see SA-PLA-0064/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0139"
+        ],
+        "description": "A small, densely grey-white woolly alpine daisy up to 8-10 cm tall, with tufts of single-headed shoots arising from a creeping woody rhizome. The tiny wedge-shaped leaves are woolly on both sides and three-lobed or three-toothed at the tip.",
+        "identification": "Distinguished from related Allardia species by its dense white wool, small 3-lobed leaves and solitary heads with dark pink to red, notched rays around a yellow disc.",
+        "flowering": "Jul (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -6768,16 +6772,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -6864,12 +6864,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab); specimen elevations 4650 m (see SA-PLA-0065/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0140"
+        ],
+        "description": "A densely white-woolly perennial 10-15 cm tall with loosely tufted, leafy stems from a branched rhizome. The oblong leaves are finely divided twice into pinnate segments, and each stem ends in a single large flower head 3-6 cm across.",
+        "identification": "Told apart by its pinnately dissected, white-lanate leaves and large solitary heads with white or pale pink rays and broad dark-brown margins on the bracts.",
+        "flowering": "Aug-Sep (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -6883,16 +6887,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [
         "Local name 'Shardun-bet' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -6943,12 +6943,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial cushion-forming herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4860-5050 m (see SA-PLA-0066/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0141"
+        ],
+        "description": "A hairless alpine daisy up to 6 cm tall forming tufts of single-headed shoots from a woody, creeping, much-branched rhizome. Its small wedge-shaped leaves in dense rosettes are three- to five-lobed at the tip, and the heads are 2.5-3.5 cm across.",
+        "identification": "Distinguished from Allardia glabra and A. nivea by being entirely glabrous, with pink-white to purple-red rays, a yellow disc and broadly dark-brown-margined bracts.",
+        "flowering": "Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -6962,16 +6966,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -7020,12 +7020,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb or subshrub (woody-based)",
         "distribution_shimshal": "Specimen localities: Shimshal gorge, Shujerab; specimen elevations 2600-4000 m (see SA-PLA-0067/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0142"
+        ],
+        "description": "A pearly everlasting 18-55 cm tall, woody at the base and covered all over with soft white wool. Its stems are densely leafy with narrow, linear leaves, and the small whitish flower heads are packed into compact clusters at the top.",
+        "identification": "Recognised by its slender, wand-like woolly stems, linear woolly leaves and small heads with papery whitish bracts that are woolly and brownish toward the base.",
+        "flowering": "Jul-Oct (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -7039,16 +7043,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -7188,12 +7188,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "annual herb",
         "distribution_shimshal": "Specimen localities: Shujerab; specimen elevations 4000 m (see SA-PLA-0069/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0143"
+        ],
+        "description": "A small annual wormwood up to 20-30 cm tall, densely covered with whitish-grey hairs. The lower leaves are rounded in outline and finely dissected, and relatively large, nodding, hemispherical flower heads 6-10 mm across are spaced along simple racemes.",
+        "identification": "Notable for its annual habit together with comparatively large, nodding heads in a simple raceme and twice-dissected grey-hairy leaves."
       },
       "conservation": {
         "iucn": null,
@@ -7209,15 +7212,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -7343,12 +7343,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "subshrub (dwarf, aromatic)",
         "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab); specimen elevations 4080-4170 m (see SA-PLA-0071/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0144"
+        ],
+        "description": "A low, strongly aromatic shrublet 20-80 cm tall, woody at the base and covered in silky hairs, with many stiff, angled stems rising from a thick branched rootstock. Its small leaves are rounded to fan-shaped and divided palmately into narrow lobes; small nodding flower heads form an elongated panicle.",
+        "identification": "Distinguished by its silky, palmately twice-divided rounded leaves and small subglobose nodding heads arranged on one side of the branches.",
+        "flowering": "Jul-Oct (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -7362,16 +7366,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -7530,12 +7530,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (dioecious, creeping roots)",
         "distribution_shimshal": "Specimen localities: Shimshal; specimen elevations 3500 m (see SA-PLA-0073/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0145"
+        ],
+        "description": "A perennial thistle 30-160 cm tall that spreads by far-creeping roots producing new shoots. Its stems are unwinged and branched above, bearing numerous small flower heads in clusters; male and female flowers are on separate plants.",
+        "identification": "Recognised by its spreading root system, unwinged stems and relatively small heads of reddish-purple (rarely white) florets with spineless or weakly pointed bracts."
       },
       "conservation": {
         "iucn": null,
@@ -7550,15 +7553,12 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [
         "Local name 'Chishk' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -8001,12 +8001,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal gorge; specimen elevations 2600 m (see SA-PLA-0079/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0146"
+        ],
+        "description": "A perennial inula up to 35 cm tall with many long, thin, spreading branches crowded with small, thick, narrow leaves whose edges roll under. Yellow flower heads about 1.5 cm across sit singly at the ends of the twigs.",
+        "identification": "Recognised by its broom-like, densely leafy branches, tiny lanceolate leaves with white hairs and golden glands beneath, and solitary terminal heads.",
+        "flowering": "May-Aug; fruit Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -8022,15 +8026,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -8162,12 +8162,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "annual herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley; specimen elevations 895 m (see SA-PLA-0081/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0147"
+        ],
+        "description": "A slender, hairless annual wild lettuce about 40 cm tall, with a single stem often branched from the base. The lower leaves are deeply cut into rounded or fan-shaped lobes and clasp the stem with arrow-shaped bases; small heads of about 15 florets are carried on thread-like stalks.",
+        "identification": "Distinguished by its pinnately lobed leaves with stem-clasping auricles and loose clusters of narrow cylindrical heads on hair-fine peduncles.",
+        "flowering": "Jun (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -8181,16 +8185,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -8239,12 +8239,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (spreading by root shoots)",
         "distribution_shimshal": "Specimen localities: Shimshal; specimen elevations 3800 m (see SA-PLA-0082/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0148"
+        ],
+        "description": "A hairless perennial wild lettuce 15-60 cm tall that spreads by shoots from its roots. Its stiff, grey-green to bluish leaves are mostly near the base and are pinnately lobed or coarsely toothed, and many flower heads of about 20 florets are carried in an almost leafless branched inflorescence.",
+        "identification": "Told apart by its glaucous, rigid, pinnatifid leaves, creeping root system and numerous heads in a loose, nearly leafless panicle.",
+        "flowering": "Jun-Sep (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -8259,15 +8263,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -8411,12 +8411,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb or shrublet (rhizomatous, tufted)",
         "distribution_shimshal": "Specimen localities: Zardgarbin, near Shuwart (Shimshal Pamir), west of Shachmirk Pass; specimen elevations 3940-4560 m (see SA-PLA-0084/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0149"
+        ],
+        "description": "A tufted, greyish, cobwebby-hairy perennial 10-35 cm tall arising from a woody rootstock or rhizome. Basal leaves are oblong and finely divided twice into narrow segments, while the upper leaves are much reduced; stems usually end in a single daisy-like head 2-3.5 cm across.",
+        "identification": "Characterised by grey-woolly, bipinnately dissected basal leaves, solitary radiate heads, and bracts with broad dark-brown papery margins.",
+        "flowering": "Jun-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -8430,16 +8434,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -8565,12 +8565,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial rosette herb",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir); specimen elevations 4780 m (see SA-PLA-0086/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0150"
+        ],
+        "description": "A small, short-stemmed saw-wort only 2-6(-10) cm tall growing from a slender branched base covered with old leaf stalks. Its narrow leaves are densely white-woolly beneath, and 3-15 flower heads are packed into a rounded cluster 1.5-4 cm across.",
+        "identification": "Recognised by its dwarf habit, white-lanate rosette leaves with crenate or entire margins, and papery bracts tipped purple or blackish.",
+        "flowering": "Jul-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -8586,15 +8590,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -8797,12 +8797,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (woody-based)",
         "distribution_shimshal": "Specimen localities: Shimshal valley; specimen elevations 2936 m (see SA-PLA-0089/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0151"
+        ],
+        "description": "A perennial wormwood, woody at the base, with several erect stems 15-35 cm tall that are covered at first in cobwebby hairs. The greyish-white leaves are finely divided twice into narrow segments, and tiny rusty-brown flower heads are grouped in small balls along narrow spikes.",
+        "identification": "Distinguished by its grey-white arachnoid foliage, auriculate stem-leaf bases and small sessile rusty-brown heads in globose clusters of 3-10."
       },
       "conservation": {
         "iucn": null,
@@ -8816,16 +8819,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -8874,12 +8874,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "subshrub (dwarf)",
         "distribution_shimshal": "Specimen localities: Shimshal gorge; specimen elevations 2600 m (see SA-PLA-0090/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0152"
+        ],
+        "description": "A small woody-based shrublet 15-25(-30) cm tall with hairy stems and hairless leaves 1-2 cm long that are pinnately cut, often into five lobes. Each stem bears a single small bell-shaped to hemispherical flower head 4-6 mm across with ray florets.",
+        "identification": "Recognised by its small, glabrous, usually five-lobed leaves with a three-toothed tip and solitary small radiate heads on short stalks."
       },
       "conservation": {
         "iucn": null,
@@ -8893,16 +8896,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -9105,12 +9105,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial rosette herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4820 m (see SA-PLA-0093/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0153"
+        ],
+        "description": "A small dandelion 6-13(-20) cm tall whose base is covered in whitish to brownish cobwebby hairs. Leaves are oblanceolate and usually lobed with a broad rounded end lobe, and the flowering stalks carry single heads 2.5-3.5 cm wide.",
+        "identification": "Distinguished by the woolly arachnoid leaf bases and scapes, unwinged green petioles and a broad, rounded terminal leaf lobe."
       },
       "conservation": {
         "iucn": null,
@@ -9124,16 +9127,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -9336,12 +9336,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial rosette herb",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir); specimen elevations 4500-4560 m (see SA-PLA-0096/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0154"
+        ],
+        "description": "A dwarf dandelion 5-10 cm tall with narrow, linear to linear-oblanceolate leaves that are almost entire or have small, remote teeth. The heads are small, 1.5-2 cm across, on scapes about equal to the leaves.",
+        "identification": "Told apart by its very narrow, scarcely lobed leaves with pinkish or green narrowly winged petioles and small heads with broad outer bracts."
       },
       "conservation": {
         "iucn": null,
@@ -9355,16 +9358,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -9523,12 +9523,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Zardgarbin, west of Shachmirk Pass; specimen elevations 3300-4030 m (see SA-PLA-0098/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0155"
+        ],
+        "description": "An erect, bristly-hairy perennial whose thick roots contain a purple dye. Stems up to 40 cm tall arise among old leaf bases, and narrow lanceolate leaves are covered in stiff hairs. Flowers, dark purple or sometimes yellowish, are crowded into a rounded head.",
+        "identification": "Recognised by its purple-staining roots, long linear basal leaves with sheathing bases, and densely yellowish-white hairy calyx lobes that lengthen greatly in fruit.",
+        "flowering": "Jun-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -9544,15 +9548,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [
         "Local name 'Pushk' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -9616,12 +9616,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial (sometimes annual or biennial) herb",
         "distribution_shimshal": "Specimen localities: Shimshal gorge; specimen elevations 2900 m (see SA-PLA-0099/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0156"
+        ],
+        "description": "A bristly, grey-green herb 10-30 cm tall whose roots exude a dark purple dye. The narrow, blunt leaves are densely covered with stiff white hairs, and yellow to orange tubular flowers, often with purple spots on the lobes, are arranged along one side of coiled terminal clusters.",
+        "identification": "Distinguished from Arnebia euchroma by its yellow (not dark purple) corollas, frequently marked with purple spots on the lobes.",
+        "flowering": "Jun-Oct (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -9635,16 +9639,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -9731,12 +9731,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal valley (see SA-PLA-0100/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0157"
+        ],
+        "description": "A perennial forget-me-not relative 15-40 cm tall, often woody at the base, with stems and leaves densely covered in silky, pressed white hairs. The narrow leaves are mostly basal, and many small light-blue flowers with a yellow or orange throat are carried in forked clusters that lengthen after flowering.",
+        "identification": "Recognised by its silvery-sericeous foliage, light-blue rotate corollas with yellow throat scales and nutlets with toothed, hooked-tipped marginal appendages.",
+        "flowering": "Jun-Jul (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -9752,15 +9756,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [
         "Local name 'Khak Woosh' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -9811,12 +9811,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shujerab; specimen elevations 4000 m (see SA-PLA-0101/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0158"
+        ],
+        "description": "A tufted perennial 10-30 cm tall with erect to sprawling stems sparsely covered in pressed white hairs. Basal leaves are stalked and ovate-lanceolate, and forked terminal clusters bear 10-15 small light-blue flowers.",
+        "identification": "Distinguished from Eritrichium canum by its sparser pubescence, shorter tufted stems and trapeziform throat appendages bearing a papillate swelling inside.",
+        "flowering": "Jun-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -9830,16 +9834,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -9888,12 +9888,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4700-4820 m (see SA-PLA-0102/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0159"
+        ],
+        "description": "A small, somewhat fleshy perennial crucifer 2-11 cm tall, branched from the base, with a rosette of spoon-shaped to oblong leaves. Lax racemes of 5-12 tiny white, pinkish or pale lilac flowers develop along the stems, often from the axils of upper leaves.",
+        "identification": "Recognised by its tiny stature, entire subfleshy glabrous leaves with persistent broadened petiole bases, and leafy-bracteate racemes.",
+        "flowering": "May-Aug; fruit Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -9907,16 +9911,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -10048,12 +10048,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (caespitose)",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir); specimen elevations 4750 m (see SA-PLA-0104/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0160"
+        ],
+        "description": "A small tufted crucifer 2-12 cm tall with a rosette of narrow, entire, slightly fleshy leaves. Leafless stalks carry a dense, head-like cluster of 10-20 tiny pink, lilac or white flowers that stays compact in fruit.",
+        "identification": "Told apart by its capitate racemes that do not elongate in fruit and short ellipsoid pods 4-7 mm long.",
+        "flowering": "Jun-Jul; fruit Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -10067,16 +10071,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -10125,12 +10125,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (caespitose)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4700 m (see SA-PLA-0105/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0161"
+        ],
+        "description": "A low tufted crucifer 3-8 cm tall, much branched from the base, with a dense rosette of narrow linear-oblong leaves. Leafless stalks carry compact heads of 15-25 tiny white or pinkish flowers.",
+        "identification": "Similar to Braya rosea but with narrower leaves (1-2 mm wide), smaller flowers about 2 mm across, and shorter pods 3.5-4.5 mm long."
       },
       "conservation": {
         "iucn": null,
@@ -10144,16 +10147,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -10240,12 +10240,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (caespitose)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4650-5100 m (see SA-PLA-0106/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0162"
+        ],
+        "description": "A small tufted whitlow-grass 2-8(-10) cm tall with a rootstock covered in old leaf bases and rosettes of narrow, often hairy leaves. Short stalks carry compact clusters of 4-15 tiny white flowers, followed by small flattened pods.",
+        "identification": "Recognised by its white flowers, mostly simple or forked hairs on narrow rosette leaves, and short ovate pods 3-5 mm long.",
+        "flowering": "Jun-Aug; fruit Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -10259,16 +10263,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [
         "Local name 'Rukhon-spreg' (S-FLO-0003): confirm language (Wakhi?), spelling and that it refers to this species in Shimshal."
@@ -10397,12 +10397,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (caespitose)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4760-4860 m (see SA-PLA-0108/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0163"
+        ],
+        "description": "A tufted alpine whitlow-grass with rosettes of variable, usually lanceolate to obovate leaves fringed with simple or forked hairs. Leafless stalks 3-10 cm tall bear clusters of 5-15 yellow to yellowish-white flowers about 4 mm across.",
+        "identification": "Distinguished from white-flowered Draba species by its yellow flowers and broad, flattened, somewhat inflated ovoid pods.",
+        "flowering": "Jun-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -10416,16 +10420,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -10557,12 +10557,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (densely caespitose)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, Shimshal valley, Zardgarbin, near Shuwart (Shimshal Pamir); specimen elevations 3940-4700 m (see SA-PLA-0110/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0164"
+        ],
+        "description": "A densely tufted cushion-forming crucifer 5-10(-15) cm tall with a branched base covered in old leaf stalks. Its spoon-shaped leaves form rosettes, and large flowers with petals 1.3-2.6 cm long arise singly on long stalks from the centre of each rosette.",
+        "identification": "Recognised by its solitary, comparatively large flowers on long glabrous pedicels arising directly from the leaf rosettes."
       },
       "conservation": {
         "iucn": null,
@@ -10576,16 +10579,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -10716,12 +10716,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4760-4860 m (see SA-PLA-0112/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0165"
+        ],
+        "description": "A small tufted mouse-ear chickweed 5-15 cm tall with ascending stems that become densely glandular-hairy upwards. The small oblong to lanceolate leaves are hairy, and stems end in 1-3 white flowers with notched petals longer than the sepals.",
+        "identification": "Told apart by its glandular-pilose stalks and sepals with broad papery margins, petals 1.3-1.5 times the sepals, and a cylindrical capsule about twice as long as the calyx.",
+        "flowering": "Jul-Aug; fruit Aug-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -10735,16 +10739,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -10956,12 +10956,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4770-4790 m (see SA-PLA-0115/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0166"
+        ],
+        "description": "A perennial campion 6-20 cm tall from a stout multi-headed root, with downy stems that are glandular-hairy above. It usually bears a single nodding flower with an inflated, bell-to-globe-shaped calyx marked by dark violet veins.",
+        "identification": "Distinguished by its nodding solitary flower, inflated hairy calyx with dark violet veins, and petals that are hidden in or only slightly exserted from the calyx.",
+        "flowering": "Jun-Jul; fruit Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -10975,16 +10979,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11046,12 +11046,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (caespitose, woody-based)",
         "distribution_shimshal": "Specimen localities: west of Shachmirk Pass; specimen elevations 4030 m (see SA-PLA-0116/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0167"
+        ],
+        "description": "A tufted perennial campion 10-30 cm tall with a woody base and glandular-hairy stems. Leaves are narrow and linear, and stems carry 1-3 flowers with a long, narrow, club-shaped calyx 2-2.7 cm long and white or pale pink, divided petals.",
+        "identification": "Recognised by its long narrow calyx with purple veins that join at the top, glandular hairs throughout and a long glabrous carpophore.",
+        "flowering": "Jul; fruit Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -11065,16 +11069,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11482,12 +11482,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "annual herb",
         "distribution_shimshal": "Specimen localities: west of Shachmirk Pass; specimen elevations 3800 m (see SA-PLA-0120/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0168"
+        ],
+        "description": "A branched annual bugseed up to 20 cm tall with scattered hairs and narrow, pointed leaves that gradually merge into bracts. The slender, loose flower spikes produce flattened oval fruits 3-4 mm long with narrow yellowish wings.",
+        "identification": "Distinguished by its rufous-brown, star-haired fruits with very narrow (1/10-1/5 kernel width) entire to slightly toothed wings."
       },
       "conservation": {
         "iucn": null,
@@ -11501,16 +11504,13 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11559,12 +11559,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (twining or trailing)",
         "distribution_shimshal": "Specimen localities: Shimshal; specimen elevations 3600 m (see SA-PLA-0121/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0169"
+        ],
+        "description": "A trailing or twining bindweed with stems up to about 1 m long, spreading from woody rhizomes. Leaves are arrow- or halberd-shaped, and funnel-shaped white or pale pink flowers, often with darker bands, arise one to three together from the leaf axils.",
+        "identification": "Recognised by its sagittate to hastate leaves, small bracteoles well below the flower and broadly funnelform corollas 1.5-2.6 cm long.",
+        "flowering": "Jun-Aug; fruit Jun-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -11579,15 +11583,11 @@
       "missing": [
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11636,12 +11636,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (dioecious, woody caudex)",
         "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab), Zardgarbin, west of Shachmirk Pass; specimen elevations 3900-4380 m (see SA-PLA-0122/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0170"
+        ],
+        "description": "A roseroot with a thick woody root and base topped by small scale-like leaves and persistent old flowering stems. Numerous ascending stems 10-30 cm tall bear narrow, linear leaves and end in a compact cluster of small yellowish-green unisexual flowers.",
+        "identification": "Told apart by its linear to lanceolate entire stem leaves and compact corymbs of yellowish-green, 5(-6)-parted flowers.",
+        "flowering": "Jun-Jul; fruit Jun-Aug (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -11655,16 +11659,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11713,12 +11713,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial herb (dioecious, woody caudex)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4720-4880 m (see SA-PLA-0123/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0171"
+        ],
+        "description": "A dioecious roseroot with a thick woody root and branched rootstock bearing scale leaves and persistent old flower stems. Many erect stems 8-24 cm tall carry small elliptic, coarsely toothed leaves and end in dense, head-like clusters of small four-parted yellow flowers with red sepals.",
+        "identification": "Distinguished from Rhodiola pamiroalaica by its coarsely toothed elliptic leaves and four-merous yellow flowers with red sepals.",
+        "flowering": "Jun-Aug; fruit Jul-Sep (Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -11732,16 +11736,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11790,12 +11790,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "tree or shrub (dioecious conifer)",
         "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab); specimen elevations 3950-4080 m (see SA-PLA-0124/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0172"
+        ],
+        "description": "A juniper growing as a tree or occasionally a shrub, usually with male and female cones on separate plants. Adult branchlets carry tiny, closely pressed scale leaves, while young plants have short needle-like leaves. The berry-like seed cones are light brown to bluish-black and waxy when ripe.",
+        "identification": "Recognised by its stout, spreading, terete branchlets with appressed rhombic scale leaves bearing a central gland, and 2-3-seeded cones often widest near the top."
       },
       "conservation": {
         "iucn": "LC",
@@ -11813,14 +11816,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
-        "attributes.toxicity_safety",
-        "attributes.life_form"
+        "attributes.toxicity_safety"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -11960,12 +11960,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (tufted, stoloniferous)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4800-4880 m (see SA-PLA-0126/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0173"
+        ],
+        "description": "A very small tufted sedge only 3-10 cm tall with a short rhizome sending out underground runners. The thread-like, folded leaves are about 0.5 mm wide, and the stem ends in 1-3 small ovoid spikes with yellowish scales.",
+        "identification": "Recognised by its dwarf size, hair-fine curved leaves and few small sessile spikes, at least one with male flowers above female ones."
       },
       "conservation": {
         "iucn": "LC",
@@ -11981,15 +11984,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -12309,12 +12309,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (tufted)",
         "distribution_shimshal": "Specimen localities: near Shuwart (Shimshal Pamir), north side of Shimshal (Pamir) Pass; specimen elevations 4560-4720 m (see SA-PLA-0130/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0174"
+        ],
+        "description": "A tufted sedge 25-70 cm tall whose base is clothed in brown sheaths that break down into fibres. It has narrow grey-green leaves and an inflorescence of male spikes above several cylindrical female spikes with dark brown to dark purple-red scales.",
+        "identification": "Distinguished by its dark purplish-brown female glumes with narrow pale margins and utricles that are dark brown above and pale below.",
+        "flowering": "Jul-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -12330,15 +12334,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -12470,12 +12470,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (rhizomatous)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area; specimen elevations 4810-4820 m (see SA-PLA-0132/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0175"
+        ],
+        "description": "A sedge 8-60 cm tall from a thick creeping rhizome, with stiff, flat, grey-green leaves. Its 3-7 spikes are crowded into a head-like inflorescence, the top spike usually male, and the female spikes have dark scales and utricles that are dark purple at the top.",
+        "identification": "Recognised by its compact, capitate cluster of dark spikes, sheathless bristle-like lowest bract and rust-brown female glumes longer than the utricles.",
+        "flowering": "Jun-Aug (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -12489,16 +12493,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -12629,12 +12629,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (caespitose)",
         "distribution_shimshal": "Specimen localities: Zardgarbin, west of Shachmirk Pass; specimen elevations 3900-4230 m (see SA-PLA-0134/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0176"
+        ],
+        "description": "A tufted sedge 20-80 cm tall with a woody rhizome and reddish- to dark-brown basal sheaths that split into fibres. It has narrow, stiff, rolled grey-green leaves, slender male spikes above and remote, stalked, cylindrical female spikes below.",
+        "identification": "Distinguished by its fibrous basal sheaths, involute grey-green leaves, several linear male spikes and chestnut female glumes with broad white margins.",
+        "flowering": "Jul (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": null,
@@ -12648,16 +12652,12 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -12706,12 +12706,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "perennial sedge (rhizomatous)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, near Shuwart (Shimshal Pamir); specimen elevations 4550-4820 m (see SA-PLA-0135/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0177"
+        ],
+        "description": "A low sedge 3-10 cm tall spreading by long, slender creeping rhizomes, with stiff, narrow leaves. The small spikes, each with male flowers at the top, are crowded into a compact rounded head 6-12 mm long.",
+        "identification": "Recognised by its creeping habit, tiny globose head of 3-5 sessile androgynous spikes and chestnut-brown glumes; it has two stigmas.",
+        "flowering": "Apr-Jul (flowering and fruiting, Flora of China)"
       },
       "conservation": {
         "iucn": "LC",
@@ -12727,15 +12731,11 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
-        "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
