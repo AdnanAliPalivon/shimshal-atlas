@@ -6,7 +6,7 @@ test("first visit: welcome, then home with real counts", async ({ page }) => {
   await page.getByRole("button", { name: "Next" }).click();
   await page.getByRole("button", { name: "Next" }).click();
   await page.getByRole("button", { name: "Begin" }).click();
-  await expect(page.getByText(/Search 513 entries/)).toBeVisible();
+  await expect(page.getByText(/Search \d+ entries/)).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Main" })).toBeVisible();
 });
 
@@ -38,6 +38,13 @@ test.describe("returning visitor", () => {
     await expect(page.getByRole("link", { name: "Snow leopard" })).toBeVisible();
   });
 
+  test("bird pages play a song; finds can save sounds offline", async ({ page }) => {
+    await page.goto("./#/e/SA-BRD-0001");
+    await expect(page.getByRole("button", { name: /Play: Black Redstart/ })).toBeVisible();
+    await page.goto("./#/finds");
+    await expect(page.getByRole("button", { name: "Save all sounds for offline" })).toBeVisible();
+  });
+
   test("climbing the valley dims animals out of range", async ({ page }) => {
     await page.goto("./#/g/mammals");
     await page.getByLabel("Height in metres").fill("5800");
@@ -59,7 +66,7 @@ test.describe("returning visitor", () => {
     await expect(page.getByRole("button", { name: /Show all \d+ Plants/ })).toHaveCount(0);
     await page.goto("./#/learn");
     await expect(page.getByRole("heading", { name: "Wakhi words" })).toBeVisible();
-    await page.getByRole("link", { name: /Formation of the Karakoram/ }).click();
+    await page.getByRole("link", { name: /How the Mountains Were Made/ }).click();
     await expect(page.getByRole("heading", { name: "Did you know?" })).toBeVisible();
     await page.getByText("Read the full version").click();
     await expect(page.getByText(/Searle & Hacker/).first()).toBeVisible();

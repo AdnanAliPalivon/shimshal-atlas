@@ -44,7 +44,7 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): State<T> {
 export const useIndex = () => useAsync(loadIndex, []);
 export const useMedia = () => useAsync(loadMedia, []);
 export const useSources = () => useAsync(loadSources, []);
-export const loadSounds = () => load<Record<string, Sound[]>>("data/audio.json");
+export const loadSounds = () => load<Record<string, Sound[]>>("audio.json");
 export const useSounds = () => useAsync(loadSounds, []);
 export const soundUrl = (id: string) => `./audio/${id}.m4a`;
 
