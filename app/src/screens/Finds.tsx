@@ -1,6 +1,6 @@
 import { MapCredits } from "@/screens/SatMap";
 import { useRef, useState } from "react";
-import { savePicturesOffline, useIndex, useMedia, useSources } from "@/lib/data";
+import { savePicturesOffline, saveSoundsOffline, useIndex, useMedia, useSounds, useSources } from "@/lib/data";
 import { href } from "@/lib/router";
 import { clearAll, exportBackup, importBackup, update, usePersonal } from "@/lib/store";
 import { BackButton, Failed, Loading, Section, Trust, groupVar, upAt } from "@/ui/parts";
@@ -11,6 +11,9 @@ export function Finds() {
   const file = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState("");
   const [pics, setPics] = useState<string | null>(null);
+  const [snds, setSnds] = useState<string | null>(null);
+  const snd = useSounds();
+  const soundCount = snd.data ? Object.values(snd.data).flat().length : 0;
   if (idx.error || med.error) return <Failed error={(idx.error || med.error)!} />;
   if (!idx.data || !med.data) return <Loading />;
   const byId = Object.fromEntries(idx.data.entries.map((e) => [e.id, e]));
@@ -87,6 +90,16 @@ export function Finds() {
             const ok = await savePicturesOffline((d, n) => setPics(`${Math.round((d / n) * 100)}%`));
             setPics(ok ? "done" : null);
           }}>{pics === null ? "Save all pictures for offline" : pics === "done" ? "All pictures saved" : `Saving… ${pics}`}</button>
+          {soundCount > 0 && (
+            <>
+              <p className="small soft" style={{ lineHeight: 1.5, marginTop: 16 }}>Bird songs and animal calls play when you are online. Save all {soundCount} sounds to hear them anywhere (about {Math.max(1, Math.round(soundCount * 0.15))} MB).</p>
+              <button className="secondary" style={{ marginTop: 10 }} disabled={snds !== null && snds !== "done"} onClick={async () => {
+                setSnds("0%");
+                const ok = await saveSoundsOffline((d, n) => setSnds(`${Math.round((d / n) * 100)}%`));
+                setSnds(ok ? "done" : null);
+              }}>{snds === null ? "Save all sounds for offline" : snds === "done" ? "All sounds saved" : `Saving… ${snds}`}</button>
+            </>
+          )}
           <hr className="hair" style={{ margin: "18px 0" }} />
           <div role="radiogroup" aria-label="Appearance" className="chips">
             {([[null, "Match phone"], [false, "Light"], [true, "Dark"]] as const).map(([v, l]) => (
@@ -137,10 +150,16 @@ export function About() {
           {[1, 2, 3, 4, 5].map((L) => <div key={L} style={{ marginTop: L > 1 ? 10 : 0 }}><Trust level={L as 1} /><p className="small soft" style={{ marginTop: 2 }}>Level {L}. {["", "Documented in literature or an authoritative survey specific to Shimshal.", "Seen locally, with a photo, specimen or reliable identification.", "Reported by the community, not independently checked.", "Recorded nearby and plausible here, not confirmed.", "Too little evidence, or uncertain identity or place."][L]}</p></div>)}
         </Section>
         <Section kicker="Pictures and sources">
-          <p className="small" style={{ lineHeight: 1.55 }}>{photos.length} pictures from Wikimedia Commons, each used under its own open licence or in the public domain and credited on its page. {photos.filter((m) => m.inShimshal).length} were taken in Shimshal; the rest show what a species looks like elsewhere. {Object.keys(src.data).length} source records support the catalogue. No picture is AI-generated.</p>
+          <p className="small" style={{ lineHeight: 1.55 }}>{photos.length} pictures, each used under its own open licence or in the public domain, credited under Sources & credits on its page and listed below. {photos.filter((m) => m.inShimshal).length} were taken in Shimshal; the rest show what a species looks like elsewhere. {Object.keys(src.data).length} source records support the catalogue. No picture is AI-generated.</p>
           <p className="small soft" style={{ lineHeight: 1.55, marginTop: 8 }}>Fonts: Fraunces and Figtree (SIL Open Font License).</p>
           <h3 className="lab soft" style={{ marginTop: 14 }}>Map</h3>
           <MapCredits />
+          <details style={{ marginTop: 14 }}>
+            <summary className="link" style={{ fontSize: 14 }}>Every picture's credit ({photos.length})</summary>
+            <ol className="ref" style={{ paddingLeft: 18, lineHeight: 1.5 }}>
+              {photos.map((m) => <li key={m.id} style={{ marginTop: 4 }}><a className="link" href={m.sourceUrl} target="_blank" rel="noopener noreferrer">{m.attribution}</a></li>)}
+            </ol>
+          </details>
         </Section>
         <Section kicker="Privacy">
           <p className="small" style={{ lineHeight: 1.55 }}>No accounts, no tracking, no ads. Your stamps and saved pages are kept only in this browser. Exact locations of threatened wildlife are never shown.</p>

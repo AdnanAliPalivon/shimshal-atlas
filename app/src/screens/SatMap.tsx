@@ -73,9 +73,8 @@ export function SatMap() {
 
   useEffect(() => {
     if (!data.data || !idx.data || !terr.data || !box.current || map.current) return;
-    const m = L.map(box.current, { zoomSnap: 0.25, zoomControl: false, attributionControl: true, maxZoom: MAX_ZOOM, minZoom: 8 });
+    const m = L.map(box.current, { zoomSnap: 0.25, zoomControl: false, attributionControl: false, maxZoom: MAX_ZOOM, minZoom: 8 });
     map.current = m;
-    m.attributionControl.setPrefix(false);
     const tb = L.latLngBounds(terr.data.bounds);
     bases.current = {
       sat: L.tileLayer(TILE_URL, { maxZoom: MAX_ZOOM, maxNativeZoom: MAX_ZOOM, attribution: TILE_ATTR, crossOrigin: true }),
@@ -83,7 +82,6 @@ export function SatMap() {
       rel: L.imageOverlay("./map/relief.webp", tb, { attribution: terr.data.attribution, alt: "" }),
     };
     bases.current.sat.addTo(m);
-    m.attributionControl.addAttribution('Outlines: HydroSHEDS, RGI 7.0, © OpenStreetMap contributors, GEM · <a href="#/about">Credits</a>');
 
     const pts = data.data.points;
     for (const l of LAYERS) {
@@ -162,6 +160,7 @@ export function SatMap() {
   // On a phone, press and hold to stop the map moving, then slide to read the pins; lift on one to open it.
   const [tip, setTip] = useState<{ x: number; y: number; items: { n: string; c: string }[] } | null>(null);
   const [scrubbing, setScrubbing] = useState(false);
+  const [credits, setCredits] = useState(false);
   const ready = !!(data.data && idx.data && terr.data);
   useEffect(() => {
     const el = box.current;
@@ -246,7 +245,7 @@ export function SatMap() {
     <div className="mapscreen">
       <header className="mapscreen-head">
         <BackButton to={href.home} />
-        <div style={{ flex: 1 }}><div className="lab soft">Shimshal</div><h1 className="d" style={{ fontSize: 30, lineHeight: 1, marginTop: 3 }}>Map</h1></div>
+        <h1 className="d" style={{ flex: 1, fontSize: 28, lineHeight: 1 }}>Map</h1>
         <button className={`layersbtn tap${drawer ? " open" : ""}`} aria-expanded={drawer} aria-controls="layers" onClick={() => setDrawer(!drawer)}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z M3 13l9 5 9-5" /></svg>
           Layers
@@ -267,6 +266,13 @@ export function SatMap() {
           </div>
         )}
         {!pick && !tip && <div className="glass scrubhint" aria-hidden="true">Hold and slide to read the pins</div>}
+        <button className="glass mapinfo" aria-label="Map credits" aria-expanded={credits} onClick={() => setCredits(!credits)}>i</button>
+        {credits && (
+          <div className="glass layerdrawer" style={{ top: "auto", bottom: 46, padding: "10px 14px 12px" }} role="dialog" aria-label="Map credits">
+            <div className="lab soft">Map credits</div>
+            <MapCredits />
+          </div>
+        )}
         <div className="seg glass" role="radiogroup" aria-label="Map view">
           {VIEWS.map(([k, label]) => <button key={k} role="radio" aria-checked={view === k} onClick={() => setView(k)}>{label}</button>)}
         </div>
@@ -292,7 +298,7 @@ export function SatMap() {
 
       <div className="mapcard-below">
         {pick ? <PlaceCard key={JSON.stringify(pick.kind === "entry" ? pick.name : pick)} pick={pick} count={inShimshal} index={idx.data.entries} onClose={() => setPick(null)} />
-          : <p className="ref" style={{ margin: "4px 6px 0" }}>Tap a pin or an outline. A dashed ring means the sources give the position only roughly.</p>}
+          : <p className="ref" style={{ margin: "2px 6px 0" }}>Tap a pin. A dashed ring means the place is known only roughly.</p>}
       </div>
     </div>
   );
@@ -314,7 +320,7 @@ function PlaceCard({ pick, count, index, onClose }: { pick: Pick; count: number;
     return (
       <a className="card tap placecard" href={href.zone("all")} aria-label={`Shimshal: see ${count} entries`}>
         <span className="placecard-img zoneimg" aria-hidden="true" />
-        <span className="placecard-txt"><span className="lab soft">The valley</span><span className="d placecard-name">Shimshal</span><span className="ref">Outline: {pick.source}</span></span>
+        <span className="placecard-txt"><span className="lab soft">The valley</span><span className="d placecard-name">Shimshal</span><span className="ref">The whole valley</span></span>
         <span className="placecard-go">See {count}</span>
       </a>
     );
@@ -327,7 +333,7 @@ function PlaceCard({ pick, count, index, onClose }: { pick: Pick; count: number;
       <span className="placecard-txt">
         <span className="lab soft">{e ? kindLabel(e.c) : pick.layer}</span>
         <span className="d placecard-name">{name}</span>
-        {e ? <Trust level={e.L} small /> : pick.source ? <span className="ref">From {pick.source}</span> : null}
+        {e ? <Trust level={e.L} small /> : null}
       </span>
     </>
   );

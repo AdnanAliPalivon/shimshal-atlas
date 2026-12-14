@@ -1,18 +1,17 @@
-import { useState } from "react";
 import { dayPick, useIndex, useMedia, useTopics } from "@/lib/data";
 import { href } from "@/lib/router";
 import { today, update, usePersonal } from "@/lib/store";
 import type { GroupKey, IndexEntry, Media } from "@/lib/types";
 import { PLACE_SETS } from "@/lib/placeSets";
 import { t } from "@/strings/en";
-import { E, Failed, Icon, Loading, Photo, Ring, Thumb, credit, groupVar, upAt } from "@/ui/parts";
+import { E, Failed, Icon, Loading, Photo, Ring, Thumb, groupVar, upAt } from "@/ui/parts";
 
 type Mood = "one" | "five" | "wander";
 
 export function Home({ away }: { away: number | null }) {
   const idx = useIndex(), med = useMedia(), top = useTopics();
   const p = usePersonal();
-  const [mood, setMood] = useState<Mood>("one");
+  const mood: Mood = "one"; // the daily guess
   if (idx.error || med.error) return <Failed error={(idx.error || med.error)!} />;
   if (!idx.data || !med.data) return <Loading />;
   const { stats, groups, entries } = idx.data;
@@ -44,7 +43,6 @@ export function Home({ away }: { away: number | null }) {
         <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.42) 0%,rgba(8,12,12,0) 36%,rgba(8,12,12,0) 60%,var(--bg) 100%)" }} />
         <span className="grain" />
         <Greeting hour={now.getHours()} />
-        {hero && <span style={{ position: "absolute", right: 16, top: "calc(28px + var(--safe-top))", fontSize: 10, color: "#fff", opacity: 0.75 }}>{credit(hero)}</span>}
       </div>
 
       <div className="pad" style={{ position: "relative", marginTop: -84 }}>
@@ -60,14 +58,8 @@ export function Home({ away }: { away: number | null }) {
           </div>
         )}
 
-        <div style={{ marginTop: 22 }}>
-          <div className="lab soft" id="time-q">How much time do you have?</div>
-          <div role="radiogroup" aria-labelledby="time-q" className="chips" style={{ marginTop: 10 }}>
-            {(Object.keys(picks) as Mood[]).map((k) => (
-              <button key={k} role="radio" aria-checked={mood === k} className="pill" onClick={() => setMood(k)}>{picks[k].label}</button>
-            ))}
-          </div>
-          <a key={mood} href={pick.href} className="card tap" style={{ marginTop: 12, display: "flex", alignItems: "center", gap: 14, padding: 12, textDecoration: "none", animation: `up .6s ${E} both` }}>
+        <div style={{ marginTop: 14 }}>
+          <a href={pick.href} className="card tap" style={{ marginTop: 0, display: "flex", alignItems: "center", gap: 14, padding: 12, textDecoration: "none", animation: `up .6s ${E} both` }}>
             <span style={{ position: "relative", width: 72, height: 72, borderRadius: 18, overflow: "hidden", flexShrink: 0, background: "var(--mist)" }}>{pick.img && <Thumb m={pick.img} />}</span>
             <span style={{ flex: 1, minWidth: 0 }}>
               <span className="lab" style={{ display: "block", color: "var(--goldText)" }}>{pick.kicker}</span>
@@ -84,6 +76,7 @@ export function Home({ away }: { away: number | null }) {
         <div className="grid2" style={{ marginTop: 14 }}>
           {groups.flatMap((g): Shelf[] => g.key !== "places" ? [{ key: g.key as string, g: g.key, label: g.label, list: entries.filter((e) => e.g === g.key), cover: COVERS[g.key] }]
             : PLACE_SETS.map((ps) => ({ key: ps.key as string, g: g.key, label: ps.label, list: entries.filter((e) => e.g === "places" && (ps.cats as readonly string[]).includes(e.c)), cover: ps.cover as string })))
+            .filter((x) => x.list.length > 0)
             .map((x, i) => (
               <Tile key={x.key} to={x.key} k={x.g} label={x.label} total={x.list.length} met={x.list.filter((e) => p.met[e.id]).length}
                 cover={coverFor(x.list, x.cover, media)} big={i < 2} i={i} />

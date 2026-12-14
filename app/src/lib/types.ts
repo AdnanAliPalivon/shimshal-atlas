@@ -1,4 +1,4 @@
-export type GroupKey = "birds" | "mammals" | "plants" | "rocks" | "places" | "small";
+export type GroupKey = "birds" | "mammals" | "plants" | "rocks" | "places" | "small" | "people";
 export type Level = 1 | 2 | 3 | 4 | 5;
 
 export interface IndexEntry {
@@ -108,4 +108,9 @@ export interface Topic {
   fun: { big: string; text: string; from: string; source: string; locator: string | null }[];
   minutes: number;
   kind: "story" | "compare" | "basics";
+}
+
+export interface Sound {
+  id: string; kind: string; creator: string; license: string; sourceUrl: string; attribution: string;
+  where: string | null; inShimshal: boolean; seconds: number | null;
 }

@@ -3,10 +3,11 @@ import { loadEntry, nameText, useAsync, useIndex, useMedia, useSources, useTopic
 import { href } from "@/lib/router";
 import { today, usePersonal } from "@/lib/store";
 import type { Level, Source } from "@/lib/types";
-import { mohsRange } from "@/lib/format";
+import { clean, mohsRange } from "@/lib/format";
 import { t } from "@/strings/en";
 import { ThemeArt } from "@/screens/LearnArt";
-import { BackButton, E, Failed, Loading, Photo, Section, Thumb, Trust, credit } from "@/ui/parts";
+import { StoryScene, sceneId } from "@/screens/StoryScenes";
+import { BackButton, E, Failed, Loading, Photo, Section, Thumb, Trust } from "@/ui/parts";
 
 const THEME_LABEL: Record<string, string> = { geology: "Rocks and mountains", glaciers: "Ice", glaciology: "Ice", ecology: "Living things", climate: "Weather and climate", hydrology: "Water", culture: "People and land", biogeography: "Where things live" };
 
@@ -57,7 +58,6 @@ export function Learn() {
                 <span className="placetile-txt">
                   <span className="lab" style={{ fontSize: 9, color: "#E3B98C" }}>{x.kicker}</span>
                   <span className="d" style={{ display: "block", fontSize: 24, lineHeight: 1.05, marginTop: 6 }}>{x.title}</span>
-                  {m && <span style={{ display: "block", fontSize: 9, opacity: 0.6, marginTop: 6 }}>{credit(m)}</span>}
                 </span>
               </a>
             );
@@ -145,12 +145,19 @@ function Story({ id }: { id: string }) {
   const next = top.data[(top.data.indexOf(tp) + 1) % top.data.length];
   return (
     <article>
-      <div className="hero" style={{ height: 260, background: "var(--bg)" }}>
-        <span style={{ position: "absolute", inset: 0 }}><ThemeArt theme={tp.theme} big /></span>
-        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(0,0,0,0) 50%,var(--bg))" }} />
-        <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
-      </div>
-      <header style={{ padding: "0 20px", marginTop: -30, position: "relative" }}>
+      {sceneId(tp.id) ? (
+        <div style={{ padding: "calc(64px + var(--safe-top)) 16px 0" }}>
+          <div className="topbar"><BackButton to={href.learn} /></div>
+          <StoryScene id={sceneId(tp.id)} />
+        </div>
+      ) : (
+        <div className="hero" style={{ height: 260, background: "var(--bg)" }}>
+          <span style={{ position: "absolute", inset: 0 }}><ThemeArt theme={tp.theme} big /></span>
+          <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(0,0,0,0) 50%,var(--bg))" }} />
+          <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
+        </div>
+      )}
+      <header style={{ padding: "0 20px", marginTop: sceneId(tp.id) ? 18 : -30, position: "relative" }}>
         <div className="lab" style={{ color: "var(--goldText)" }}>{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</div>
         <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8, animation: `up .9s ${E} both` }}>{short(tp.title)}</h1>
       </header>
@@ -164,7 +171,6 @@ function Story({ id }: { id: string }) {
                 <div key={k} className="card" style={{ padding: "16px 18px", animation: `up .7s ${E} ${0.06 * k}s both` }}>
                   <div className="d" style={{ fontSize: 26, lineHeight: 1.05, color: k % 2 ? "var(--juniper)" : "var(--goldText)" }}>{f.big}</div>
                   <p style={{ fontSize: 15, lineHeight: 1.45, marginTop: 6 }}>{f.text}</p>
-                  <p className="ref" style={{ marginTop: 6 }}>{sources[f.source] ? cite(sources[f.source]) : f.source}{f.locator ? `, ${f.locator}` : ""}</p>
                 </div>
               ))}
             </div>
@@ -207,7 +213,6 @@ function SourceLine({ s, id }: { s?: Source; id: string }) {
   if (!s) return <>{id}</>;
   return <>{s.authors ? `${s.authors} ` : ""}{s.year ? `(${s.year}) ` : ""}<i>{s.title}</i>{s.url && <> · <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">Open</a></>}</>;
 }
-const cite = (s: { authors: string | null; year: number | string | null; title: string }) => (s.authors ? `${s.authors.split(/[;,]/)[0]}${s.authors.includes(";") ? " et al." : ""} ${s.year ?? ""}`.trim() : s.title);
 
 /* ---------- Reading the trust mark ---------- */
 function TrustPage() {
@@ -220,7 +225,6 @@ function TrustPage() {
         {m && <Photo m={m} alt="Shimshal village in autumn" priority />}
         <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 40%,var(--bg))" }} />
         <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
-        {m && <span className="credit" style={{ bottom: "auto", top: "calc(66px + var(--safe-top))" }}>{credit(m)}</span>}
       </div>
       <div className="pad">
         <div className="lab" style={{ color: "var(--goldText)" }}>1 min · basics</div>
@@ -256,7 +260,7 @@ function GoldPage() {
   const hard = pair.map((e) => mohsRange(e.attributes.mohs));
   const row = (k: string, lab: string) => (
     <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, padding: "10px 0", borderTop: "1px solid var(--hair)" }}>
-      {pair.map((e) => <div key={e.id}><div className="lab soft" style={{ fontSize: 9.5 }}>{lab}</div><div style={{ fontSize: 15, marginTop: 3 }}>{String(e.attributes[k] ?? "—").replace(/\s*\(webmineral\)/, "")}</div></div>)}
+      {pair.map((e) => <div key={e.id}><div className="lab soft" style={{ fontSize: 9.5 }}>{lab}</div><div style={{ fontSize: 15, marginTop: 3 }}>{clean(String(e.attributes[k] ?? "—"))}</div></div>)}
     </div>
   );
   return (
@@ -291,7 +295,7 @@ function GoldPage() {
               </span>
             ))}
           </div>
-          <p className="ref" style={{ marginTop: 6 }}>Mohs hardness: gold {String(gold.data.attributes.mohs)}, pyrite {String(pyr.data.attributes.mohs)} (webmineral, as recorded in each entry).</p>
+          <p className="soft" style={{ marginTop: 6, fontSize: 13 }}>Hardness from 1 (softest) to 10 (diamond): gold {String(gold.data.attributes.mohs)}, pyrite {String(pyr.data.attributes.mohs)}.</p>
         </Section>
         <Section title="Side by side">
           {row("colour", "Colour")}
@@ -301,7 +305,7 @@ function GoldPage() {
         <div className="card" style={{ padding: "16px 18px", marginTop: 12 }}>
           <div className="d" style={{ fontSize: 22, color: "var(--goldText)" }}>A twist</div>
           <p style={{ fontSize: 15, lineHeight: 1.5, marginTop: 6 }}>The pyrite found in Shimshal's gravels carries a little gold inside it.</p>
-          <p className="ref" style={{ marginTop: 6 }}>{pyr.data.summary}</p>
+          <p className="soft" style={{ marginTop: 6, fontSize: 13 }}>{clean(pyr.data.summary)}</p>
         </div>
       </div>
     </article>

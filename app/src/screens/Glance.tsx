@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from "react";
-import { mohsRange, num } from "@/lib/format";
+import { clean, mohsRange, num } from "@/lib/format";
 import type { Entry } from "@/lib/types";
-import { Altitude, groupVar } from "@/ui/parts";
+import { Altitude, CountUp, groupVar } from "@/ui/parts";
 
 /* "At a glance": picture cards built only from numbers and words already in the catalogue entry.
    Each card quotes the exact phrase it was drawn from. */
@@ -47,7 +47,7 @@ export function Glance({ e }: { e: Entry }) {
     const r = mohsRange(a.mohs);
     if (r) cards.push({ lab: "Hardness", big: r[0] === r[1] ? String(r[0]) : `${r[0]}–${r[1]}`, sub: "on the Mohs scale of 1 to 10", art: <MohsMini r={r} /> });
     if (a.formula) cards.push({ lab: "Made of", big: String(a.formula), sub: "chemical formula", art: <Crystal /> });
-    if (a.lustre) cards.push({ lab: "Shine", big: String(a.lustre).split(/[;,(]/)[0], art: <Shine /> });
+    if (a.lustre) cards.push({ lab: "Shine", big: clean(String(a.lustre)).split(/[;,(]/)[0], art: <Shine /> });
   } else if (e.group === "places") {
     const el = a.elevation_m as { value?: number; min?: number; max?: number } | undefined;
     if (el?.value) cards.push({ lab: "Height", big: `${num(el.value)} m`, sub: "above sea level", art: <Peak h={el.value} /> });
@@ -89,9 +89,9 @@ function GlanceCard({ c, i }: { c: Card; i: number }) {
     <>
       <div className="lab soft" style={{ fontSize: 10 }}>{c.lab}</div>
       <div style={{ height: 64, display: "flex", alignItems: "flex-end", marginTop: 8 }}>{c.art}</div>
-      <div className="d" style={{ fontSize: c.big.length > 16 ? 17 : 22, lineHeight: 1.05, marginTop: 8, overflowWrap: "anywhere" }}>{c.big}</div>
-      {open && c.full ? <div style={{ marginTop: 6, fontSize: 13, lineHeight: 1.4 }}>{c.full}</div>
-        : c.sub && <div className="ref" style={{ marginTop: 4, fontSize: 11.5 }}>{c.sub.length > 70 ? c.sub.slice(0, 68) + "…" : c.sub}</div>}
+      <div className="d" style={{ fontSize: c.big.length > 16 ? 17 : 22, lineHeight: 1.05, marginTop: 8, overflowWrap: "anywhere" }}><CountUp text={c.big} /></div>
+      {open && c.full ? <div style={{ marginTop: 6, fontSize: 13, lineHeight: 1.4 }}>{clean(c.full)}</div>
+        : c.sub && clean(c.sub) && <div className="soft" style={{ marginTop: 4, fontSize: 11.5 }}>{clean(c.sub).length > 70 ? clean(c.sub).slice(0, 68) + "…" : clean(c.sub)}</div>}
     </>
   );
   const st = { padding: 14, animation: `up .8s cubic-bezier(.2,.8,.2,1) ${0.08 * i}s both`, minWidth: 0, textAlign: "left" as const, width: "100%", border: 0, color: "inherit", font: "inherit" };

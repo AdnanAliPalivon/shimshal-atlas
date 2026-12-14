@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { search, dayPick } from "../src/lib/data";
-import { mohsRange } from "../src/lib/format";
+import { clean, mohsRange } from "../src/lib/format";
 import { parse } from "../src/lib/router";
 import { placeSet } from "../src/lib/placeSets";
 import type { Entry, Index, Media, Source } from "../src/lib/types";
@@ -141,5 +141,16 @@ describe("explore shelves", () => {
     const index: Index = JSON.parse(readFileSync(join(__dirname, "../public/data/index.json"), "utf8"));
     const loose = index.entries.filter((e) => e.g === "places" && placeSet(e.c) === "places").map((e) => `${e.id} (${e.c})`);
     expect(loose).toEqual([]);
+  });
+});
+
+describe("reader text without citations", () => {
+  it("drops citations but keeps dates and facts", () => {
+    expect(clean("'Summer Breeder' in Khan et al. 2012 Table 2 (status column after Grimmett et al. 2008)")).toBe("'Summer Breeder'");
+    expect(clean("No recordings from the Shimshal query box (S-FAU-0018, checked 2026-12-14).")).toBe("No recordings from the Shimshal query box.");
+    expect(clean("Velocities peaked in July 1979 at >5 km/a.")).toBe("Velocities peaked in July 1979 at >5 km/a.");
+    expect(clean("A surge peaked in summer 1979 (Hewitt 1998).")).toBe("A surge peaked in summer 1979.");
+    expect(clean("First climbed in 1986 by a Japanese team.")).toBe("First climbed in 1986 by a Japanese team.");
+    expect(clean("Recorded in May 2017 by Smith & Jones 2019.")).toBe("Recorded in May 2017.");
   });
 });

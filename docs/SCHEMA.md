@@ -38,8 +38,9 @@ merged duplicates keep the lower ID and list the other in `merged_ids`.
 | `INV` | insects, arachnids, other invertebrates | `ROU` | traditional routes |
 | `MIN` | minerals & gemstones | `TEC` | faults, tectonic & geological structures/formations |
 | `ROC` | rocks & ores | `ECO` | ecological zones |
+| `CUL` | people & culture of Shimshal as a community (see §4) | | |
 
-Claim IDs: `<entryId>/C<n>` (e.g. `SA-BRD-0004/C2`). Source IDs: `S-<FLO|FAU|MIN|GEO|EDU|GEN>-<NNNN>`.
+Claim IDs: `<entryId>/C<n>` (e.g. `SA-BRD-0004/C2`). Source IDs: `S-<FLO|FAU|MIN|GEO|EDU|GEN|CUL>-<NNNN>`.
 Media IDs: `M-<domain>-<NNNN>`.
 
 ## 3. Common entry structure
@@ -108,6 +109,8 @@ Media IDs: `M-<domain>-<NNNN>`.
 **Minerals / rocks** — `type` (`gemstone`|`mineral`|`rock`|`ore`|`formation`), `formula`, `crystal_system`, `mohs`, `colour`, `lustre`, `physical`, `formation_process`, `associated_rocks`, `regional_distribution` (explicitly *not* Shimshal evidence), `general_sources`.
 
 **Geography** — `feature_type`, `alt_names` (with spellings and their sources), `coordinates` `{lat, lon, precision: "surveyed"|"approximate"|"uncertain", claim}`, `elevation_m` `{value, source_claim, date}`, `prominence_m`, `range`, `location_description`, `parent_features`, `adjacent_features`, `measurements` (list: `{quantity, value, unit, date_measured, claim}` — **every glacier measurement carries its date**), `glacier_type`, `flow_direction`, `drainage`, `history` (climbing/first ascent/surges, as claims), `seasonal_use` (pastures), `cultural_significance` (claims), `scope_zone` (see `docs/SCOPE.md`), `geojson_ref`.
+
+**Culture** (domain `culture`, files `data/culture/*.json`, prefix `CUL`, sources `S-CUL-NNNN`, media `M-culture-NNNN`) — the people of Shimshal **as a community**, never named private individuals. `category` one of: `history`, `language`, `livelihood` (pastoralism, farming, portering, trade), `practice` (seasonal migration, customs), `festival`, `craft`, `food`, `architecture`, `belief` (faith and its institutions, described respectfully and factually), `institution` (e.g. community organisations, conservation bodies), `music_story` (songs, oral tradition), `place_use`. The `occurrence` claim states that the practice/thing is documented for Shimshal. Attributes: `description`, `when` (season/period), `where` (zone, never private homes), `how` (steps/materials), `meaning` (significance as described by sources), `change` (how it has changed), `related_entries` (entry IDs), `wakhi_terms` (list of `{value, claim}` from published sources only), `general_sources`. Historical figures may be named only when they appear in published history; living private persons never. Quote community voices only from published sources and attribute them to the source, not to an individual.
 
 ## 5. Traditional knowledge
 Traditional uses are always claims with `field: "traditional_use"`, stating the source community/region. Medicinal uses are written as *"Reported traditional use: ..."* and never as established medical benefit. If a pharmacological study exists, it is a separate claim with `field: "pharmacology"`. Uses documented only for other valleys are **not** Shimshal uses — say where they were documented.

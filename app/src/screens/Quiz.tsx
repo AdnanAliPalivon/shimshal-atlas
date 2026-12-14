@@ -4,7 +4,7 @@ import { firstSentence } from "@/lib/format";
 import { back, href } from "@/lib/router";
 import { recordQuiz, today, usePersonal } from "@/lib/store";
 import type { Entry, IndexEntry, Media } from "@/lib/types";
-import { Burst, E, Failed, Icon, Loading, Photo, credit } from "@/ui/parts";
+import { Burst, E, Failed, Icon, Loading, Photo } from "@/ui/parts";
 
 const ROUNDS = 5;
 
@@ -97,7 +97,6 @@ export function Quiz() {
           </div>
           <span className="lab" style={{ color: "#E3B98C" }}>{playedBefore && round === 0 ? "Again today" : `${round + 1} of ${ROUNDS}`}</span>
         </header>
-        <span style={{ position: "absolute", right: 14, bottom: 8, fontSize: 9.5, opacity: 0.65 }}>{credit(m)}</span>
         {done && <span style={{ position: "absolute", left: 0, right: 0, bottom: 40, height: 1 }}><Burst /></span>}
       </div>
 

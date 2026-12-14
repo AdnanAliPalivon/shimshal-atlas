@@ -82,7 +82,7 @@ export function Places({ set }: { set?: string }) {
             : <div className="hscroll" data-noswipe>{r.list.map((e, i) => card(e, i))}</div>}
         </section>
       ))}
-      <p className="ref" style={{ margin: "18px 20px 40px" }}>Places without a photo show their satellite view (Sentinel-2 cloudless 2016, EOX). Places of threatened animals are never shown.</p>
+      <p className="ref" style={{ margin: "18px 20px 40px" }}>Places without a photo show their view from space. Places of threatened animals are never shown.</p>
     </>
   );
 }

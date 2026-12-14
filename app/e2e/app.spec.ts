@@ -29,10 +29,11 @@ test.describe("returning visitor", () => {
     await page.getByRole("button", { name: /Confirmed/ }).click();
     await expect(page.getByText("How sure are we? Very.")).toBeVisible();
     await expect(page.getByText("Why we don't show where")).toBeVisible();
-    await page.getByRole("button", { name: /How we know/ }).click();
+    await page.getByRole("button", { name: /Sources & credits/ }).click();
     await expect(page.getByText("Sources", { exact: true })).toBeVisible();
     await page.getByRole("button", { name: "I've seen signs of one" }).click();
     await expect(page.getByText("No. 1")).toBeVisible();
+    await expect(page.getByText("Lucky you!")).toBeVisible();
     await page.goto("./#/finds");
     await expect(page.getByRole("link", { name: "Snow leopard" })).toBeVisible();
   });

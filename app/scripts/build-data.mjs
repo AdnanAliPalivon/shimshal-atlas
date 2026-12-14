@@ -28,8 +28,10 @@ export const GROUPS = [
   { key: "rocks", label: "Rocks & minerals" },
   { key: "places", label: "Places & ice" },
   { key: "small", label: "Small creatures" },
+  { key: "people", label: "People & ways of life" },
 ];
 function groupOf(e) {
+  if (e.domain === "culture") return "people";
   if (e.domain === "flora") return "plants";
   if (e.domain === "mineral") return "rocks";
   if (e.domain === "fauna") return e.category === "bird" ? "birds" : e.category === "mammal" ? "mammals" : "small";
@@ -55,7 +57,7 @@ function zonesOf(e) {
 }
 
 // ---------- load ----------
-const entryFiles = [...list("fauna"), ...list("flora"), ...list("minerals"), ...list("geography")];
+const entryFiles = [...list("fauna"), ...list("flora"), ...list("minerals"), ...list("geography"), ...(existsSync(join(DATA, "culture")) ? list("culture") : [])];
 const entries = entryFiles.flatMap((f) => read(f).entries);
 const ids = new Set();
 for (const e of entries) {
@@ -195,6 +197,22 @@ for (const [g, v] of Object.entries(byGroup)) writeFileSync(join(OUT, "entries",
 writeFileSync(join(OUT, "index.json"), JSON.stringify({ stats, groups: GROUPS, entries: index }));
 writeFileSync(join(OUT, "media.json"), JSON.stringify(media));
 writeFileSync(join(OUT, "sources.json"), JSON.stringify(sources));
+
+// ---------- sounds: only recordings whose processed file exists ----------
+{
+  const audio = {};
+  const AUD = join(here, "..", "public", "audio");
+  if (existsSync(join(DATA, "audio", "audio.json"))) {
+    for (const a of read("audio/audio.json").audio) {
+      if (!existsSync(join(AUD, `${a.id}.m4a`)) || !entries.some((e) => e.id === a.subject)) continue;
+      (audio[a.subject] ||= []).push({
+        id: a.id, kind: a.kind, creator: a.creator, license: a.license, sourceUrl: a.source_url, attribution: a.attribution,
+        where: sensitiveIds.has(a.subject) ? null : a.recording_location || null, inShimshal: !!a.recorded_in_shimshal, seconds: a.duration_s ?? null,
+      });
+    }
+  }
+  writeFileSync(join(OUT, "audio.json"), JSON.stringify(audio));
+}
 {
   // Fun facts: short plain restatements of each topic's facts; each names the source it rests on.
   const fun = read("education/fun-facts.json");

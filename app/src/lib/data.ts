@@ -1,7 +1,7 @@
 // Loads the catalogue built by scripts/build-data.mjs. Everything is static JSON served with the app,
 // precached by the service worker, so the atlas works offline after the first visit.
 import { useEffect, useState } from "react";
-import type { Entry, GroupKey, Index, IndexEntry, Media, Source, Topic } from "./types";
+import type { Sound, Entry, GroupKey, Index, IndexEntry, Media, Source, Topic } from "./types";
 
 const base = "./data/";
 const cache = new Map<string, Promise<unknown>>();
@@ -44,6 +44,26 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): State<T> {
 export const useIndex = () => useAsync(loadIndex, []);
 export const useMedia = () => useAsync(loadMedia, []);
 export const useSources = () => useAsync(loadSources, []);
+export const loadSounds = () => load<Record<string, Sound[]>>("data/audio.json");
+export const useSounds = () => useAsync(loadSounds, []);
+export const soundUrl = (id: string) => `./audio/${id}.m4a`;
+
+/** Saves every recording for listening without signal. */
+export async function saveSoundsOffline(onProgress: (done: number, total: number) => void): Promise<boolean> {
+  if (!("caches" in window)) return false;
+  const all = await loadSounds();
+  const urls = Object.values(all).flat().map((x) => soundUrl(x.id));
+  if (!urls.length) return false;
+  const cache = await caches.open("atlas-media-v1");
+  let done = 0;
+  for (let i = 0; i < urls.length; i += 4) {
+    const batch = urls.slice(i, i + 4);
+    await Promise.all(batch.map(async (u) => { if (!(await cache.match(u))) await cache.add(u).catch(() => {}); }));
+    done += batch.length;
+    onProgress(done, urls.length);
+  }
+  return true;
+}
 export const useTopics = () => useAsync(loadTopics, []);
 
 export const thumb = (id: string) => `./media/thumb/${id}.webp`;

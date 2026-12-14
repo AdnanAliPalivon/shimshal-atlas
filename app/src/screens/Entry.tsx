@@ -1,14 +1,15 @@
 import { Fragment, useState, type CSSProperties, type ReactNode } from "react";
-import { loadEntry, nameText, thumb, useAsync, useIndex, useMedia, useSources } from "@/lib/data";
-import { IUCN, LABEL, kindLabel, mohsRange, num } from "@/lib/format";
+import { loadEntry, nameText, thumb, useAsync, useIndex, useMedia, useSounds, useSources } from "@/lib/data";
+import { Hear } from "@/ui/Hear";
+import { IUCN, LABEL, clean, kindLabel, mohsRange, num } from "@/lib/format";
 import { href } from "@/lib/router";
 import { toggle, update, usePersonal } from "@/lib/store";
-import type { Claim, Entry, IndexEntry, Media, Source } from "@/lib/types";
+import type { Claim, Entry, IndexEntry, Media, Sound, Source } from "@/lib/types";
 import { t } from "@/strings/en";
 import { Glance } from "@/screens/Glance";
 import { placeSet } from "@/lib/placeSets";
 import { SurgeFacts, SurgeTimeline, ThenCard, Wipe, hasSurge } from "@/screens/Surge";
-import { Altitude, AltitudeScale, BackButton, E, Failed, Icon, Loading, Photo, Section, Thumb, Trust, credit, groupVar } from "@/ui/parts";
+import { Altitude, AltitudeScale, BackButton, E, Failed, Icon, Loading, Photo, Section, Thumb, Trust, Burst, groupVar } from "@/ui/parts";
 
 const CLAIM_REF = /^SA-[A-Z]{3}-\d{4}\/C\d+$/;
 const ENTRY_REF = /^SA-[A-Z]{3}-\d{4}/;
@@ -27,6 +28,8 @@ export function EntryPage({ id }: { id: string }) {
 
 function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]; media: Record<string, Media>; sources: Record<string, Source> }) {
   const p = usePersonal();
+  const snd = useSounds();
+  const sounds = snd.data?.[e.id] || [];
   const [trustOpen, setTrustOpen] = useState(false);
   const photos = e.media.map((m) => media[m]).filter(Boolean);
   const pair = photos.find((m) => m.pair);
@@ -41,10 +44,11 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
   const wakhi = nameText(e.names.wakhi);
   const urdu = nameText(e.names.urdu);
   const met = !!p.met[e.id];
+  const [justMet, setJustMet] = useState(false); // confetti only right after tapping, not on every visit
   const saved = !!p.saved[e.id];
   const metNo = met ? Object.keys(p.met).sort((x, y) => p.met[x].localeCompare(p.met[y])).indexOf(e.id) + 1 : 0;
   const isLiving = e.domain === "fauna" || e.domain === "flora";
-  const meetLabel = e.sensitive ? "I've seen signs of one" : e.group === "places" ? "I've been here" : e.group === "rocks" ? "I've seen this" : "I've met one";
+  const meetLabel = e.sensitive ? "I've seen signs of one" : e.group === "places" ? "I've been here" : e.group === "rocks" ? "I've seen this" : e.group === "people" ? "I've seen or done this" : "I've met one";
   const el = a.elevation_m as { min?: number; max?: number; value?: number; date?: string } | undefined;
   const lo = typeof el?.min === "number" ? el.min : null, hi = typeof el?.max === "number" ? el.max : null;
   const mohs = mohsRange(a.mohs);
@@ -78,7 +82,6 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           <h1 className="d" style={{ fontSize: name.length > 22 ? 40 : 54, lineHeight: 0.96, marginTop: 8, animation: `up 1s ${E} .2s both` }}>{name}</h1>
           {sci && <div className="di" style={{ fontSize: 18, marginTop: 8, opacity: 0.9 }}>{sci}</div>}
         </div>
-        {hero && !after && <span className="credit" style={{ bottom: "auto", top: "calc(66px + var(--safe-top))" }}>{credit(hero)}</span>}
       </div>
 
       <div className="pad24" style={{ paddingTop: 18 }}>
@@ -100,13 +103,17 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           {urdu && <><dt className="soft">Urdu</dt><dd style={{ margin: 0 }}>{urdu}</dd></>}
           {(e.names.english_alt?.length ?? 0) > 0 && <><dt className="soft">Also called</dt><dd style={{ margin: 0 }}>{e.names.english_alt!.join(", ")}</dd></>}
         </dl>
+        {sounds[0] && <Hear s={sounds[0]} name={name} />}
         <div style={{ marginTop: 18 }}>
           {!met ? (
-            <button className="primary invite" style={{ width: "100%" }} onClick={() => toggle("met", e.id)}>{meetLabel}<span className="sheen" aria-hidden="true" /></button>
+            <button className="primary invite" style={{ width: "100%" }} onClick={() => { setJustMet(true); toggle("met", e.id); }}>{meetLabel}<span className="sheen" aria-hidden="true" /></button>
           ) : (
             <div style={{ display: "flex", alignItems: "center", gap: 16 }} aria-live="polite">
-              <span style={{ flexShrink: 0, width: 76, height: 76, borderRadius: 38, border: "1.5px solid var(--gold)", boxShadow: "inset 0 0 0 4px var(--bg), inset 0 0 0 5px var(--gold)", color: "var(--goldText)", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", font: "600 10px/1.3 inherit", letterSpacing: ".16em", textTransform: "uppercase", animation: "stamp .7s cubic-bezier(.2,.9,.3,1.25) both" }}>
-                Met<br /><span className="d" style={{ fontSize: 20, letterSpacing: 0, textTransform: "none" }}>No. {metNo}</span>
+              <span style={{ position: "relative", flexShrink: 0, width: 76, height: 76 }}>
+                <span style={{ position: "absolute", inset: 0, borderRadius: 38, border: "1.5px solid var(--gold)", boxShadow: "inset 0 0 0 4px var(--bg), inset 0 0 0 5px var(--gold)", color: "var(--goldText)", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", fontSize: 10, fontWeight: 600, lineHeight: 1.2, letterSpacing: ".16em", textTransform: "uppercase", animation: "stamp .7s cubic-bezier(.2,.9,.3,1.25) both" }}>
+                  <span>Met</span><span className="d" style={{ fontSize: 20, letterSpacing: 0, textTransform: "none" }}>No. {metNo}</span>
+                </span>
+                {justMet && <Burst />}
               </span>
               <span style={{ fontSize: 15, lineHeight: 1.45, animation: `up .6s ${E} .3s both` }}>
                 <span className="d" style={{ fontSize: 20 }}>{e.sensitive ? "Lucky you!" : "Added to your finds."}</span><br />
@@ -120,7 +127,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
 
       <section className="pad" style={{ paddingTop: 22 }}>
         {pair && !after && <PairCompare m={pair} />}
-        {after && <p className="ref" style={{ marginTop: -10, marginBottom: 14 }}>Drag to compare {pair!.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]} with {after.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]}. {pair!.attribution}</p>}
+        {after && <p className="ref" style={{ marginTop: -10, marginBottom: 14 }}>Drag to compare {pair!.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]} with {after.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]}.</p>}
 
         {surge ? <SurgeFacts id={e.id} claims={claims} /> : <Glance e={e} />}
         {surge && <SurgeTimeline id={e.id} claims={claims} />}
@@ -154,10 +161,10 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           <div className="card" style={{ padding: 20, marginTop: 12, background: "#10171A", color: "#EEF0EC", position: "relative", overflow: "hidden" }}>
             <div className="lab" style={{ color: "#E3B98C" }}>From the valley · local knowledge</div>
             {stories.map((c) => (
-              <p key={c.id} style={{ fontSize: 15, lineHeight: 1.55, marginTop: 10, color: "#D5DBD7" }}><Rich text={c.statement} /> <SourceInline refs={c.sources} sources={sources} dark /></p>
+              <p key={c.id} style={{ fontSize: 15, lineHeight: 1.55, marginTop: 10, color: "#D5DBD7" }}><Rich text={c.statement} /></p>
             ))}
             {beacons && <Beacons />}
-            <p className="tiny" style={{ color: "#8E9894", marginTop: 10 }}>Community knowledge, recorded in the sources named. Not independently checked.</p>
+            <p className="tiny" style={{ color: "#8E9894", marginTop: 10 }}>Community knowledge, as written down by others. Not independently checked.</p>
           </div>
         )}
 
@@ -175,13 +182,13 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           </Fold>
         )}
 
-        <Evidence e={e} sources={sources} />
 
-        {photos.length > 0 && <Credits photos={photos} />}
 
         <Missing e={e} />
 
         <Neighbours e={e} index={index} media={media} />
+
+        <Evidence e={e} sources={sources} photos={photos} sounds={sounds} />
       </section>
     </article>
   );
@@ -194,7 +201,7 @@ function Calls({ v }: { v: unknown }) {
   return (
     <>
       <a className="link" href={o.xeno_canto_species_page} target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", marginTop: 8, fontSize: 16 }}>Hear its calls on xeno-canto<span className="sr"> (opens outside the atlas)</span> ↗</a>
-      {o.note && <p className="tiny soft" style={{ marginTop: 6 }}>{o.note}</p>}
+      {o.note && <p className="tiny soft" style={{ marginTop: 6 }}>{clean(o.note)}</p>}
     </>
   );
 }
@@ -209,7 +216,7 @@ const SKIP_IN_DETAILS = new Set(["behaviour", "calls", "elevation_m", "elevation
 const OPEN = 2; // themes shown open; the rest fold into one-line rows
 const IN_GLANCE = new Set(["size", "weight", "flowering"]); // shown in full on the At a glance cards
 const preview = (v: unknown, claims: Record<string, Claim>): string => {
-  if (typeof v === "string") return CLAIM_REF.test(v) ? claims[v]?.statement || "" : v;
+  if (typeof v === "string") return clean(CLAIM_REF.test(v) ? claims[v]?.statement || "" : v);
   if (Array.isArray(v)) return v.map((x) => preview(x, claims)).filter(Boolean).join(" · ");
   if (v && typeof v === "object") return "value" in (v as object) ? String((v as { value: unknown }).value) : "";
   return typeof v === "number" ? num(v) : "";
@@ -312,7 +319,7 @@ export function sentences(text: string): string[] {
 /** Bullet points; the first few show, the rest open on tap. */
 function Points({ text }: { text: string }) {
   const [open, setOpen] = useState(false);
-  const pts = sentences(text);
+  const pts = sentences(clean(text)).filter((x) => x.trim().length > 1);
   if (pts.length === 1) return <p style={{ margin: 0 }}><Rich text={pts[0]} /></p>;
   const shown = open ? pts : pts.slice(0, 2);
   return (
@@ -324,7 +331,8 @@ function Points({ text }: { text: string }) {
 }
 /** Citations written inside text, e.g. "(Schaller 1976)", are set small and light. */
 const CITE = /(\([^()]*?\b(?:1[6-9]|20)\d{2}[a-z]?\b[^()]*\)|\[[^\]]*\])/g;
-export function Rich({ text }: { text: string }) {
+export function Rich({ text, raw }: { text: string; raw?: boolean }) {
+  if (!raw) return <>{clean(text)}</>;
   const bits = text.split(CITE);
   return <>{bits.map((b, i) => (i % 2 ? <span key={i} className="ref">{b}</span> : <Fragment key={i}>{b}</Fragment>))}</>;
 }
@@ -361,7 +369,7 @@ function Value({ k, v, claims, index }: { k: string; v: unknown; claims: Record<
   if (v && typeof v === "object") {
     const o = v as Record<string, unknown>;
     if ("value" in o) return <>{typeof o.value === "number" ? num(o.value) : String(o.value)}{k.endsWith("_m") ? " m" : ""}{o.date ? <span className="soft tiny"> · {String(o.date)}</span> : null}</>;
-    if ("breeding" in o) return <>Breeds: {String(o.breeding)}. Winters: {String(o.nonbreeding)}. <span className="ref">({String(o.source)})</span></>;
+    if ("breeding" in o) return <>Breeds: {String(o.breeding)}{o.nonbreeding ? `. Winters: ${String(o.nonbreeding)}` : ""}.</>;
     return Object.entries(o).filter(([kk]) => !["claim", "source", "sources", "locator"].includes(kk)).map(([kk, vv]) => `${kk}: ${String(vv)}`).join("; ");
   }
   return null;
@@ -391,20 +399,20 @@ const short = (s: Source) => {
   return `${a}${s.authors && s.authors.split(";").length > 1 ? " et al." : ""} ${s.year ?? ""}`.trim();
 };
 
-function Evidence({ e, sources }: { e: Entry; sources: Record<string, Source> }) {
+function Evidence({ e, sources, photos, sounds }: { e: Entry; sources: Record<string, Source>; photos: Media[]; sounds: Sound[] }) {
   const [open, setOpen] = useState(false);
   const general = (e.attributes.general_sources as string[] | undefined) || [];
   const used = [...new Set([...e.claims.flatMap((c) => c.sources.map((s) => s.source)), ...general])];
   const claims = [...e.claims].sort((x, y) => x.level - y.level);
   return (
-    <section className="card" style={{ marginTop: 12, overflow: "hidden" }}>
-      <button onClick={() => setOpen(!open)} aria-expanded={open} style={{ all: "unset", boxSizing: "border-box", width: "100%", padding: "16px 20px", display: "flex", alignItems: "center", gap: 12, cursor: "pointer" }}>
-        <span aria-hidden="true" style={{ width: 38, height: 38, borderRadius: 19, display: "grid", placeItems: "center", background: "color-mix(in srgb, var(--goldText) 12%, transparent)", color: "var(--goldText)" }}>
+    <section className="quietcard" style={{ marginTop: 28, overflow: "hidden" }}>
+      <button onClick={() => setOpen(!open)} aria-expanded={open} style={{ all: "unset", boxSizing: "border-box", width: "100%", padding: "12px 16px", display: "flex", alignItems: "center", gap: 12, cursor: "pointer" }}>
+        <span aria-hidden="true" style={{ width: 30, height: 30, borderRadius: 15, display: "grid", placeItems: "center", color: "var(--soft)" }}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h12l4 4v12H4zM8 10h8M8 14h8M8 18h5" /></svg>
         </span>
         <span style={{ flex: 1 }}>
-          <span className="d" style={{ fontSize: 19, display: "block" }}>How we know</span>
-          <span className="ref">{claims.length} {claims.length === 1 ? "record" : "records"} · {used.length} {used.length === 1 ? "source" : "sources"}</span>
+          <span style={{ fontSize: 13.5, fontWeight: 600, display: "block", color: "var(--soft)" }}>Sources &amp; credits</span>
+          <span className="ref">{claims.length} {claims.length === 1 ? "record" : "records"} · {used.length} {used.length === 1 ? "source" : "sources"}{photos.length ? ` · ${photos.length} ${photos.length === 1 ? "picture" : "pictures"}` : ""}</span>
         </span>
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true" style={{ transition: "transform .3s", transform: open ? "rotate(180deg)" : "none", opacity: 0.6 }}><path d="M6 9l6 6 6-6" /></svg>
       </button>
@@ -415,7 +423,7 @@ function Evidence({ e, sources }: { e: Entry; sources: Record<string, Source> })
             {claims.map((c) => (
               <li key={c.id} style={{ padding: "12px 0", borderTop: "1px solid var(--hair)" }}>
                 <Trust level={c.level} small />
-                <p style={{ fontSize: 14, lineHeight: 1.5, marginTop: 4 }}><Rich text={c.statement} /></p>
+                <p style={{ fontSize: 14, lineHeight: 1.5, marginTop: 4 }}><Rich text={c.statement} raw /></p>
                 <p style={{ marginTop: 3 }}><SourceInline refs={c.sources} sources={sources} /></p>
               </li>
             ))}
@@ -435,15 +443,25 @@ function Evidence({ e, sources }: { e: Entry; sources: Record<string, Source> })
               );
             })}
           </ol>
+          {photos.length > 0 && <CreditList photos={photos} />}
+          {sounds.length > 0 && (
+            <div style={{ marginTop: 14 }}>
+              <h3 className="lab soft">Sounds</h3>
+              <ul style={{ listStyle: "none", padding: 0, margin: "6px 0 0", fontSize: 13, lineHeight: 1.5 }}>
+                {sounds.map((x) => <li key={x.id}><a className="link" href={x.sourceUrl} target="_blank" rel="noopener noreferrer">{x.attribution}</a>{x.where ? <span className="soft"> · {x.where}</span> : null}</li>)}
+              </ul>
+            </div>
+          )}
         </div>
       )}
     </section>
   );
 }
 
-function Credits({ photos }: { photos: Media[] }) {
+function CreditList({ photos }: { photos: Media[] }) {
   return (
-    <Fold icon={FOLD_ICON.photo} title="Pictures and credits" preview={`${photos.length} ${photos.length === 1 ? "picture" : "pictures"} · ${photos.some((m) => m.inShimshal) ? "some taken in Shimshal" : "not taken in Shimshal"}`}>
+    <div style={{ marginTop: 14 }}>
+      <h3 className="lab soft">Pictures</h3>
       {photos.length > 1 && (
         <div className="chips" style={{ gap: 10, marginBottom: 12 }}>
           {photos.map((m) => <a key={m.id} href={`./media/full/${m.id}.webp`} target="_blank" rel="noopener" style={{ position: "relative", flexShrink: 0, width: 96, height: 72, borderRadius: 14, overflow: "hidden" }} aria-label="Open picture"><img src={thumb(m.id)} alt="" className="cover" loading="lazy" /></a>)}
@@ -459,7 +477,7 @@ function Credits({ photos }: { photos: Media[] }) {
         ))}
       </ul>
       <p className="tiny soft" style={{ marginTop: 8 }}>Pictures show what it looks like. They are not evidence that it lives in Shimshal unless marked.</p>
-    </Fold>
+    </div>
   );
 }
 

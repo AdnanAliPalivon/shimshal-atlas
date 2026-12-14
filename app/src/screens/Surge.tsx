@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 import type { Claim, Media } from "@/lib/types";
-import { E } from "@/ui/parts";
+import { clean } from "@/lib/format";
+import { CountUp, E } from "@/ui/parts";
 
 /** Before/after satellite pictures in the hero, with a handle you drag sideways. */
 export function Wipe({ a, b }: { a: Media; b: Media }) {
@@ -52,11 +53,11 @@ export function SurgeFacts({ id, claims }: { id: string; claims: Record<string, 
           <button key={k} className="card tap" onClick={() => setOpen(open === c ? null : c)} aria-expanded={open === c}
             style={{ padding: "12px 12px 14px", border: 0, textAlign: "left", font: "inherit", color: "inherit", cursor: "pointer", animation: `up .8s ${E} ${0.08 * i}s both` }}>
             <div className="lab soft" style={{ fontSize: 10 }}>{k}</div>
-            <div className="d countup" style={{ fontSize: 24, lineHeight: 1, marginTop: 6 }}>{v}</div>
+            <div className="d countup" style={{ fontSize: 24, lineHeight: 1, marginTop: 6 }}><CountUp text={v} /></div>
           </button>
         ))}
       </div>
-      {open && claims[open] && <p className="ref" style={{ marginTop: 8, lineHeight: 1.5, animation: `up .4s ${E} both` }}>{claims[open].statement}</p>}
+      {open && claims[open] && <p className="soft" style={{ marginTop: 8, fontSize: 13.5, lineHeight: 1.5, animation: `up .4s ${E} both` }}>{clean(claims[open].statement)}</p>}
     </>
   );
 }
@@ -88,7 +89,6 @@ export function SurgeTimeline({ id, claims }: { id: string; claims: Record<strin
         return (
           <div key={x.when} style={{ marginTop: 10, animation: `up .4s ${E} both` }}>
             <p style={{ fontSize: 16, lineHeight: 1.45 }}><b>{x.when}.</b> {x.what}</p>
-            <p className="ref" style={{ marginTop: 6 }}>{claims[x.claim].statement}</p>
           </div>
         );
       })()}
@@ -108,7 +108,6 @@ export function ThenCard({ m }: { m: Media }) {
       <div style={{ padding: "12px 16px 16px" }}>
         <div className="d" style={{ fontSize: 20 }}>A hundred years ago</div>
         <p className="soft" style={{ fontSize: 14, marginTop: 4, lineHeight: 1.45 }}>{m.taken}.</p>
-        <p className="ref" style={{ marginTop: 6 }}>{m.attribution}</p>
       </div>
     </a>
   );

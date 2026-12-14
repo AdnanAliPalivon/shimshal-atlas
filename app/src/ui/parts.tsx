@@ -1,4 +1,4 @@
-import { useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { t } from "@/strings/en";
 import { back, href, useRoute } from "@/lib/router";
 import { full, thumb } from "@/lib/data";
@@ -39,7 +39,7 @@ export function Trust({ level, small }: { level: Level; small?: boolean }) {
     <span style={{ display: "inline-flex", alignItems: "center", gap: 7, fontSize: small ? 11 : 12, fontWeight: 600, letterSpacing: ".02em", color: col, whiteSpace: "nowrap" }}>
       <span style={{ display: "inline-flex", gap: 3 }} aria-hidden="true">
         {[1, 2, 3, 4, 5].map((i) => (
-          <span key={i} className="tdot" style={{ width: 5, height: 5, borderRadius: 3, background: i <= 6 - level ? col : "var(--hair)", animationDelay: `${0.25 + i * 0.08}s` }} />
+          <span key={i} className={i <= 6 - level ? "tdot fill" : "tdot"} style={{ width: 5, height: 5, borderRadius: 3, background: i <= 6 - level ? col : "var(--hair)", animationDelay: `${0.3 + i * 0.14}s` }} />
         ))}
       </span>
       {t.level[level]}
@@ -167,4 +167,27 @@ export function Burst() {
       ))}
     </span>
   );
+}
+
+/** Shows text whose first number counts up from zero when it first appears. */
+export function CountUp({ text, ms = 1100 }: { text: string; ms?: number }) {
+  const m = text.match(/\d[\d,]*(?:\.\d+)?/);
+  const target = m ? parseFloat(m[0].replace(/,/g, "")) : NaN;
+  const decimals = m && m[0].includes(".") ? m[0].split(".")[1].length : 0;
+  const [v, setV] = useState(() => (Number.isFinite(target) && !matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : target));
+  useEffect(() => {
+    if (!Number.isFinite(target) || v === target) return;
+    let raf = 0; const t0 = performance.now();
+    const step = (t: number) => {
+      const f = Math.min(1, (t - t0) / ms), eased = 1 - (1 - f) ** 3;
+      setV(target * eased);
+      if (f < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [target]);
+  if (!m) return <>{text}</>;
+  const shown = v.toLocaleString("en", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+  return <>{text.slice(0, m.index)}{m[0].includes(",") || target >= 1000 ? shown : shown.replace(/,/g, "")}{text.slice(m.index! + m[0].length)}</>;
 }

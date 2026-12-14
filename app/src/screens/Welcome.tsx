@@ -3,7 +3,7 @@ import { useIndex, useMedia } from "@/lib/data";
 import { href } from "@/lib/router";
 import { update } from "@/lib/store";
 import type { Media } from "@/lib/types";
-import { E, Photo, credit } from "@/ui/parts";
+import { E, Photo } from "@/ui/parts";
 
 export function Welcome() {
   const idx = useIndex(), med = useMedia();
@@ -33,7 +33,6 @@ export function Welcome() {
         <span className="lab">Shimshal Atlas</span>
         <button onClick={finish} style={{ border: 0, background: "transparent", color: "#fff", fontWeight: 600, fontSize: 14, cursor: "pointer", height: 44, padding: "0 4px" }}>Skip</button>
       </div>
-      {cur.img && <span style={{ position: "absolute", left: 24, top: "calc(66px + var(--safe-top))", fontSize: 10, color: "#fff", opacity: 0.65 }}>{credit(cur.img)}</span>}
       <div style={{ position: "absolute", left: 24, right: 24, bottom: "calc(40px + var(--safe-bottom))", color: "#fff" }} aria-live="polite">
         <div className="lab" style={{ color: "#E3B98C" }}>{cur.kicker}</div>
         <h1 key={i} className="d" style={{ fontSize: 42, lineHeight: 1, marginTop: 10, animation: `up .9s ${E} both` }}>{cur.title}</h1>

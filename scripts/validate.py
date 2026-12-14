@@ -20,10 +20,11 @@ PREFIXES = {
     "PEA": "geography", "GLA": "geography", "PAS": "geography", "PSS": "geography",
     "RIV": "geography", "LAK": "geography", "VAL": "geography", "SET": "geography",
     "ROU": "geography", "TEC": "geography", "ECO": "geography",
+    "CUL": "culture",
 }
 ENTRY_RE = re.compile(r"^SA-([A-Z]{3})-(\d{4})$")
 CLAIM_RE = re.compile(r"^(SA-[A-Z]{3}-\d{4})/C(\d+)$")
-SOURCE_RE = re.compile(r"^S-(FLO|FAU|MIN|GEO|EDU|GEN)-\d{4}$")
+SOURCE_RE = re.compile(r"^S-(FLO|FAU|MIN|GEO|EDU|GEN|CUL)-\d{4}$")
 ACCESS = {"full_text", "partial_text", "abstract_only", "metadata_only", "cited_only", "database_query"}
 WEAK_ACCESS = {"metadata_only", "cited_only"}
 SOURCE_TYPES = {"journal_article", "report", "book", "book_chapter", "thesis", "dataset",
@@ -243,7 +244,10 @@ def main():
         d = load(p)
         if not d:
             continue
-        for t in d.get("topics", []):
+        topics = d.get("topics", [])
+        if not isinstance(topics, list):  # e.g. fun-facts.json, keyed by topic id
+            continue
+        for t in topics:
             for sid in t.get("sources") or []:
                 if sid not in sources:
                     err(f"education/{p.name}:{t.get('id')}", f"unknown source {sid}")

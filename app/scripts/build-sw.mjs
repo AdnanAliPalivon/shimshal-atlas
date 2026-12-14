@@ -9,7 +9,7 @@ const files = [];
 const walk = (d) => readdirSync(d).forEach((f) => { const p = join(d, f); statSync(p).isDirectory() ? walk(p) : files.push(relative(dist, p)); });
 walk(dist);
 const all = files.filter((f) => f !== "sw.js" && !f.endsWith(".map")).sort();
-const shell = all.filter((f) => !f.startsWith("media/") && !f.startsWith("map/")); // pictures and map images are cached when first seen
+const shell = all.filter((f) => !f.startsWith("media/") && !f.startsWith("map/") && !f.startsWith("audio/")); // pictures and map images are cached when first seen
 const hash = createHash("sha256").update(all.join("|") + all.map((f) => statSync(join(dist, f)).size).join(",")).digest("hex").slice(0, 12);
 const sw = `const SHELL = "atlas-shell-${hash}";
 const MEDIA = "atlas-media-v1";
@@ -28,7 +28,7 @@ self.addEventListener("fetch", (e) => {
     return;
   }
   if (url.origin !== location.origin) return;
-  if (url.pathname.includes("/media/") || url.pathname.includes("/map/")) {
+  if (url.pathname.includes("/media/") || url.pathname.includes("/map/") || url.pathname.includes("/audio/")) {
     e.respondWith(caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request).then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(MEDIA).then((c) => c.put(e.request, copy)); }
       return res;
