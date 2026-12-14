@@ -10,7 +10,7 @@ import { Failed, Loading, Trust } from "@/ui/parts";
 /* Satellite imagery: EOX Sentinel-2 cloudless. Outlines come only from named datasets
    (data/geojson/map-layers.geojson); pins only from catalogue coordinates. Nothing is drawn by hand. */
 export const TILE_URL = "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg";
-export const TILE_ATTR = 'Sentinel-2 cloudless 2016 by <a href="https://s2maps.eu" target="_blank" rel="noopener">EOX IT Services GmbH</a> (Contains modified Copernicus Sentinel data 2016)';
+export const TILE_ATTR = 'EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)';
 const MAX_ZOOM = 14;
 
 type Point = { id: string; n: string; c: string; L: 1 | 2 | 3 | 4 | 5; lat: number; lon: number; p: string | null };
@@ -18,16 +18,17 @@ type Feature = { type: "Feature"; geometry: { type: string; coordinates: unknown
 type MapData = { points: Point[]; layers: { features: Feature[] } };
 
 let mapCache: Promise<MapData> | null = null;
-const loadMap = (): Promise<MapData> => (mapCache ??= fetch("./data/map.json").then((r) => { if (!r.ok) throw new Error(`map ${r.status}`); return r.json(); }));
+export const loadMap = (): Promise<MapData> => (mapCache ??= fetch("./data/map.json").then((r) => { if (!r.ok) throw new Error(`map ${r.status}`); return r.json(); }));
 
 const LAYERS: { key: string; label: string; color: string; points?: string[]; shapes?: string[]; on: boolean }[] = [
-  { key: "valley", label: "Valley", color: "#E8C27A", shapes: ["valley"], on: true },
+  { key: "valley", label: "Valley", color: "#FFD98A", shapes: ["valley"], on: true },
   { key: "glacier", label: "Glaciers", color: "#BFE3F2", shapes: ["glacier"], points: ["glacier"], on: true },
   { key: "peak", label: "Peaks", color: "#FFFFFF", points: ["peak"], on: true },
   { key: "water", label: "Lakes & rivers", color: "#6FC3E8", shapes: ["lake", "river"], points: ["lake", "river"], on: false },
   { key: "pasture", label: "Pastures", color: "#A8D672", points: ["pasture"], on: true },
   { key: "pass", label: "Passes", color: "#F0A35E", points: ["pass"], on: false },
   { key: "settlement", label: "Settlements", color: "#F7E3B5", points: ["settlement"], on: true },
+  { key: "route", label: "Routes", color: "#F2D16B", shapes: ["route"], on: false },
   { key: "fault", label: "Faults", color: "#E86F5A", shapes: ["fault"], on: false },
 ];
 
@@ -55,8 +56,8 @@ export function SatMap() {
     const m = L.map(box.current, { zoomSnap: 0.25, zoomControl: false, attributionControl: true, maxZoom: MAX_ZOOM, minZoom: 8, worldCopyJump: false });
     map.current = m;
     L.tileLayer(TILE_URL, { maxZoom: MAX_ZOOM, maxNativeZoom: MAX_ZOOM, attribution: TILE_ATTR, crossOrigin: true }).addTo(m);
-    const credits = new Set(data.data.layers.features.map((f) => f.properties.attribution).filter(Boolean) as string[]);
-    credits.forEach((c) => m.attributionControl.addAttribution(c));
+    m.attributionControl.setPrefix(false);
+    m.attributionControl.addAttribution('Outlines: HydroSHEDS, RGI 7.0, © OpenStreetMap contributors, GEM · <a href="#/about">Full credits</a>');
     L.control.zoom({ position: "bottomright" }).addTo(m);
 
     for (const l of LAYERS) {
@@ -64,8 +65,9 @@ export function SatMap() {
       for (const f of data.data.layers.features.filter((x) => l.shapes?.includes(x.properties.layer))) {
         const valley = f.properties.layer === "valley";
         const line = /LineString/.test(f.geometry.type);
+        if (valley) L.geoJSON(f as unknown as GeoJSON.Feature, { interactive: false, style: { color: "#000", weight: 6, opacity: 0.35, fill: false } }).addTo(g); // dark halo so the line reads on bright ground
         const shape = L.geoJSON(f as unknown as GeoJSON.Feature, {
-          style: { color: l.color, weight: valley ? 2.5 : line ? 2.2 : 1.4, opacity: 0.95, fillColor: l.color, fillOpacity: valley ? 0.06 : 0.28, dashArray: valley ? "6 5" : undefined },
+          style: { color: l.color, weight: valley ? 3 : line ? 2.2 : 1.4, opacity: 0.95, fillColor: l.color, fillOpacity: valley ? 0.06 : 0.28, dashArray: valley ? "8 6" : undefined },
         });
         shape.on("click", (ev) => {
           L.DomEvent.stopPropagation(ev);
@@ -92,10 +94,10 @@ export function SatMap() {
     const bounds = valley ? L.geoJSON(valley as unknown as GeoJSON.Feature).getBounds() : L.latLngBounds(startPts.map((p) => [p.lat, p.lon] as [number, number]));
     m.invalidateSize();
     m.fitBounds(bounds, { padding: [24, 24] });
-    requestAnimationFrame(() => { m.invalidateSize(); m.fitBounds(bounds, { padding: [24, 24] }); });
+    const raf = requestAnimationFrame(() => { m.invalidateSize(); m.fitBounds(bounds, { padding: [24, 24] }); });
     m.setMaxBounds(L.latLngBounds([35.7, 74.4], [37.3, 76.5]));
     m.on("click", () => setPick(null));
-    return () => { m.remove(); map.current = null; groups.current = {}; };
+    return () => { cancelAnimationFrame(raf); m.remove(); map.current = null; groups.current = {}; };
   }, [data.data, idx.data, byId]);
 
   // show or hide layers
@@ -164,4 +166,12 @@ function Sheet({ pick, onClose, count }: { pick: Pick; onClose: () => void; coun
       {e && <a className="primary" href={href.entry(e.id)} style={{ display: "flex", justifyContent: "center", marginTop: 12 }}>Open</a>}
     </div>
   );
+}
+
+/** Full credit lines for every dataset drawn on the map (shown on About). */
+export function MapCredits() {
+  const d = useAsync(loadMap, []);
+  if (!d.data) return null;
+  const lines = [TILE_ATTR.replace(/<[^>]+>/g, ""), ...new Set(d.data.layers.features.map((f) => f.properties.attribution).filter(Boolean) as string[])];
+  return <ul className="ref" style={{ paddingLeft: 18, margin: "6px 0 0" }}>{lines.map((l) => <li key={l} style={{ marginTop: 4 }}>{l}</li>)}</ul>;
 }

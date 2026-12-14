@@ -115,3 +115,22 @@ describe("text into points", () => {
     expect(pts.join(" ")).toBe(t);
   });
 });
+
+describe("map", () => {
+  const map = JSON.parse(readFileSync(join(__dirname, "../public/data/map.json"), "utf8"));
+  it("every outline names its dataset, id and licence", () => {
+    expect(map.layers.features.length).toBeGreaterThan(0);
+    for (const f of map.layers.features) {
+      expect(f.properties.source).toBeTruthy();
+      expect(f.properties.source_id).toBeTruthy();
+      expect(f.properties.licence).toBeTruthy();
+    }
+  });
+  it("no pin or outline for a protected species", () => {
+    const sens = new Set(readdirSync(join(__dirname, "../public/data/entries")).flatMap((f) =>
+      Object.values(JSON.parse(readFileSync(join(__dirname, "../public/data/entries", f), "utf8")) as { id: string; sensitive: boolean }[]).filter((e) => e.sensitive).map((e) => e.id)));
+    expect(sens.size).toBeGreaterThan(0);
+    for (const p of map.points) expect(sens.has(p.id)).toBe(false);
+    for (const f of map.layers.features) expect(sens.has(f.properties.entry_id)).toBe(false);
+  });
+});

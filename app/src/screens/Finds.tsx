@@ -1,3 +1,4 @@
+import { MapCredits } from "@/screens/SatMap";
 import { useRef, useState } from "react";
 import { savePicturesOffline, useIndex, useMedia, useSources } from "@/lib/data";
 import { href } from "@/lib/router";
@@ -138,6 +139,8 @@ export function About() {
         <Section kicker="Pictures and sources">
           <p className="small" style={{ lineHeight: 1.55 }}>{photos.length} pictures from Wikimedia Commons, each used under its own open licence or in the public domain and credited on its page. {photos.filter((m) => m.inShimshal).length} were taken in Shimshal; the rest show what a species looks like elsewhere. {Object.keys(src.data).length} source records support the catalogue. No picture is AI-generated.</p>
           <p className="small soft" style={{ lineHeight: 1.55, marginTop: 8 }}>Fonts: Fraunces and Figtree (SIL Open Font License).</p>
+          <h3 className="lab soft" style={{ marginTop: 14 }}>Map</h3>
+          <MapCredits />
         </Section>
         <Section kicker="Privacy">
           <p className="small" style={{ lineHeight: 1.55 }}>No accounts, no tracking, no ads. Your stamps and saved pages are kept only in this browser. Exact locations of threatened wildlife are never shown.</p>
