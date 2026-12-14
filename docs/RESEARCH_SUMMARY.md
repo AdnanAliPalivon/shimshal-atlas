@@ -73,3 +73,7 @@ Key scope facts and uncertainties:
 ## 6. Is the catalogue complete?
 
 No. It is a **credible first inventory**, strongest for vascular plants, larger mammals, glaciers and geology, and weakest for invertebrates, fish, lichens/fungi, Wakhi terminology and seasonal data. Confirmed totals are reported only for Levels 1–2 and should be read as *documented so far*, not as the true biodiversity of Shimshal.
+
+## 7. Paused work (to resume after Step 2)
+
+- **Plant description enrichment** — general descriptions, identification and life form are filled for 78 of 282 vascular plants (flowering for 52); 204 plants and all 10 mosses remain without descriptions, and habitat/elevation are empty. Paused on 2026-12-14 because eFloras/Tropicos (Flora of Pakistan) sit behind bot checks (not bypassed) and World Flora Online was dropping connections. Resumable scripts: `scratchpad/flora-enrich/` (session-local; re-create if cleared). This affects descriptive text only — occurrence evidence and levels are complete.
