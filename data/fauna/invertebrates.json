@@ -30,6 +30,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not recorded in Shimshal; this long-distance migrant is recorded at Passu.",
+      "summary_plain": "The painted lady is an orange, black and white butterfly that travels huge distances. In the Hunza region it flies from February to November, even over high passes. It has been seen at Passu, right next to Shimshal.",
       "claims": [
         {
           "id": "SA-INV-0001/C1",
@@ -47,6 +48,32 @@
             }
           ],
           "notes": "Z6. Included because it is a near-cosmopolitan migrant very likely to pass through Shimshal."
+        },
+        {
+          "id": "SA-INV-0001/C2",
+          "field": "occurrence",
+          "statement": "Painted ladies were recorded at every locality surveyed in the Hunza region from Gilgit to above the Khunjerab Plateau (to 16,000 ft), including Pasu at the mouth of the Shimshal valley; adults were seen from February to November.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "Species account p. 36; site accounts pp. 10-13; Table 1 p. 56"
+            }
+          ],
+          "notes": "Z6 localities; Shimshal itself was not sampled."
+        },
+        {
+          "id": "SA-INV-0001/C3",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photographs from Passu (Z6) in August 1985 and July 2022.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 313062632 (36.4610 N 74.8941 E, 1985-08-21); obs. 196970041 (36.4684 N 74.8922 E, 2022-07-25)"
+            }
+          ],
+          "notes": "Z6."
         }
       ],
       "attributes": {
@@ -56,20 +83,25 @@
         "weight": null,
         "sex_differences": null,
         "habitat": "Very adaptable; prefers open vegetated areas such as fields and meadows but occurs in almost every habitat from desert to tundra and mountains.",
-        "elevation_m": null,
+        "elevation_m": {
+          "min": 1520,
+          "max": 4880
+        },
         "diet": "Larvae feed on many host plants (over 300 recorded), especially Asteraceae such as thistles and Artemisia.",
         "behaviour": "Makes huge multi-generation migrations of up to 15,000 km in the Palearctic, using high-altitude winds.",
-        "seasonality": null,
+        "seasonality": "In the Hunza region one of the first butterflies of the year and one of the last; adults seen from February to November.",
         "migration": "Strong seasonal migrant; resident only in warmer areas, migrating in spring and sometimes autumn, partly at high altitude.",
         "breeding": "Females lay about 500 eggs singly on host plants; breeds year-round in warm climates, with several generations a year.",
         "ecological_importance": "A pollinator, and prey for birds, bats and other insects.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Not applicable (butterflies do not call).",
         "tracks": null,
         "general_sources": [
           "S-FAU-0551",
-          "S-FAU-1038"
-        ]
+          "S-FAU-1038",
+          "S-FAU-3001"
+        ],
+        "elevation_note": "Hunza region records from Smith et al. (5,000-16,000 ft; S-FAU-3001 Table 1); not Shimshal measurements."
       },
       "conservation": {
         "iucn": "LC",
@@ -86,15 +118,8 @@
       "missing": [
         "attributes.weight",
         "attributes.sex_differences",
-        "attributes.elevation_m",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national",
-        "attributes.seasonality"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -127,6 +152,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not recorded in Shimshal; a land snail described from and collected at Khunjerab Pass.",
+      "summary_plain": "This is a tiny land snail that was first described from the Khunjerab Pass. Its name comes from that place. Nobody has searched for it in Shimshal yet.",
       "claims": [
         {
           "id": "SA-INV-0002/C1",
@@ -185,18 +211,2447 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "attributes.general_sources",
-        "names.authority",
-        "conservation.iucn",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": ""
+    },
+    {
+      "id": "SA-INV-0003",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Hesperiidae",
+      "names": {
+        "scientific": "Pyrgus alpinus",
+        "authority": "(Erschoff, 1874)",
+        "rank": "species",
+        "english": "Alpine grizzled skipper",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Hesperiidae",
+        "genus": "Pyrgus",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This little skipper is a butterfly of the highest meadows. Scientists found it common on the Khunjerab Plateau, close to Shimshal. It may well fly on the Shimshal Pamir too.",
+      "claims": [
+        {
+          "id": "SA-INV-0003/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Khunjerab Plateau and the slopes above it (c. 15,500-16,000 ft), where it was common.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 19; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A small skipper (family Hesperiidae) of high mountains; the taxonomy of Central Asian populations is complex.",
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "High-altitude grassland and slopes; in the Hunza region common on the Khunjerab Plateau and the slopes above it, but not along the road leading up to the plateau.",
+        "elevation_m": {
+          "min": 3960,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": "A true high-altitude butterfly; at times as common as Albulina asiatica on the Khunjerab Plateau.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region altitudinal limits 13,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "English name 'Alpine grizzled skipper' is a direct rendering of the scientific name; no widely used English name was found in the sources read. Taxonomy of Central Asian populations is complex (Smith et al. p. 19)."
+    },
+    {
+      "id": "SA-INV-0004",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Papilionidae",
+      "names": {
+        "scientific": "Papilio machaon",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Old World swallowtail",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Papilionidae",
+        "genus": "Papilio",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The swallowtail is a big yellow-and-black butterfly with little tails on its back wings. In the Hunza region it flies from the low valleys up to about 4,400 metres. It is likely to visit Shimshal's valleys and pastures too.",
+      "claims": [
+        {
+          "id": "SA-INV-0004/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at many sites from Gilgit up to 14,500 ft above the floor of the Chapchingal valley in Khunjerab National Park, and at Barkhun. The subspecies recorded is P. m. ladakensis.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 21; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        },
+        {
+          "id": "SA-INV-0004/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photograph from the Nagar side (Z7, August 2024).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 239737415 (36.1689 N 74.8739 E)"
+            }
+          ],
+          "notes": "Z7; included only as supporting regional evidence."
+        }
+      ],
+      "attributes": {
+        "description": "A large, striking swallowtail with black markings on a yellow background, blue and red spots on the hindwings, and tails on the hindwings.",
+        "identification": "Black pattern on a yellow ground; blue and red spots on the hindwing. Wingspan about 5.5-8 cm.",
+        "size": "Wingspan about 5.5-8 cm.",
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Very varied: grasslands, hilltops, mountains and other open places, up to subarctic and arctic areas.",
+        "elevation_m": {
+          "min": 1370,
+          "max": 4420
+        },
+        "diet": "Caterpillars eat leaves and later flowers of plants of the carrot (parsley) family; adults drink nectar.",
+        "behaviour": "Strong flier; males gather on hilltops ('hilltopping') to find mates.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Eggs are yellow and round, laid singly on the food plant.",
+        "ecological_importance": "A pollinator.",
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region records from 4,500 ft at Gilgit to 14,500 ft in the Chapchingal valley (Smith et al. p. 21); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3019"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0005",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Papilionidae",
+      "names": {
+        "scientific": "Parnassius staudingeri",
+        "authority": "A. Bang-Haas, 1882",
+        "rank": "species",
+        "english": "Karakoram banded Apollo (subspecies hunza)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Papilionidae",
+        "genus": "Parnassius",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": [
+          {
+            "name": "Parnassius delphius hunza",
+            "note": "name used in S-FAU-3001; the authors follow Tshikolovets (1997) in treating staudingeri-group taxa as races of P. delphius"
+          }
+        ]
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This Apollo is a white butterfly with small red eyespots, found high in the Karakoram. Its local form is named hunza after the region. Scientists found it in Khunjerab, so it may also fly in Shimshal.",
+      "claims": [
+        {
+          "id": "SA-INV-0005/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Thakot/Tharbai above Sost and the Chapchingal valley in Khunjerab National Park (as Parnassius delphius hunza).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 24; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A white, high-altitude Apollo butterfly with narrow dark bands on the forewing and small red-filled eyespots on the hindwing.",
+        "identification": "Pure white ground colour; narrow, sharply defined bands on the forewing; hindwing with a narrow grey margin, a row of half-moon marks, two dark spots near the rear edge and small red eyespots. Females are more heavily marked.",
+        "size": null,
+        "weight": null,
+        "sex_differences": "Females have heavier black markings and larger eyespots.",
+        "habitat": "High mountains of the Pamirs, Altai, Hindu Kush, Karakoram and western Kunlun.",
+        "elevation_m": {
+          "min": 3960,
+          "max": 5180
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 13,000-17,000 ft for P. delphius hunza (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3107"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "Smith et al. note that the delphius/staudingeri complex (over twenty taxa) is unresolved; the type locality of 'hunza' probably lies on the Chinese side (Bayik), not in Hunza (p. 24). Entry at species level, subspecies hunza."
+    },
+    {
+      "id": "SA-INV-0006",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Papilionidae",
+      "names": {
+        "scientific": "Parnassius epaphus",
+        "authority": "Oberthür, 1879",
+        "rank": "species",
+        "english": "Common red Apollo",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Papilionidae",
+        "genus": "Parnassius",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The common red Apollo is a white butterfly with red spots that lives high in the mountains. It was the most common Apollo on the Khunjerab Plateau. The Shimshal Pamir has similar meadows, so it may fly there too.",
+      "claims": [
+        {
+          "id": "SA-INV-0006/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Khunjerab, where it was the most common Parnassius, frequent on the plateau at 15,000-15,500 ft and commoner on the slopes above to at least 16,000 ft. The subspecies recorded is P. e. cachemiriensis.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 23; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A white Apollo butterfly with glassy wing edges and red, black-ringed spots.",
+        "identification": "Similar to P. jacquemontii; forewing with only a tiny red dot, narrow glassy outer margin with toothed white spots; hindwing red spots ringed black; antennae ringed with white.",
+        "size": null,
+        "weight": null,
+        "sex_differences": "Females have broader dusky markings than males.",
+        "habitat": "High mountain slopes and plateaus with flowers.",
+        "elevation_m": {
+          "min": 4110,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": "Slow, fluttering flight when looking for nectar, but very rapid when disturbed or caught in a gust of wind.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 13,500-16,000 ft (Smith et al. Table 1). Wikipedia gives 2,700-4,000 m for the Indian range. Not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3104"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0007",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Papilionidae",
+      "names": {
+        "scientific": "Parnassius simo",
+        "authority": "Gray, 1852",
+        "rank": "species",
+        "english": "Black-edged Apollo",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Papilionidae",
+        "genus": "Parnassius",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The black-edged Apollo lives higher than almost any other butterfly, close to the snow. It rests flat on warm stones and hides between rocks when it is cold. It was found above the Khunjerab Plateau and could live on Shimshal's highest slopes.",
+      "claims": [
+        {
+          "id": "SA-INV-0007/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Khunjerab only, on rocky slopes above the plateau up to about 16,500-17,000 ft near the snow line. The subspecies recorded is P. s. saserensis.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 22; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A small, dull-white Apollo with black veins and dark bands, and two black-ringed red spots on the hindwing.",
+        "identification": "Dull white with black veins; dark bars and bands across the forewing; hindwing heavily shaded black near the body, with two black-ringed red spots.",
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Rocky slopes near the snow line, above the obviously vegetated zone.",
+        "elevation_m": {
+          "min": 5030,
+          "max": 5180
+        },
+        "diet": null,
+        "behaviour": "Rests with wings pressed flat against warm stones. In cool, cloudy, windy weather it escapes by crawling down between stones; in sun it flies low and fast up the slope.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region records c. 16,500-17,000 ft (Smith et al. pp. 22, 54); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3105"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0008",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Papilionidae",
+      "names": {
+        "scientific": "Parnassius actius",
+        "authority": "(Eversmann, 1843)",
+        "rank": "species",
+        "english": "Scarce red Apollo",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Papilionidae",
+        "genus": "Parnassius",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The scarce red Apollo is a white butterfly of high scree slopes. Near Shimshal it was found only above the Khunjerab Plateau, among tiny flowers growing between the rocks. It is thought to be rare and declining.",
+      "claims": [
+        {
+          "id": "SA-INV-0008/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at mountainsides and scree slopes above the Khunjerab Plateau, to at least 16,500 ft, but never on the plateau itself. The subspecies recorded is P. a. catilina.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 24; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A white Apollo with a rather long, pointed forewing and small red-centred spots.",
+        "identification": "Forewing more elongate and pointed than in related species; ground colour usually pure white; narrow glassy forewing margin; usually only the front spot is red-centred in males, both in females; hindwing grey at the base.",
+        "size": null,
+        "weight": null,
+        "sex_differences": "Females usually have more red-centred spots than males.",
+        "habitat": "Scree and rocky slopes above the vegetated zone, where dwarf plants such as Saussurea simpsoniana grow between the rocks.",
+        "elevation_m": {
+          "min": 4720,
+          "max": 5030
+        },
+        "diet": null,
+        "behaviour": "Flies faster than P. simo, with which it shares the highest slopes.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 15,500-16,500 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3106"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0009",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Pieridae",
+      "names": {
+        "scientific": "Pontia callidice",
+        "authority": "(Hübner, [1800])",
+        "rank": "species",
+        "english": "Lofty Bath white",
+        "english_alt": [
+          "Peak white"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Pieridae",
+        "genus": "Pontia",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The lofty Bath white is a small white butterfly with a green-patterned underside. It lives high in the mountains and was found all the way up to the Khunjerab Plateau. It is likely to fly over Shimshal's pastures in summer.",
+      "claims": [
+        {
+          "id": "SA-INV-0009/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Sost, the lower parts of Khunjerab National Park (from 11,500 ft), the Chapchingal valley (13,000 ft) and the Khunjerab Plateau (15,500 ft). The subspecies recorded is P. c. kalora.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 25; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A small white butterfly whose hindwing underside is green with yellowish-white spots.",
+        "identification": "Upperside white with black spots on the forewing; underside of the hindwing green with rows of elongated yellowish-white spots; females have more black scaling.",
+        "size": null,
+        "weight": null,
+        "sex_differences": "Females have more black scaling and a dusky forewing tip.",
+        "habitat": "High mountains; in the Hunza region from Sost up through Khunjerab National Park to the Khunjerab Plateau.",
+        "elevation_m": {
+          "min": 2740,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 9,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3101"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0010",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Pieridae",
+      "names": {
+        "scientific": "Pieris brassicae",
+        "authority": "(Linnaeus, 1758)",
+        "rank": "species",
+        "english": "Large white",
+        "english_alt": [
+          "Cabbage white"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Pieridae",
+        "genus": "Pieris",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The large white is a big white butterfly with black wing tips. It is common around villages and fields across the Hunza region. It probably visits Shimshal's fields as well, where its caterpillars may nibble cabbages.",
+      "claims": [
+        {
+          "id": "SA-INV-0010/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at every locality visited in the Hunza region, sparsely above Sost and in Khunjerab National Park, and occasionally on the Khunjerab Plateau at 15,500 ft.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 27; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        },
+        {
+          "id": "SA-INV-0010/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photograph from the Borith area near the mouth of the Shimshal valley (June 2025).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 317935409 (36.4396 N 74.8622 E)"
+            }
+          ],
+          "notes": "Z6 (Borith/Passu area near the mouth of the Shimshal valley)."
+        }
+      ],
+      "attributes": {
+        "description": "A large white butterfly with black forewing tips.",
+        "identification": "Wings white with black tips on the forewings; females also have two black spots on each forewing; underside pale greenish. Wingspan about 5-6.5 cm.",
+        "size": "Wingspan about 5-6.5 cm.",
+        "weight": null,
+        "sex_differences": "Females have two black spots on each forewing.",
+        "habitat": "Most abundant around villages with irrigated fields; also strays into arid ground between settlements.",
+        "elevation_m": {
+          "min": 1520,
+          "max": 4880
+        },
+        "diet": "Caterpillars feed on cabbages and related plants and can damage crops.",
+        "behaviour": "A strong flier.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 5,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3100"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.weight",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0011",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Pieridae",
+      "names": {
+        "scientific": "Pieris deota",
+        "authority": "de Nicéville, 1883",
+        "rank": "species",
+        "english": "Kashmir white",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Pieridae",
+        "genus": "Pieris",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This white butterfly looks almost exactly like the large white. In the Khunjerab valley the two fly side by side over dry, stony hillsides. Shimshal has the same kind of slopes, so it may live here too.",
+      "claims": [
+        {
+          "id": "SA-INV-0011/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Barkhun in the Khunjerab valley (between 11,500 and 13,000 ft), where it flies together with the large white.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 27; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A white butterfly very like the large white.",
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Open, arid, stony hillsides.",
+        "elevation_m": {
+          "min": 3050,
+          "max": 3960
+        },
+        "diet": null,
+        "behaviour": "Its flight is exactly like that of the large white; both fly across open, stony hillsides.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 10,000-13,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "Authority as given in S-FAU-3001; some works date it 1884. English name provisional."
+    },
+    {
+      "id": "SA-INV-0012",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Pieridae",
+      "names": {
+        "scientific": "Colias erate",
+        "authority": "(Esper, 1805)",
+        "rank": "species",
+        "english": "Eastern pale clouded yellow",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Pieridae",
+        "genus": "Colias",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This clouded yellow is a lemon-yellow butterfly with black edges to its wings. It loves fields of alfalfa and clover, which its caterpillars eat. It is common around villages in Hunza and probably in Shimshal too.",
+      "claims": [
+        {
+          "id": "SA-INV-0012/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at most Hunza localities up to 11,500 ft, including inside Khunjerab National Park.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 27; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        },
+        {
+          "id": "SA-INV-0012/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photograph from Passu (August 1985).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 313062711 (36.4610 N 74.8941 E)"
+            }
+          ],
+          "notes": "Z6 (Borith/Passu area near the mouth of the Shimshal valley)."
+        }
+      ],
+      "attributes": {
+        "description": "A yellow sulphur butterfly with broad black wing borders; some females are whitish.",
+        "identification": "Lemon-yellow upperside with a broad black outer border and a small black spot in the middle of the forewing; females have paler borders with yellow spots, and white or cream females are common. Wingspan 23-26 mm (Central Asian ones larger).",
+        "size": "Wingspan 23-26 mm; Central Asian butterflies are generally larger than European ones.",
+        "weight": null,
+        "sex_differences": "Females have paler black borders with yellow spots; in Central Asia whitish females predominate.",
+        "habitat": "Irrigated fields and dry mountain slopes; often around settlements.",
+        "elevation_m": {
+          "min": 1520,
+          "max": 4270
+        },
+        "diet": "Caterpillars eat legumes such as alfalfa (Medicago sativa), clover, sainfoin and sweet clover; adults nectar on cultivated plants.",
+        "behaviour": null,
+        "seasonality": "Flies from May to September in two generations (general range).",
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 5,000-14,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3102"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.weight",
+        "attributes.behaviour",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0013",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Pieridae",
+      "names": {
+        "scientific": "Colias cocandica",
+        "authority": "Erschoff, 1874",
+        "rank": "species",
+        "english": "Pamir clouded yellow",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Pieridae",
+        "genus": "Colias",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This greenish-yellow butterfly is a specialist of very high, windy plateaus. It was one of the commonest butterflies on the Khunjerab Plateau, and a local form was even named after Khunjerab. The Shimshal Pamir lies at the same height.",
+      "claims": [
+        {
+          "id": "SA-INV-0013/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Khunjerab Plateau, where it was one of the two common butterflies in 1994, and plentiful on the slopes above it to over 16,000 ft. The local race C. c. kunjerabi Verhulst, 1999 was described from Khunjerab.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 28; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A greenish-yellow clouded yellow with dark scaling and black borders.",
+        "identification": "Male greenish yellow above, dark-scaled, with black outer bands and a black spot in the forewing; fringes and antennae reddish; hindwing underside dark yellowish green with a mother-of-pearl central spot. Female dark yellowish white above.",
+        "size": null,
+        "weight": null,
+        "sex_differences": "Females are paler (dark yellowish white) with stronger markings.",
+        "habitat": "High plateaus and slopes above about 15,000 ft.",
+        "elevation_m": {
+          "min": 4570,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": "Flight low and erratic, but often blown along by the strong winds of the passes.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 15,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3108"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "English name 'Pamir clouded yellow' not found in the sources read; treat as provisional."
+    },
+    {
+      "id": "SA-INV-0014",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Pieridae",
+      "names": {
+        "scientific": "Colias eogene",
+        "authority": "C. & R. Felder, 1865",
+        "rank": "species",
+        "english": "Fiery clouded yellow",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Pieridae",
+        "genus": "Colias",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This clouded yellow is a bright butterfly of high mountain passes. Near Shimshal it was found on the Khunjerab Plateau, though less often than its greenish cousin. It may also fly over the Shimshal Pamir.",
+      "claims": [
+        {
+          "id": "SA-INV-0014/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Khunjerab Plateau and the slopes above it, where it was much scarcer than C. cocandica. The subspecies recorded is C. e. shandura.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 28; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "High plateaus, slopes and passes.",
+        "elevation_m": {
+          "min": 3960,
+          "max": 5030
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 13,000-16,500 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "English name not confirmed in the sources read; treat as provisional. Smith et al. discuss long-standing confusion between C. eogene and C. cocandica (p. 28)."
+    },
+    {
+      "id": "SA-INV-0015",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Nymphalidae",
+      "names": {
+        "scientific": "Hyponephele brevistigma",
+        "authority": "(Moore, 1893)",
+        "rank": "species",
+        "english": "A meadowbrown (no established English name found)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae",
+        "genus": "Hyponephele",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This brown butterfly belongs to a group called meadowbrowns. In the dry Khunjerab gorge it was sometimes the commonest butterfly, feeding on globe-thistle flowers. The lower Shimshal gorge is similar, so it may live there.",
+      "claims": [
+        {
+          "id": "SA-INV-0015/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Khunjerab River ravine beyond Sost, where it was at times the commonest butterfly, reaching 11,500 ft just inside the national park, and at Barkhun.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 31; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": "Very similar to H. chitralica; told apart by the shape of the black spots beyond the middle of the forewing (slightly oval in H. brevistigma, round in H. chitralica).",
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Arid ravines and medium-altitude valleys.",
+        "elevation_m": {
+          "min": 2740,
+          "max": 3660
+        },
+        "diet": "Adults nectar on globe thistle (Echinops cornigerus).",
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 9,000-12,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0016",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Nymphalidae",
+      "names": {
+        "scientific": "Karanasa leechi",
+        "authority": "(Grum-Grshimailo, 1890)",
+        "rank": "species",
+        "english": "Leech's satyr (no established English name confirmed)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae",
+        "genus": "Karanasa",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This brown butterfly lives only very high up, on plateaus and slopes near glaciers. It was found in Khunjerab, close to Shimshal. Few people have ever looked for it, so there is still much to learn.",
+      "claims": [
+        {
+          "id": "SA-INV-0016/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Chapchingal valley and the Khunjerab Plateau and slopes above it. Not listed for Pakistan by Roberts (2001) but an established member of the high-altitude Hunza fauna.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 32; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "High-altitude plateau and vegetated slopes flanking glaciers.",
+        "elevation_m": {
+          "min": 4570,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 15,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "English name provisional."
+    },
+    {
+      "id": "SA-INV-0017",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Nymphalidae",
+      "names": {
+        "scientific": "Melitaea didyma",
+        "authority": "(Esper, [1779])",
+        "rank": "species",
+        "english": "Spotted fritillary",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae",
+        "genus": "Melitaea",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The spotted fritillary is an orange butterfly covered in small dark spots. In Pakistan it was first found on the Khunjerab Plateau, flying among high-mountain flowers. It could also live on the flowery meadows of the Shimshal Pamir.",
+      "claims": [
+        {
+          "id": "SA-INV-0017/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Khunjerab Plateau at 15,500 ft (in small numbers) and more often on vegetated slopes above it to 16,000 ft; newly recorded for Pakistan by this survey. The subspecies recorded is M. d. nadezhdae.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 33; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A medium-sized orange-brown fritillary with rows of dark spots.",
+        "identification": "Upperside bright orange-brown with rows of dark markings; underside chequered pale yellow and pale orange with many small black dots. Wingspan 35-50 mm.",
+        "size": "Wingspan 35-50 mm.",
+        "weight": null,
+        "sex_differences": "Males fiery red; females paler and duller, often dusted with grey-green or black.",
+        "habitat": "Flowery and grassy places; in the Hunza region high-altitude plateau and vegetated slopes.",
+        "elevation_m": {
+          "min": 4570,
+          "max": 4880
+        },
+        "diet": "Caterpillars feed on plants such as toadflax, plantain, speedwell and knapweed.",
+        "behaviour": null,
+        "seasonality": "Flies March-October depending on place, in two or three generations; overwinters as a young caterpillar (general range).",
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 15,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3103"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.weight",
+        "attributes.behaviour",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0018",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Nymphalidae",
+      "names": {
+        "scientific": "Melitaea fergana",
+        "authority": "Staudinger, 1882",
+        "rank": "species",
+        "english": "Fergana fritillary (provisional)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae",
+        "genus": "Melitaea",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This fritillary is an orange-and-black butterfly of high, dry valleys. It was found in Khunjerab's Chapchingal valley, just over the ridge from Shimshal. It may fly in Shimshal's side valleys too.",
+      "claims": [
+        {
+          "id": "SA-INV-0018/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Chapchingal valley and along the road just below the Khunjerab Plateau, between 13,000 and 15,000 ft.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 33; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Arid high valleys with patches of vegetation.",
+        "elevation_m": {
+          "min": 3960,
+          "max": 4570
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 13,000-15,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "English name provisional."
+    },
+    {
+      "id": "SA-INV-0019",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Nymphalidae",
+      "names": {
+        "scientific": "Boloria sipora",
+        "authority": "(Moore, [1875])",
+        "rank": "species",
+        "english": "A mountain fritillary (no established English name found)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Nymphalidae",
+        "genus": "Boloria",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This small fritillary is an orange butterfly of high mountain meadows. Its local form is named hunzaica, after Hunza. It was common in Khunjerab and may live on the Shimshal Pamir too.",
+      "claims": [
+        {
+          "id": "SA-INV-0019/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Khunjerab, on vegetated slopes above the plateau, where it was much commoner than the spotted fritillary. The subspecies recorded is B. s. hunzaica (Tytler, 1940).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 34; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Vegetated high-altitude slopes.",
+        "elevation_m": {
+          "min": 4570,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 15,000-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0020",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Albulina asiatica",
+        "authority": "(Elwes, 1882)",
+        "rank": "species",
+        "english": "Asian mountain blue (provisional)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Albulina",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This little blue butterfly is a common sight on the Khunjerab Plateau in summer. It belongs to a group of blues that live high in Central Asian mountains. It is very likely on the Shimshal Pamir too.",
+      "claims": [
+        {
+          "id": "SA-INV-0020/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Khunjerab Plateau, where it was one of the two common butterflies in 1994, and the slopes above.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 39; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "High-altitude plateaus and slopes.",
+        "elevation_m": {
+          "min": 3510,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 11,500-16,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "English name provisional. Smith et al. note that the taxonomy of the orbitulus group of Albulina needs revision (p. 39)."
+    },
+    {
+      "id": "SA-INV-0021",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Plebejus samudra",
+        "authority": "(Moore, 1874)",
+        "rank": "species",
+        "english": "A blue (no established English name found)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Plebejus",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This little blue butterfly follows one plant everywhere: a grey, sweet-smelling shrub called Perovskia. Where Perovskia grows on the dry slopes near Passu, these butterflies swarm on its flowers. If Perovskia grows in the lower Shimshal gorge, the butterfly may be there too.",
+      "claims": [
+        {
+          "id": "SA-INV-0021/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Pasu, at the mouth of the Shimshal valley, where it was abundant on the dry hillsides covered with Perovskia, and at many sites up to Sost (10,000 ft).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 38; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        },
+        {
+          "id": "SA-INV-0021/C2",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photographs from the Borith area near the mouth of the Shimshal valley (June 2025).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 317934752 (36.4399 N 74.8620 E); obs. 292329813 (needs ID)"
+            }
+          ],
+          "notes": "Z6 (Borith/Passu area near the mouth of the Shimshal valley)."
+        }
+      ],
+      "attributes": {
+        "description": "A small blue butterfly; males are plain blue above, females dark brown with a variable blue flush.",
+        "identification": "Males: unmarked blue upperside. Females: dark brown to black above with blue scaling that is limited to the wing bases in low-altitude populations and spreads over much of the wings higher up the Hunza valley.",
+        "size": null,
+        "weight": null,
+        "sex_differences": "Males blue; females dark brown with a variable blue flush.",
+        "habitat": "Dry hillsides where the shrub Perovskia abrotanoides grows; its distribution in Hunza matches that plant exactly.",
+        "elevation_m": {
+          "min": 1830,
+          "max": 3200
+        },
+        "diet": "Adults nectar on Perovskia flowers; Perovskia is almost certainly the caterpillar food plant in Hunza (Hippophae is used in Tajikistan).",
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": "An unusually close link between a butterfly and one plant in this region.",
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 6,000-10,500 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0022",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Plebejus bellona",
+        "authority": "(Grum-Grshimailo, 1888)",
+        "rank": "species",
+        "english": "A blue (no established English name found)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Plebejus",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This small blue butterfly likes damp mud beside mountain rivers. In Khunjerab, crowds of males were seen sipping water from wet mud. Shimshal's river banks could offer the same.",
+      "claims": [
+        {
+          "id": "SA-INV-0022/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at Khunjerab National Park near the road at about 12,000 ft (where many males gathered to drink on wet mud by the Khunjerab River at Dih) and the Chapchingal valley.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 43; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Mountainside pasture and river edges with willow (Salix) stands.",
+        "elevation_m": {
+          "min": 3050,
+          "max": 4570
+        },
+        "diet": null,
+        "behaviour": "Males gather in large numbers to drink from wet mud ('puddling').",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 10,000-15,000 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0023",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Polyommatus stoliczkana",
+        "authority": "(C. & R. Felder, 1865)",
+        "rank": "species",
+        "english": "Stoliczka's blue (provisional)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Polyommatus",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This blue butterfly lives in dry, stony mountain valleys. It was found in the Chapchingal valley of Khunjerab, next to Shimshal. Its pale underside may help it cope with the harsh climate.",
+      "claims": [
+        {
+          "id": "SA-INV-0023/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the arid Chapchingal valley above 13,000 ft, along the road just below the Khunjerab Plain to 14,500 ft, and at Barkhun.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 44; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": "Underside with the spots in the middle of the hindwing missing or much reduced, and a mostly white hindwing band; this pattern probably relates to the harsh, dry climate.",
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Arid high valleys with occasional patches of vegetation.",
+        "elevation_m": {
+          "min": 3050,
+          "max": 4420
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 10,000-14,500 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0024",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Polyommatus erigone",
+        "authority": "(Grum-Grshimailo, 1890)",
+        "rank": "species",
+        "english": "A blue (no established English name found)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Polyommatus",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This rare blue butterfly was first found in Pakistan on the slopes of Khunjerab's Chapchingal valley. It lives very high, around 4,500 metres. It might also live on Shimshal's high slopes.",
+      "claims": [
+        {
+          "id": "SA-INV-0024/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at mountain slopes bordering the Chapchingal valley at about 15,000 ft, where it was rare; newly recorded for Pakistan by this survey.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 45; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "High mountain slopes.",
+        "elevation_m": {
+          "min": 4570,
+          "max": 4880
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Recorded at c. 15,000 ft in Chapchingal and to 16,000 ft at Mintaka Pass (Smith et al. p. 45); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0025",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Lycaena phlaeas",
+        "authority": "(Linnaeus, 1761)",
+        "rank": "species",
+        "english": "Small copper",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Lycaena",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from Khunjerab National Park and/or Passu/Borith at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "The small copper is a tiny, bright orange butterfly with black spots. Near Shimshal it was found from the Hunza valley up to Khunjerab's Chapchingal valley. Its caterpillars eat sorrel and dock leaves.",
+      "claims": [
+        {
+          "id": "SA-INV-0025/C1",
+          "field": "occurrence",
+          "statement": "Recorded by the 1994-2000 Hunza butterfly survey at the Hunza valley and the Chapchingal valley in Khunjerab National Park.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3001",
+              "locator": "species account p. 45; site accounts pp. 10-13; Table 1 pp. 54-56"
+            }
+          ],
+          "notes": "Z6 only; Shimshal was not sampled by this survey. Level 4 because the species was found at the same altitudes and in similar habitat within c. 20-60 km of the Shimshal valley (Pasu at the valley mouth; Khunjerab NP sites), so it is plausible in Shimshal (Z2-Z3)."
+        }
+      ],
+      "attributes": {
+        "description": "A small, bright orange butterfly with black spots and a dark wing border.",
+        "identification": "Forewings orange with black spots and a dark outer margin; hindwings greyish with an orange band. Northern Pakistan specimens are deeply coloured, often with dark shading on the upperside.",
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Open, often disturbed ground, rocky places and high-mountain fell-fields.",
+        "elevation_m": {
+          "min": 1520,
+          "max": 4420
+        },
+        "diet": "Caterpillars feed on docks and sorrels (Rumex) and related plants; adults drink nectar from many flowers.",
+        "behaviour": "Active from early morning to dusk and often basks in the sun; males perch and wait for passing females.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": "A minor pollinator and food for other animals.",
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 5,000-14,500 ft (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001",
+          "S-FAU-3020"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0026",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Iolana gigantea",
+        "authority": "(Grum-Grshimailo, 1885)",
+        "rank": "species",
+        "english": "A giant blue (no established English name found)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Iolana",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from the Borith area at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This is a large blue butterfly, big for its family. It was photographed near Borith, at the mouth of the Shimshal valley. Nobody has looked for it further up the valley yet.",
+      "claims": [
+        {
+          "id": "SA-INV-0026/C1",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photograph from the Borith area near the mouth of the Shimshal valley (June 2025).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 292330620 (36.4524 N 74.8680 E)"
+            }
+          ],
+          "notes": "Z6 (Borith/Passu area near the mouth of the Shimshal valley)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": null,
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Arid terrain; in Uzbekistan dry rocky slopes and scree.",
+        "elevation_m": {
+          "min": 2440,
+          "max": 2440
+        },
+        "diet": null,
+        "behaviour": null,
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Recorded by Smith et al. only twice, at 8,000 ft on the track to Minapin on the Nagar side of the Hunza valley (p. 38); not a Shimshal measurement.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.identification",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.behaviour",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-INV-0027",
+      "domain": "fauna",
+      "category": "butterfly",
+      "subcategory": "Lycaenidae",
+      "names": {
+        "scientific": "Eumedonia astorica",
+        "authority": "(Evans, 1925)",
+        "rank": "species",
+        "english": "Astor blue (provisional)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "class": "Insecta",
+        "order": "Lepidoptera",
+        "family": "Lycaenidae",
+        "genus": "Eumedonia",
+        "accepted_name_authority": "Smith et al. 2007 (S-FAU-3001) / GBIF Backbone; see notes",
+        "synonyms": [
+          {
+            "name": "Aricia astorica",
+            "note": "name used in S-FAU-3001 (species account p. 42); genus placement disputed"
+          }
+        ]
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Not recorded in Shimshal; known from the Borith area at the mouth of the Shimshal valley (Z6).",
+      "summary_plain": "This small blue butterfly was first described from the Astor valley in Pakistan. It is rarely common and darts quickly around low bushes. It has been photographed near Borith, at the mouth of the Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-INV-0027/C1",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photograph from the Borith area near the mouth of the Shimshal valley (June 2025).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 292332928 (36.4516 N 74.8690 E)"
+            }
+          ],
+          "notes": "Z6 (Borith/Passu area near the mouth of the Shimshal valley)."
+        }
+      ],
+      "attributes": {
+        "description": null,
+        "identification": "A strikingly marked small blue.",
+        "size": null,
+        "weight": null,
+        "sex_differences": null,
+        "habitat": "Narrow valleys and steep mountainsides; flies swiftly around low bushes.",
+        "elevation_m": {
+          "min": 2440,
+          "max": 3960
+        },
+        "diet": null,
+        "behaviour": "Never common; flies swiftly around low bushes.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": "Not applicable (butterflies do not call).",
+        "tracks": null,
+        "elevation_note": "Hunza-region limits 8,000-13,000 ft for 'Aricia astorica' (Smith et al. Table 1); not Shimshal measurements.",
+        "general_sources": [
+          "S-FAU-3001"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.description",
+        "attributes.size",
+        "attributes.weight",
+        "attributes.sex_differences",
+        "attributes.diet",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "Smith et al. (p. 42) state the species appears restricted to Pakistan and that both its Polyommatus and Aricia placements are erroneous; iNaturalist uses Eumedonia."
     }
   ]
 }

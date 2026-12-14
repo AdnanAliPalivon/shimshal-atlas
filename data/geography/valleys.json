@@ -149,7 +149,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "The OSM 'Khunjerab National Park' multipolygon (relation 17100149, ~4,460 km2 computed) excludes the Ghujerab and the Khunjerab Pass and includes the Shimshal Pamir; it is internally inconsistent with published descriptions and was NOT used to define zones."
+      "notes": "The OSM 'Khunjerab National Park' multipolygon (relation 17100149, ~4,460 km2 computed) excludes the Ghujerab and the Khunjerab Pass and includes the Shimshal Pamir; it is internally inconsistent with published descriptions and was NOT used to define zones.",
+      "summary_plain": "The Shimshal valley runs from the Hunza River up to the great glaciers. Together with its side valleys and high pastures, Shimshal's land covers about 2,700 square kilometres."
     },
     {
       "id": "SA-VAL-0002",
@@ -161,7 +162,9 @@
         "authority": null,
         "rank": null,
         "english": "Ishpardin (Shipodin)",
-        "english_alt": [],
+        "english_alt": [
+          "Spodeen"
+        ],
         "wakhi": null,
         "urdu": null,
         "local_alt": []
@@ -195,6 +198,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map labels 'Spodeen' as a pasture settlement on the yak route between Zardgarben and the Boesam Pir Pass, below the 'Spodeen Pass' (5,131 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-VAL-0002/C3"
         }
       ],
       "attributes": {
@@ -214,13 +230,20 @@
             "name": "Shpodin",
             "source": "S-GEO-0002",
             "locator": "PAKISTAN 5 (Shafa, id=597), Section 10"
+          },
+          {
+            "name": "Spodeen",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
           }
         ],
         "coordinates": null,
         "elevation_m": null,
         "location_description": "Side valley on the Shimshal side of the Boesam Pass (north of the main valley).",
         "parent_features": [],
-        "adjacent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0007"
+        ],
         "measurements": [],
         "drainage": null,
         "history": [
@@ -243,6 +266,115 @@
         "Spelling 'Shpodeen' (from the brief) not found as such; sources print Ishpardin / Shipodin / Shpodin",
         "Pasture use of Ishpardin"
       ],
+      "merged_ids": [],
+      "notes": "",
+      "summary_plain": "Ishpardin means 'place of rhubarb'. It is a wide, sheltered side valley on the way to the Boesam Pass."
+    },
+    {
+      "id": "SA-VAL-0003",
+      "domain": "geography",
+      "category": "valley",
+      "subcategory": "side valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Mai Dur (Valley of Ewes)",
+        "english_alt": [
+          "Maidur",
+          "South Mai Dur"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Valley described by Schomberg (1936) and mapped by Kreutzmann (2025).",
+      "summary_plain": "Mai Dur means 'valley of the ewes', after wild sheep. It is a side valley of the Ghujerav pastures. Its stream joins the main valley at the herders' settlement of Mandiqshlaq.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg crossed into the South Mai Dur valley and went down the Mai Dur to its mouth; he noted that the valley bends round and drains into the Ghujerab.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 138-140"
+            }
+          ],
+          "notes": "",
+          "id": "SA-VAL-0003/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map labels the Mai Dur stream joining the Ghujerav at Mandiqshlaq, with the Ghidin stream and the Mai Dur Yaz glacier upstream.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-VAL-0003/C2"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Maidur as 'the valley of the female (wild) sheep. Mai = female sheep; Dur = a valley'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 139; Appendix p. 233"
+            }
+          ],
+          "notes": "",
+          "id": "SA-VAL-0003/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "valley",
+        "alt_names": [
+          {
+            "name": "Mai Dur; South Mai Dur",
+            "source": "S-GEO-0003",
+            "locator": "pp. 138-140"
+          },
+          {
+            "name": "Mai Dur",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Side valley of Ghujerav, draining north-west to the Ghujerav stream at Mandiqshlaq.",
+        "parent_features": [
+          "SA-PAS-0002"
+        ],
+        "adjacent_features": [
+          "SA-SET-0039",
+          "SA-PSS-0008",
+          "SA-PSS-0007"
+        ],
+        "measurements": [],
+        "drainage": "Mai Dur -> Ghujerav (Ghujerab) River -> Khunjerab River -> Hunza River (Indus).",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-VAL-0003/C3"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": ""
     }

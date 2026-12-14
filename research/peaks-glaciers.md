@@ -53,3 +53,17 @@ Date: 2026-12-14. Files: `data/geography/peaks.json` (SA-PEA-0001…0019), `data
 2. Read Bhambri 2017 Table S1 and Rankl 2014 supplement for per-glacier surge classes (Virjerab, Malangutti, Momhil).
 3. Use Jerzy Wala's Karakoram sketch maps / Japanese Miyamori map for peak positions and heights; ask Shimshal informants for Wakhi names of glaciers and peaks.
 4. Retrieve dated Landsat/Sentinel scenes for terminus histories of Yazghil, Malangutti and Momhil.
+
+---
+
+# Wave 2 (geo agent, 2026-12-14)
+
+**New glaciers (5):** SA-GLA-0012 Shuijerab Glacier (L1: Kreutzmann 2025 Fig. 1 "Shuijerab Yaz" + RGI 7.0 RGI2000-v7.0-G-14-22339, unnamed in RGI, 39.99 km², 4,660–6,182 m, Lmax 10,987 m, surge_type 2, outline 1997-08-10; matched by OSM relation 17583965 centroid falling inside the outline); SA-GLA-0013 Mai Dur Yaz (L1, map label only); SA-GLA-0014 Gunj-e Dur glaciers (L2, AAJ 2018); SA-GLA-0015 Ghidims Glacier (L2, AJ 2023); SA-GLA-0016 West Virjerab glaciers (L2, AAJ 2026).
+
+**New peaks (8):** SA-PEA-0020 Putput 5,029 m (L1; Schomberg + Kreutzmann), -0021 Ghim Ghim (L1; Schomberg), -0022 Showertsar (L1; Schomberg appendix; summit not identified), -0023 Yad Sar 6,015 m, -0024 Halshamas Sar / Peak 5,855 m, -0025 Harjoldur Sar (Peak 6104), -0026 Tumladen Sar 6,232 m, -0027 Koh-e-Brobar 6,008 m (all L2, first-hand reports). Plus pass SA-PSS-0009 Khurdopin Pass (L2; HJ 1988 + OSM).
+
+**Enriched:** Yazghil Sar (now L1 via Kreutzmann map; OSM coordinates), Shimshal Whitehorn (names Odversal / Ardver Sar, L4 identification), Mingligh Sar (OSM "Mungalig Sar"), Distaghil Sar (testimony "Dastagir"; Schomberg meaning "the sheepfold in the hill"), Khurdopin Glacier (2017 ~1 km advance blocking Virjerab access, AAJ 2018).
+
+**RGI 7.0 re-query** (GLIMS WFS, `cenlat 36.0–36.95, cenlon 74.85–76.05, area_km2>1`, 377 records): no further *named* glaciers draining to Shimshal beyond those already entered. Several large unnamed outlines on the Pamir/Braldu side (e.g. G075772E36156N 36.5 km², G075638E36616N 25.9 km², G075664E36371N 11.4 km²) remain unentered because no name or Shimshal-specific source was found.
+
+**Gaps:** Wala's sketch maps (cited by AAJ 2023/2026) not seen; Japan Alpine News (2002 Shuijerab/Halshamas attempt) not seen; SummitPost Harjoldur Sar page not read; summit coordinates for Tumladen Sar uncertain (printed for "lower Peak 48").

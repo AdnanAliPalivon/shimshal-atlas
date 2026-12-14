@@ -37,6 +37,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Five voucher specimens collected in Shimshal valley (3,090-4,082 m); abundant on rocks near Shimshal village.",
+      "summary_plain": "The Himalayan agama is a rock lizard that basks on warm stones by day. Scientists found many near Shimshal village and up to about 4,000 metres. Its young hatch in summer.",
       "claims": [
         {
           "id": "SA-HER-0001/C1",
@@ -127,11 +128,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -171,6 +168,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Seven voucher specimens collected in Shimshal valley (3,090-4,172 m); common on rocks.",
+      "summary_plain": "The Pakistani agama is a rock lizard found only in Pakistan. Scientists collected it on the way from Shimshal to the Pamir. It suns itself on rocks along streams.",
       "claims": [
         {
           "id": "SA-HER-0002/C1",
@@ -247,11 +245,7 @@
         "attributes.migration",
         "attributes.ecological_importance",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -284,6 +278,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Two voucher specimens collected near Parien Sar, Shimshal valley (3,942-4,005 m); new record for the area.",
+      "summary_plain": "The Kashmir rock agama is a spiny lizard of rocky slopes. Scientists reported it from Shimshal at about 4,000 metres, higher than ever before. Experts would like to check those specimens again.",
       "claims": [
         {
           "id": "SA-HER-0003/C1",
@@ -350,11 +345,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [
         "voucher re-identification"
@@ -394,6 +385,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "One voucher specimen collected at 4,240 m near Shujerab on the trek to Shimshal Lake; new record for the area.",
+      "summary_plain": "The Badakhshan rock agama is a hardy lizard of high mountains. Scientists found one near Shujerab, on the way to the Shimshal Pamir, at about 4,240 metres. It was a new record for Shimshal.",
       "claims": [
         {
           "id": "SA-HER-0004/C1",
@@ -460,11 +452,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -504,6 +492,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "No amphibian found in Shimshal surveys; this green toad is recorded at Passu at the mouth of the valley system.",
+      "summary_plain": "The Batura toad is a toad of the high Karakoram. It lives near Passu, at the mouth of the Shimshal valley. Nobody has yet looked for it inside Shimshal.",
       "claims": [
         {
           "id": "SA-HER-0005/C1",
@@ -534,6 +523,19 @@
             }
           ],
           "notes": "Survey focused on high altitudes."
+        },
+        {
+          "id": "SA-HER-0005/C3",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photograph of Bufotes baturae from the Borith area near the mouth of the Shimshal valley (Z6, 14 June 2025); a further unconfirmed photo from Passu (Z6, November 2022).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 292327712 (research grade; 36.4266 N 74.8640 E); obs. 143031652 (needs ID; 36.4604 N 74.8946 E)"
+            }
+          ],
+          "notes": "Z6; supports the expectation that this toad occurs in the lower Shimshal valley, where it has not yet been looked for."
         }
       ],
       "attributes": {
@@ -582,11 +584,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -626,6 +624,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not recorded in Shimshal; a high-altitude gecko recorded near Dih in the adjacent Khunjerab valley.",
+      "summary_plain": "The Batura bent-toed gecko is a small, flat lizard of high mountains. It has been found near Dih in the Khunjerab valley, close to Shimshal. It may live in Shimshal too, but no one has checked.",
       "claims": [
         {
           "id": "SA-HER-0006/C1",
@@ -690,11 +689,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],

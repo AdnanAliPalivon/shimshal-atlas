@@ -72,6 +72,19 @@
             }
           ],
           "notes": "Reports rumour and leasing, not a verified find. Recorded for completeness; no value or deposit claim is made."
+        },
+        {
+          "field": "history",
+          "statement": "In June 1934 Schomberg travelled with two gold washers who said the water of the Shimshal river was then too high for gold washing; later they reported that they had tried the streams by the Shimshal Pass and found very little gold.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 35-36, 72"
+            }
+          ],
+          "notes": "Historical observation only; no statement about quantity or value of deposits.",
+          "id": "SA-MIN-0001/C5"
         }
       ],
       "attributes": {
@@ -104,7 +117,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "No commercial assessment is made or implied."
+      "notes": "No commercial assessment is made or implied.",
+      "summary_plain": "Tiny grains of gold are found in the sand and gravel of the Shimshal River. Gold washers visited in the 1930s, but found little. Where the gold first came from is still unknown."
     },
     {
       "id": "SA-MIN-0002",
@@ -180,7 +194,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Pyrite is a shiny, brassy mineral often called fool's gold. In Shimshal's river sands, some pyrite grains carry real gold inside them."
     },
     {
       "id": "SA-MIN-0003",
@@ -247,7 +262,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Chloritoid is a dark green mineral that grows when muddy rocks are gently heated and squeezed. It is found in the slates of the lower valley."
     },
     {
       "id": "SA-MIN-0004",
@@ -314,7 +330,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Epidote is a pistachio-green mineral. It forms when rocks are changed by heat and pressure, and it occurs in the slates of the lower valley."
     },
     {
       "id": "SA-MIN-0005",
@@ -408,7 +425,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Muscovite is a mica that splits into thin, shiny sheets. Tiny flakes of it make Shimshal's slates and phyllites glint in the sun."
     },
     {
       "id": "SA-MIN-0006",
@@ -474,7 +492,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Biotite is a dark mica that forms thin, flexible flakes. It occurs in the changed rocks of the valley and near the Shimshal Pass."
     },
     {
       "id": "SA-MIN-0007",
@@ -550,7 +569,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Andalusite is a mineral that grows when hot molten rock bakes the rocks around it. Geologists found it near the Shimshal Pass."
     },
     {
       "id": "SA-MIN-0008",
@@ -613,7 +633,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Group-level entry; not to be confused with gem garnet localities elsewhere in Gilgit-Baltistan."
+      "notes": "Group-level entry; not to be confused with gem garnet localities elsewhere in Gilgit-Baltistan.",
+      "summary_plain": "Garnets are small, often red crystals that grow in rocks under heat and pressure. Geologists report them near the Shimshal Pass, but not as gems."
     },
     {
       "id": "SA-MIN-0009",
@@ -690,7 +711,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Zircon is a tough little crystal that survives for billions of years. Grains of it are found in Shimshal's slates and river sands."
     },
     {
       "id": "SA-MIN-0010",
@@ -754,7 +776,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Not to be confused with gem tourmaline from Shigar/Skardu pegmatites (not Shimshal)."
+      "notes": "Not to be confused with gem tourmaline from Shigar/Skardu pegmatites (not Shimshal).",
+      "summary_plain": "Tourmaline forms long, striped crystals. In Shimshal it is known only as tiny grains in the slates."
     },
     {
       "id": "SA-MIN-0011",
@@ -819,7 +842,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Chlorite is a soft green mineral that forms when other minerals are changed by warm water. It is common in the altered dykes of the valley."
     },
     {
       "id": "SA-MIN-0012",
@@ -882,7 +906,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Dolomite is a mineral much like calcite but with magnesium in it. It builds the pale rocks of the lower Shimshal gorge."
     },
     {
       "id": "SA-MIN-0013",
@@ -945,7 +970,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Calcite is a common, soft mineral that fizzes in weak acid. In Shimshal it fills thin white veins in the slates."
     },
     {
       "id": "SA-MIN-0014",
@@ -1022,7 +1048,97 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "No crystal (specimen) localities in Shimshal are documented in sources seen."
+      "notes": "No crystal (specimen) localities in Shimshal are documented in sources seen.",
+      "summary_plain": "Quartz is one of the hardest common minerals and comes in clear or white grains. It is found in the sandy layers of Shimshal's slates."
+    },
+    {
+      "id": "SA-MIN-0015",
+      "domain": "mineral",
+      "category": "mineral",
+      "subcategory": "feldspar (plagioclase series)",
+      "names": {
+        "scientific": "plagioclase",
+        "authority": null,
+        "rank": null,
+        "english": "Plagioclase (sodic, 'acid plagioclase')",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded as detrital and relic grains in Shimshal valley rocks (Casnedi & Nicora 1985; Gaetani et al. 1995).",
+      "summary_plain": "Plagioclase is a common rock-forming mineral, usually white or grey. In Shimshal, tiny grains of it are found in the sandy layers of the slates. They were washed in from older granite rocks long ago.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Acid (sodium-rich) plagioclase is one of the detrital grains, with quartz, zircon and tourmaline, in the sandstones of the Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-MIN-0015/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Relics of strongly altered plagioclase survive locally in the hydrothermally altered dykes that cut the Shimshal Slates.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 466"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-MIN-0015/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Subarkose sandstones with plagioclase occur along the gully from the Shimshal bridge up to Zardgar Bin.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 133"
+            }
+          ],
+          "notes": "Scope Z1/Z2. Feldspar type given as P/F ratio in the source.",
+          "id": "SA-MIN-0015/C3"
+        }
+      ],
+      "attributes": {
+        "type": "mineral",
+        "formula": "(Na,Ca)(Si,Al)4O8 (oligoclase; sodic end of the plagioclase series)",
+        "crystal_system": "Triclinic",
+        "mohs": null,
+        "colour": "Colourless, white, grey, greenish (oligoclase, webmineral)",
+        "lustre": "Vitreous",
+        "physical": "Two good cleavages at nearly right angles (webmineral, oligoclase).",
+        "formation_process": "Detrital grains from eroded granitic/crystalline rocks; primary mineral of the dykes, later altered.",
+        "associated_rocks": [
+          "sandstone",
+          "slate",
+          "dyke rock"
+        ],
+        "regional_distribution": null,
+        "general_sources": [
+          "S-MIN-0010"
+        ]
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.mohs"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "General properties taken from the webmineral oligoclase page; the exact plagioclase composition in Shimshal is not given."
     }
   ]
 }

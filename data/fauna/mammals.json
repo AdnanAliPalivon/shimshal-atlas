@@ -16,7 +16,10 @@
         "english_alt": [
           "Ounce"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "pes",
+          "claim": "SA-MAM-0001/C7"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -36,7 +39,8 @@
         ]
       },
       "evidence_level": 1,
-      "occurrence_summary": "Recorded in the Shimshal valley-Shimshal Pamir area in a 2010 WWF-Pakistan survey from pug marks, scent marks, scats and interviews (not seen directly).",
+      "occurrence_summary": "Confirmed in Shimshal by sign surveys, camera-trap photographs and scat genetics; individuals identified. Locations withheld.",
+      "summary_plain": "The snow leopard is a pale, spotted big cat with thick fur and a very long tail. Cameras and scientists have found it in Shimshal, where people call it pes. It is rare and shy, so the places where it lives are kept secret to protect it.",
       "claims": [
         {
           "id": "SA-MAM-0001/C1",
@@ -76,6 +80,71 @@
             }
           ],
           "notes": "Regional statement (Z5-Z7); context only."
+        },
+        {
+          "id": "SA-MAM-0001/C4",
+          "field": "occurrence",
+          "statement": "Snow leopards were photo-captured repeatedly by camera traps in Shimshal (camera trapping 2006-2015); multiple captures occurred only in Shimshal, Khunjerab and Misgar, and nine unique individuals were identified from photographs taken in Shimshal and Khunjerab together. Genetically confirmed snow leopard scats collected 2010-2013 came mainly from Khunjerab NP, Shimshal, Misgar and Chapursan.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3000",
+              "locator": "Sec. 2.2.2 (camera trapping areas), Sec. 3.2 'Photo-capture success', Sec. 3.3 'Genetic based individual identification'"
+            }
+          ],
+          "notes": "Z1-Z5 (exact stations not published; protected). Direct photographic evidence; complements the sign-based record of S-FAU-0500."
+        },
+        {
+          "id": "SA-MAM-0001/C5",
+          "field": "occurrence",
+          "statement": "A sign-based occupancy survey of Khunjerab National Park including its buffer area and Shimshal (14 sites of 10x10 km, November-December 2010) estimated snow leopard site occupancy at 0.88 (SE 0.10), the highest of all areas surveyed in Pakistan.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3000",
+              "locator": "Sec. 3.1 'Site occupancy of snow leopard'"
+            }
+          ],
+          "notes": "Combined estimate for KNP, buffer area and Shimshal; not separable by area."
+        },
+        {
+          "id": "SA-MAM-0001/C6",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that snow leopards inhabit the entire Shimshal region, though their numbers are small, and that they occasionally prey on domestic livestock.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report."
+        },
+        {
+          "id": "SA-MAM-0001/C7",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'pes' recorded in Shimshal for the snow leopard.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
+        },
+        {
+          "id": "SA-MAM-0001/C8",
+          "field": "human_wildlife_conflict",
+          "statement": "A 2018 household survey found that large carnivores killed about 233 livestock a year in Shimshal valley (125 in Khunjerab valley), mostly in summer in Shimshal; the losses averaged about 30% of a household's annual income, and 83% of Shimshal participants expressed a negative attitude towards wild carnivores.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3002",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Only the abstract was read; it does not split losses between snow leopard, wolf and other carnivores. Same claim added to SA-MAM-0002."
         }
       ],
       "attributes": {
@@ -114,11 +183,10 @@
       "media": [
         "M-fauna-0090"
       ],
-      "missing": [
-        "names.wakhi",
-        "names.urdu"
+      "missing": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
       ],
-      "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": "Never publish den, scrape or camera locations. No Shimshal camera-trap study was found."
     },
@@ -137,7 +205,10 @@
           "Tibetan wolf",
           "Indian wolf (as in S-FAU-0500)"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "shapt",
+          "claim": "SA-MAM-0002/C4"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -158,6 +229,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010 from scats and interviews.",
+      "summary_plain": "The wolf is a wild dog that lives and hunts in family packs. Scientists found its droppings on the way to the Shimshal Pamir, and people here call it shapt. Wolves sometimes kill livestock, which makes life hard for herding families.",
       "claims": [
         {
           "id": "SA-MAM-0002/C1",
@@ -184,6 +256,45 @@
             }
           ],
           "notes": "Community testimony as published."
+        },
+        {
+          "id": "SA-MAM-0002/C3",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that wolves enter the Shimshal region from Chinese Turkestan, prey on wild ungulates, small mammals and livestock, and inflict the largest losses on domestic livestock of any predator.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; the report names the wolf 'Canis lupus pallipes'."
+        },
+        {
+          "id": "SA-MAM-0002/C4",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'shapt' recorded in Shimshal for the wolf.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
+        },
+        {
+          "id": "SA-MAM-0002/C5",
+          "field": "human_wildlife_conflict",
+          "statement": "A 2018 household survey found that large carnivores killed about 233 livestock a year in Shimshal valley, mostly in summer; losses averaged about 30% of household annual income.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3002",
+              "locator": "Abstract"
+            }
+          ],
+          "notes": "Only the abstract was read; predator species are not separated in it."
         }
       ],
       "attributes": {
@@ -221,11 +332,11 @@
       "missing": [
         "attributes.elevation_m",
         "attributes.migration",
-        "attributes.distribution_shimshal",
-        "names.wakhi",
-        "names.urdu"
+        "attributes.distribution_shimshal"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
+      ],
       "merged_ids": [],
       "notes": "Himalayan wolf taxonomy unsettled; entry kept at species level."
     },
@@ -242,7 +353,10 @@
         "english_alt": [
           "Common red fox"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "nakchir",
+          "claim": "SA-MAM-0003/C4"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -263,6 +377,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Seen directly, and its scats recorded, in the Shimshal Pamir survey area in 2010.",
+      "summary_plain": "The red fox is a clever hunter with a bushy tail. It is common around Shimshal, where people call it nakchir. Foxes eat mice, hares, insects and fruit, and catch mice with a high, pouncing leap.",
       "claims": [
         {
           "id": "SA-MAM-0003/C1",
@@ -293,6 +408,32 @@
             }
           ],
           "notes": "Passu record Z6. The 'Khunjerab NP' record's coordinates (36.503,75.621) fall in the upper Shimshal/Shimshal Pamir direction, but the place label says Khunjerab; the identical coordinates are used by an unrelated 2025 hare record (obs 417448474), suggesting a generic place pin. Zone uncertain, treated as Z6; worth checking with the observer."
+        },
+        {
+          "id": "SA-MAM-0003/C3",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that foxes are widely found in the Shimshal region and have large annual litters of up to six kits.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; named 'Tibetan Red Fox (Vulpes vulpes montana)'."
+        },
+        {
+          "id": "SA-MAM-0003/C4",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'nakchir' recorded in Shimshal for the red fox.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
         }
       ],
       "attributes": {
@@ -332,12 +473,11 @@
         "M-fauna-0092"
       ],
       "missing": [
-        "attributes.distribution_shimshal",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites"
+        "attributes.distribution_shimshal"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
+      ],
       "merged_ids": [],
       "notes": ""
     },
@@ -355,9 +495,14 @@
           "Himalayan ibex",
           "Asiatic ibex"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "yuksh",
+          "claim": "SA-MAM-0004/C5"
+        },
         "urdu": null,
-        "local_alt": []
+        "local_alt": [
+          "merg (Wakhi, female ibex; per S-FAU-0004)"
+        ]
       },
       "taxonomy": {
         "kingdom": "Animalia",
@@ -380,6 +525,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Repeatedly counted in Shimshal by direct surveys (2009-2010, 2010-2011, 2023-24); Shimshal is a community controlled hunting area for ibex.",
+      "summary_plain": "The ibex is a wild mountain goat with big, curved horns. It climbs the steepest cliffs around Shimshal. People here call the male yuksh and the female merg.",
       "claims": [
         {
           "id": "SA-MAM-0004/C1",
@@ -419,6 +565,32 @@
             }
           ],
           "notes": "Z1-Z5 (CCHA boundary not mapped here)."
+        },
+        {
+          "id": "SA-MAM-0004/C4",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that ibex are found throughout the Shimshal region at high elevations and that males make large seasonal altitudinal movements, while females and young do not climb as high.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; named 'Capra ibex sibirica'."
+        },
+        {
+          "id": "SA-MAM-0004/C5",
+          "field": "wakhi_name",
+          "statement": "Wakhi names 'yuksh' (male ibex) and 'merg' (female ibex) recorded in Shimshal.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
         }
       ],
       "attributes": {
@@ -439,7 +611,7 @@
         "breeding": "Rut late October-early January; gestation 170-180 days; usually one kid.",
         "ecological_importance": "An important prey of snow leopards; its grazing and browsing shape mountain vegetation, and magpies and other birds feed on its ectoparasites.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Young give a bleat to signal danger and adults give a whistle; females call their young to feed.",
         "tracks": null,
         "general_sources": [
           "S-FAU-0533",
@@ -459,13 +631,11 @@
       ],
       "missing": [
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites"
+        "attributes.tracks"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
+      ],
       "merged_ids": [],
       "notes": "Kidding areas should not be published."
     },
@@ -482,7 +652,10 @@
         "english_alt": [
           "Bharal"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "ramapoi",
+          "claim": "SA-MAM-0005/C9"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -503,6 +676,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Shimshal holds Pakistan's main (and the species' westernmost) blue sheep population, documented by repeated direct counts.",
+      "summary_plain": "The blue sheep has a slate-grey coat that blends in with the rocks, and horns that sweep up, out and back. Herds graze the grassy slopes of the Shimshal Pamir, close to cliffs where they can escape. People here call it ramapoi.",
       "claims": [
         {
           "id": "SA-MAM-0005/C1",
@@ -598,6 +772,45 @@
             }
           ],
           "notes": "Author did not visit Shimshal; secondary report."
+        },
+        {
+          "id": "SA-MAM-0005/C8",
+          "field": "local_distribution",
+          "statement": "The 1995 Shimshal community nature report states that blue sheep are most abundant in the Pamir region but are also found in Chat Pirt and Ghujerav, usually on open, grassy ground, and that Shimshal is the western extent of their range.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report. 'Chat Pirt' not located in the atlas gazetteer."
+        },
+        {
+          "id": "SA-MAM-0005/C9",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'ramapoi' recorded in Shimshal for the blue sheep.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
+        },
+        {
+          "id": "SA-MAM-0005/C10",
+          "field": "occurrence",
+          "statement": "An IUCN Pakistan background paper lists 'Shimshal Valley' first among the Northern Areas localities of the blue sheep.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-3004",
+              "locator": "Table 3 'List of threatened mammals and their distribution in NA', p. 17"
+            }
+          ],
+          "notes": "Secondary compilation."
         }
       ],
       "attributes": {
@@ -618,7 +831,7 @@
         "breeding": "Rut late November-mid January.",
         "ecological_importance": "Favoured prey of snow leopard.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Gives sharp alarm calls to warn the rest of the herd.",
         "tracks": null,
         "general_sources": [
           "S-FAU-0534",
@@ -639,13 +852,11 @@
       "missing": [
         "attributes.migration",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites"
+        "attributes.tracks"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
+      ],
       "merged_ids": [],
       "notes": "Counts differ widely between surveys (season, area and method differ); figures are not a trend series."
     },
@@ -662,7 +873,10 @@
         "english_alt": [
           "Tibetan wild ass"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "kulan",
+          "claim": "SA-MAM-0006/C5"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -677,7 +891,8 @@
         "synonyms": []
       },
       "evidence_level": 3,
-      "occurrence_summary": "Only a villagers' report (published 1976) of occasional visits to the upper Shimshal Valley; no confirmed record.",
+      "occurrence_summary": "Only community reports (published 1976 and 1995) of occasional visits from the Chinese side; a later review calls its occurrence controversial, and there is no confirmed record.",
+      "summary_plain": "The kiang is a wild ass, a cousin of the horse, from the Tibetan plateau. People in Shimshal have long said it sometimes wanders in from the Chinese side, and they call it kulan. No scientist has confirmed it here yet.",
       "claims": [
         {
           "id": "SA-MAM-0006/C1",
@@ -704,6 +919,45 @@
             }
           ],
           "notes": "Added during integration 2026-12-14 after reading the full text. Background statement, not a survey record; the underlying WWF baseline (S-FAU-0510, cited only) could not be accessed. Conflicts with the absence of the species in the paper's own survey table — preserved, not resolved. Graded L4 pending access to the baseline report or local records."
+        },
+        {
+          "id": "SA-MAM-0006/C3",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that the Tibetan wild ass occasionally visits the Shimshal region along the Muztagh river from Chinese Turkestan.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; Muztagh river is on the Braldu/Shaksgam side (Z4/Z6)."
+        },
+        {
+          "id": "SA-MAM-0006/C4",
+          "field": "occurrence",
+          "statement": "An IUCN Pakistan background paper reports (citing Rasool 1998) that kiang occur in the Shimshal Pamir and that earlier accounts suggest occasional crossings from China around the Braldu and Oprang rivers, but notes that there is no confirmation of recent sightings and that occurrence remains controversial.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-FAU-3004",
+              "locator": "Sec. 2.2.2.1 'Mammals', pp. 16-17"
+            }
+          ],
+          "notes": "Second-hand, disputed."
+        },
+        {
+          "id": "SA-MAM-0006/C5",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'kulan' recorded in Shimshal for the Tibetan wild ass.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
         }
       ],
       "attributes": {
@@ -719,7 +973,7 @@
         },
         "diet": "Grazer, feeding mainly on grasses and other short plants such as Stipa; overlaps with domestic sheep in summer without strong competition.",
         "behaviour": "Temporary herds; older males territorial.",
-        "seasonality": null,
+        "seasonality": "Gains 40-45 kg in the plant-growing season of August-September; the coat is short and reddish in summer and long and dark brown in winter.",
         "migration": "Groups may travel long distances in search of food; no regular migration is described in the source.",
         "breeding": "Mating late July-August; single foal.",
         "ecological_importance": null,
@@ -743,16 +997,14 @@
         "M-fauna-0095"
       ],
       "missing": [
-        "attributes.seasonality",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.national"
+        "attributes.tracks"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
+      ],
       "merged_ids": [],
       "notes": "Needs verification; treat as historical report."
     },
@@ -786,6 +1038,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not recorded in Shimshal by any survey found; occurs as a summer immigrant in adjacent Khunjerab NP (Qarchanai), so Level 4.",
+      "summary_plain": "The Marco Polo sheep is a wild sheep with huge, spiralling horns. It lives on the high plateaus across the border and visits the Khunjerab area. Recent surveys did not find it in Shimshal itself.",
       "claims": [
         {
           "id": "SA-MAM-0007/C1",
@@ -870,7 +1123,7 @@
         },
         "diet": "Grazer on grasses, herbs and sedges; females and young feed on higher, poorer ground near escape terrain while adult males use lower, richer pasture.",
         "behaviour": "Herds segregated by sex outside the rut; seasonal movements.",
-        "seasonality": null,
+        "seasonality": "Sheds its coat twice a year; the summer coat is darker and the winter coat longer.",
         "migration": "Seasonal immigrant into Pakistan from China (S-FAU-0507).",
         "breeding": "Rut October-mid January; gestation c. 165 days.",
         "ecological_importance": "Its grazing favours grasses over sedges, and it is an important prey of snow leopards.",
@@ -894,12 +1147,9 @@
         "M-fauna-0096"
       ],
       "missing": [
-        "attributes.seasonality",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [
         "Do Marco Polo sheep still visit the Shimshal Pamir (e.g. Sherlik / border pastures)? Published surveys found none in the Shimshal zone; the 2012 paper's introduction lists the species for the area."
@@ -920,7 +1170,10 @@
         "english_alt": [
           "Himalayan brown bear (U. a. isabellinus)"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "nogordum",
+          "claim": "SA-MAM-0008/C5"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -939,8 +1192,9 @@
           }
         ]
       },
-      "evidence_level": 4,
-      "occurrence_summary": "No Shimshal record found; recorded in adjacent Khunjerab National Park.",
+      "evidence_level": 3,
+      "occurrence_summary": "Shimshal's 1995 community nature report says brown bears occasionally enter from the Chinese side; no scientific record in Shimshal; recorded in adjacent Khunjerab National Park.",
+      "summary_plain": "The brown bear is a big, strong bear that eats plants, roots and small animals. People in Shimshal say bears sometimes come over from the Chinese side, and call the bear nogordum. Scientists have not yet confirmed it here.",
       "claims": [
         {
           "id": "SA-MAM-0008/C1",
@@ -984,6 +1238,32 @@
             }
           ],
           "notes": "Added during integration 2026-12-14 after reading the full text. Background statement, not a survey record; the underlying WWF baseline (S-FAU-0510, cited only) could not be accessed. Conflicts with the absence of the species in the paper's own survey table — preserved, not resolved. Graded L4 pending access to the baseline report or local records."
+        },
+        {
+          "id": "SA-MAM-0008/C4",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that brown bears occasionally enter the Shimshal region from adjacent Chinese Turkestan.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; no date or place of sightings given."
+        },
+        {
+          "id": "SA-MAM-0008/C5",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'nogordum' recorded in Shimshal for the brown bear.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
         }
       ],
       "attributes": {
@@ -996,7 +1276,7 @@
         "elevation_m": null,
         "diet": "Omnivore: grasses, sedges, roots, bulbs, berries, nuts, insects and fungi; also digs marmots and other burrowing rodents out of their burrows.",
         "behaviour": "Solitary; dens in winter.",
-        "seasonality": null,
+        "seasonality": "Spends the winter in a den in a deep sleep that is not true hibernation; bears can be woken fairly easily. Diet changes with the seasons.",
         "migration": "Not a true migrant, but individuals may travel long distances in autumn to reach seasonal food sources.",
         "breeding": "Litters 1-3 cubs, born in the winter den.",
         "ecological_importance": "An important predator and seed disperser.",
@@ -1021,14 +1301,12 @@
       "missing": [
         "attributes.identification",
         "attributes.elevation_m",
-        "attributes.seasonality",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.national"
+        "attributes.calls"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "names.wakhi"
+      ],
       "merged_ids": [],
       "notes": ""
     },
@@ -1061,6 +1339,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "No Shimshal record found; listed as a key mammal of adjacent Khunjerab National Park.",
+      "summary_plain": "The lynx is a wild cat with tufted ears and a short tail. It lives in the mountains near Shimshal, such as Khunjerab. No one has yet confirmed it inside Shimshal.",
       "claims": [
         {
           "id": "SA-MAM-0009/C1",
@@ -1091,7 +1370,7 @@
         "breeding": "Mating January-April; gestation 67-74 days; usually two kittens.",
         "ecological_importance": "As a large predator it can influence the numbers, distribution and behaviour of its prey, especially small ungulates.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Its calls are low and not often heard.",
         "tracks": null,
         "general_sources": [
           "S-FAU-0538",
@@ -1113,11 +1392,7 @@
         "attributes.seasonality",
         "attributes.migration",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1153,6 +1428,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded as common in the Shimshal Pamir survey area in 2010.",
+      "summary_plain": "The long-tailed marmot is a big, chubby rodent that lives in burrows. Scientists found it common on the Shimshal Pamir pastures in 2010. Marmots sleep underground through the long winter, often for six months or more.",
       "claims": [
         {
           "id": "SA-MAM-0010/C1",
@@ -1204,7 +1480,7 @@
         "ecological_importance": "Prey of snow leopard and other predators.",
         "distribution_shimshal": null,
         "calls": null,
-        "tracks": null,
+        "tracks": "All four feet have five toes with sturdy, blunt claws and well-developed pads; the hind legs are shorter than the forelegs. No track measurements given.",
         "general_sources": [
           "S-FAU-0539",
           "S-FAU-1027"
@@ -1225,11 +1501,7 @@
         "attributes.identification",
         "attributes.sex_differences",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.national"
+        "attributes.calls"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1246,7 +1518,10 @@
         "rank": "species",
         "english": "Royle's pika",
         "english_alt": [],
-        "wakhi": null,
+        "wakhi": {
+          "value": "shashk",
+          "claim": "SA-MAM-0011/C3"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -1267,6 +1542,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded (direct sightings and droppings) in the Shimshal Pamir survey area in 2010; species identification needs confirmation.",
+      "summary_plain": "Pikas are small, round, tailless cousins of rabbits that live among rocks. Scientists and Shimshal students saw pikas here, and people call them shashk. Experts still need to check which kind of pika lives in Shimshal.",
       "claims": [
         {
           "id": "SA-MAM-0011/C1",
@@ -1280,6 +1556,32 @@
             }
           ],
           "notes": "Z2-Z3. Identification caveat: Royle's pika is mainly a Himalayan species and can be confused with the large-eared pika (Ochotona macrotis), which occurs in the Karakoram-Pamir; no voucher reported."
+        },
+        {
+          "id": "SA-MAM-0011/C2",
+          "field": "identification",
+          "statement": "The 1995 Shimshal community nature report identifies the Shimshal pika as the large-eared pika (Ochotona macrotis), a large-eared, tailless animal that burrows among rocks in alpine and sub-alpine areas, whereas the 2010 survey (S-FAU-0500) recorded Royle's pika (O. roylei).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Conflicting identifications preserved. ADW (S-FAU-3018) describes O. macrotis as having the largest ears of any pika and as living at higher elevations than O. roylei (to 6,100 m)."
+        },
+        {
+          "id": "SA-MAM-0011/C3",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'shashk' recorded in Shimshal for the pika.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers. Applies to pika in general; species uncertain."
         }
       ],
       "attributes": {
@@ -1292,12 +1594,12 @@
         "elevation_m": null,
         "diet": "Grasses, sedges, weeds and woody plants, plus lichens and mosses; unlike many pikas it usually does not store hay for winter.",
         "behaviour": "Crepuscular; mostly solitary.",
-        "seasonality": null,
+        "seasonality": "Does not hibernate; active mainly in the morning and evening and digs tunnels under deep snow.",
         "migration": "Neither migrates nor hibernates; tunnels under snow in winter.",
         "breeding": "2-3 offspring per year.",
         "ecological_importance": null,
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Warning call is a sharp bark or whistle, with the body jerking forward and up at each call; Royle's pika is less vocal than other pikas.",
         "tracks": null,
         "general_sources": [
           "S-FAU-0540",
@@ -1316,18 +1618,13 @@
         "attributes.weight",
         "attributes.sex_differences",
         "attributes.elevation_m",
-        "attributes.seasonality",
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [
-        "species identity of pika (O. roylei vs O. macrotis)"
+        "species identity of pika (O. roylei vs O. macrotis)",
+        "names.wakhi"
       ],
       "merged_ids": [],
       "notes": ""
@@ -1345,7 +1642,10 @@
         "english_alt": [
           "Cape hare (as reported)"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "sui",
+          "claim": "SA-MAM-0012/C4"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -1366,6 +1666,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "A hare was recorded (tracks, droppings, sightings) in the Shimshal Pamir area in 2010 as 'Cape hare'; species under current taxonomy uncertain.",
+      "summary_plain": "Hares are long-eared, fast runners that live in the open. People in Shimshal say hares are very common and call them sui. They sometimes nibble crops and young trees.",
       "claims": [
         {
           "id": "SA-MAM-0012/C1",
@@ -1396,6 +1697,45 @@
             }
           ],
           "notes": "Z6."
+        },
+        {
+          "id": "SA-MAM-0012/C3",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report states that the 'Cape hare' is extremely common in the Shimshal region; numbers fell after heavy rain and snow in 1990 but rose steadily afterwards, and hares damage crops and young trees in newly cultivated areas.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; species as 'Lepus capensis' (old broad concept)."
+        },
+        {
+          "id": "SA-MAM-0012/C4",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'sui' recorded in Shimshal for the hare.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
+        },
+        {
+          "id": "SA-MAM-0012/C5",
+          "field": "occurrence",
+          "statement": "Research-grade iNaturalist photographs of Lepus tibetanus from the Borith area near the mouth of the Shimshal valley (Z6, June 2025) and of Lepus oiostolus from the Khunjerab Pass area (Z6, June 2025).",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3005",
+              "locator": "iNaturalist obs. 292333956 (L. tibetanus, 36.4426 N 74.8659 E); obs. 292323407, 292323537, 292325136 (L. oiostolus, c. 36.82-36.83 N 75.33-75.38 E)"
+            }
+          ],
+          "notes": "Z6 only; shows both candidate species occur close to Shimshal."
         }
       ],
       "attributes": {
@@ -1439,14 +1779,11 @@
         "attributes.migration",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.iucn",
-        "conservation.cites"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [
-        "which hare species occurs in Shimshal"
+        "which hare species occurs in Shimshal",
+        "names.wakhi"
       ],
       "merged_ids": [],
       "notes": ""
@@ -1478,6 +1815,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010 (sightings/trapping and burrows).",
+      "summary_plain": "The Chinese birch mouse is a small mouse. Scientists saw it and its burrows on the way to the Shimshal Pamir in 2010. Little is known about how it lives here.",
       "claims": [
         {
           "id": "SA-MAM-0013/C1",
@@ -1538,11 +1876,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1575,6 +1909,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded as common in the Shimshal survey area in 2010.",
+      "summary_plain": "The house mouse is a small mouse with a long, almost hairless tail. It lives close to people, in houses and grain stores. Scientists found it common in Shimshal in 2010.",
       "claims": [
         {
           "id": "SA-MAM-0014/C1",
@@ -1605,7 +1940,7 @@
         "breeding": "Gestation 19-21 days; litters 3-14.",
         "ecological_importance": "Can consume large quantities of stored grain, and is important prey for many small predators.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "House mice often squeak to each other in the nest.",
         "tracks": "Hind feet 15-19 mm; running stride c. 4.5 cm.",
         "general_sources": [
           "S-FAU-0541",
@@ -1626,12 +1961,7 @@
         "attributes.sex_differences",
         "attributes.elevation_m",
         "attributes.seasonality",
-        "attributes.distribution_shimshal",
-        "attributes.calls",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.distribution_shimshal"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1650,7 +1980,10 @@
         "english_alt": [
           "High mountain vole (as in S-FAU-0500)"
         ],
-        "wakhi": null,
+        "wakhi": {
+          "value": "purk",
+          "claim": "SA-MAM-0015/C3"
+        },
         "urdu": null,
         "local_alt": []
       },
@@ -1666,6 +1999,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010; identification uncertain (silver mountain vole is the species collected in adjacent Khunjerab).",
+      "summary_plain": "This small mountain vole lives among rocks and stones. Shimshal students wrote that it lives in houses and shepherds' huts, and call it purk. Scientists still need to check exactly which vole it is.",
       "claims": [
         {
           "id": "SA-MAM-0015/C1",
@@ -1679,6 +2013,32 @@
             }
           ],
           "notes": "Z2-Z3. Caveat: all Alticola specimens from adjacent Khunjerab NP in GBIF (Florida Museum, 1992-1994) are A. argentatus; possible misidentification. Source lists family as Muridae."
+        },
+        {
+          "id": "SA-MAM-0015/C2",
+          "field": "local_distribution",
+          "statement": "The 1995 Shimshal community nature report states that a small vole, identified as Royle's high mountain vole (Alticola roylei), is found year-round in every house in Shimshal and in shepherds' huts in the summer pastures.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; identification not verified (see C1 notes on possible confusion with A. argentatus)."
+        },
+        {
+          "id": "SA-MAM-0015/C3",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'purk' recorded in Shimshal for this vole.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
         }
       ],
       "attributes": {
@@ -1728,13 +2088,11 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [
-        "voucher-based identification of Alticola in Shimshal"
+        "voucher-based identification of Alticola in Shimshal",
+        "names.wakhi"
       ],
       "merged_ids": [],
       "notes": ""
@@ -1768,6 +2126,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010.",
+      "summary_plain": "This vole is a small rodent of the mountains of Afghanistan, China, Pakistan and Tajikistan. Scientists recorded it on the way to the Shimshal Pamir in 2010. Very little is known about its life here.",
       "claims": [
         {
           "id": "SA-MAM-0016/C1",
@@ -1826,12 +2185,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "attributes.general_sources",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1872,6 +2226,7 @@
       },
       "evidence_level": 1,
       "occurrence_summary": "Recorded in the Shimshal Pamir survey area in 2010; also collected in adjacent Khunjerab NP.",
+      "summary_plain": "The grey dwarf hamster is a small, grey hamster with large ears. Scientists recorded it in the Shimshal area in 2010. It lives in deep burrows with food stores and comes out at dusk and at night.",
       "claims": [
         {
           "id": "SA-MAM-0017/C1",
@@ -1940,11 +2295,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -1977,6 +2328,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not yet recorded in Shimshal; the vole collected repeatedly in adjacent Khunjerab NP.",
+      "summary_plain": "The silver mountain vole is a small rodent of rocky mountain slopes. It has been found in Khunjerab, close to Shimshal. Experts think the vole seen in Shimshal may be this kind.",
       "claims": [
         {
           "id": "SA-MAM-0018/C1",
@@ -2031,11 +2383,7 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -2071,6 +2419,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not recorded in Shimshal; a specimen was collected in adjacent Khunjerab NP in 1992.",
+      "summary_plain": "The mountain weasel is a small, slim hunter of mice and voles. It has been recorded in Khunjerab, next to Shimshal. A weasel lives in Shimshal too, but its exact kind is not yet known.",
       "claims": [
         {
           "id": "SA-MAM-0019/C1",
@@ -2084,6 +2433,19 @@
             }
           ],
           "notes": "Z6."
+        },
+        {
+          "id": "SA-MAM-0019/C2",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal community nature report describes a weasel named 'White ermine/Alpine Weasel (Mustela erminea/Mustela altaica)'; its black-tipped tail and white winter coat fit the stoat better (see SA-MAM-0023).",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Identification uncertain between two species."
         }
       ],
       "attributes": {
@@ -2099,12 +2461,12 @@
         },
         "diet": "Mainly voles and pikas; also ground squirrels, young hares, small birds, lizards and, less often, frogs, fish and insects.",
         "behaviour": "Solitary; dens in rock crevices and burrows.",
-        "seasonality": null,
+        "seasonality": "Moults in spring and autumn; the winter coat is dark yellowish to ruddy brown above.",
         "migration": null,
         "breeding": "Mates February-March; young born c. May.",
         "ecological_importance": "Probably helps regulate populations of small mammals such as voles and mice.",
         "distribution_shimshal": null,
-        "calls": null,
+        "calls": "Makes loud chirring sounds when threatened.",
         "tracks": null,
         "general_sources": [
           "S-FAU-0545",
@@ -2123,15 +2485,9 @@
         "M-fauna-0102"
       ],
       "missing": [
-        "attributes.seasonality",
         "attributes.migration",
         "attributes.distribution_shimshal",
-        "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
@@ -2166,6 +2522,7 @@
       },
       "evidence_level": 4,
       "occurrence_summary": "Not recorded in Shimshal; collected at Passu and in Khunjerab NP.",
+      "summary_plain": "Ward's field mouse is a small mouse. It has been collected at Passu and in Khunjerab, close to Shimshal, but not yet inside it. Little is known about its life in this area.",
       "claims": [
         {
           "id": "SA-MAM-0020/C1",
@@ -2228,16 +2585,939 @@
         "attributes.ecological_importance",
         "attributes.distribution_shimshal",
         "attributes.calls",
-        "attributes.tracks",
-        "names.wakhi",
-        "names.urdu",
-        "attributes.general_sources",
-        "conservation.cites",
-        "conservation.national"
+        "attributes.tracks"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": ""
+    },
+    {
+      "id": "SA-MAM-0021",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Martes foina",
+        "authority": "(Erxleben, 1777)",
+        "rank": "species",
+        "english": "Stone marten",
+        "english_alt": [
+          "Beech marten"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae",
+        "genus": "Martes",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 4,
+      "occurrence_summary": "Photographed by camera traps in a Hunza-Nagar study whose camera grid included Shimshal, but the paper does not say in which valleys martens were recorded.",
+      "summary_plain": "The stone marten is a slim, bushy-tailed hunter with a pale patch on its throat. It climbs very well and mostly comes out at night. Cameras in the Hunza mountains have photographed it, but no one has yet shown that it lives in Shimshal itself.",
+      "claims": [
+        {
+          "id": "SA-MAM-0021/C1",
+          "field": "occurrence",
+          "statement": "Stone marten (Martes foina) was among the 'other wildlife observed' by 224 camera traps set across Hunza and Nagar valleys, a study area that included Shimshal together with Khunjerab, Misgar and ten other valleys. Detections are not broken down by valley.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-3003",
+              "locator": "Results, first paragraph ('Other wildlife observed included ... stone marten (Martes foina)'); Method details, 'Study area'"
+            }
+          ],
+          "notes": "Zone cannot be assigned (Z2-Z7). Level 4: recorded within a camera-trap network that includes Shimshal and adjacent valleys; no Shimshal-specific record."
+        }
+      ],
+      "attributes": {
+        "description": "A slim, long-legged marten with a bushy tail and dark brown to pale greyish-brown fur.",
+        "identification": "A white or buff patch runs from under the chin down the throat to the chest; in some southern and eastern populations this patch is missing. The soles of the feet have little or no fur, and the coat is coarser than that of the pine marten.",
+        "size": "Head and body about 40-50 cm; tail 22-30 cm.",
+        "weight": "1.1-2.3 kg.",
+        "sex_differences": "Males and females look alike.",
+        "habitat": "Rock outcrops in mountains and open woodland; less tied to forest than other martens and often lives near people, sometimes denning in buildings. Natural dens are in old burrows, hollow trees and rock crevices.",
+        "elevation_m": {
+          "min": null,
+          "max": 4000
+        },
+        "diet": "Opportunistic omnivore that prefers animal food: small mammals, birds and their eggs and nestlings, frogs and large insects; berries and other fruit in summer; carrion when food is scarce.",
+        "behaviour": "Solitary and mostly active at night, though often seen by day in the mating season. An excellent climber that raids bird nests; pounces on prey by surprise. Marks its territory with scent.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Mates in midsummer (June-August).",
+        "ecological_importance": "Eats rats and mice, spreads the seeds of the fruits it eats, and is itself prey for foxes, eagle owls and other large predators.",
+        "distribution_shimshal": null,
+        "calls": "Usually quiet; mating cries can be heard at night during the breeding season.",
+        "tracks": "When strolling, the front feet are placed parallel and the hind feet at a slight angle; when running, the hind feet land in the prints of the front feet.",
+        "elevation_note": "Species-wide value from ADW (up to 4,000 m in summer); not a Shimshal measurement.",
+        "general_sources": [
+          "S-FAU-3010"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.distribution_shimshal"
+      ],
+      "needs_local_confirmation": [
+        "occurrence in Shimshal (Z1-Z5)"
+      ],
+      "merged_ids": [],
+      "notes": "IUCN category as shown on the ADW account (S-FAU-3010); assessment year not checked."
+    },
+    {
+      "id": "SA-MAM-0022",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Cuon alpinus",
+        "authority": "(Pallas, 1811)",
+        "rank": "species",
+        "english": "Dhole",
+        "english_alt": [
+          "Asian wild dog",
+          "Red dog"
+        ],
+        "wakhi": {
+          "value": "kitk",
+          "claim": "SA-MAM-0022/C3"
+        },
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Canidae",
+        "genus": "Cuon",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Cuon alipnus",
+            "note": "misspelling in S-FAU-0004"
+          }
+        ]
+      },
+      "evidence_level": 3,
+      "occurrence_summary": "Shimshal's own 1995 nature report remembers the dhole (kitk) but says it had not been seen for about 15 years; other reports from the Shimshal Pamir were never confirmed.",
+      "summary_plain": "The dhole is a red wild dog that lives and hunts in a family pack. Shimshal students wrote in 1995 that people knew it as kitk, but that no one had seen one for about 15 years. Nobody has confirmed it since, so it may no longer come here.",
+      "claims": [
+        {
+          "id": "SA-MAM-0022/C1",
+          "field": "occurrence",
+          "statement": "The 1995 report written by Shimshal teachers and students lists the wild dog or dhole as a Shimshal mammal, describes it as black-faced and more common in Chinese Turkestan, and states that it had not been observed in the Shimshal region for about 15 years (i.e. since about 1980); the reason for its absence was not known.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; not independently verified. The report itself says the animal 'has not been properly classified'. Historical presence only; possibly no longer occurs."
+        },
+        {
+          "id": "SA-MAM-0022/C2",
+          "field": "occurrence",
+          "statement": "An IUCN Pakistan background paper reports (citing Rasool 1998) that dholes occur in the Shimshal Pamir and that earlier accounts suggest occasional crossings from China around the Braldu ('Broldu') and Oprang rivers, but states that there is no confirmation of recent sightings and that the species' occurrence remains controversial.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-FAU-3004",
+              "locator": "Sec. 2.2.2.1 'Mammals', pp. 16-17"
+            }
+          ],
+          "notes": "Second-hand report (Rasool 1998 not seen). Braldu = Z4, Oprang = Z6. Disputed, so Level 5."
+        },
+        {
+          "id": "SA-MAM-0022/C3",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'kitk' recorded in Shimshal for the dhole / wild dog.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers."
+        }
+      ],
+      "attributes": {
+        "description": "A medium-sized wild dog with a rusty-red coat, a paler belly and a dark, bushy tail.",
+        "identification": "Unusually thick muzzle; coat rusty red (light brownish-grey to uniform red depending on region) with a pale underside; tail dark, almost always black, and bushy. Pups are sooty brown until about three months old.",
+        "size": "Head and body about 90 cm; tail 40-45 cm; shoulder height about 50 cm.",
+        "weight": "17-21 kg.",
+        "sex_differences": null,
+        "habitat": "Mainly forests, forest steppe and hills, often resting by day on paths, river beds and clearings; not found on open plains or in deserts.",
+        "elevation_m": null,
+        "diet": "Hunts in packs for mammals from rodents to deer, including wild goats and sheep and hares; also eats berries, insects and lizards.",
+        "behaviour": "Lives in packs of about 5-12 that hunt together and share the care of pups. Very fond of water.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Each pack has one dominant breeding pair; gestation about 60-63 days; other pack members help raise the young.",
+        "ecological_importance": null,
+        "distribution_shimshal": null,
+        "calls": null,
+        "tracks": null,
+        "habitat_note": "ADW describes mainly the South Asian part of the range.",
+        "general_sources": [
+          "S-FAU-3011"
+        ]
+      },
+      "conservation": {
+        "iucn": "EN",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": "II"
+      },
+      "sensitive_location": true,
+      "media": [],
+      "missing": [
+        "attributes.sex_differences",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.distribution_shimshal",
+        "attributes.calls",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "names.wakhi",
+        "occurrence (historical presence and any recent sightings)"
+      ],
+      "merged_ids": [],
+      "notes": "IUCN and CITES status as shown on the ADW account (S-FAU-3011). Threatened species: any locality information is withheld."
+    },
+    {
+      "id": "SA-MAM-0023",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "carnivore",
+      "names": {
+        "scientific": "Mustela erminea",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Stoat",
+        "english_alt": [
+          "Ermine"
+        ],
+        "wakhi": {
+          "value": "mol frinj",
+          "claim": "SA-MAM-0023/C3"
+        },
+        "urdu": null,
+        "local_alt": [
+          "mergitch peritch (Wakhi, per S-FAU-0004)"
+        ]
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Carnivora",
+        "family": "Mustelidae",
+        "genus": "Mustela",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 3,
+      "occurrence_summary": "Shimshal's 1995 nature report describes a small weasel that turns white in winter, naming it as stoat or mountain weasel; the species has not been confirmed.",
+      "summary_plain": "This tiny hunter has a long body and a black tip on its tail. Shimshal students wrote in 1995 that it turns white in winter and catches voles and small birds. Experts still need to check whether it is a stoat or a mountain weasel.",
+      "claims": [
+        {
+          "id": "SA-MAM-0023/C1",
+          "field": "occurrence",
+          "statement": "The 1995 Shimshal Natural Resources Program report describes a long-bodied, long-tailed small mammal, about one foot long, with a black-tipped tail and brown fur that turns white in autumn and winter, which often lives in caves and preys on voles, small birds and crows; it is named 'White ermine/Alpine Weasel (Mustela erminea/Mustela altaica)'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Community report; species identification uncertain. The black tail tip and white winter coat match the stoat as described by ADW (S-FAU-3012); ADW describes the mountain weasel's winter coat as yellowish to ruddy brown (S-FAU-1029). See also SA-MAM-0019. Needs photographic or specimen confirmation."
+        },
+        {
+          "id": "SA-MAM-0023/C2",
+          "field": "occurrence",
+          "statement": "Weasels identified only as 'Mustela spp.' were photographed by camera traps in a Hunza-Nagar study area that included Shimshal; valleys of detection are not given.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-FAU-3003",
+              "locator": "Results, first paragraph"
+            }
+          ],
+          "notes": "Genus-level record without locality; cannot support a species claim."
+        },
+        {
+          "id": "SA-MAM-0023/C3",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'mol frinj' (also 'mergitch peritch') recorded in Shimshal for this weasel.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 1.4.1 'Mammals' (web edition, no page numbers)"
+            }
+          ],
+          "notes": "Spelling as in the English translation by J. Mock; needs confirmation by Wakhi speakers. The same names may cover the mountain weasel."
+        }
+      ],
+      "attributes": {
+        "description": "A small, slender weasel with a long neck, short legs and a black tip to the tail.",
+        "identification": "Summer coat chocolate-brown above and yellowish-white below; in winter the fur turns white but the tail tip stays black. Triangular head, small round ears, bright black eyes and long whiskers.",
+        "size": "Head and body 17-33 cm; tail 4-12 cm (about a third of the body length).",
+        "weight": "Males 67-116 g; females 25-80 g.",
+        "sex_differences": "Males are generally about twice as large as females.",
+        "habitat": "Open ground next to shrubs or woodland, marshes and riverside thickets; dens among stones, tree roots or in rodent burrows, lined with dry plants, fur and feathers.",
+        "elevation_m": null,
+        "diet": "A specialist hunter of small mammals up to the size of a rabbit; when these are scarce it takes birds, eggs, frogs, fish and insects. In cold places it often hunts rodents under the snow.",
+        "behaviour": "Hunts mostly at night, moving in a zigzag of leaps of up to 50 cm, checking every hole and crevice and often standing up on its hind legs to look around. Climbs and swims well; may travel up to 15 km in a night.",
+        "seasonality": "Coat changes from brown in summer to white in winter.",
+        "migration": null,
+        "breeding": "One litter a year, born in April or May after delayed implantation (about 280 days from mating to birth); 3-18 young, usually 4-9.",
+        "ecological_importance": "An important predator of small mammals.",
+        "distribution_shimshal": null,
+        "calls": "Mostly quiet; some calls are used between stoats.",
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-3012"
+        ]
+      },
+      "conservation": {
+        "iucn": "LC",
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m",
+        "attributes.migration",
+        "attributes.distribution_shimshal",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "names.wakhi",
+        "species identity (stoat or mountain weasel)"
+      ],
+      "merged_ids": [],
+      "notes": "IUCN category as shown on the ADW account (S-FAU-3012)."
+    },
+    {
+      "id": "SA-MAM-0024",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "domestic livestock (domestic animal, not wildlife)",
+      "names": {
+        "scientific": "Bos grunniens",
+        "authority": "Linnaeus, 1766",
+        "rank": "species",
+        "english": "Domestic yak",
+        "english_alt": [
+          "Yak"
+        ],
+        "wakhi": {
+          "value": "zugh",
+          "claim": "SA-MAM-0024/C4"
+        },
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Bos",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Bos mutus",
+            "note": "name often used for the wild yak; the domestic form is treated here as Bos grunniens"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Domestic yaks are a mainstay of Shimshal's herding life, documented by long-term fieldwork and by the community's own livestock counts.",
+      "summary_plain": "Yaks are big, shaggy cattle built for cold, thin mountain air. In Shimshal they are called zugh. Families graze them on the high pastures and use them to carry loads, and they give milk, butter and meat.",
+      "claims": [
+        {
+          "id": "SA-MAM-0024/C1",
+          "field": "occurrence",
+          "statement": "Yaks are herded by the Shimshal community: non-lactating yaks are kept outside the village for most of the year on pastures such as the Shimshal Pamir, and yaks are, besides human porters, the main means of transport to the pastures, none of which can be reached by vehicle.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 15, 17 (printed pagination)"
+            }
+          ],
+          "notes": "Fieldwork 1985-2023."
+        },
+        {
+          "id": "SA-MAM-0024/C2",
+          "field": "local_population",
+          "statement": "About 460 yaks (with c. 6,800 sheep and goats and 300 cattle) were counted at the Shuwert pasture settlement in the late 1980s; a quarter of a century later 207 of 217 Shimshal households held 1,524 yaks. In 2023 yak numbers in the Shimshal Pamir were said to have fallen by one-third because of sales to bazaars and butchers. Only 25-30 yaks were herded in Ghujerav.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 19 (printed pagination)"
+            }
+          ],
+          "notes": "Counts compiled by the author from Butz 1996, Khan & Rahman 2009 and Wiedner 2019, which were not seen."
+        },
+        {
+          "id": "SA-MAM-0024/C3",
+          "field": "local_population",
+          "statement": "Shimshal's own 1995 livestock census counted 960 yaks (430 male, 530 female; 8.0 per household), up from 842 in 1994; 184 milk-giving yaks in the pastures gave on average 3 litres of milk a day each.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 3.0 'Livestock', Livestock Table 1 (1995 livestock population) and Table 2 (dairy production)"
+            }
+          ],
+          "notes": "Community data collected by students with teacher supervision; the report notes 1994 data were less reliable."
+        },
+        {
+          "id": "SA-MAM-0024/C4",
+          "field": "wakhi_name",
+          "statement": "Wakhi name 'zugh' for yaks in Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 15 (printed pagination)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-MAM-0024/C5",
+          "field": "human_wildlife_conflict",
+          "statement": "During the 2010 survey, local people described livestock predation, particularly the killing of yaks by snow leopard and wolf, as an emerging livelihood concern.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 6, text under 'Large mammals'"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "description": "A large, shaggy bovine of the high Asian plateaus. Domestic yaks are smaller than wild ones.",
+        "identification": "Long hair hangs from the flanks and covers the tail. Wild yaks are blackish-brown with large, upward-curving black horns; domestic yaks have shorter legs, broader hooves, more varied colours and weaker horns, which are sometimes absent.",
+        "size": "Wild males can reach 3.25 m in length and more than 2 m in height; domestic yaks are smaller.",
+        "weight": "Domestic males 350-580 kg; females 225-255 kg.",
+        "sex_differences": "Males are much heavier than females (in wild yaks about 1,000 kg against 300 kg).",
+        "habitat": "Alpine meadow, alpine steppe and desert steppe; dislikes warm weather and prefers cold high plateaus.",
+        "elevation_m": {
+          "min": 3200,
+          "max": 5400
+        },
+        "diet": "A grazer of low grasses and grass-like plants, shrubs, herbs and cushion plants; also eats mosses and lichens.",
+        "behaviour": "Mainly active by day. Large lungs, many red blood cells and a high haemoglobin level let yaks thrive at altitudes that make other animals ill.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "In wild yaks the rut starts in September and calves are born in June after about 9 months; wild cows usually calve every other year.",
+        "ecological_importance": "Grazing yaks recycle nutrients and create patchy disturbance in grasslands; yaks are important prey for wolves.",
+        "distribution_shimshal": "Village pens in winter; the Shimshal Pamir (Shuijerab, Shuwert), Ghujerav and other pastures in summer (S-GEO-0001).",
+        "calls": null,
+        "tracks": null,
+        "elevation_note": "Species-wide range from ADW (wild yak); not a Shimshal measurement.",
+        "general_sources": [
+          "S-FAU-3013"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.calls",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Domestic animal: not counted as wildlife. The wild yak is assessed by IUCN (VU per ADW), but the domestic form is not."
+    },
+    {
+      "id": "SA-MAM-0025",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "domestic livestock (domestic animal, not wildlife)",
+      "names": {
+        "scientific": "Ovis aries",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Domestic sheep",
+        "english_alt": [],
+        "wakhi": {
+          "value": "kla",
+          "claim": "SA-MAM-0025/C3"
+        },
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Ovis",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Sheep are herded by the Shimshal community on village land and summer pastures, as documented by fieldwork and community counts.",
+      "summary_plain": "Sheep are woolly grazers that like to stay close together in a flock. In Shimshal, sheep and goats share one Wakhi word, kla. Families keep them mostly for their own food and take them up to the summer pastures.",
+      "claims": [
+        {
+          "id": "SA-MAM-0025/C1",
+          "field": "occurrence",
+          "statement": "Sheep and goats (Wakhi 'kla') are herded by the Shimshal community throughout the year; robust sheep and goats are kept outside the village for most of the year, and the lighter sheep and goats are mainly kept for the household's own food. About 6,800 sheep and goats were counted at Shuwert in the late 1980s and more than 4,000 later; in 2023 sheep and goats were so numerous that the night pens could hardly hold them. About 1,000 sheep and goats summer in Ghujerav.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 15, 17, 19, 21 (printed pagination)"
+            }
+          ],
+          "notes": "Sources give sheep and goats together. Ghujerav figure p. 19; domestic consumption p. 21."
+        },
+        {
+          "id": "SA-MAM-0025/C2",
+          "field": "local_population",
+          "statement": "Shimshal's 1995 livestock census counted 2,547 sheep (21.2 per household); 466 ewes in milk in the pastures gave on average 0.33 litres a day each.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 3.0 'Livestock', Livestock Table 1 (1995 livestock population) and Table 2 (dairy production)"
+            }
+          ],
+          "notes": "Community data."
+        },
+        {
+          "id": "SA-MAM-0025/C3",
+          "field": "wakhi_name",
+          "statement": "Wakhi word 'kla' used in Shimshal for sheep and goats together.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 15 (printed pagination)"
+            }
+          ],
+          "notes": "Collective term; also applies to SA-MAM-0026."
+        }
+      ],
+      "attributes": {
+        "description": "A woolly domestic grazer; body form and size vary greatly between breeds.",
+        "identification": "Narrow snout covered with short hair except at the edges of the nostrils and lips; split upper lip. Tails may be long and store fat in some breeds.",
+        "size": "Head and body 1.2-1.8 m; shoulder height 0.65-1.27 m (all breeds).",
+        "weight": null,
+        "sex_differences": "Ewes are about two-thirds to three-quarters the size of rams.",
+        "habitat": "Kept almost everywhere, from mountain forests to deserts.",
+        "elevation_m": null,
+        "diet": "Mainly grasses on pasture; also hay and oats. Sheep eat a lot quickly, then rest and chew the cud.",
+        "behaviour": "A strong flocking instinct: sheep move as a group with no leader, which lets one shepherd manage a large flock. A sheep separated from the flock becomes stressed, calls and paws the ground.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Seasonal breeders: ewes come into season from early autumn to midwinter; pregnancy lasts about 148 days and most lambs are born in mid-spring, one or two per ewe.",
+        "ecological_importance": null,
+        "distribution_shimshal": "Village in winter; summer pastures including the Shimshal Pamir, Ghujerav and Lupghar (S-GEO-0001).",
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-3015"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.weight",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.ecological_importance",
+        "attributes.calls",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Domestic animal: not counted as wildlife. Local breed not documented."
+    },
+    {
+      "id": "SA-MAM-0026",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "domestic livestock (domestic animal, not wildlife)",
+      "names": {
+        "scientific": "Capra hircus",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Domestic goat",
+        "english_alt": [],
+        "wakhi": {
+          "value": "kla",
+          "claim": "SA-MAM-0026/C3"
+        },
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Capra",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Goats are the most numerous livestock in Shimshal's community counts and graze both near the village and on the high pastures.",
+      "summary_plain": "Goats are nimble, curious grazers that can live on thin, dry pasture. In 1995 Shimshal families kept more goats than any other animal. Goats give milk and hair, and they share the Wakhi word kla with sheep.",
+      "claims": [
+        {
+          "id": "SA-MAM-0026/C1",
+          "field": "occurrence",
+          "statement": "Goats and sheep (Wakhi 'kla') are herded by the Shimshal community on village land and summer pastures (Shimshal Pamir, Ghujerav, Lupghar and others), which offer grazing for sheep, goats, yaks and donkeys up to about 5,000 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 15, 17, 19 (printed pagination)"
+            }
+          ],
+          "notes": "Sources give sheep and goats together."
+        },
+        {
+          "id": "SA-MAM-0026/C2",
+          "field": "local_population",
+          "statement": "Shimshal's 1995 livestock census counted 4,473 goats (37.3 per household), almost double the number of sheep; 737 goats in milk in the pastures gave on average 0.33 litres a day each. Goat hair is listed among livestock products.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 3.0 'Livestock', Livestock Table 1 (1995 livestock population) and Table 2 (dairy production); table on animal hair"
+            }
+          ],
+          "notes": "Community data."
+        },
+        {
+          "id": "SA-MAM-0026/C3",
+          "field": "wakhi_name",
+          "statement": "Wakhi word 'kla' used in Shimshal for sheep and goats together.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 15 (printed pagination)"
+            }
+          ],
+          "notes": "Collective term; also applies to SA-MAM-0025."
+        }
+      ],
+      "attributes": {
+        "description": "A hardy, sure-footed domestic grazer and browser; size and shape vary with breed.",
+        "identification": "Males have a beard, horns and a strong smell; horns are hollow and curve back like a scimitar or twist like a corkscrew.",
+        "size": "Typically about 64 cm tall at the shoulder (26-107 cm across breeds); length 1.15-1.7 m.",
+        "weight": "Typically about 45 kg (9-113 kg across breeds).",
+        "sex_differences": "Males are larger than females and have a beard, horns and a strong odour.",
+        "habitat": "Kept in almost all habitats; can thrive on thin pasture that would not support sheep or cattle.",
+        "elevation_m": null,
+        "diet": "A ruminant that eats grasses and shrubs and avoids grass soiled with dung.",
+        "behaviour": "Social animals that prefer company; active by day. Herds have a rank order, and males butt heads to settle it.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": "Overgrazing by goats can cause erosion and loss of plant cover where numbers are too high.",
+        "distribution_shimshal": "Village in winter; summer pastures (S-GEO-0001).",
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-3014"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.calls",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Domestic animal: not counted as wildlife. Local breed not documented."
+    },
+    {
+      "id": "SA-MAM-0027",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "domestic livestock (domestic animal, not wildlife)",
+      "names": {
+        "scientific": "Bos taurus",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Domestic cattle",
+        "english_alt": [
+          "Cow"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Artiodactyla",
+        "family": "Bovidae",
+        "genus": "Bos",
+        "accepted_name_authority": "MDD",
+        "synonyms": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Cattle are kept mainly in Shimshal village for daily milk; some have also been counted on the summer pastures.",
+      "summary_plain": "Cattle in Shimshal are kept mostly close to the village. They are fed on crop leftovers and alfalfa and give milk every day. In the past some also went up to the high pastures in summer.",
+      "claims": [
+        {
+          "id": "SA-MAM-0027/C1",
+          "field": "occurrence",
+          "statement": "Cattle are late additions to Shimshal's herds; they are mainly stall-fed with crop residues and alfalfa from nearby fields and kept in the village for the household's daily milk.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17 (printed pagination)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-MAM-0027/C2",
+          "field": "local_population",
+          "statement": "About 300 cattle were counted at the Shuwert pasture settlement in the late 1980s.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 19 (printed pagination)"
+            }
+          ],
+          "notes": "Compiled from earlier sources not seen."
+        },
+        {
+          "id": "SA-MAM-0027/C3",
+          "field": "local_population",
+          "statement": "Shimshal's 1995 livestock census counted 399 cows (3.3 per household); 69 cows in milk in the village gave on average 3 litres a day each.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 3.0 'Livestock', Livestock Table 1 (1995 livestock population) and Table 2 (dairy production)"
+            }
+          ],
+          "notes": "Community data."
+        }
+      ],
+      "attributes": {
+        "description": "Large, sturdy domestic cattle with short hair in many colours.",
+        "identification": "Short neck with a dewlap hanging below the chin; two hollow horns; a long tail with a tuft at the end. No upper front teeth, only a hard dental pad.",
+        "size": null,
+        "weight": "147-1,363 kg across breeds.",
+        "sex_differences": null,
+        "habitat": "Kept almost everywhere people farm; raised on grazing land.",
+        "elevation_m": null,
+        "diet": "Grasses, stems and other soft plant material; an adult can eat about 70 kg of grass in 8 hours. A ruminant with a four-chambered stomach.",
+        "behaviour": "Lives in herds with a rank order; calves take their mother's rank. Cows defend their calves.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": "Pregnancy about 9 months; usually one calf, nursed for about 6 months.",
+        "ecological_importance": "Grazing changes vegetation; where cattle are too many they can cause erosion and overgrazing.",
+        "distribution_shimshal": "Mainly in the village; also counted at Shuwert in the past (S-GEO-0001).",
+        "calls": null,
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-3016"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.size",
+        "attributes.sex_differences",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.calls",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [
+        "local breed / type of cattle"
+      ],
+      "merged_ids": [],
+      "notes": "Domestic animal: not counted as wildlife. The sources say 'cattle' or 'cows' without naming a breed; Bos taurus is used in the broad sense for domestic cattle."
+    },
+    {
+      "id": "SA-MAM-0028",
+      "domain": "fauna",
+      "category": "mammal",
+      "subcategory": "domestic livestock (domestic animal, not wildlife)",
+      "names": {
+        "scientific": "Equus asinus",
+        "authority": "Linnaeus, 1758",
+        "rank": "species",
+        "english": "Donkey",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": {
+        "kingdom": "Animalia",
+        "phylum": "Chordata",
+        "class": "Mammalia",
+        "order": "Perissodactyla",
+        "family": "Equidae",
+        "genus": "Equus",
+        "accepted_name_authority": "MDD",
+        "synonyms": [
+          {
+            "name": "Equus africanus asinus",
+            "note": "alternative treatment of the domestic donkey as a subspecies of the African wild ass"
+          }
+        ]
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "A small number of donkeys are kept in Shimshal to carry loads between the village and the pasture camps.",
+      "summary_plain": "Donkeys are strong, patient pack animals with long ears and a very loud bray. Shimshal families bought donkeys from nearby villages to carry loads between the village and the pasture camps. Only about 30 lived here in 1995.",
+      "claims": [
+        {
+          "id": "SA-MAM-0028/C1",
+          "field": "occurrence",
+          "statement": "During the last generation a number of donkeys were bought from neighbouring communities to carry loads between camps and settlements; the pastures offer grazing for donkeys as well as sheep, goats and yaks.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17 (printed pagination)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-MAM-0028/C2",
+          "field": "local_population",
+          "statement": "Shimshal's 1995 livestock census counted 32 donkeys (0.3 per household), up from 1994.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-FAU-0004",
+              "locator": "Section 3.0 'Livestock', Livestock Table 1 (1995 livestock population) and Table 2 (dairy production)"
+            }
+          ],
+          "notes": "Community data."
+        }
+      ],
+      "attributes": {
+        "description": "A sturdy, long-eared pack animal descended from the African wild ass.",
+        "identification": "Mostly grey coat with white on the belly, muzzle and around the eyes; long ears; hair longer along the back.",
+        "size": "Shoulder height 110-140 cm.",
+        "weight": null,
+        "sex_differences": "Males and females are alike in size, weight and colour.",
+        "habitat": null,
+        "elevation_m": null,
+        "diet": "Herbivore: grasses, herbs and browse, changing with the season.",
+        "behaviour": "Uses ears and tail to show mood. Males can be territorial.",
+        "seasonality": null,
+        "migration": null,
+        "breeding": null,
+        "ecological_importance": null,
+        "distribution_shimshal": "Used on routes between the village and pasture camps (S-GEO-0001).",
+        "calls": "The loud 'hee-haw' bray can carry up to about 3 km.",
+        "tracks": null,
+        "general_sources": [
+          "S-FAU-3017"
+        ]
+      },
+      "conservation": {
+        "iucn": null,
+        "iucn_assessed": null,
+        "national": null,
+        "cites": null
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.weight",
+        "attributes.habitat",
+        "attributes.elevation_m",
+        "attributes.seasonality",
+        "attributes.migration",
+        "attributes.breeding",
+        "attributes.ecological_importance",
+        "attributes.tracks"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Domestic animal: not counted as wildlife. No source found for horses or dzo (yak-cattle hybrids) in Shimshal, so no entries were made for them."
     }
   ]
 }

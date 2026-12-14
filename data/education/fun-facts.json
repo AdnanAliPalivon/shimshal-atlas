@@ -815,96 +815,928 @@
         "source": "S-EDU-0027",
         "locator": null
       }
+    ],
+    "EDU-023": [
+      {
+        "big": "Mid-May",
+        "text": "Herds leave Shimshal's village pens for the summer pastures from about the middle of May.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0035",
+        "locator": "p. 17"
+      },
+      {
+        "big": "4,600 m",
+        "text": "Height of Shuwert, Shimshal's highest summer pasture settlement.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0035",
+        "locator": "p. 18; Fig. 3 note p. 20"
+      },
+      {
+        "big": "pamer",
+        "text": "The Wakhi word for the high summer pastures.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0035",
+        "locator": "p. 21"
+      },
+      {
+        "big": "About 130 helpers",
+        "text": "People who took turns serving in the Shimshal Pamir in 2023.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0035",
+        "locator": "p. 25"
+      },
+      {
+        "big": "Built by hand, 1996",
+        "text": "A newer route to the Pamir, made by the community working together.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0035",
+        "locator": "p. 17"
+      }
+    ],
+    "EDU-024": [
+      {
+        "big": "5-6 hours",
+        "text": "How long butter churning could take after dinner at a summer pasture, often until 1 a.m.",
+        "from": "key_facts[3]",
+        "source": "S-FLO-0006",
+        "locator": "Section 1"
+      },
+      {
+        "big": "Five months",
+        "text": "Time women were described spending at the Pamir summer settlements.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0035",
+        "locator": "pp. 21-22"
+      },
+      {
+        "big": "qurut",
+        "text": "A dried milk food made in the pastures and stored for winter.",
+        "from": "key_facts[2]",
+        "source": "S-FLO-0005",
+        "locator": "p. 205 (PDF 226)"
+      }
+    ],
+    "EDU-025": [
+      {
+        "big": "About a week",
+        "text": "How long the celebration for the herders' safe return can last.",
+        "from": "key_facts[1]",
+        "source": "S-FLO-0005",
+        "locator": "p. 206 (PDF 227)"
+      },
+      {
+        "big": "First butter",
+        "text": "The season's first dairy product is sent to the village and shared with prayers of thanks.",
+        "from": "key_facts[0]",
+        "source": "S-FLO-0005",
+        "locator": "p. 110 (PDF 131); p. 205 (PDF 226); glossary p. xix"
+      },
+      {
+        "big": "A yak race",
+        "text": "A yearly yak race on the Pamir is listed in the thesis as a symbol of happiness.",
+        "from": "key_facts[2]",
+        "source": "S-FLO-0005",
+        "locator": "glossary p. xx (PDF 21)"
+      }
+    ],
+    "EDU-026": [
+      {
+        "big": "2003",
+        "text": "The year the road to Shimshal was finished.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0035",
+        "locator": "p. 15"
+      },
+      {
+        "big": "3 days to 3 hours",
+        "text": "How the road shortened the journey out of the valley.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0112",
+        "locator": "Article body"
+      },
+      {
+        "big": "Built by villagers",
+        "text": "Families gave free labour to cut the road into the cliffs.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0101",
+        "locator": "Development theme, AKRSP section"
+      }
+    ],
+    "EDU-027": [
+      {
+        "big": "4 countries",
+        "text": "Wakhi is spoken in Pakistan, Afghanistan, China and Tajikistan.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0117",
+        "locator": "Classification"
+      },
+      {
+        "big": "About 40,000",
+        "text": "Estimated number of Wakhi speakers worldwide.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0118",
+        "locator": "Speakers"
+      },
+      {
+        "big": "3 alphabets",
+        "text": "Wakhi is written with Arabic, Roman and, in Tajikistan, Cyrillic letters.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0118",
+        "locator": "Writing and vitality"
+      }
+    ],
+    "EDU-028": [
+      {
+        "big": "4 pillars",
+        "text": "Main wooden pillars that hold up the roof of a traditional Gojal house.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0121",
+        "locator": "Article body"
+      },
+      {
+        "big": "No outer windows",
+        "text": "Thick walls keep heat in; light comes from the skylight above the fire.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0121",
+        "locator": "Article body"
+      },
+      {
+        "big": "A house museum",
+        "text": "One of Shimshal's oldest homes has housed a culture museum.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0109",
+        "locator": "'Objectives'"
+      }
+    ],
+    "EDU-029": [
+      {
+        "big": "1 per household",
+        "text": "News reports say Shimshal has produced about one mountaineer per family.",
+        "from": "key_facts[6]",
+        "source": "S-EDU-0114",
+        "locator": "Article body"
+      },
+      {
+        "big": "3 peaks in a week",
+        "text": "Eight Shimshali women climbed three peaks of about 6,000 m in one winter week.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0113",
+        "locator": "Article body"
+      },
+      {
+        "big": "25 kg",
+        "text": "A standard porter load, which a Shimshali climber felt was too heavy for high passes.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0102",
+        "locator": "Transcript"
+      }
+    ],
+    "EDU-030": [
+      {
+        "big": "1997",
+        "text": "The year Shimshal's people started their own nature trust.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0030",
+        "locator": "pp. 25-27"
+      },
+      {
+        "big": "Above 6,000 m",
+        "text": "SNT's wilderness zone, which it calls the most sacred places.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0105",
+        "locator": "'Conservation Management Zones'"
+      },
+      {
+        "big": "Never a mother",
+        "text": "Old hunting rules said never to shoot a pregnant or nursing female.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0104",
+        "locator": "Paragraph 3"
+      }
+    ],
+    "EDU-031": [
+      {
+        "big": "4 km by hand",
+        "text": "Length of the Korband water channel dug by Shimshal volunteers in 2015.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0112",
+        "locator": "Article body"
+      },
+      {
+        "big": "nomus",
+        "text": "A gift of food and materials so neighbours can build something for everyone.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0101",
+        "locator": "Nomus section"
+      },
+      {
+        "big": "rajaki",
+        "text": "Shared work to keep channels, roads and paths in good repair.",
+        "from": "key_facts[2]",
+        "source": "S-FLO-0005",
+        "locator": "pp. 134-135 (PDF 155-156)"
+      }
+    ],
+    "EDU-032": [
+      {
+        "big": "45-48% glacier",
+        "text": "Share of Hunza River water that comes from melting glaciers, in a model study.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0151",
+        "locator": "Abstract"
+      },
+      {
+        "big": "Since at least 1780",
+        "text": "Age of the oldest recorded irrigation channels in upper Hunza.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0123",
+        "locator": "p. 72, section 4.1"
+      },
+      {
+        "big": "One harvest a year",
+        "text": "Shimshal's short summer allows only one crop each year.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0100",
+        "locator": "Introduction, paragraph 1"
+      },
+      {
+        "big": "July-August",
+        "text": "When the Hunza River runs highest, fed by glacier melt.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0151",
+        "locator": "Section 2.1"
+      }
+    ],
+    "EDU-033": [
+      {
+        "big": "9 cats on camera",
+        "text": "Individual snow leopards identified by camera traps in Shimshal and Khunjerab.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0025",
+        "locator": "Section 3.2, p. 3-4"
+      },
+      {
+        "big": "Tail like a scarf",
+        "text": "A snow leopard wraps its long tail around its body to keep warm.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0128",
+        "locator": "Adaptations section"
+      },
+      {
+        "big": "18 months",
+        "text": "How long a snow leopard mother raises her cubs alone.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0129",
+        "locator": "Snow Leopard Biology"
+      },
+      {
+        "big": "23 cats by DNA",
+        "text": "Snow leopards told apart from droppings in Khunjerab, Shimshal and nearby valleys.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0025",
+        "locator": "Section 3.3, p. 3-4"
+      }
+    ],
+    "EDU-034": [
+      {
+        "big": "168 to 41",
+        "text": "Marco Polo sheep counted visiting Pakistan in 1992 versus 2012.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0026",
+        "locator": "pp. 2-3; Table 1"
+      },
+      {
+        "big": "Six palms long",
+        "text": "How Marco Polo described the horns of the great Pamir sheep.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0134",
+        "locator": "Book I, ch. XXXII"
+      },
+      {
+        "big": "65.5 inches",
+        "text": "Length along the curve of one record horn, about 1.66 metres.",
+        "from": "key_facts[6]",
+        "source": "S-EDU-0134",
+        "locator": "Notes to ch. XXXII"
+      }
+    ],
+    "EDU-035": [
+      {
+        "big": "269 ibex",
+        "text": "Counted in Shimshal's community hunting area in the 2023-24 winter survey.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0027",
+        "locator": "Table 4, p. 10"
+      },
+      {
+        "big": "Up to 130 kg",
+        "text": "Weight of a big male Himalayan ibex.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0027",
+        "locator": "Section 1.2, pp. 3-4"
+      },
+      {
+        "big": "80% to villages",
+        "text": "Share of trophy-hunting fees that goes to the local community.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0027",
+        "locator": "Report Summary p. iv; Section 4 p. 17"
+      }
+    ],
+    "EDU-036": [
+      {
+        "big": "1,251 blue sheep",
+        "text": "Counted in Shimshal in November 2023.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0027",
+        "locator": "Section 2.1 p. 5; Section 3.1 and Table 3 p. 8"
+      },
+      {
+        "big": "Farthest west",
+        "text": "Shimshal's blue sheep are the westernmost population of the species.",
+        "from": "key_facts[5]",
+        "source": "S-FLO-0001",
+        "locator": "p. 8, Discussion"
+      },
+      {
+        "big": "Herd of 269",
+        "text": "The largest blue sheep herd seen in the 2023 Shimshal survey.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0027",
+        "locator": "Section 3.1, p. 8"
+      },
+      {
+        "big": "Not really blue",
+        "text": "Their coat is grey-blue to reddish-brown.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0027",
+        "locator": "Section 1.1, pp. 1-2"
+      }
+    ],
+    "EDU-037": [
+      {
+        "big": "4.5 months awake",
+        "text": "Golden marmots are active above ground only about four and a half months a year.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0138",
+        "locator": "Main text"
+      },
+      {
+        "big": "5-note alarm",
+        "text": "Marmots whistle a five-note call and repeat it more when danger is higher.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0138",
+        "locator": "Main text"
+      },
+      {
+        "big": "8-9 kg",
+        "text": "Weight of an adult long-tailed marmot, about as heavy as a small dog.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0139",
+        "locator": "Habitat; Physical description; Reproduction"
+      }
+    ],
+    "EDU-038": [
+      {
+        "big": "Up to 90% bone",
+        "text": "Share of the bearded vulture's diet that is bone.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0142",
+        "locator": "Species profile"
+      },
+      {
+        "big": "More than meat",
+        "text": "Fresh bone holds about 108% of the energy of fresh meat.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0140",
+        "locator": "Introduction/Discussion"
+      },
+      {
+        "big": "Mud make-up",
+        "text": "The orange colour comes from bathing in iron-rich water or mud.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0141",
+        "locator": "Introduction; Results"
+      },
+      {
+        "big": "2.3-2.8 m wings",
+        "text": "Wingspan of the bearded vulture, wider than a tall person's arm span.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0142",
+        "locator": "Species profile"
+      }
+    ],
+    "EDU-039": [
+      {
+        "big": "200-year rugs",
+        "text": "A Shimshal herder said rugs woven from yak hair can last about 200 years.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0034",
+        "locator": "pp. 110 and 112"
+      },
+      {
+        "big": "7,300+ years",
+        "text": "How long ago yaks were first domesticated.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0135",
+        "locator": "Section 1; Section 2.1"
+      },
+      {
+        "big": "8 herders, 800 yaks",
+        "text": "About eight herders looked after Shimshal's yak herd in turns around 2001.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0034",
+        "locator": "pp. 110-112"
+      }
+    ],
+    "EDU-040": [
+      {
+        "big": "4x more by disease",
+        "text": "In one project, disease killed about 20% of livestock and snow leopards about 5%.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0131",
+        "locator": "Article body"
+      },
+      {
+        "big": "A roof helps",
+        "text": "In Misgar, roofed pens were linked with fewer wolf attacks.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0148",
+        "locator": "Abstract; Results"
+      },
+      {
+        "big": "54% wolves",
+        "text": "Share of livestock kills in Misgar valley caused by wolves, 2014-2019.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0148",
+        "locator": "Abstract; Results"
+      }
+    ],
+    "EDU-041": [
+      {
+        "big": "48 kinds of birds",
+        "text": "Recorded on a July 2010 walk from Shimshal village to the Pamir lake.",
+        "from": "key_facts[0]",
+        "source": "S-FLO-0001",
+        "locator": "pp. 3-4; Table 2"
+      },
+      {
+        "big": "9 firsts",
+        "text": "Bird species recorded for the first time in the Shimshal Pamir area in 2010.",
+        "from": "key_facts[2]",
+        "source": "S-FLO-0001",
+        "locator": "p. 4; Table 3 p. 6"
+      },
+      {
+        "big": "Himalayas in a day",
+        "text": "Bar-headed geese can climb 4,000-6,000 m in about 7-8 hours.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0145",
+        "locator": "Abstract"
+      }
+    ],
+    "EDU-042": [
+      {
+        "big": "4,755 m",
+        "text": "Height of the Shimshal Pamir lake, called Shuvorth by local people.",
+        "from": "key_facts[0]",
+        "source": "S-FLO-0001",
+        "locator": "p. 2, Study area"
+      },
+      {
+        "big": "No fish",
+        "text": "Scientists found no fish in the Shimshal Pamir lakes in 2010.",
+        "from": "key_facts[4]",
+        "source": "S-FLO-0001",
+        "locator": "p. 7; Table 7"
+      },
+      {
+        "big": "Feeds two countries",
+        "text": "One pass glacier feeds streams and wetlands in both Pakistan and China.",
+        "from": "key_facts[2]",
+        "source": "S-FLO-0001",
+        "locator": "p. 2, Study area"
+      }
+    ],
+    "EDU-043": [
+      {
+        "big": "41 km long",
+        "text": "Length of Khurdopin Glacier in the Shimshal valley.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0009",
+        "locator": "p. 96, section 3"
+      },
+      {
+        "big": "5 km a year",
+        "text": "Khurdopin's top speed during its 2017 surge.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0009",
+        "locator": "Abstract p. 95; p. 96"
+      },
+      {
+        "big": "2 million m3",
+        "text": "Water held by the Khurdopin ice-dammed lake at its peak on 28 June 2017.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0009",
+        "locator": "p. 97, section 5"
+      },
+      {
+        "big": "Bonfire alarm",
+        "text": "Villagers once lit bonfires along the slopes to warn of floods.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0009",
+        "locator": "p. 96, section 1"
+      }
+    ],
+    "EDU-044": [
+      {
+        "big": "92% herbs",
+        "text": "Share of recorded plants at the Pamir lakes that are long-lived herbs.",
+        "from": "key_facts[0]",
+        "source": "S-FLO-0001",
+        "locator": "p. 3"
+      },
+      {
+        "big": "25-30 C in a cushion",
+        "text": "A cushion plant can be this warm in the sun while the air is about 8 C.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0017",
+        "locator": "'What is a cold environment?'"
+      },
+      {
+        "big": "Ice outside cells",
+        "text": "Alpine plants let ice form outside their cells, so the cells stay safe.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0017",
+        "locator": "'Evolutionary adaptation'"
+      }
+    ],
+    "EDU-045": [
+      {
+        "big": "15,000 kg of wood",
+        "text": "Fuel wood Shimshal collected in one year, about 230 kg per household.",
+        "from": "key_facts[1]",
+        "source": "S-FLO-0005",
+        "locator": "p. 127; Table 4.5"
+      },
+      {
+        "big": "43 useful plants",
+        "text": "Plants used in local remedies in Khunjerab's pastures, including Shimshal.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0029",
+        "locator": "p. 2301, Abstract"
+      },
+      {
+        "big": "Save for winter",
+        "text": "Wood gathered in spring and summer is burned from October to March.",
+        "from": "key_facts[2]",
+        "source": "S-FLO-0005",
+        "locator": "pp. 124 and 127"
+      }
+    ],
+    "EDU-046": [
+      {
+        "big": "700 samples",
+        "text": "Rocks and fossils collected by geologists between Yarkhun and Shimshal.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0002",
+        "locator": "p. 107 Abstract; p. 108"
+      },
+      {
+        "big": "65 m of shells",
+        "text": "Thickness of a brachiopod-rich zone in the Shimshal section.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0002",
+        "locator": "p. 130"
+      },
+      {
+        "big": "Sea lilies",
+        "text": "Animals on stalks that looked like flowers lived in Shimshal's ancient sea.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0002",
+        "locator": "p. 107, Abstract"
+      }
+    ],
+    "EDU-047": [
+      {
+        "big": "About 600 degrees",
+        "text": "Temperature at which Hunza's rubies are thought to have formed.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0016",
+        "locator": "p. 134"
+      },
+      {
+        "big": "1 cm ruby",
+        "text": "Largest crystal in a famous illustrated ruby group from Hunza.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0016",
+        "locator": "pp. 134-135; Fig. 18"
+      },
+      {
+        "big": "Same mineral",
+        "text": "Ruby and sapphire are both corundum, just different colours.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0016",
+        "locator": "p. 123"
+      }
+    ],
+    "EDU-048": [
+      {
+        "big": "8 in 10 people",
+        "text": "Live under light-polluted skies that hide faint stars.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0154",
+        "locator": "Abstract"
+      },
+      {
+        "big": "6 C per 1,000 m",
+        "text": "How much colder it gets as you climb in the Hunza area.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0151",
+        "locator": "p. 5, Methods"
+      },
+      {
+        "big": "Clouds = blanket",
+        "text": "Cloudy nights stay warmer; clear nights get chilly.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0155",
+        "locator": "'Clouds Don't Act Like Blankets'"
+      }
+    ],
+    "EDU-049": [
+      {
+        "big": "14.5 h vs 9.7 h",
+        "text": "Longest and shortest days of the year at Gilgit.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0157",
+        "locator": "June and December 2026 tables"
+      },
+      {
+        "big": "Closest in January",
+        "text": "Earth is nearest the Sun in January, in northern winter.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0156",
+        "locator": "'The Short Answer'; 'Earth's lopsided orbit'"
+      },
+      {
+        "big": "-5 C average",
+        "text": "Yearly average temperature at the Khunjerab weather station, 4,730 m.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0151",
+        "locator": "p. 4"
+      }
+    ],
+    "EDU-050": [
+      {
+        "big": "Since 1993",
+        "text": "Shimshal's school children have collected data about their own village.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0104",
+        "locator": "Paragraph 4"
+      },
+      {
+        "big": "10 topics",
+        "text": "Students study nature, livestock, weather, history and more.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0106",
+        "locator": "'Overview'"
+      },
+      {
+        "big": "60+ voices",
+        "text": "Oral testimonies collected by the Shimshal Nature Trust.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0100",
+        "locator": "Introduction, final paragraph"
+      }
+    ],
+    "EDU-051": [
+      {
+        "big": "Ask first",
+        "text": "Photographing people without permission goes against local tradition in Hunza.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0125",
+        "locator": "Article body"
+      },
+      {
+        "big": "7 principles",
+        "text": "Leave No Trace has seven simple rules for caring for wild places.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0124",
+        "locator": "Principle list"
+      },
+      {
+        "big": "Not in calving time",
+        "text": "Traditionally, visitors kept away from wildlife areas when young animals are born.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0105",
+        "locator": "'Wildlife Core Zone'"
+      }
     ]
   },
   "meta": {
     "EDU-001": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-002": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-003": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-004": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-005": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-006": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-007": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-008": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "compare"
     },
     "EDU-009": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-010": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-011": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-012": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-013": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-014": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "compare"
     },
     "EDU-015": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-016": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-017": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "basics"
     },
     "EDU-018": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "compare"
     },
     "EDU-019": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "compare"
     },
     "EDU-020": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-021": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
     },
     "EDU-022": {
-      "minutes": 1,
+      "minutes": 2,
       "kind": "story"
+    },
+    "EDU-023": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-024": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-025": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-026": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-027": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-028": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-029": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-030": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-031": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-032": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-033": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-034": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-035": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-036": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-037": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-038": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-039": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-040": {
+      "minutes": 2,
+      "kind": "compare"
+    },
+    "EDU-041": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-042": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-043": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-044": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-045": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-046": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-047": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-048": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-049": {
+      "minutes": 2,
+      "kind": "basics"
+    },
+    "EDU-050": {
+      "minutes": 2,
+      "kind": "story"
+    },
+    "EDU-051": {
+      "minutes": 2,
+      "kind": "basics"
     }
   }
 }

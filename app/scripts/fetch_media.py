@@ -1,6 +1,7 @@
 """Download the catalogue's licensed images once and store small WebP copies for offline use.
 
-Every image in data/media/*.json is from Wikimedia Commons under an open licence or public domain.
+Images come from Wikimedia Commons, iNaturalist open data, GBIF's image cache and NASA, each under an
+open licence or in the public domain as recorded in data/media/*.json.
 Copies are resized only; creator, licence and source stay attached in the app (see src/data).
 Raw downloads are kept in .media-cache so re-runs are cheap. Run: npm run media
 """
@@ -46,8 +47,10 @@ for i, m in enumerate(items):
     try:
         if not os.path.exists(raw_path):
             # Prefer the standard-size CDN thumbnail recorded in the catalogue (Wikimedia's guidance).
-            u = (m.get('file_url') or '').split('?')[0]
-            if '/thumb/' in u: urls = [u]
+            full_u = m.get('file_url') or ''
+            u = full_u.split('?')[0]
+            if 'wikimedia.org' not in u: urls = [full_u]  # iNaturalist, GBIF cache, NASA: fetch as recorded
+            elif '/thumb/' in u: urls = [u]
             else:
                 parts = u.split('/commons/')[1].split('/')  # a/ab/File.jpg
                 urls = [f"https://upload.wikimedia.org/wikipedia/commons/thumb/{parts[0]}/{parts[1]}/{parts[2]}/1280px-{parts[2]}" + ('.png' if parts[2].lower().endswith(('.tif', '.tiff')) else ''), u]
@@ -58,7 +61,7 @@ for i, m in enumerate(items):
                 except urllib.error.HTTPError as e:
                     if e.code in (400, 404) and url != urls[-1]: continue
                     raise
-            open(raw_path, 'wb').write(data); time.sleep(2)
+            open(raw_path, 'wb').write(data); time.sleep(2 if 'wikimedia.org' in urls[0] else 0.4)
         im = Image.open(raw_path); im.load()
         if im.mode not in ('RGB', 'L'): im = im.convert('RGB')
         w0, h0 = im.size

@@ -78,3 +78,18 @@ Metadata or cited only:
 6. Check Geological Survey of Pakistan reports for the Shimshal/Gojal areas. The online GSP report covers only the Karakoram Highway corridor.
 7. No Shimshal Pamir (Z3) geology was found beyond the "near Shimshal Pass" granites and phyllites.
 8. Wakhi names for rocks and minerals, and community knowledge of gold washing or specimen collecting in Shimshal, are entirely missing and need local input.
+
+---
+
+# Wave 2 (geo agent, 2026-12-14)
+
+**New entries (7, all Level 1, from full texts already registered):**
+- SA-MIN-0015 Plagioclase (sodic "acid plagioclase"): detrital grains in Shimshal Slates sandstones and relics in altered dykes (Casnedi & Nicora 1985 pp. 465–466); subarkoses in the Zardgar Bin gully (Gaetani et al. 1995 p. 133). General properties from webmineral (oligoclase page); Mohs left null because the webmineral value (7) looks unreliable for plagioclase.
+- SA-ROC-0011 Siltstone (Shimshal Slates; Panjshah Fm at Lupghar), SA-ROC-0012 Marl (green marls in the Karum Kush section, Fig. 3; Lupghar Fm Member 2 ~130 m in the Shimshal valley, p. 133), SA-ROC-0013 Dolomitic breccia (Fig. 3b), SA-ROC-0014 Stromatolitic dolomite (Fig. 3), SA-ROC-0015 Quartzite (Pasu Slates p. 468; boudinaged quartzitic layers, Zanchi & Gaetani 1994 p. 129), SA-ROC-0016 Gneiss — as pebbles only (Gircha Fm conglomerates "further to the south in Shimshal", Gaetani et al. 1995 p. 113).
+- SA-MIN-0001 Gold: historical claim added — gold washers met by Schomberg in June 1934 found the river too high for washing and "very little gold" by the Shimshal Pass (pp. 35–36, 72). No statement on quantity or value.
+
+**Mindat:** still blocked (HTTP 403 for `search.php?search=Shimshal` and locality pages) — logged in `research/blocked/geo.md`. Web search found no Shimshal locality page.
+
+**Not entered:** Permian brachiopods from the Shimshal section (e.g. *Trigonotreta paucicostulata*, *Hunzina tenuisulcata*; Gaetani et al. 1995 p. 115 plate captions) and fusulinids/dasycladacean algae from the Zardgar Bin gully — fossils have no category in the current schema; suggest a future "fossil" category. No gemstones, no commercial-deposit statements.
+
+**Still missing:** the Zanchi & Gaetani (1994) 1:150,000 map sheet — the ITU Istanbul digital-collection page loads, but the image is served only through a JavaScript viewer (see blocked log). Zanchi 1993 full text (garnet species, Shimshal Pass granite localities) and Alam et al. 2023 full text still not obtained.

@@ -14,7 +14,9 @@
         "rank": null,
         "english": "Distaghil Sar",
         "english_alt": [
-          "Disteghil Sar"
+          "Disteghil Sar",
+          "Dastagir",
+          "Dastoghil"
         ],
         "wakhi": null,
         "urdu": null,
@@ -175,6 +177,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "name_usage",
+          "statement": "A Shimshal interviewer in 2001 called the mountain 'Dastagir peak (7886 meter)'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 14 (id=572), Section 1"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0001/C10"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg (as Disteghil/Dastoghil): 'Pronounced disteril. The sheepfold in the Hill.'",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, pp. 231-232"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0001/C11"
         }
       ],
       "attributes": {
@@ -237,7 +265,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Distaghil Sar is the highest mountain above Shimshal, at about 7,885 m. Its north face looks down on the Malangutti Glacier. It was first climbed in 1960."
     },
     {
       "id": "SA-PEA-0002",
@@ -408,7 +437,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Kunyang Chhish is a giant peak of about 7,852 m on the southern rim of Shimshal's glaciers. Its north side drops towards the Yazghil Glacier."
     },
     {
       "id": "SA-PEA-0003",
@@ -532,7 +562,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Kunyang Chhish North is a high side summit of Kunyang Chhish. It stands above the upper Yazghil Glacier."
     },
     {
       "id": "SA-PEA-0004",
@@ -676,7 +707,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Pumari Chhish is a tall, remote peak at the head of the Yazghil Glacier. Climbers have tried its north ridge from the Shimshal side."
     },
     {
       "id": "SA-PEA-0005",
@@ -829,7 +861,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yazghil Dome South is a broad snowy summit at the head of the glaciers above Shimshal. Its height is given as about 7,300 to 7,400 m."
     },
     {
       "id": "SA-PEA-0006",
@@ -913,7 +946,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yazghil Dome North is a snowy dome next to Yazghil Dome South. It was named in a climber's account from 1984."
     },
     {
       "id": "SA-PEA-0007",
@@ -1053,7 +1087,8 @@
         "names (reported local swap of the names Kanjut Sar / Yukshin Gardan Sar)"
       ],
       "merged_ids": [],
-      "notes": "Wikipedia (pointer only) reports that many Shimshalis apply the name Yukshin Gardan Sar to this peak and vice versa; no primary source seen - flagged for local confirmation."
+      "notes": "Wikipedia (pointer only) reports that many Shimshalis apply the name Yukshin Gardan Sar to this peak and vice versa; no primary source seen - flagged for local confirmation.",
+      "summary_plain": "Kanjut Sar is a huge mountain of about 7,760 m on the ridge between Shimshal and Hispar. Climbers have mostly approached it from the Hispar side."
     },
     {
       "id": "SA-PEA-0008",
@@ -1172,7 +1207,8 @@
         "names (reported local swap of the names Kanjut Sar / Yukshin Gardan Sar)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yukshin Gardan Sar is a high peak of about 7,530 m. Climbers have reached it from Shimshal by walking up the Yazghil Glacier."
     },
     {
       "id": "SA-PEA-0009",
@@ -1327,7 +1363,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Momhil Sar is a peak of about 7,343 m above the Momhil valley. Climbers have tried it from the Shimshal side."
     },
     {
       "id": "SA-PEA-0010",
@@ -1473,7 +1510,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "A value of 7577 m (from a Russian 1:100,000 map) is quoted on Wikipedia; primary map not seen."
+      "notes": "A value of 7577 m (from a Russian 1:100,000 map) is quoted on Wikipedia; primary map not seen.",
+      "summary_plain": "Trivor is a big peak whose north side rises above the Momhil Glacier. It was first climbed in 1960."
     },
     {
       "id": "SA-PEA-0011",
@@ -1614,7 +1652,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "7207 m is quoted on Wikipedia (pointer only)."
+      "notes": "7207 m is quoted on Wikipedia (pointer only).",
+      "summary_plain": "Malangutti Sar rises at the head of the Malangutti Glacier. Its height is given as about 7,025 m by one report."
     },
     {
       "id": "SA-PEA-0012",
@@ -1732,7 +1771,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Bularung Sar is a peak on the way to Distaghil Sar from the Shimshal side. Its north face looks over the Malangutti area."
     },
     {
       "id": "SA-PEA-0013",
@@ -1744,7 +1784,10 @@
         "authority": null,
         "rank": null,
         "english": "Shimshal Whitehorn",
-        "english_alt": [],
+        "english_alt": [
+          "Odversal",
+          "Ardver Sar"
+        ],
         "wakhi": null,
         "urdu": null,
         "local_alt": []
@@ -1803,6 +1846,49 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "name_usage",
+          "statement": "Kreutzmann's map labels a summit 'Odversal' (6,600 m) south-west of Shimshal village.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0013/C5"
+        },
+        {
+          "field": "name_usage",
+          "statement": "OpenStreetMap has a peak 'Ardver Sar' (node 12177528131, ele 6580) at 36.3686 N, 75.2750 E, practically the same point as this entry's coordinates.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 12177528131"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0013/C6"
+        },
+        {
+          "field": "name_identification",
+          "statement": "Odversal / Ardver Sar is probably a local name for the Shimshal Whitehorn.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            },
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 12177528131"
+            }
+          ],
+          "notes": "Atlas inference from matching position; needs local confirmation.",
+          "id": "SA-PEA-0013/C7"
         }
       ],
       "attributes": {
@@ -1845,10 +1931,12 @@
         "attributes.coordinates (primary)"
       ],
       "needs_local_confirmation": [
-        "names.local_alt (reported 'Adver Sar')"
+        "names.local_alt (reported 'Adver Sar')",
+        "Is Odversal / Ardver Sar the local name of Shimshal Whitehorn?"
       ],
       "merged_ids": [],
-      "notes": "The local name 'Adver Sar' appears in web pages (SummitPost) that could not be accessed; not recorded. HJ 42 informally named a c. 6400 m peak 'Shimshal Weisshorn' in 1984 - possibly the same peak, unverified."
+      "notes": "The local name 'Adver Sar' appears in web pages (SummitPost) that could not be accessed; not recorded. HJ 42 informally named a c. 6400 m peak 'Shimshal Weisshorn' in 1984 - possibly the same peak, unverified.",
+      "summary_plain": "Shimshal Whitehorn is a sharp white peak above the Malangutti Glacier. It was first climbed in 1986. A Shimshal name for it, Odversal or Adver Sar, appears on maps but still needs checking."
     },
     {
       "id": "SA-PEA-0014",
@@ -1990,7 +2078,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Lupghar Sar is a high, jagged mountain in the Lupghar area. Whether it truly belongs to Shimshal's side of the ridge is not yet confirmed."
     },
     {
       "id": "SA-PEA-0015",
@@ -2007,8 +2096,8 @@
         "urdu": null,
         "local_alt": []
       },
-      "evidence_level": 2,
-      "occurrence_summary": "Named only in an Alpine Journal photo caption; position not located.",
+      "evidence_level": 1,
+      "occurrence_summary": "Named with its height on Kreutzmann's (2025) map and in an Alpine Journal caption; position from OSM.",
       "claims": [
         {
           "id": "SA-PEA-0015/C1",
@@ -2035,12 +2124,43 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows 'Yazghil Sar' with the height 5964 m south of the Yazghil Yaz, near Cheng Cheng.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0015/C3"
+        },
+        {
+          "field": "location",
+          "statement": "OpenStreetMap peak 'Yazghil Sar' (node 14069886433, ele 5964) at 36.3332 N, 75.3910 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 14069886433"
+            }
+          ],
+          "notes": "Mapped position only.",
+          "id": "SA-PEA-0015/C4"
         }
       ],
       "attributes": {
         "feature_type": "peak",
         "alt_names": [],
-        "coordinates": null,
+        "coordinates": {
+          "lat": 36.3332,
+          "lon": 75.391,
+          "precision": "approximate",
+          "claim": "SA-PEA-0015/C4"
+        },
         "elevation_m": {
           "value": 5964,
           "source_claim": "SA-PEA-0015/C2",
@@ -2062,14 +2182,14 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.coordinates",
         "attributes.history",
         "prominence_m",
         "names.wakhi"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yazghil Sar is a peak of about 5,964 m near the Yazghil Glacier. It is shown on a researcher's map of Shimshal's pastures."
     },
     {
       "id": "SA-PEA-0016",
@@ -2081,7 +2201,9 @@
         "authority": null,
         "rank": null,
         "english": "Mingligh Sar",
-        "english_alt": [],
+        "english_alt": [
+          "Mungalig Sar"
+        ],
         "wakhi": null,
         "urdu": null,
         "local_alt": []
@@ -2208,6 +2330,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "name_usage",
+          "statement": "OpenStreetMap has a peak 'Mungalig Sar' (node 5279828594, ele 6050) at 36.4731 N, 75.6899 E, close to this entry's coordinates.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 5279828594"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0016/C9"
         }
       ],
       "attributes": {
@@ -2261,7 +2396,8 @@
         "names (Mingligh / Minglik / Mungarig / Lupjoi Sar)"
       ],
       "merged_ids": [],
-      "notes": "The Yokohama Alpine Club (AAJ 2003) climbed 'Mungarig-Sar (Lupjoi-Sar)' 6,034/6,050 m near Shimshal Pass in 2001-2002; whether this is the same peak as Mingligh Sar is unresolved."
+      "notes": "The Yokohama Alpine Club (AAJ 2003) climbed 'Mungarig-Sar (Lupjoi-Sar)' 6,034/6,050 m near Shimshal Pass in 2001-2002; whether this is the same peak as Mingligh Sar is unresolved.",
+      "summary_plain": "Mingligh Sar is a peak near the Shimshal Pass. Young Shimshali climbers, including girls, have trained on it and made a winter ascent in 2011."
     },
     {
       "id": "SA-PEA-0017",
@@ -2383,7 +2519,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Virjerab Sar stands at the head of the Virjerab Glacier. Climbers walked in from Shimshal and made its first ascent in 2024."
     },
     {
       "id": "SA-PEA-0018",
@@ -2528,7 +2665,8 @@
         "place name Shereerin (spellings vary; cf. 'Shiririn' in AAJ 2003)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Khurdopin Sar rises above the Khurdopin Glacier. It was first climbed in 2025 by a team that started from Shimshal."
     },
     {
       "id": "SA-PEA-0019",
@@ -2682,6 +2820,718 @@
       "missing": [
         "attributes.history (first ascent)",
         "names.wakhi"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "",
+      "summary_plain": "Karun Koh is a big, lonely peak of about 6,977 m on the northern side of the lower valley. Climbers have reached its glacier from Ziarat in the Shimshal valley."
+    },
+    {
+      "id": "SA-PEA-0020",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "rock peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Putput (Put Put)",
+        "english_alt": [
+          "Put Put"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Described by Schomberg (1936) and mapped by Kreutzmann (2025).",
+      "summary_plain": "Putput is a tall rock peak beside the Zardgarben valley, close to the village. Its name comes from a sweet-smelling plant. It rises to about 5,029 m.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Entering the Zard-i-gar valley in 1934, Schomberg saw 'on our left ... the high rock of Put Put'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 50"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0020/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows the summit 'Putput' with the height 5029 m beside the Zardgarben valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0020/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 5,029 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0020/C3"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Putput: 'Put, local name for the Chiqqan of Turkestan, an aromatic plant'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 234"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0020/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 5029,
+          "source_claim": "SA-PEA-0020/C3",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Rock peak beside the lower Zardgarben valley, north-east of Shimshal village.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PAS-0004"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PEA-0020/C4"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0021",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "rock pinnacle",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ghim Ghim",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Described by Schomberg (1936).",
+      "summary_plain": "Ghim Ghim is a steep rock pinnacle near the Zardgarben valley. Its name means 'slippery', a place where people slip. It was described by an explorer in 1934.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Entering the Zard-i-gar valley in 1934, Schomberg saw 'far to the right ... the pinnacle of Ghim Ghim'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 50"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0021/C1"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Ghim Ghim: 'Ghim, to slip; slide; slippery. A place where people slip. A good name for this perpendicular peak.'",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 232"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0021/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Rock pinnacle near the mouth of the Zardgarben valley.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PAS-0004",
+          "SA-PEA-0020"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PEA-0021/C2"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Position and height"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0022",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Showertsar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Named by Schomberg (1936).",
+      "summary_plain": "Showertsar is the peak above the summer settlement of Shuwert. Its name means 'peak of the black millstone'. Which summit it is on a modern map still needs checking.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Schomberg's list of place-names gives Showertsar as 'the peak of the Black Millstone. The name given to the summit above Shuwert hamlet.'",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 235"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0022/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Summit above the Shuwert pasture settlement (exact peak not identified).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null,
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Which summit is meant?"
+      ],
+      "merged_ids": [],
+      "notes": "Could be the same as one of the mapped peaks near the Shimshal Pass (e.g. SA-PEA-0016 Mingligh Sar); not determined."
+    },
+    {
+      "id": "SA-PEA-0023",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yad Sar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Documented in a first-hand expedition report (AAJ 2018).",
+      "summary_plain": "Yad Sar means 'Remembrance Peak'. It rises to about 6,015 m above the Gunj-e Dur glaciers, north of the Shimshal Pamir. It was first climbed in 2017.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2018 AAJ report places Yad Sar (6,015 m; 36.60809 N, 75.58147 E) as the nearest summit of a multi-topped ridge above the First East Gunj-e Dur Glacier, three days' walk from Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "Yad Sar section"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0023/C1"
+        },
+        {
+          "field": "history",
+          "statement": "First ascent reported on 5 September 2017 by the south-east face; the climbers named it Yad Sar, 'Remembrance Peak'.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "Yad Sar section"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0023/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 6,015 m (expedition report).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "Yad Sar section"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0023/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.60809,
+          "lon": 75.58147,
+          "precision": "approximate",
+          "claim": "SA-PEA-0023/C1"
+        },
+        "elevation_m": {
+          "value": 6015,
+          "source_claim": "SA-PEA-0023/C3",
+          "date": "2018 publication (2017 climb)"
+        },
+        "location_description": "Above the First East Gunj-e Dur Glacier, north of the Shimshal Pamir.",
+        "parent_features": [
+          "SA-GLA-0014"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PEA-0023/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0024",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Halshamas Sar (Peak 5,855 m)",
+        "english_alt": [
+          "Peak 5,855m"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Documented in a first-hand expedition report (AAJ 2018).",
+      "summary_plain": "This 5,855 m peak stands between two glacier valleys north of Shuijerab. A Japanese team nearly reached its top in 2002 and called it Halshamas Sar. Climbers reached the summit in 2017.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2018 AAJ report describes Peak 5,855 m (36.54698 N, 75.64537 E) on the Second East Gunj-e Dur Glacier, climbed by its west ridge on 4 September 2017; it 'appears to be' the mountain a Japanese team tried from the Shuijerab Glacier in 2002, stopping about 15 m below the top, and called Halshamas Sar.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "Peak 5,855m section"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0024/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 5,855 m (expedition report).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "Peak 5,855m section"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0024/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.54698,
+          "lon": 75.64537,
+          "precision": "approximate",
+          "claim": "SA-PEA-0024/C1"
+        },
+        "elevation_m": {
+          "value": 5855,
+          "source_claim": "SA-PEA-0024/C2",
+          "date": "2018 publication (2017 climb)"
+        },
+        "location_description": "Between the Gunj-e Dur and Shuijerab glaciers, north of Shuijerab.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0012",
+          "SA-GLA-0014"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PEA-0024/C1"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0025",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Harjoldur Sar (Peak 6104)",
+        "english_alt": [
+          "Peak 6104"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Documented in an expedition summary (Mount Everest Foundation).",
+      "summary_plain": "Harjoldur Sar is a peak of about 6,104 m above the Virjerab Glacier. A small team walked in from Shimshal and made its first ascent in 2015.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "The Mount Everest Foundation report of the 2015 Virjerab expedition records the first ascent of Peak 6104 (Harjoldur Sar), by the south couloir and west ridge (Alpine PD), from a base camp reached from Shimshal village.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0605",
+              "locator": "expedition summary"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0025/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 6104,
+          "source_claim": "SA-PEA-0025/C1",
+          "date": "2015 expedition (height as used in the peak's name)"
+        },
+        "location_description": "Above the Virjerab Glacier; the team also worked in the Chot Pert Nala and Spregh Yaz valleys.",
+        "parent_features": [
+          "SA-GLA-0002"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PEA-0025/C1"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0026",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Tumladen Sar (Peak 48)",
+        "english_alt": [
+          "Peak 48"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Documented in a first-hand expedition report (AAJ 2026).",
+      "summary_plain": "Tumladen Sar is a 6,232 m peak above a side glacier of the Virjerab. Climbers who started from Shimshal reached its top for the first time in 2025.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2026 AAJ report describes Tumladen Sar (Peak 48), 6,232 m, in the Virjerab Muztagh above the First West Virjerab Glacier; the team left Shimshal on 1 September 2025 and reached the summit on 23 September 2025 by the north-west face.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0604",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0026/C1"
+        },
+        {
+          "field": "location",
+          "statement": "The report gives 36 deg 12'58.48\" N, 75 deg 36'0.36\" E, but attaches these coordinates to the 'lower Peak 48', so they may not mark the main summit.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0604",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0026/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 6,232 m (expedition report).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0604",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0026/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.21624,
+          "lon": 75.6001,
+          "precision": "uncertain",
+          "claim": "SA-PEA-0026/C2",
+          "note": "Converted from the DMS printed for 'lower Peak 48'."
+        },
+        "elevation_m": {
+          "value": 6232,
+          "source_claim": "SA-PEA-0026/C3",
+          "date": "2026 publication (2025 climb)"
+        },
+        "location_description": "West side of the Virjerab valley, above the First West Virjerab Glacier.",
+        "parent_features": [
+          "SA-GLA-0016"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PEA-0026/C1"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PEA-0027",
+      "domain": "geography",
+      "category": "peak",
+      "subcategory": "peak",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Koh-e-Brobar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Documented in a first-hand expedition report (AAJ 2018).",
+      "summary_plain": "Koh-e-Brobar is a 6,008 m peak near the Boesam Pass. Shimshali climbers were the first to reach its top. Sources disagree on whether that was in 2001 or 2011.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2018 AAJ report on peaks around the Boesam Pass (ca 5,000 m) describes an attempt in 2017 on Koh-e-Brobar (6,008 m), reached by porters from Shimshal, abandoned at about 5,625 m.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0601",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0027/C1"
+        },
+        {
+          "field": "history",
+          "statement": "The same report says the peak was first climbed by two Shimshali climbers; its text gives the year 2001 and a photo caption gives 2011.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0601",
+              "locator": "text and photo caption"
+            }
+          ],
+          "notes": "Conflicting years preserved; not resolved.",
+          "id": "SA-PEA-0027/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 6,008 m (expedition report).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0601",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PEA-0027/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "peak",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 6008,
+          "source_claim": "SA-PEA-0027/C3",
+          "date": "2018 publication"
+        },
+        "location_description": "Peak in the Boesam Pass area, between the Shimshal valley and Ghujerav.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0005"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PEA-0027/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "prominence_m": null,
+        "range": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],

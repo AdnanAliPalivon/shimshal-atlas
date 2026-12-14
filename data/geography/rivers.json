@@ -196,7 +196,8 @@
         "Local Wakhi name(s) of the river and of its upper reach ('Vijerab'/'Virjerab')"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Shimshal River carries meltwater from the great glaciers down to the Hunza River. Its flow rises in summer. Sometimes glaciers block it and make lakes that can burst."
     },
     {
       "id": "SA-RIV-0002",
@@ -289,7 +290,11 @@
           "SA-SET-0001",
           "SA-SET-0002",
           "SA-PSS-0001",
-          "SA-ROU-0004"
+          "SA-ROU-0004",
+          "SA-LAK-0005",
+          "SA-SET-0029",
+          "SA-SET-0030",
+          "SA-SET-0024"
         ],
         "measurements": [],
         "drainage": "Shimshal River -> Hunza -> Indus.",
@@ -311,7 +316,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "'Tang' means narrow, and the Pamir-i-Tang is a narrow gorge leading to the Pamir. Its stream runs through a deep gorge from the high pastures down to the village. Since 1996 the community's path to the Pamir has followed it."
     },
     {
       "id": "SA-RIV-0003",
@@ -383,6 +389,19 @@
             }
           ],
           "notes": "Tertiary, unreferenced in the extract seen."
+        },
+        {
+          "field": "seasonal_use",
+          "statement": "Kreutzmann's map shows the yak migration route down the Braldu valley from Shuwert past Buch Pol, Shuragh Ghel, Chikor (3,820 m), Gozkhun, Kuz (3,725 m), Qomush, Sar-i Laksh (3,663 m), Jangi Dur and Chindrikin (3,418 m) to Furzin-e Dasht (3,370 m) at the Shaksgam, and on along the Shaksgam to Ghorjerav, Sher Bulak and Sher-a Lik.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-RIV-0003/C5"
         }
       ],
       "attributes": {
@@ -416,13 +435,20 @@
         "adjacent_features": [
           "SA-SET-0003",
           "SA-SET-0005",
-          "SA-PSS-0001"
+          "SA-PSS-0001",
+          "SA-SET-0006",
+          "SA-SET-0007",
+          "SA-SET-0011",
+          "SA-SET-0012",
+          "SA-SET-0013",
+          "SA-SET-0015"
         ],
         "measurements": [],
         "drainage": "Shaksgam (Mustagh) -> Yarkand -> Tarim basin (endorheic).",
         "history": [],
         "seasonal_use": [
-          "SA-RIV-0003/C2"
+          "SA-RIV-0003/C2",
+          "SA-RIV-0003/C5"
         ],
         "cultural_significance": [],
         "scope_zone": "Z4",
@@ -445,7 +471,8 @@
         "Local name of the river"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Beyond the Shimshal Pass, the Shimshal Braldu River flows away from India towards the deserts of Central Asia. Along it lie old grazing grounds with huts and sheepfolds."
     },
     {
       "id": "SA-RIV-0004",
@@ -543,7 +570,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Ghujerab River drains the Ghujerav pastures and flows to the Khunjerab River. Shimshal herders use its upper valley."
     },
     {
       "id": "SA-RIV-0005",
@@ -633,7 +661,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Lupghar stream is a side stream that joins the Shimshal River in the lower valley. Its water was once described as dark and full of silt."
     }
   ]
 }

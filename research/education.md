@@ -81,3 +81,74 @@ These terms come from the Laili Shah interview as published in English transcrip
 3. Have the fauna agent check eBird/GBIF for migrants in the Shimshal bounding box before EDU-015 makes any local claim.
 4. Look for post-2017 studies of Khurdopin and Yazghil, and 2020s geodetic mass balance for Hunza and Shimshal.
 5. Look for a published geological map or description of the units along the Shimshal gorge.
+
+## Wave 2 (stories agent, 2026-12-14)
+
+### What changed
+- **Child texts:** `levels.child` was rewritten for all 22 existing topics in the plain-language style from `docs/RESEARCH_WAVE2.md`. Each is 120–220 words in short paragraphs, with no citations. `intermediate` and `advanced` are unchanged.
+- **New topics:** 29 were added, EDU-023 to EDU-051. Each has the full schema, plus `title_plain` (at most 5 words) and `art`. There are now 51 topics and 325 key facts.
+- **Art briefs:** every topic now has an `art` object `{type, scene, accuracy_notes}`. The accuracy notes cite source IDs. 21 topics are animations (processes) and 30 are stills. Any source cited in the accuracy notes was added to that topic's `sources`.
+- **EDU-015:** one key fact and one sentence in `shimshal_connection` were added from the 2010 Shimshal Pamir bird survey (S-FLO-0001).
+- **Fun facts:** `fun-facts.json` has 3–5 facts per new topic, each traced to a key fact. `meta.minutes` was recalculated for all topics as (child words + fun-fact words) / 110 words per minute, rounded, with a minimum of 1. This is a slow reading pace, chosen for young readers. Every topic now comes out at 2 minutes.
+- **Sources:** 58 new sources were added, S-EDU-0100 to S-EDU-0157. Existing sources were reused: S-FLO-0001 (Khan et al. 2012, Shimshal Pamir Lakes), S-FLO-0005 (Khan 2012 thesis), S-FLO-0006 and S-FLO-0007 (Mountain Voices testimonies), and several S-EDU sources. Three existing records were upgraded:
+  - S-EDU-0035 (Kreutzmann 2025) is now full_text, read from the ICIMOD PDF.
+  - S-EDU-0029 (Khan et al. 2011) is now full_text.
+  - S-EDU-0028 (Khattak) is now abstract_only.
+
+### Method
+Three research sub-agents read the sources and recorded facts with locators in the scratchpad. These are the only basis for the new text.
+- **Access types:** most sources were read in full (PDF or HTML extraction). Six are abstract-only: Rashid 2023, Ali 2019, Blumstein & Arnold 1998, Hawkes 2011, Tsukaya 2002 and Khattak. The two GBIF API queries are marked `database_query`.
+- **People:** no living private person is named in reader text. Testimony is attributed to the published collection.
+- **Local words:** only words printed in sources are used. Only "pamer" is explicitly labelled Wakhi (Kreutzmann 2025). Other terms (kuch, qurut, nomus, rajaki, Mirgichig, razh and others) are given as printed, and their language is not claimed.
+- **Traditional plant uses:** these are written as "reported traditional use", with the place where they were documented.
+
+### New topics
+| ID | Story |
+|---|---|
+| 023 | Pamir journey |
+| 024 | Dairy work at the huts |
+| 025 | Pasture festivals |
+| 026 | The road |
+| 027 | Wakhi language |
+| 028 | Wakhi house |
+| 029 | Porters and mountaineers |
+| 030 | Shimshal Nature Trust zones |
+| 031 | Nomus and rajaki |
+| 032 | Meltwater irrigation |
+| 033 | Snow leopard |
+| 034 | Marco Polo sheep |
+| 035 | Ibex |
+| 036 | Blue sheep |
+| 037 | Golden marmot |
+| 038 | Bearded vulture |
+| 039 | Yaks |
+| 040 | Living with predators |
+| 041 | Migrating birds |
+| 042 | Shuvorth (the Pamir lake) |
+| 043 | Khurdopin 2017 |
+| 044 | Cold plants |
+| 045 | Useful plants |
+| 046 | Sea fossils |
+| 047 | Hunza rubies (regional, not Shimshal) |
+| 048 | Night sky |
+| 049 | Seasons |
+| 050 | Learning together |
+| 051 | Kind visitor |
+
+### Conflicts preserved
+- **Road:** sources give 17, 18 or 20 years of construction, and a length of 55 km or 62 km.
+- **Mountaineering school:** founded in 2007 or 2009.
+- **Pamir dates:** the departure is mid-May, the first week of May, or 16 May 2023. The return is by 10 September or on 10 October (2023).
+- **Yaks:** about 1,000 in 1995, about 800 around 2001, and more than 5,000 grazing around the Pamir lakes in 2010.
+- **Shimshal population:** about 1,400 (2003), about 1,500 (2012 thesis), about 2,400 (2018 news) and about 2,500 (2012 article).
+- **Khurdopin lake:** the 2017 lake started in late April (Steiner) or in March (NASA). It finished draining on 5 August or 3 August.
+- **Blue sheep:** 834 ± 356 in 2014 and 1,251 in 2023. The methods differ, so these are not presented as a trend.
+- **Khunjerab rainfall:** about 141 mm or about 190 mm per year, from different sources and stations.
+- **Kreutzmann licence:** CC BY-NC in the article, but CC BY in the ICIMOD record.
+
+### Gaps
+- Months when the Pamir lakes are frozen; climate or sky data for Shimshal itself; Shimshal irrigation calendar and water-sharing rules.
+- No Shimshal-specific study of Wakhi houses; Pamiri (Tajik) symbolism is kept out.
+- No crane records for Shimshal; bearded vulture biology comes from European studies; the marmot study in the Khunjerab region was abstract-only.
+- Current SNT rules and visitor guidance; whether the SEEP reports still exist; Wakhi names for plants and animals.
+- **Blocked:** Cook & Butz 2011 (MRD road paper, bot check), MacDonald 1998, the Rashid et al. 2023 full text, the ELP, UNESCO and Ethnologue Wakhi records, and Mindat. All are listed in `research/blocked/stories.md`.

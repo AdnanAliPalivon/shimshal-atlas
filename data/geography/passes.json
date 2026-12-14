@@ -73,6 +73,19 @@
             }
           ],
           "notes": "Unreferenced figure in the revision seen."
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kreutzmann's map gives the Shimshal Pass a height of 4,726 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Adds a fourth value to the conflicting heights (4,846 / 4,735 / 4,700 m).",
+          "id": "SA-PSS-0001/C5"
         }
       ],
       "attributes": {
@@ -99,7 +112,7 @@
           "value": null,
           "source_claim": null,
           "date": null,
-          "note": "Conflicting: 15,900 ft (~4,846 m; Schomberg 1934 hypsometer), 4,735 m (Wikipedia), 4,700 m (OSM tag). No authoritative survey value found."
+          "note": "Conflicting: 15,900 ft (~4,846 m; Schomberg 1934 hypsometer), 4,726 m (Kreutzmann 2025 map), 4,735 m (Wikipedia), 4,700 m (OSM tag). No authoritative survey value found."
         },
         "location_description": "Grassy saddle at the head of the Shimshal Pamir on the Indus-Tarim watershed.",
         "parent_features": [],
@@ -128,7 +141,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Shimshal Pass is a wide, grassy saddle high on the watershed. Water on one side flows to the Indian Ocean, and on the other side to the deserts of Central Asia. Its height is given differently by different sources."
     },
     {
       "id": "SA-PSS-0002",
@@ -190,7 +204,8 @@
         "Whether the name and route are still known locally"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Shuijerab-i-dest is a high pass near Shuijerab in the Shimshal Pamir. It is known from one explorer's book from the 1930s."
     },
     {
       "id": "SA-PSS-0003",
@@ -249,6 +264,19 @@
             }
           ],
           "notes": "Whether Waeen sar is the Zard-i-gar crest is not explicit."
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kreutzmann's map labels the 'Zardgarben Pass' with the height 4,611 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0003/C4"
         }
       ],
       "attributes": {
@@ -266,7 +294,11 @@
           }
         ],
         "coordinates": null,
-        "elevation_m": null,
+        "elevation_m": {
+          "value": 4611,
+          "source_claim": "SA-PSS-0003/C4",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
         "location_description": "Pass at the head of the Zard-i-gar side valley on the old route from Shimshal village to the Pamir.",
         "parent_features": [],
         "adjacent_features": [],
@@ -282,12 +314,12 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.elevation_m",
         "attributes.coordinates"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Zardgarben pass was part of the old, hard route from the village to the Pamir. Herders once crossed it with their animals before the easier gorge route was built."
     },
     {
       "id": "SA-PSS-0004",
@@ -359,6 +391,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kreutzmann's map labels the 'Shatchmerk Pass' with the height 4,621 m, higher than Schomberg's 14,460 ft (c. 4,407 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Conflict preserved; the stored value remains Schomberg's.",
+          "id": "SA-PSS-0004/C5"
         }
       ],
       "attributes": {
@@ -410,7 +455,8 @@
         "Current use"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Shach Mirk means 'dead dog' in Wakhi. This steep pass was on the old route to the Pamir, and its name hints at how hard the climb was."
     },
     {
       "id": "SA-PSS-0005",
@@ -482,6 +528,44 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kreutzmann's map labels 'Boesam Pir Pass' with the height 5,090 m; climbing reports give 'ca 5,000m' (2017) and '5,000m' (2022).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            },
+            {
+              "source": "S-GEO-0601",
+              "locator": "full report"
+            },
+            {
+              "source": "S-GEO-0602",
+              "locator": "p. 24"
+            }
+          ],
+          "notes": "Schomberg's 15,700 ft (c. 4,785 m) remains the stored value; conflict preserved.",
+          "id": "SA-PSS-0005/C5"
+        },
+        {
+          "field": "route",
+          "statement": "Climbing parties in 2017 and 2022 reached the Ghujerab Mountains from Shimshal over the Boesam (Boisum) Pass with porters and donkeys; the 2017 base camp south-west of the pass was three days' walk from Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0601",
+              "locator": "full report"
+            },
+            {
+              "source": "S-GEO-0602",
+              "locator": "pp. 24-25"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0005/C6"
         }
       ],
       "attributes": {
@@ -501,6 +585,11 @@
             "name": "Boisum Pass",
             "source": "S-GEO-0007",
             "locator": "node 12987808318"
+          },
+          {
+            "name": "Boesam Pir Pass",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
           }
         ],
         "coordinates": {
@@ -519,7 +608,9 @@
         "parent_features": [],
         "adjacent_features": [
           "SA-PAS-0002",
-          "SA-VAL-0002"
+          "SA-VAL-0002",
+          "SA-LAK-0003",
+          "SA-PEA-0027"
         ],
         "measurements": [],
         "drainage": null,
@@ -539,7 +630,8 @@
         "Spelling 'Boisam' (brief) vs Boesam/Boisum"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Boesam Pass leads from Shimshal to the Ghujerav pastures. Herders, yaks and climbers still use it. A small lake has been seen on its top."
     },
     {
       "id": "SA-PSS-0006",
@@ -652,6 +744,311 @@
       "needs_local_confirmation": [
         "Equivalence of Qoroon/Qaroon (testimony) with Karun Pir (Schomberg) is an atlas inference"
       ],
+      "merged_ids": [],
+      "notes": "",
+      "summary_plain": "Karun Pir is a high pass on the rim of the lower valley. Before the road, people sometimes crossed it in summer to reach the Hunza valley. It is said to be named after a strong athlete who first crossed it."
+    },
+    {
+      "id": "SA-PSS-0007",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Spodeen Pass (Ishpardin Pass)",
+        "english_alt": [
+          "Ishpardin Pass"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Crossed by Schomberg (1934) and mapped by Kreutzmann (2025).",
+      "summary_plain": "The Spodeen Pass climbs out of the Ishpardin valley, the 'place of rhubarb'. At about 5,130 m it is high and rocky. An explorer crossed it in 1934 and found the rocks crumbling.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg crossed from Ishpardin 'by the pass of the same name into the South Mai Dur valley'; the rocks near the crest were splitting and crumbling, and a neighbouring saddle glacier ('Balti's Pass') proved badly crevassed.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 138-139"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0007/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows 'Spodeen Pass' with the height 5131 m on the herders' route between Spodeen and Zardgarben.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0007/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 5,131 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0007/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [
+          {
+            "name": "Ishpardin Pass",
+            "source": "S-GEO-0003",
+            "locator": "pp. 138-139"
+          },
+          {
+            "name": "Spodeen Pass",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 5131,
+          "source_claim": "SA-PSS-0007/C3",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Pass at the head of the Ishpardin (Spodeen) side valley.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-VAL-0002",
+          "SA-VAL-0003",
+          "SA-PSS-0005"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Same pass as Schomberg's Ishpardin Pass?"
+      ],
+      "merged_ids": [],
+      "notes": "Kreutzmann's map draws the pass between Spodeen and Zardgarben; Schomberg crossed a pass from Ishpardin into the South Mai Dur. Whether these are the same pass needs checking."
+    },
+    {
+      "id": "SA-PSS-0008",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Mai Dur Pass",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map.",
+      "summary_plain": "The Mai Dur Pass is a very high pass, about 5,525 m, linking the Pamir route with the Ghujerav pastures. It is shown on a researcher's map as a track.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows the 'Mai Dur Pass' with the height 5525 m on a track from Pamir Maidan and Bipardapert northwards to the Mai Dur valley (Ghujerav).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0008/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height 5,525 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0008/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 5525,
+          "source_claim": "SA-PSS-0008/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "High pass between the Pamir Maidan side valley and the Mai Dur branch of Ghujerav.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0027",
+          "SA-SET-0028",
+          "SA-VAL-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Is the pass still used?"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PSS-0009",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "glacier pass on the main watershed",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Khurdopin Pass",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Glacier pass documented in a first-hand expedition account (HJ 1988) and mapped in OSM.",
+      "summary_plain": "The Khurdopin Pass is a high, icy saddle at about 5,750 m at the head of the Khurdopin Glacier. On its far side lies Snow Lake, a vast field of ice. It is a serious mountaineering route, first crossed in the 1980s with help from Shimshali porters.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Venables (1988) describes the Khurdopin Pass, c. 5,750 m, as 'a corniced saddle on the watershed separating the Braldu and Shimshal river systems', reached from Snow Lake (Biafo side) with a steep ice wall; his party crossed it in 1987 and descended the Khurdopin Glacier to Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0600",
+              "locator": "HJ 44, article 22"
+            }
+          ],
+          "notes": "'Braldu' here is the Braldu of Baltistan (south side), not the Shimshal Braldu.",
+          "id": "SA-PSS-0009/C1"
+        },
+        {
+          "field": "history",
+          "statement": "According to Venables, Shipton and Scott Russell reached the pass in 1939 but turned back; 'forty-seven years passed' before two Canadians, helped by Shimshali porters, made the first actual crossing.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0600",
+              "locator": "HJ 44, article 22"
+            }
+          ],
+          "notes": "The year of the Canadian crossing (1986 by this arithmetic) and their names are not given in the article.",
+          "id": "SA-PSS-0009/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap shows 'Khurdopin pass' (node 8977463185, natural=saddle, ele=5700) at about 36.109 N, 75.576 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 8977463185"
+            }
+          ],
+          "notes": "Mapped position and height tag only.",
+          "id": "SA-PSS-0009/C3"
+        },
+        {
+          "field": "elevation",
+          "statement": "Height c. 5,750 m (Venables 1988); 5,700 m (OSM tag).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0600",
+              "locator": "HJ 44, article 22"
+            },
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 8977463185"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PSS-0009/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.1092,
+          "lon": 75.576,
+          "precision": "approximate",
+          "claim": "SA-PSS-0009/C3"
+        },
+        "elevation_m": {
+          "value": 5750,
+          "source_claim": "SA-PSS-0009/C4",
+          "date": "1988 publication (1987 crossing); approximate",
+          "note": "OSM tag gives 5,700 m."
+        },
+        "location_description": "Glacier pass at the head of the Khurdopin Glacier, between Snow Lake and the Shimshal basin.",
+        "parent_features": [
+          "SA-GLA-0001"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PSS-0009/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": ""
     }

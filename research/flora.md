@@ -95,3 +95,39 @@ Goal: fill general (non-Shimshal) descriptive attributes for flora entries. Occu
 - Bryophytes (10): none done.
 
 **Next steps.** Re-run the fetch when the WFO portal is back. Scripts and raw pages are in the session scratchpad (`flora-enrich/`). For habitat, elevation and flowering in Pakistan, use the Flora of Pakistan treatments on Tropicos or eFloras, which need manual access from a normal browser session.
+
+## Wave 2 (2026-12-14)
+
+Brief: complete and deepen the plant catalogue (vascular plants, mosses, lichens, fungi), enrich empty attributes, and add a plain-language `summary_plain` to every entry. Protocol, schema and evidence rules from `docs/RESEARCH_WAVE2.md` were followed. Pages that could not be read are listed in `research/blocked/flora.md`.
+
+### Searches (all 2026-12-14)
+- GBIF occurrence API over the SCOPE v2 box (36.00–36.95 N, 74.85–76.05 E): 2,970 plant records, 4 fungal records; plus `q=Shimshal` (312). Every record classified into Z1–Z5 was already catalogued. No new taxa.
+- GBIF/iNaturalist for lichens (Lecanoromycetes etc.) and fungi in the box: none inside Shimshal zones. Nearest lichen records are from Kilik Pass, Naltar, Baghrot and Chapiot (Z6/Z7, not catalogued). Fungi: wheat smut (*Tilletia*) from Hunza and soil-DNA samples (Naltar/Hunza), all Z7.
+- Rejected: three BPI (US National Fungus Collections) 1963 records labelled "Chikar" (*Phomopsis* on okra, *Puccinia* on *Hordeum*, *Eutypella*). An okra host is impossible at Chikor's altitude; the locality is almost certainly another Chikar (Azad Kashmir). Not used.
+- Bryophytes: no further Shimshal records found (Gruber 2010 Herzogia paper blocked).
+- Literature: Qureshi 2011 (Pak. J. Bot. 43(2)) already in as S-FLO-0003. Haider & Ibrahim 2022 (IJIST 4(2): 459–475) lists 155 species for Khunjerab National Park but gives no Shimshal localities and includes implausible lowland taxa (e.g. *Saccharum spontaneum*, *Sorghum halepense*, *Cymbopogon*, *Peganum*); judged unreliable and not used. Comparative ethnobotany of Wakhi and Kyrgyz in the Afghan Wakhan (PMC4702329): Wakhi names from Afghanistan, not transferred to Shimshal; kept as a lead.
+
+### New source and new taxa
+- **S-FLO-0200** Shimshal Natural Resources Program, 2nd Annual Report (1995), full text at mockandoneil.com. Section 1.4.4 lists Shimshal plant names in Wakhi; section 1.2.1 gives crops by settlement (wheat at Spey and at Chukor/Gozkhun/Shaukhun/Ferokh Diyor; barley only at Dih).
+- Wakhi local names (Level 3, community-reported via the report; all in `needs_local_confirmation`) added to 9 existing entries: furz (SA-PLA-0012 birch), yarz (0019, 0124 junipers), targ (0050 *Myricaria*), chrir (0209 wild rose), wunik (0213, 0276 willows), targoq (0275 poplar), chamuru (0161 thyme).
+- 5 new cultivated taxa, Level 3: SA-PLA-0283 apricot (chuan), 0284 apple (mur), 0285 walnut (tar), 0286 peach (shaft alu), 0287 mulberry, genus *Morus* (branzh). Occurrence claims added for wheat (0221) and barley (0036).
+- Names in the report that could not be matched to a species (no gloss given) were not entered: native — algun, kangr, shaw, zolg; cultivated — cherry, safida (poplar), sariqoli (willow type); wild flowers — amber, banafsha, chir jos, dunspreg, gul marwoi, gul siri, mimon spreg, nwich, sat berg, shadon bayt, sharwishn, shilm, shog shog, tal khating, yirogn, zart spreg. These need identification with Shimshal residents.
+- Lichens and fungi: **0** entries (no Shimshal evidence). `lichens.json` and `fungi.json` were not created.
+
+### Enrichment method
+eFloras is behind a bot check, so the eFloras texts were read through the Encyclopedia of Life API (`eol.org/api/pages/1.0`), which republishes Flora of Pakistan, Flora of China, the Nepal checklist, Flora of North America and Moss Flora of China (CC BY-NC-SA 3.0; all text paraphrased, never copied). World Flora Online pages were refetched after the earlier outage. One source record per species page (S-FLO-0201 onward, `database_record` or `web_page`, access `full_text`), added to `general_sources`. Elevation ranges are general ranges with the flora named in `elevation_m.note`, not Shimshal measurements.
+
+### Counts
+- 198 of 297 entries received new attribute values: life_form 151, description 151, identification 84, habitat 132, elevation_m 116, flowering 69, ecological_significance 9, toxicity_safety 3 (*Ephedra* ×2 — ephedrine; potato — solanine), growing_season 1.
+- `summary_plain` written for all 297 entries (287 vascular, 10 mosses). Wording follows the evidence level; no summary suggests eating or medicinal use.
+- 13 Braldu-upgraded Level 2 entries had a contradictory occurrence_summary; reworded.
+- 200 new source records (S-FLO-0200 to S-FLO-0399).
+
+### Anomalies
+- SA-PLA-0081 *Lactuca dissecta*: one specimen gives 895 m, impossible for the region; probably a transcription error (e.g. 2,895 or 3,895 m). Not changed.
+
+### Gaps
+- No Shimshal lichens or fungi in any source found. Fieldwork or herbarium checks (e.g. Pakistan lichen checklist) are needed.
+- `growing_season` is almost empty: no source gives it per species.
+- 68 entries still have no `description` because no reachable source has one: e.g. 5 *Taraxacum*, 5 *Carex*, 3 *Saussurea*, 2 *Hymenidium*, *Haloxylon thomsonii*, *Cicer microphyllum*, *Lagotis globosa*, *Potentilla sinonivea*, *Tenaxia cachemyriana*, some common introduced plants and crops (apricot, apple, peach, pea, juniper, Russian olive), and 3 mosses. Their summaries use only general, well-known traits.
+- Leads still open: Ali & Khan 2007 WWF baseline; the 2025 longdom KNP ethnobotany survey (blocked); the Chapursan medicinal-plant paper (blocked); the Afghan Wakhan Wakhi plant names, to compare with Shimshal Wakhi.

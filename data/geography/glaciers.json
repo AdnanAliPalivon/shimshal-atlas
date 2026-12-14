@@ -312,6 +312,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "history",
+          "statement": "A climbing party found in summer 2017 that the Khurdopin Glacier had advanced about a kilometre, blocking access to the Virjerab Glacier.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0601",
+              "locator": "full report"
+            }
+          ],
+          "notes": "Consistent with the 2016-2017 surge documented by Steiner et al. 2018.",
+          "id": "SA-GLA-0001/C21"
         }
       ],
       "attributes": {
@@ -342,7 +355,8 @@
           "SA-GLA-0002 Virjerab Glacier",
           "SA-GLA-0007 Yukshin Gardan Glacier",
           "SA-PEA-0007 Kanjut Sar",
-          "SA-PEA-0018 Khurdopin Sar"
+          "SA-PEA-0018 Khurdopin Sar",
+          "SA-PSS-0009"
         ],
         "measurements": [
           {
@@ -553,7 +567,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Key open questions: confirm the Iturrizaga (1997, 2005) and Hewitt & Liu (2010) histories from the originals; read Bazai et al. 2022 and Imran & Ahmad 2021 full texts."
+      "notes": "Key open questions: confirm the Iturrizaga (1997, 2005) and Hewitt & Liu (2010) histories from the originals; read Bazai et al. 2022 and Imran & Ahmad 2021 full texts.",
+      "summary_plain": "Khurdopin is one of the great glaciers at the head of the Shimshal valley. Every so often it surges forward fast and blocks the river, making a lake. People downstream watch it closely."
     },
     {
       "id": "SA-GLA-0002",
@@ -720,7 +735,10 @@
         "adjacent_features": [
           "SA-GLA-0001 Khurdopin Glacier",
           "SA-PEA-0017 Virjerab Sar",
-          "SA-PEA-0018 Khurdopin Sar"
+          "SA-PEA-0018 Khurdopin Sar",
+          "SA-GLA-0016",
+          "SA-PEA-0025",
+          "SA-PEA-0026"
         ],
         "measurements": [
           {
@@ -824,7 +842,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Virjerab is a long glacier east of Khurdopin. Its meltwater feeds the Shimshal River. When Khurdopin surges, it can dam the Virjerab's river."
     },
     {
       "id": "SA-GLA-0003",
@@ -1126,7 +1145,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yazghil Glacier flows down from the high peaks and ends close to Shimshal village. It is a surging glacier that speeds up every few years. Climbers walk up beside it to reach the big mountains."
     },
     {
       "id": "SA-GLA-0004",
@@ -1435,7 +1455,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Malangutti Glacier comes down from Distaghil Sar, one of the highest peaks above Shimshal. Its icy snout reaches across the valley floor west of the village. Travellers have crossed it on the way to Shimshal."
     },
     {
       "id": "SA-GLA-0005",
@@ -1652,7 +1673,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Momhil Glacier flows north from high peaks into the lower Shimshal valley. Scientists list it as a surge-type glacier."
     },
     {
       "id": "SA-GLA-0006",
@@ -1829,7 +1851,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Lupghar Yaz is a glacier in the Lupghar area of the lower valley. It is known mainly from the world glacier inventory, so its details still need checking."
     },
     {
       "id": "SA-GLA-0007",
@@ -1896,7 +1919,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yukshin Gardan Glacier lies near the head of the valley. Scientists named it among glaciers that can block the Shimshal River."
     },
     {
       "id": "SA-GLA-0008",
@@ -2099,7 +2123,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Shuwert Glacier lies near the summer pasture of Shuwert in the Shimshal Pamir. It is listed in the world glacier inventory."
     },
     {
       "id": "SA-GLA-0009",
@@ -2271,7 +2296,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Bhambri et al. (2017) describe a surge of 'Braldu (ID 69)'; it was not verified that this is the same glacier, so the claim is not attached here."
+      "notes": "Bhambri et al. (2017) describe a surge of 'Braldu (ID 69)'; it was not verified that this is the same glacier, so the claim is not attached here.",
+      "summary_plain": "The Braldu Glacier lies beyond Shimshal's valley, on the far side of the mountains. It feeds a river that flows towards Central Asia. It is shown here only for context."
     },
     {
       "id": "SA-GLA-0010",
@@ -2366,7 +2392,8 @@
         "names.english (Joi-Dur as used by Shimshalis)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "East Joi-Dur Glacier is a small glacier near the Shimshal Pass. It is known from one expedition's report in 2002."
     },
     {
       "id": "SA-GLA-0011",
@@ -2460,6 +2487,447 @@
       "needs_local_confirmation": [
         "names.english (Joi-Dur as used by Shimshalis)"
       ],
+      "merged_ids": [],
+      "notes": "",
+      "summary_plain": "West Joi-Dur Glacier is a small glacier near the Shimshal Pass. It is known from one expedition's report in 2002."
+    },
+    {
+      "id": "SA-GLA-0012",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "valley glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shuijerab Glacier",
+        "english_alt": [
+          "Shuijerab Yaz"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Mapped by Kreutzmann (2025) and OSM; matched to an RGI 7.0 outline.",
+      "summary_plain": "The Shuijerab Glacier lies in the mountains above the Shuijerab summer settlement. It is about 11 km long. Its meltwater flows down past the herders' huts towards the village.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map labels the 'Shuijerab Yaz' (yaz = glacier) north of Shuijerab, draining towards the Shuijerab pasture settlement.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-GLA-0012/C1"
+        },
+        {
+          "field": "dataset_record",
+          "statement": "RGI 7.0 record RGI2000-v7.0-G-14-22339 (unnamed; GLIMS ID G075703E36557N): area 39.99 km2, elevation 4660-6182 m (median 5552 m), maximum length 10,987 m, surge_type 2; outline source date 1997-08-10; terminus point 36.524 N, 75.665 E.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI 7.0 record RGI2000-v7.0-G-14-22339"
+            }
+          ],
+          "notes": "Values as stored in RGI 7.0 (queried 2026-12-14). surge_type 2 = probable surge-type (RGI convention as understood).",
+          "id": "SA-GLA-0012/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap maps 'Shuijerab Glacier' (relation 17583965; centroid about 36.561 N, 75.713 E); this point falls inside the RGI 7.0 outline RGI2000-v7.0-G-14-22339.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "relation 17583965"
+            },
+            {
+              "source": "S-GEO-0500",
+              "locator": "RGI2000-v7.0-G-14-22339"
+            }
+          ],
+          "notes": "Point-in-polygon check by the atlas (Wave 2).",
+          "id": "SA-GLA-0012/C3"
+        },
+        {
+          "field": "history",
+          "statement": "A Japanese party attempted a 5,855 m peak (which they called Halshamas Sar) from the Shuijerab Glacier in 2002, as reported in a 2018 expedition note.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "Peak 5,855m section"
+            }
+          ],
+          "notes": "",
+          "id": "SA-GLA-0012/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [
+          {
+            "name": "Shuijerab Yaz",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Shuijerab Glacier",
+            "source": "S-GEO-0007",
+            "locator": "relation 17583965"
+          },
+          {
+            "name": "Shuijerab Glacier",
+            "source": "S-GEO-0603",
+            "locator": "Peak 5,855m section"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.524,
+          "lon": 75.6653,
+          "precision": "approximate",
+          "claim": "SA-GLA-0012/C2",
+          "note": "RGI 7.0 terminus point used as reference location; not a surveyed point."
+        },
+        "elevation_m": {
+          "value": 5552,
+          "source_claim": "SA-GLA-0012/C2",
+          "date": "RGI 7.0 (outline 1997-08-10)",
+          "note": "Median elevation; range 4660-6182 m."
+        },
+        "location_description": null,
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0002",
+          "SA-PAS-0008"
+        ],
+        "measurements": [
+          {
+            "quantity": "area",
+            "value": 39.99,
+            "unit": "km2",
+            "date_measured": "1997-08-10 (RGI 7.0 outline source date)",
+            "claim": "SA-GLA-0012/C2"
+          },
+          {
+            "quantity": "maximum length",
+            "value": 10987,
+            "unit": "m",
+            "date_measured": "1997-08-10 (RGI 7.0 outline source date)",
+            "claim": "SA-GLA-0012/C2"
+          },
+          {
+            "quantity": "elevation range",
+            "value": "4660-6182",
+            "unit": "m",
+            "date_measured": "RGI 7.0 (COPDEM-based; outline 1997-08-10)",
+            "claim": "SA-GLA-0012/C2"
+          }
+        ],
+        "drainage": "Shuijerab stream -> Pamir-i-Tang -> Shimshal River (Indus).",
+        "history": [
+          "SA-GLA-0012/C4"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "glacier_type": "valley glacier (probable surge-type per RGI 7.0)",
+        "flow_direction": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0013",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Mai Dur Yaz",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map.",
+      "summary_plain": "Mai Dur Yaz is a glacier at the head of the Mai Dur valley. 'Yaz' is the Wakhi word for glacier and ice. Its water feeds the Ghujerav pastures.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map labels the 'Mai Dur Yaz' (yaz = glacier) at the head of the Mai Dur valley, south-east of Mandiqshlaq.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "No RGI record was matched; position known only from the small-scale map.",
+          "id": "SA-GLA-0013/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Glacier at the head of the Mai Dur branch of Ghujerav.",
+        "parent_features": [
+          "SA-VAL-0003"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": "Mai Dur -> Ghujerav (Ghujerab) River -> Khunjerab -> Hunza (Indus).",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "glacier_type": null,
+        "flow_direction": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.measurements",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0014",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "glacier system",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Gunj-e Dur glaciers",
+        "english_alt": [
+          "First East Gunj-e Dur Glacier",
+          "Second East Gunj-e Dur Glacier"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Described in a first-hand expedition report (AAJ 2018).",
+      "summary_plain": "Above the Ganj-i-dur pasture lie several glaciers. Climbers who visited in 2017 called them the First and Second East Gunj-e Dur glaciers. Their meltwater feeds the pasture below.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2018 expedition report describes the 'Gunj-e Dur glacial system', with a First East and a Second East Gunj-e Dur Glacier, three days' walk from Shimshal; base camp was in August 2017.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-GLA-0014/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Glaciers at the head of the Ganj-i-dur (Gunjidur) pasture valley, north of Shuijerab.",
+        "parent_features": [
+          "SA-PAS-0008"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": "Gunjidur stream -> Pamir-i-Tang -> Shimshal River (Indus) (per Kreutzmann Fig. 1 drainage lines).",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "glacier_type": null,
+        "flow_direction": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.measurements",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "No RGI record matched by name."
+    },
+    {
+      "id": "SA-GLA-0015",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "glacier",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ghidims Glacier",
+        "english_alt": [
+          "West Ghidims glacier",
+          "Ghidin"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Described in a 2023 expedition article.",
+      "summary_plain": "The Ghidims glaciers lie in the Ghujerab Mountains, beyond the Boesam Pass. Climbers camped beside their clear meltwater river in 2022.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2023 Alpine Journal article describes base camp in the Ghujerab Mountains (autumn 2022) near 'a cool clear river running down from the West Ghidims glacier', reached from Shimshal over the Boisum (Boesam) pass.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0602",
+              "locator": "pp. 24-26, 35"
+            }
+          ],
+          "notes": "",
+          "id": "SA-GLA-0015/C1"
+        },
+        {
+          "field": "name_identification",
+          "statement": "Kreutzmann's map labels a stream 'Ghidin' joining the Mai Dur near Mandiqshlaq in Ghujerav; it may drain the Ghidims glacier.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Atlas inference from similar spelling.",
+          "id": "SA-GLA-0015/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Glacier(s) in the Ghujerab Mountains north of the Boesam Pass, in the Ghujerav drainage.",
+        "parent_features": [
+          "SA-PAS-0002"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "glacier_type": null,
+        "flow_direction": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.measurements",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-GLA-0016",
+      "domain": "geography",
+      "category": "glacier",
+      "subcategory": "tributary glaciers",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "West Virjerab glaciers",
+        "english_alt": [
+          "First West Virjerab Glacier",
+          "Second West Virjerab Glacier"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 2,
+      "occurrence_summary": "Named in a first-hand expedition report (AAJ 2026).",
+      "summary_plain": "Two side glaciers join the Virjerab Glacier from the west. Climbers named them the First and Second West Virjerab glaciers. Peaks above 6,000 m rise around them.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A 2026 American Alpine Journal report names the First West Virjerab Glacier and the Second West Virjerab Glacier, side glaciers of the Virjerab valley reached from Shimshal in September 2025.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0604",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-GLA-0016/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "glacier",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Side glaciers on the west side of the Virjerab Glacier.",
+        "parent_features": [
+          "SA-GLA-0002"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z5",
+        "geojson_ref": null,
+        "glacier_type": null,
+        "flow_direction": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.measurements",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": ""
     }

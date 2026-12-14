@@ -125,3 +125,56 @@ Names seen but not entered (insufficient context): Mandiqshlaq (huts in Ghujerav
 3. Examine AMS U502 sheets (e.g. via UT Austin PCL) and Mason's 1926 map for historical toponyms; compare with Schomberg's appendix.
 4. Fetch the WDPA KNP polygon (Protected Planet) for a defensible KNP overlay.
 5. Ask a Shimshali collaborator to review the name table in §7.
+
+---
+
+# Wave 2 (geo agent, 2026-12-14)
+
+## What was added
+- **34 new settlement entries** (SA-SET-0006 … SA-SET-0039): seasonal pasture settlements and camps of the Shimshal Pamir, the Braldu/Shaksgam winter grounds, the Pamir-i-Tang route, the Yazghil–Khurdopin side and Ghujerav.
+- **3 new passes** (SA-PSS-0007 Spodeen/Ishpardin, -0008 Mai Dur, -0009 Khurdopin Pass), **4 new water features** (SA-LAK-0003 Boesam Pass lake; -0004 Malangutti hot spring "Cuk"; -0005 Pamir-i-Tang warm-spring grotto; -0006 Norisho Kook spring), **1 valley** (SA-VAL-0003 Mai Dur).
+- Enrichment of 26 existing entries (37 new claims): elevations from Kreutzmann's map for Shimshal village, Shuijerab, Zardgarben, Zardgarben/Shatchmerk/Boesam/Shimshal passes, Kuz; locations for Shuraghel, Sherelik (Sher-a Lik, Shirinlokh), Ganj-i-dur (Gunjidur), Kuz; seasonal calendar for the Pamir (Fig. 2); Chinese-control period 1946–49/1951–63 "according to local sources"; route stage lists for the old and new Pamir routes and the Braldu migration route.
+- `summary_plain` (2–3 short sentences, no citations) on every geography, mineral and rock entry (171 entries).
+- 8 new point features in `data/geojson/geography-features.geojson` with `source` and `licence` per feature (OSM points ODbL; RGI terminus CC BY 4.0; AAJ-printed peak coordinates).
+
+## Key source: Kreutzmann (2025) Figures 1 and 2 (S-GEO-0001)
+Wave 1 used Kreutzmann's text but not the place names on his figures. The PDF figures are raster images; they were rendered at 250–700 dpi (`pdftoppm`) and read visually. Fig. 1 (p. 16, "after Kreutzmann 2015: 481") marks ~40 named pasture settlements/camps, passes with heights and the yak / sheep-goat migration routes; Fig. 2 (p. 18, "after Kreutzmann 2015: 188") is an altitude-by-month chart of flock movements with stage names. Only clearly legible numbers were used; Gozkhun's map height is partly illegible, so the chart value (c. 3,750–3,770 m) is given as approximate. Small heights on the north-east part of the map (Sher-a Lik, Khor-e Sar, Sher Bulak) were illegible; chart values used instead where available. No coordinates were derived from the map (no georeferencing).
+
+**Levels:** a label on Kreutzmann's published map with the legend symbol "pasture settlement and camp" was treated as Level 1 (scholarly, full text). Identifications between his names and testimony/Schomberg names (e.g. Sherkhun ↔ "Shev Khon", Sar-i Laksh ↔ "Sher Lakhash", Bichboi ↔ "Bochboya sar", Qomush ↔ Schomberg's "Kámush", Khor-e Sar ↔ "Kor-i-sar") are Level 4 claims (`name_identification`). OSM camp nodes (Garsar, pasth furzin, Purien e ben, Chikhor) are Level 2 and supply the only coordinates.
+
+## Other sources used (new IDs S-GEO-0600 … 0605)
+| ID | Source | Access | Used for |
+|---|---|---|---|
+| S-GEO-0600 | Venables 1988, HJ 44 "Picnic on a glacier" | full_text | Khurdopin Pass (c. 5,750 m; 1939 Shipton; first crossing by two Canadians 47 years later) |
+| S-GEO-0601 | Seers 2018, AAJ "Peaks around Boesam Pass" | full_text | Boesam Pass height; Koh-e-Brobar; 2017 Khurdopin advance |
+| S-GEO-0602 | Hurndall Smith 2023, AJ 127 "Yawash Sar I" (PDF, pdftotext) | full_text | Mandikshlakh (4,129 m), West Ghidims glacier, Boisum pass |
+| S-GEO-0603 | Davidson 2018, AAJ "Yad Sar and Peak 5,855m" | full_text | Gunj-e Dur glaciers, Yad Sar, Halshamas Sar, Shuijerab Glacier |
+| S-GEO-0604 | Rodzynkiewicz 2026, AAJ "Tumladen Sar" | full_text | West Virjerab glaciers, Tumladen Sar |
+| S-GEO-0605 | Mount Everest Foundation, Virjerab 2015 summary | full_text (summary page only) | Harjoldur Sar (Peak 6104) |
+Re-mined (already registered): Schomberg 1936 (S-GEO-0003) narrative and place-name appendix (hot springs pp. 36 and 194; Chikar, Ghoskhun, Darband/Jang-i-dur, Phurzin-i-dasht, Mai Dur, Ishpardin Pass, Put Put, Ghim Ghim, Showertsar); Mountain Voices transcripts (S-GEO-0002), searched with a script that returns PAKISTAN number, id and section; OSM Overpass (S-GEO-0007), re-queried 2026-12-14 for all named nodes and named natural/waterway/place ways in 36.00–36.95 N, 74.85–76.05 E (`out tags center`).
+
+Testimony locators in Wave 2 give PAKISTAN number, id and section only (no narrator names).
+
+## Scope notes for the scope owner
+- **Furzin-e Dasht** (Braldu–Shaksgam confluence) is assigned Z4 because Kreutzmann maps it as a Shimshal pasture settlement on the yak route; SCOPE.md currently lists the confluence as Z6 context.
+- **Kuz (SA-PAS-0011)** moved Z3 → Z4: Kreutzmann places it in the Braldu valley below Chikor.
+- Ghorjerav, Sher Bulak, Khor-e Sar, Sher-a Lik lie along the Shaksgam on the Pakistan side of the 1963–65 boundary (Z4 per SCOPE "winter yak pastures towards the Chinese border").
+
+## Conflicts preserved (new)
+- Shimshal Pass height: add 4,726 m (Kreutzmann map) to 4,846 / 4,735 / 4,700 m.
+- Shatchmerk Pass 4,621 m (Kreutzmann) vs c. 4,407 m (Schomberg); Boesam Pass 5,090 m (Kreutzmann) / ca 5,000 m (AAJ 2018, AJ 2023) vs c. 4,785 m (Schomberg).
+- Shimshal village 3,080 m (Kreutzmann map) vs 3,000 m (his text) and earlier values.
+- Shuijerab 4,350 m (Kreutzmann) vs 13,620 ft ≈ 4,151 m (Schomberg).
+- "Rech": Kreutzmann maps it east of the Khurdopin snout; one testimony implies a Rech west of the village. Possibly two places.
+- Spodeen Pass (Kreutzmann: between Spodeen and Zardgarben) vs Schomberg's Ishpardin Pass (Ishpardin → South Mai Dur): may be different passes.
+
+## Names still needing a Shimshali reader
+Spellings of all Fig. 1 names (Wuljo, Buch Pol, Bichboi, Shtür Qomush, Lamars Keshk, Baruchit Gaz, Cheng Cheng, Past Jilga, Chashkin, Bipardapert, Yazian); whether "Past/Wuch Furzeen" mean lower/upper birch grove; Odversal/Ardver Sar = Shimshal Whitehorn?; Showertsar = which summit?; what "Abdullah Khan Maidan" and "Norisho Kook" commemorate (not assumed).
+
+## Not entered (and why)
+- Ziarat / shrine of Shams-i-Tabriz (Schomberg pp. 34–35; testimony; OSM hamlet node 772484612): a sacred site, left for the culture agent.
+- Kut Dūr-i-Dasht (OSM hamlet node 772503880) — possibly Schomberg's "Kut-i-dur" above the Mulungutti glacier; unconfirmed.
+- Dikut gorge and bridge, Murad Shipurgah (Schomberg pp. 32–33): minor route features.
+- Yarzeen/Ween (Fig. 1 labels on the old route) recorded inside SA-ROU-0003 only.
+- OSM-only peaks (Ambarin Sar, Sirkish Sar, Chapchingal Sar) and OSM glaciers whose drainage into Shimshal is unclear (Abdegar Dur, South Lupghur — the latter lies inside the Gharesa outline, Hunza side).
+- Peaks named after living private individuals in a 2018 report (not entered).

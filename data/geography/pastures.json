@@ -154,6 +154,45 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "seasonal_use",
+          "statement": "Kreutzmann's seasonal-migration chart (values read approximately from the altitude axis): milk-giving yaks with calves, and sheep and goats, stay near the village (c. 3,100 m) from about November to May, move to Shuijerab (c. 4,370 m) in late May-June, to Shuwert (c. 4,620 m) from July to September, back to Shuijerab in October, and to the village in November. Hardy yaks, sheep and goats spend winter low on the Braldu-Shaksgam side (Gorjerav and Sher Bulak, c. 3,290 m; Sher-a Lik, c. 3,940 m) and are in the Pamir from late April to October.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "Approximate reading of a published chart.",
+          "id": "SA-PAS-0001/C10"
+        },
+        {
+          "field": "history",
+          "statement": "Kreutzmann's map marks an area beyond the Shimshal Pass (Braldu and Shaksgam side) as 'under Chinese domination and control 1946-1949 and 1951-1963 according to local sources', during which pasture access beyond Shuwert was denied.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Community account reported in a scholarly map legend; not independently verified.",
+          "id": "SA-PAS-0001/C11"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map names many pasture settlements and camps of the Shimshal Pamir and its winter grounds, including Shuijerab (4,350 m), Abdullah Khan Maidan, Shuwert (4,600 m), Wuljo, Buch Pol, Bichboi, Shuragh Ghel, Chikor (3,820 m), Gozkhun, Sherkhun, Kuz (3,725 m), Qomush, Sar-i Laksh (3,663 m), Jangi Dur, Chindrikin (3,418 m), Furzin-e Dasht (3,370 m), Ghorjerav, Sher Bulak, Shirinlokh, Khor-e Sar and Sher-a Lik.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Each place has its own atlas entry where available.",
+          "id": "SA-PAS-0001/C12"
         }
       ],
       "attributes": {
@@ -179,7 +218,12 @@
           "SA-SET-0002",
           "SA-SET-0003",
           "SA-LAK-0001",
-          "SA-RIV-0002"
+          "SA-RIV-0002",
+          "SA-SET-0019",
+          "SA-SET-0020",
+          "SA-SET-0021",
+          "SA-SET-0022",
+          "SA-PAS-0009"
         ],
         "measurements": [],
         "drainage": null,
@@ -191,7 +235,8 @@
           "SA-PAS-0001/C2",
           "SA-PAS-0001/C3",
           "SA-PAS-0001/C4",
-          "SA-PAS-0001/C5"
+          "SA-PAS-0001/C5",
+          "SA-PAS-0001/C10"
         ],
         "cultural_significance": [],
         "scope_zone": "Z3",
@@ -209,7 +254,8 @@
         "Identity of 'Shur' (Inayat testimony)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "The Shimshal Pamir is the community's most important summer pasture. Herds walk up in late spring and stay until autumn. For generations, women herders have looked after the animals and made butter and cheese here."
     },
     {
       "id": "SA-PAS-0002",
@@ -369,7 +415,11 @@
         "parent_features": [],
         "adjacent_features": [
           "SA-PSS-0005",
-          "SA-RIV-0004"
+          "SA-RIV-0004",
+          "SA-SET-0039",
+          "SA-VAL-0003",
+          "SA-GLA-0013",
+          "SA-GLA-0015"
         ],
         "measurements": [],
         "drainage": null,
@@ -400,7 +450,8 @@
         "Which parts of the Ghujerab are used by Shimshal today"
       ],
       "merged_ids": [],
-      "notes": "Z4 traditional grazing territory; records from Ghujerab are not automatically Shimshal-valley records."
+      "notes": "Z4 traditional grazing territory; records from Ghujerab are not automatically Shimshal-valley records.",
+      "summary_plain": "Ghujerav is a pasture valley reached over the Boesam Pass. Shimshal herders have used it for a long time, and its use is now disputed in court with neighbouring villages."
     },
     {
       "id": "SA-PAS-0003",
@@ -545,7 +596,8 @@
         "Position of the two summer camps"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Lupghar is a pasture valley in the lower Shimshal valley. In summer, a few herders take turns looking after the village's animals in camps high in the valley."
     },
     {
       "id": "SA-PAS-0004",
@@ -630,6 +682,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kreutzmann's map shows the Zardgarben pasture settlement at 4,000 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0004/C6"
         }
       ],
       "attributes": {
@@ -662,7 +727,11 @@
           "precision": "approximate",
           "claim": "SA-PAS-0004/C3"
         },
-        "elevation_m": null,
+        "elevation_m": {
+          "value": 4000,
+          "source_claim": "SA-PAS-0004/C6",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
         "location_description": "Side valley rising from the Shimshal valley towards the Zard-i-gar Pass on the old route to the Shimshal Pamir.",
         "parent_features": [],
         "adjacent_features": [
@@ -684,14 +753,13 @@
       "media": [
         "M-geography-0037"
       ],
-      "missing": [
-        "attributes.elevation_m"
-      ],
+      "missing": [],
       "needs_local_confirmation": [
         "Spelling 'Zardgarbin' (from the brief) not found in any source consulted; sources print Zardgarben / Zard-i-gar / Zerth garben / Zardgarbeen"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Zardgarben is a pasture valley close to the village. Its name means 'yellow valley'. The old route to the Pamir once climbed through it."
     },
     {
       "id": "SA-PAS-0005",
@@ -820,7 +888,8 @@
         "Seasonal use of Malangutti pasture (not described in sources seen)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Malangutti is a pasture valley beside the Malangutti Glacier, west of the village. It appears often in Shimshal's stories and history."
     },
     {
       "id": "SA-PAS-0006",
@@ -909,7 +978,8 @@
         "Current use of Momhel pasture"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Momhel is a pasture valley named by researchers among Shimshal's grazing lands. An old explanation of the name is 'summer pasture of the old woman'."
     },
     {
       "id": "SA-PAS-0007",
@@ -955,6 +1025,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows a herd route from the village across the river to Yazben and up the Yazghil valley past Yazian to Parigoz, with further camps (Baruchit Gaz, Cheng Cheng, Past Jilga, Rech) towards the Khurdopin and Virjerab glaciers.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0007/C3"
         }
       ],
       "attributes": {
@@ -980,7 +1063,11 @@
         "elevation_m": null,
         "location_description": "South-side valley of the Shimshal valley at the Yazghil Glacier, near the village.",
         "parent_features": [],
-        "adjacent_features": [],
+        "adjacent_features": [
+          "SA-SET-0032",
+          "SA-SET-0033",
+          "SA-SET-0034"
+        ],
         "measurements": [],
         "drainage": null,
         "history": [],
@@ -1001,7 +1088,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Yazghil is a pasture valley beside the Yazghil Glacier, south of the village. Herders keep seasonal camps along it."
     },
     {
       "id": "SA-PAS-0008",
@@ -1013,7 +1101,10 @@
         "authority": null,
         "rank": null,
         "english": "Ganj-i-dur (Ganjdoor)",
-        "english_alt": [],
+        "english_alt": [
+          "Gunjidur",
+          "Gunj-e Dur"
+        ],
         "wakhi": null,
         "urdu": null,
         "local_alt": []
@@ -1047,6 +1138,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "location",
+          "statement": "Kreutzmann's map labels 'Gunjidur', a pasture settlement on a stream of the same name north of Shuijerab, reached by the yak migration route from Shuijerab.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0008/C3"
+        },
+        {
+          "field": "occurrence",
+          "statement": "A 2018 expedition report describes the 'Gunj-e Dur glacial system' (First and Second East Gunj-e Dur glaciers) three days' walk from Shimshal.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0603",
+              "locator": "full report"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0008/C4"
         }
       ],
       "attributes": {
@@ -1061,13 +1178,26 @@
             "name": "Ganjdoor",
             "source": "S-GEO-0002",
             "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+          },
+          {
+            "name": "Gunjidur",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Gunj-e Dur",
+            "source": "S-GEO-0603",
+            "locator": "full report"
           }
         ],
         "coordinates": null,
         "elevation_m": null,
-        "location_description": "Valley entering from the north-west in the Pamir-i-Tang near Shuijerab (Schomberg).",
+        "location_description": "Side valley entering from the north near Shuijerab in the Shimshal Pamir, below the Gunj-e Dur glaciers.",
         "parent_features": [],
-        "adjacent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0014",
+          "SA-SET-0002"
+        ],
         "measurements": [],
         "drainage": null,
         "history": [],
@@ -1089,7 +1219,8 @@
         "Equivalence of Ganj-i-dur (Schomberg) and Ganjdoor (testimony) is inferred from spelling and context"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Ganj-i-dur means 'valley of wealth'. People say it got the name because animals grazing there gave lots of milk. Yaks spend part of the winter here."
     },
     {
       "id": "SA-PAS-0009",
@@ -1101,14 +1232,17 @@
         "authority": null,
         "rank": null,
         "english": "Shuraghel",
-        "english_alt": [],
+        "english_alt": [
+          "Shuragh Ghel",
+          "Suraghel"
+        ],
         "wakhi": null,
         "urdu": null,
         "local_alt": []
       },
       "taxonomy": null,
-      "evidence_level": 3,
-      "occurrence_summary": "Known only from community testimony.",
+      "evidence_level": 1,
+      "occurrence_summary": "Winter yak pasture named in testimony and mapped by Kreutzmann (2025) as a pasture settlement below Shuwert.",
       "claims": [
         {
           "id": "SA-PAS-0009/C1",
@@ -1135,16 +1269,70 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "location",
+          "statement": "Kreutzmann's map labels 'Shuragh Ghel' as a pasture settlement on the Braldu side, east of Buch Pol and below Shuwert, on the yak migration route to Chikor.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0009/C3"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows Shuragh Ghel with the symbol for a pasture settlement and camp.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-PAS-0009/C4"
+        },
+        {
+          "field": "history",
+          "statement": "A herder said a house was built in Suraghel as a nomus project around 2001.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 5"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0009/C5"
         }
       ],
       "attributes": {
         "feature_type": "pasture",
-        "alt_names": [],
+        "alt_names": [
+          {
+            "name": "Shuragh Ghel",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Suraghel",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (id=574), Sections 3, 5"
+          }
+        ],
         "coordinates": null,
         "elevation_m": null,
-        "location_description": "Pasture in the Pamir area (exact location not given).",
+        "location_description": "Pasture settlement on the Braldu (Tarim) side of the Shimshal Pass, below Shuwert and above Chikor.",
         "parent_features": [],
-        "adjacent_features": [],
+        "adjacent_features": [
+          "SA-SET-0003",
+          "SA-SET-0006",
+          "SA-SET-0021"
+        ],
         "measurements": [],
         "drainage": null,
         "history": [],
@@ -1165,7 +1353,8 @@
         "Spelling"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Shuraghel is a pasture where yaks graze in winter. A recent map places it just beyond Shuwert, on the far side of the Shimshal Pass."
     },
     {
       "id": "SA-PAS-0010",
@@ -1177,14 +1366,17 @@
         "authority": null,
         "rank": null,
         "english": "Sherelik",
-        "english_alt": [],
+        "english_alt": [
+          "Sher-a Lik",
+          "Shirinlokh"
+        ],
         "wakhi": null,
         "urdu": null,
         "local_alt": []
       },
       "taxonomy": null,
-      "evidence_level": 3,
-      "occurrence_summary": "Winter yak pastures known from community testimony; location uncertain.",
+      "evidence_level": 1,
+      "occurrence_summary": "Winter yak pastures known from testimony and mapped by Kreutzmann (2025) on the Shaksgam River.",
       "claims": [
         {
           "id": "SA-PAS-0010/C1",
@@ -1215,6 +1407,45 @@
             }
           ],
           "notes": "Identification of Shireen Iloq (testimony) with Shirin Yailaq (Schomberg/OSM) is an atlas inference from spelling only; graded Level 4 pending local verification."
+        },
+        {
+          "field": "location",
+          "statement": "Kreutzmann's map labels 'Sher-a Lik' as a pasture settlement on the Shaksgam River near the mouth of the Oprang Jilga, and 'Shirinlokh' further south-east between Khor-e Sar and Sher Bulak.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0010/C3"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows Sher-a Lik and Shirinlokh with the symbol for a pasture settlement and camp.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-PAS-0010/C4"
+        },
+        {
+          "field": "seasonal_use",
+          "statement": "On Kreutzmann's chart, Sher-a Lik (c. 3,940 m) is the November-January stage of the hardy yaks, sheep and goats.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "Approximate reading of a published chart.",
+          "id": "SA-PAS-0010/C5"
         }
       ],
       "attributes": {
@@ -1234,17 +1465,37 @@
             "name": "Shirin Yailaq (valley; possible match)",
             "source": "S-GEO-0003",
             "locator": "p. 58"
+          },
+          {
+            "name": "Sher-a Lik",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16; Fig. 2, p. 18"
+          },
+          {
+            "name": "Shirinlokh",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
           }
         ],
         "coordinates": null,
-        "elevation_m": null,
-        "location_description": "Winter pastures towards the Chinese border beyond the main Pamir (testimony); possibly in the Shirin Yailaq valley draining to the Shaksgam (unverified).",
+        "elevation_m": {
+          "value": 3940,
+          "source_claim": "SA-PAS-0010/C5",
+          "date": "2025 publication (chart after Kreutzmann 2015); approximate, read from chart axis",
+          "note": "Approximate; Sher-a Lik stage on Fig. 2."
+        },
+        "location_description": "Winter pastures along the Shaksgam River near the Oprang confluence (Sher-a Lik) and Shirinlokh further downstream, on the Pakistan side of the boundary.",
         "parent_features": [],
-        "adjacent_features": [],
+        "adjacent_features": [
+          "SA-SET-0017",
+          "SA-SET-0018"
+        ],
         "measurements": [],
         "drainage": null,
         "history": [],
-        "seasonal_use": [],
+        "seasonal_use": [
+          "SA-PAS-0010/C5"
+        ],
         "cultural_significance": [],
         "scope_zone": "Z4",
         "geojson_ref": null
@@ -1253,8 +1504,7 @@
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.coordinates",
-        "attributes.elevation_m"
+        "attributes.coordinates"
       ],
       "needs_local_confirmation": [
         "Location of Sherelik and Shireen Iloq",
@@ -1262,7 +1512,8 @@
         "Spellings of Arab-a-Door, Rost-a-Door, Chap-a-Door, Ghorsuw, Sherbuloq"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Sherelik is a winter pasture far out towards the Chinese border, where the big male yaks spend the cold months. It sits beside the Shaksgam River."
     },
     {
       "id": "SA-PAS-0011",
@@ -1280,8 +1531,8 @@
         "local_alt": []
       },
       "taxonomy": null,
-      "evidence_level": 3,
-      "occurrence_summary": "Winter-reserved grazing place in the Pamir, attested in testimony; a military post 'Kuz' is mapped by Kreutzmann.",
+      "evidence_level": 1,
+      "occurrence_summary": "Winter-reserved grazing place attested in testimony; mapped by Kreutzmann (2025) as a pasture settlement and former military post in the Braldu valley.",
       "claims": [
         {
           "id": "SA-PAS-0011/C1",
@@ -1321,6 +1572,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map shows Kuz (3,725 m) with a pasture-settlement symbol and a military-post symbol in the Braldu valley between Gozkhun and Qomush; the legend says it was a Chinese military post until 1963 and a Pakistan military post from 1963 to 1971, and is presently abandoned.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Testimony places 'Quz' winter grounds near Shuzerav and Shuwert; whether all refer to the same place is not certain.",
+          "id": "SA-PAS-0011/C4"
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kuz is shown at 3,725 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-PAS-0011/C5"
         }
       ],
       "attributes": {
@@ -1343,35 +1620,43 @@
           }
         ],
         "coordinates": null,
-        "elevation_m": null,
-        "location_description": "Place(s) in the Shimshal Pamir near Shuijerab ('Shuzerav') and Shuwert reserved for winter grazing.",
+        "elevation_m": {
+          "value": 3725,
+          "source_claim": "SA-PAS-0011/C5",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Braldu valley (Tarim side of the Shimshal Pass), between Gozkhun and Qomush, per Kreutzmann's map.",
         "parent_features": [],
-        "adjacent_features": [],
+        "adjacent_features": [
+          "SA-SET-0007",
+          "SA-SET-0009"
+        ],
         "measurements": [],
         "drainage": null,
         "history": [
-          "SA-PAS-0011/C2"
+          "SA-PAS-0011/C2",
+          "SA-PAS-0011/C4"
         ],
         "seasonal_use": [],
         "cultural_significance": [
           "SA-PAS-0011/C3"
         ],
-        "scope_zone": "Z3",
+        "scope_zone": "Z4",
         "geojson_ref": null
       },
       "conservation": null,
       "sensitive_location": false,
       "media": [],
       "missing": [
-        "attributes.coordinates",
-        "attributes.elevation_m"
+        "attributes.coordinates"
       ],
       "needs_local_confirmation": [
         "Whether 'Shuzerav' = Shuijerab",
         "Whether Quz pasture and Kuz post coincide"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "Wave 2: scope zone changed Z3 -> Z4 because Kreutzmann places Kuz in the Braldu valley below Chikor, outside the core Pamir.",
+      "summary_plain": "Quz, also spelled Kuz, is a pasture kept for winter grazing. A small army post once stood there and is now abandoned."
     },
     {
       "id": "SA-PAS-0012",
@@ -1433,7 +1718,8 @@
         "Location and spelling of Zarsunik"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Zarsunik is a pasture saved for winter, so animals do not graze it in summer. It is known from the words of Shimshal herders."
     }
   ]
 }

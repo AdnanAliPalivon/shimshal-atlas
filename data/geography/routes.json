@@ -128,7 +128,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Butz & Cook (2011) is the dedicated scholarly source but was not accessed."
+      "notes": "Butz & Cook (2011) is the dedicated scholarly source but was not accessed.",
+      "summary_plain": "For centuries Shimshal could be reached only on foot. Villagers built this road themselves over many years, and it was finished in 2003."
     },
     {
       "id": "SA-ROU-0002",
@@ -237,7 +238,8 @@
         "Locations of Dut, Ziarat, Rech, Afdeghar"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Before the road, people walked a long, risky footpath from Passu to Shimshal. It took several days and crossed cliffs and fast rivers."
     },
     {
       "id": "SA-ROU-0003",
@@ -296,6 +298,32 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "route",
+          "statement": "Kreutzmann's map draws the old yak route from Shimshal up the Zardgarben valley to Zardgarben (4,000 m), over the Zardgarben Pass (4,611 m) past Yarzeen and Ween, over the Shatchmerk Pass (4,621 m) to Targeen (3,900 m), then via Parieniben and Arbab Parien (3,850 m) to Shuijerab (4,350 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-ROU-0003/C4"
+        },
+        {
+          "field": "route",
+          "statement": "Another narrator lists the old trek as Zartgur Ben - Shapodin - the 16,000 ft Viyeensar - Miter Keshk - Paryen - Norisho Kook (spring) - Paryen Sar - Targeen Dur - Furzeen Dur - Vayeen Sar (recorded 2000).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 30 (id=590), Section 7"
+            }
+          ],
+          "notes": "Order and identity of stages differ from other accounts; preserved as given.",
+          "id": "SA-ROU-0003/C5"
         }
       ],
       "attributes": {
@@ -324,7 +352,11 @@
         "adjacent_features": [
           "SA-PSS-0003",
           "SA-PSS-0004",
-          "SA-PAS-0004"
+          "SA-PAS-0004",
+          "SA-SET-0025",
+          "SA-SET-0023",
+          "SA-SET-0024",
+          "SA-LAK-0006"
         ],
         "measurements": [],
         "drainage": null,
@@ -349,7 +381,8 @@
         "'Arbab Purin' (from the brief) corresponds to Schomberg's 'Arbab-i-purien', a steep nullah on this route, not a pasture - confirm locally"
       ],
       "merged_ids": [],
-      "notes": "Cockerill's visit is dated '1002' in the OCR text; read as 1892 (Kreutzmann cites Cockerill 1895). Treat date as uncertain."
+      "notes": "Cockerill's visit is dated '1002' in the OCR text; read as 1892 (Kreutzmann cites Cockerill 1895). Treat date as uncertain.",
+      "summary_plain": "Long ago, herders reached the Pamir by climbing over two high passes with their animals. It took three or four days and there was little grass on the way."
     },
     {
       "id": "SA-ROU-0004",
@@ -412,6 +445,19 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "route",
+          "statement": "Kreutzmann's map draws the sheep-and-goat route from Shimshal along the Pamir-e Tang past Garesar (3,170 m), Past Furzeen (3,550 m), Wuch Furzeen and Parienisar (3,600 m) to Arbab Parien and Shuijerab.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-ROU-0004/C4"
         }
       ],
       "attributes": {
@@ -423,7 +469,12 @@
         "parent_features": [],
         "adjacent_features": [
           "SA-RIV-0002",
-          "SA-SET-0002"
+          "SA-SET-0002",
+          "SA-SET-0031",
+          "SA-SET-0029",
+          "SA-SET-0030",
+          "SA-SET-0024",
+          "SA-SET-0023"
         ],
         "measurements": [],
         "drainage": null,
@@ -450,7 +501,8 @@
         "Whether the Okhar sar route (testimony) is the same as Kreutzmann's Pamir-e Tang route"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Since 1996, herders reach the Pamir through the Pamir-i-Tang gorge on a path the community built together. It is easier than the old route over the passes."
     }
   ]
 }

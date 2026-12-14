@@ -78,7 +78,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This is a moss of wet places, such as fens and the edges of pools. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0002",
@@ -160,7 +161,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This is a small, delicate, glossy moss. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0003",
@@ -205,12 +207,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0003/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0347"
+        ],
+        "description": "A small moss 0.5-3 cm tall, green to reddish brown, growing in loose or dense tufts. Its narrow, pointed leaves curl when dry and spread when moist, and their edges are rolled back.",
+        "identification": "Often has a reddish tinge, with narrowly lance-shaped leaves that have recurved margins.",
+        "habitat": "On shaded rocks, thin soil over rock and sometimes rotting wood (Moss Flora of China)."
       },
       "conservation": {
         "iucn": null,
@@ -226,19 +232,16 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This small moss grows in tufts and often has a reddish tinge. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0004",
@@ -283,12 +286,14 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0004/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0348"
+        ],
+        "description": "A small green moss with stems up to 2 cm. Its stiff, triangular leaves lie close to the stem when dry and have strongly rolled-back margins."
       },
       "conservation": {
         "iucn": null,
@@ -302,7 +307,6 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
         "attributes.identification",
         "attributes.habitat",
         "attributes.elevation_m",
@@ -310,12 +314,12 @@
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This small green moss has stiff, triangular leaves. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0005",
@@ -397,7 +401,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This is a small moss from a family with many mosses of dry, open places. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0006",
@@ -442,12 +447,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tiny, bulb-like)",
         "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0006/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0349"
+        ],
+        "description": "A tiny, bulb-shaped moss only 2-3 mm high, greyish green with a whitish sheen. Its rounded, deeply cupped leaves overlap tightly like the scales of a bud.",
+        "identification": "Recognised by its minute bulb-like shoots of overlapping, concave, whitish-green leaves.",
+        "habitat": "On rocks in alpine regions (Moss Flora of China)."
       },
       "conservation": {
         "iucn": null,
@@ -463,19 +472,16 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This tiny moss is only a few millimetres high. Its shoots look like little whitish-green bulbs. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0007",
@@ -520,12 +526,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tufted)",
         "distribution_shimshal": "Specimen localities: Pamir-tang (between Shachmirk Pass and Shujerab) (see SA-BRY-0007/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0350"
+        ],
+        "description": "A small desert moss with stems 3-20 mm long. Its spoon-shaped leaves fold together when dry and end in a toothed, clear white hair-point.",
+        "identification": "Recognised by the white, toothed hair-points on its leaves, which give tufts a frosted look.",
+        "habitat": "On rocks, soil and grassland."
       },
       "conservation": {
         "iucn": null,
@@ -541,19 +551,16 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This small desert moss has leaves tipped with white hairs, which give its tufts a frosted look. Plant collectors found it at Pamir-tang, between the Shachmirk Pass and Shujerab."
     },
     {
       "id": "SA-BRY-0008",
@@ -564,7 +571,7 @@
         "scientific": "Syntrichia ruralis",
         "authority": "(Hedw.) F.Weber & D.Mohr",
         "rank": "species",
-        "english": null,
+        "english": "twisted moss, star moss",
         "english_alt": [],
         "wakhi": null,
         "urdu": null,
@@ -603,12 +610,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal (Pamir) Pass area, Shimshal Pass area (coordinates 36.42, 75.67; no locality text), near Shuwart (Shimshal Pamir) (see SA-BRY-0008/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0351"
+        ],
+        "description": "A fairly large moss forming loose tufts, dark green to reddish brown. When dry its leaves twist tightly round the stem; when wetted they spread out quickly into a star shape. Each leaf ends in a toothed, clear hair-point.",
+        "identification": "Recognised by the way its leaves twist when dry and spring open into stars when wet, and by their white hair-points.",
+        "habitat": "On ground, rocks or soil; it grows in many climates from tundra to desert."
       },
       "conservation": {
         "iucn": null,
@@ -621,22 +632,18 @@
         "M-flora-0004"
       ],
       "missing": [
-        "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This moss twists up tightly when dry and opens into little green stars as soon as it gets wet. Plant collectors found it near the Shimshal Pass and near Shuwert on the Shimshal Pamir."
     },
     {
       "id": "SA-BRY-0009",
@@ -681,12 +688,16 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0009/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0352"
+        ],
+        "description": "A medium-sized to large moss 1-6 cm tall, yellowish green to brownish, in dense tufts. Its long, narrow leaves are often broken at the tips, which is how the species gets its name.",
+        "identification": "Recognised by its narrow leaves with brittle, often snapped-off tips.",
+        "habitat": "On rocks, soil or rotten wood in forest or alpine regions (Moss Flora of China)."
       },
       "conservation": {
         "iucn": null,
@@ -702,19 +713,16 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
-        "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
-        "conservation.iucn",
-        "attributes.life_form"
+        "conservation.iucn"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This moss grows in dense tufts. The tips of its long, narrow leaves often snap off. Plant collectors found it near the Shimshal Pass."
     },
     {
       "id": "SA-BRY-0010",
@@ -759,12 +767,15 @@
         }
       ],
       "attributes": {
-        "life_form": null,
+        "life_form": "moss (tufted)",
         "distribution_shimshal": "Specimen localities: Shimshal Pass area (coordinates 36.42, 75.67; no locality text) (see SA-BRY-0010/C1).",
         "traditional_uses": [],
         "general_sources": [
-          "S-FLO-0016"
-        ]
+          "S-FLO-0016",
+          "S-FLO-0353"
+        ],
+        "description": "A small moss 4-10 mm high, green or yellowish green, in loose tufts. Its oblong leaves curl when dry, and the midrib runs out into a long yellowish point.",
+        "habitat": "On rocks and soil in grassland or on forest ground, often mixed with other mosses (Moss Flora of China)."
       },
       "conservation": {
         "iucn": null,
@@ -778,20 +789,18 @@
         "names.english",
         "names.wakhi",
         "names.urdu",
-        "attributes.description",
         "attributes.identification",
-        "attributes.habitat",
         "attributes.elevation_m",
         "attributes.flowering",
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
-        "attributes.life_form"
+        "media"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "This small moss has leaves that end in a long yellowish point. Plant collectors found it near the Shimshal Pass."
     }
   ]
 }

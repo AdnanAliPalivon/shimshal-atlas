@@ -143,7 +143,8 @@
         "True lake area: 32 km² (Khan et al. 2012) vs ~28.5 ha largest mapped water body (OSM)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Near the top of the Shimshal Pass lie two bright lakes in a wide meadow. They freeze in early summer and turn deep blue later on. Herders and their animals pass them each year."
     },
     {
       "id": "SA-LAK-0002",
@@ -266,7 +267,319 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Glacier itself belongs to the glacier inventory (other agent)."
+      "notes": "Glacier itself belongs to the glacier inventory (other agent).",
+      "summary_plain": "When Khurdopin Glacier surges, it can block the river and form a lake behind the ice. Later the lake can burst out suddenly. This happened in 2017, and people downstream prepared together."
+    },
+    {
+      "id": "SA-LAK-0003",
+      "domain": "geography",
+      "category": "lake",
+      "subcategory": "small pass lake",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Boesam Pass lake",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Observed by Schomberg in 1934; not re-confirmed.",
+      "summary_plain": "A small, pretty lake lies on top of the Boesam Pass. A traveller described it in 1934. Its size today is not known.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg found 'a pretty lake' on the top of the Boesam Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 138"
+            }
+          ],
+          "notes": "",
+          "id": "SA-LAK-0003/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "lake",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Small lake at the crest of the Boesam Pass.",
+        "parent_features": [
+          "SA-PSS-0005"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Does the lake still exist?"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-LAK-0004",
+      "domain": "geography",
+      "category": "spring",
+      "subcategory": "hot spring",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Malangutti hot spring (Cuk)",
+        "english_alt": [
+          "Cuk"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Hot springs noted by Schomberg (1934) and named in testimony (2001).",
+      "summary_plain": "Near the end of the Malangutti Glacier, warm water flows out of the ground beside the Shimshal River. Travellers stop at a hut here and look up at Distaghil Sar. Local people call it Cuk, a word for spring.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Crossing the mouth of the Mulungutti (Malangutti) glacier in June 1934, Schomberg noted hot springs on the other side of the Shimshal river, which could not be reached because of the water.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 36"
+            }
+          ],
+          "notes": "",
+          "id": "SA-LAK-0004/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "An interviewer recorded an overnight stay at 'Cuk (hot spring)', with a hut facing the Malungodi glacier, Malungodi Sar and Distaghil ('Dastagir peak'), on the way from the road camp to the village (19 March 2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 14 (id=572), Section 1"
+            }
+          ],
+          "notes": "",
+          "id": "SA-LAK-0004/C2"
+        },
+        {
+          "field": "name_usage",
+          "statement": "In another testimony 'cuk' is glossed simply as 'spring', so Cuk may be a general word rather than a unique name.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (id=578), Section 4"
+            }
+          ],
+          "notes": "",
+          "id": "SA-LAK-0004/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "hot spring",
+        "alt_names": [
+          {
+            "name": "Cuk (hot spring)",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 14 (id=572), Section 1"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Warm springs on the Shimshal river opposite the snout of the Malangutti Glacier, west of the village.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-GLA-0004",
+          "SA-RIV-0001"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.measurements (temperature)",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Water temperature",
+        "Exact position (which bank)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-LAK-0005",
+      "domain": "geography",
+      "category": "spring",
+      "subcategory": "hot spring",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Pamir-i-Tang warm spring grotto",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Described once, by Schomberg (1934).",
+      "summary_plain": "Deep in the Pamir-i-Tang gorge, warm water drips from a rocky grotto. Ferns grow thickly around it, like a small green garden in a land of snow and stone. A traveller described it in 1934.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Returning down the Pamir-i-Tang gorge in autumn 1934, Schomberg came to hot springs on the right of the valley where it opened out: a grotto dripping with warm water, with abundant maidenhair fern (Adiantum), about 11,000 ft above sea level; the warm water had made an oasis of dense vegetation on the cliff face.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 194"
+            }
+          ],
+          "notes": "",
+          "id": "SA-LAK-0005/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Schomberg gives the height as about eleven thousand feet (c. 3,350 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 194"
+            }
+          ],
+          "notes": "Converted from feet; an estimate by the traveller.",
+          "id": "SA-LAK-0005/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "hot spring",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3350,
+          "source_claim": "SA-LAK-0005/C2",
+          "date": "1934 (traveller's estimate, 11,000 ft)"
+        },
+        "location_description": "Warm-water grotto on the right side of the Pamir-i-Tang gorge, a few miles above its lower end (exact position not given).",
+        "parent_features": [
+          "SA-RIV-0002"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Is the spring still flowing?",
+        "Local name"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-LAK-0006",
+      "domain": "geography",
+      "category": "spring",
+      "subcategory": "spring",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Norisho Kook (Spring of Norisho)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 3,
+      "occurrence_summary": "Named once in community testimony (2000).",
+      "summary_plain": "Norisho Kook is a spring on the old path to the Pamir. Travellers stopped here for water before the climb to Paryen Sar. We know it from an elder's memories.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Testimony: on the old trek, people went from Miter Keshk to Paryen and on to 'Norisho Kook (Spring of Norisho)', then up to Paryen Sar.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 30 (id=590), Section 7"
+            }
+          ],
+          "notes": "",
+          "id": "SA-LAK-0006/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "spring",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Spring on the old trek between Paryen and Paryen Sar.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0024"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Location",
+        "Who Norisho was (do not assume)"
+      ],
+      "merged_ids": [],
+      "notes": ""
     }
   ]
 }

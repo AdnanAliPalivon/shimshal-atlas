@@ -116,6 +116,23 @@
             }
           ],
           "notes": "Conflicting generation counts preserved."
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Kreutzmann's map gives Shimshal village a height of 3,080 m (his text says 3,000 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 15"
+            }
+          ],
+          "notes": "Adds to the conflicting village elevations already recorded (3,000 / 3,100 / 3,113 / ~3,352 m).",
+          "id": "SA-SET-0001/C8"
         }
       ],
       "attributes": {
@@ -147,7 +164,15 @@
           "SA-RIV-0001",
           "SA-RIV-0002"
         ],
-        "measurements": [],
+        "measurements": [
+          {
+            "quantity": "village elevation (map label)",
+            "value": 3080,
+            "unit": "m",
+            "date_measured": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated",
+            "claim": "SA-SET-0001/C8"
+          }
+        ],
         "drainage": null,
         "history": [
           "SA-SET-0001/C7"
@@ -171,7 +196,8 @@
         "Hamlet names and extent of cultivated land (Z1 boundary)"
       ],
       "merged_ids": [],
-      "notes": "Elevation conflicts: ~3,000 m (Kreutzmann 2025), 3,100 m (Panos), ~3,352 m (Khan 2012), 3,113 m (Wikipedia); valley 2,700-3,200 m (Knudsen 1999). Household counts: ~120 (Knudsen, c. 1990), 179 (Khan, 2006-08), 266 (Kreutzmann 2025)."
+      "notes": "Elevation conflicts: ~3,000 m (Kreutzmann 2025), 3,100 m (Panos), ~3,352 m (Khan 2012), 3,113 m (Wikipedia); valley 2,700-3,200 m (Knudsen 1999). Household counts: ~120 (Knudsen, c. 1990), 179 (Khan, 2006-08), 266 (Kreutzmann 2025).",
+      "summary_plain": "Shimshal is a Wakhi-speaking village of several hamlets at about 3,000 m. Families farm small fields and keep yaks, sheep and goats. A long mountain road, built by the villagers, now links it to the Hunza valley."
     },
     {
       "id": "SA-SET-0002",
@@ -273,6 +299,23 @@
             }
           ],
           "notes": ""
+        },
+        {
+          "field": "local_elevation",
+          "statement": "Shuijerab is shown at 4,350 m on Kreutzmann's map and at about 4,370 m on his seasonal-migration chart.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "Schomberg's 1934 value was 13,620 ft (c. 4,151 m); both kept.",
+          "id": "SA-SET-0002/C7"
         }
       ],
       "attributes": {
@@ -323,7 +366,15 @@
           "SA-PAS-0001"
         ],
         "adjacent_features": [],
-        "measurements": [],
+        "measurements": [
+          {
+            "quantity": "elevation (map label)",
+            "value": 4350,
+            "unit": "m",
+            "date_measured": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated",
+            "claim": "SA-SET-0002/C7"
+          }
+        ],
         "drainage": null,
         "history": [
           "SA-SET-0002/C5"
@@ -345,7 +396,8 @@
         "Whether Shuzerav and Shevjerab in testimony translations denote Shuijerab"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Shuijerab is a summer settlement of stone huts in the Shimshal Pamir. Its name means 'black valley'. Herders stay here before and after their time at the highest pastures."
     },
     {
       "id": "SA-SET-0003",
@@ -537,7 +589,8 @@
         "Watershed position of Shuwert (field check)"
       ],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Shuwert is the highest summer settlement of Shimshal, at about 4,600 m. About fifty stone huts shelter the herders, and yaks rest in walled pens. It lies just beyond the Shimshal Pass."
     },
     {
       "id": "SA-SET-0004",
@@ -614,7 +667,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Not part of the present research area; records from Raskam are not Shimshal evidence."
+      "notes": "Not part of the present research area; records from Raskam are not Shimshal evidence.",
+      "summary_plain": "Raskam is a valley where people from Shimshal once grew crops. After the border with China was agreed in 1963, these fields were no longer theirs."
     },
     {
       "id": "SA-SET-0005",
@@ -717,6 +771,3469 @@
       "needs_local_confirmation": [
         "Exact location; current use"
       ],
+      "merged_ids": [],
+      "notes": "",
+      "summary_plain": "Ferok-i-deor means 'the home of Ferok'. In the 1930s a traveller found ruined houses and old fields here in the Braldu valley. People in Shimshal still remember it in their stories."
+    },
+    {
+      "id": "SA-SET-0006",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Chikor (Chikar)",
+        "english_alt": [
+          "Chikar",
+          "Chikhor"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Seasonal pasture place on the Braldu side, described in 1934, mapped by Kreutzmann (2025) and named in testimony.",
+      "summary_plain": "Chikor is a green, sheltered stop beside the Braldu River, with springs and willow trees. Herders bring yaks here in winter. Long ago families even kept a small dairy here.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg reached Chikar, 'an attractive spot' with grassy lawns, good spring water and dense brakes of willow, at the mouth of the broad Braldu valley below Shuwert; local people said it was famous for winds and storms, especially in winter.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 63-64, 71"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0006/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "At Chikar Schomberg saw small square pits about two feet across, covered with wood, beside a hut and steading; he was told this was a Shimshali dairy used when flocks were pastured there.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 72-73"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0006/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Chikor' with the symbol for a pasture settlement and camp on the yak migration route below Shuwert, with the height 3820 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0006/C3"
+        },
+        {
+          "field": "elevation",
+          "statement": "Chikor is shown at 3,820 m on Kreutzmann's map and at about 3,820 m on his seasonal-migration chart.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0006/C4"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap shows a locality 'Chikhor' (node 6064674317) at about 36.383 N, 75.786 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6064674317"
+            }
+          ],
+          "notes": "Name and position as mapped by OSM contributors; not a surveyed point.",
+          "id": "SA-SET-0006/C5"
+        },
+        {
+          "field": "seasonal_use",
+          "statement": "A winter yak herder said yaks went first to Ganjdoor, then to Suraghel, 'and then back to Chikor' (2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 3"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0006/C6"
+        },
+        {
+          "field": "history",
+          "statement": "A narrator said that 'beyond Chikor' Shimshal families still had agricultural lands and grew crops (2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (id=573), Section 6"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0006/C7"
+        },
+        {
+          "field": "history",
+          "statement": "A water channel was built at a place called Chikorben as a nomus (community project given in a relative's name) around 2000.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 5"
+            }
+          ],
+          "notes": "Chikorben (Chikor + ben, 'rise') is assumed to be next to Chikor; not confirmed.",
+          "id": "SA-SET-0006/C8"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Chikar",
+            "source": "S-GEO-0003",
+            "locator": "pp. 63-64, 71-73"
+          },
+          {
+            "name": "Chikor",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Chikhor",
+            "source": "S-GEO-0007",
+            "locator": "node 6064674317"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.3828,
+          "lon": 75.786,
+          "precision": "approximate",
+          "claim": "SA-SET-0006/C5"
+        },
+        "elevation_m": {
+          "value": 3820,
+          "source_claim": "SA-SET-0006/C4",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Grassy, willow-lined place at the mouth of the Braldu valley, below Shuwert, on the Tarim side of the Shimshal Pass.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0003",
+          "SA-SET-0007"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0006/C7",
+          "SA-SET-0006/C8"
+        ],
+        "seasonal_use": [
+          "SA-SET-0006/C6"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [
+        "Spelling (Chikor / Chikar / Chikhor)",
+        "Whether Chikorben is part of Chikor"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0007",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Gozkhun (Ghoskhun)",
+        "english_alt": [
+          "Ghoskhun",
+          "Goz Khoon"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture settlement on the Braldu side, described in 1934, mapped by Kreutzmann (2025) and named in testimony.",
+      "summary_plain": "Gozkhun means 'house in the grass'. It is a grazing place in the Braldu valley, with tamarisk bushes and a warmer climate. Herders keep it in reserve for hard winters and for the time young yaks are born.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Going down the Braldu in 1934, Schomberg passed Ghoskhun, 'a place of some size', where Shimshali herders were camped for the summer with their families; some flocks of the Mir of Hunza were also grazed there.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 73-74"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0007/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Schomberg noted large old tamarisk bushes at Ghoskhun and a warmer climate than at Chikar.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 74"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0007/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Gozkhun' with the symbol for a pasture settlement and camp between Shuragh Ghel and Kuz on the yak migration route in the Braldu valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0007/C3"
+        },
+        {
+          "field": "elevation",
+          "statement": "Kreutzmann's seasonal-migration chart places Gozkhun at roughly 3,750-3,770 m (the printed figure on the map is only partly legible).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "Approximate; read from chart axis.",
+          "id": "SA-SET-0007/C4"
+        },
+        {
+          "field": "seasonal_use",
+          "statement": "A winter herder said Goz Khoon is kept in reserve 'for our bad times' and, with Sher Lakhash and Shev Khon, especially for the yak breeding season (thooll) after the yaks return on 21 March (2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 3"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0007/C5"
+        },
+        {
+          "field": "history",
+          "statement": "Herders clean an irrigation channel at Goz Khoon to water the grazing land (2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 5"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0007/C6"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses 'Ghos Khun' as 'Ghos = grass; Khun = house': the house in the grass.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 232"
+            }
+          ],
+          "notes": "Etymology recorded from local informants in 1934.",
+          "id": "SA-SET-0007/C7"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Ghoskhun",
+            "source": "S-GEO-0003",
+            "locator": "pp. 73-74"
+          },
+          {
+            "name": "Gozkhun",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16; Fig. 2, p. 18"
+          },
+          {
+            "name": "Goz Khoon",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (id=574), Sections 3, 5"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3760,
+          "source_claim": "SA-SET-0007/C4",
+          "date": "2025 publication (chart after Kreutzmann 2015); approximate, read from chart axis",
+          "note": "Approximate (c. 3,750-3,770 m) read from Kreutzmann Fig. 2."
+        },
+        "location_description": "Grazing place in the middle Braldu valley (Tarim side of the Shimshal Pass), downstream of Chikor.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0006",
+          "SA-PAS-0011"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0007/C6"
+        ],
+        "seasonal_use": [
+          "SA-SET-0007/C5"
+        ],
+        "cultural_significance": [
+          "SA-SET-0007/C7"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Spelling",
+        "Present use"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0008",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Sherkhun",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map; a possible match in testimony.",
+      "summary_plain": "Sherkhun is a herders' camp in the Braldu valley beyond the Shimshal Pass. It appears on a researcher's map of Shimshal's pastures. Local people may know it as Shev Khon.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Sherkhun' with the symbol for a pasture settlement and camp in the Braldu valley between Gozkhun and Qomush.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0008/C1"
+        },
+        {
+          "field": "name_identification",
+          "statement": "Testimony names a winter place 'Shev Khon' (also 'Shevkhoon'), where a large livestock shelter (qalha) built as a nomus is still used and where an irrigation channel is cleaned; it may be the same place as Kreutzmann's Sherkhun.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 3, 5"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 20 (id=579), Section 6"
+            }
+          ],
+          "notes": "Identification is an atlas inference from similar spelling and context; not confirmed.",
+          "id": "SA-SET-0008/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture settlement in the Braldu valley (Tarim side), near Kuz and Qomush.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0007",
+          "SA-SET-0009",
+          "SA-PAS-0011"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Is Sherkhun the same as 'Shev Khon' in testimony?"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0009",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Qomush (Qamish)",
+        "english_alt": [
+          "Qamish"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map and migration chart.",
+      "summary_plain": "Qomush is a herders' camp near Kuz in the Braldu valley. Its name may describe a place where water bubbles up from the ground. That meaning still needs checking with local people.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Qomush' with the symbol for a pasture settlement and camp beside Kuz in the Braldu valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0009/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Kreutzmann's chart lists 'Kuz, Qamish' together at about 3,725 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0009/C2"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg's list of Wakhi place-names glosses 'Kámush' as 'a place where the water is close to the surface of the ground and wells or bubbles up'.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 233"
+            }
+          ],
+          "notes": "That this word is the name Qomush/Qamish is an atlas inference.",
+          "id": "SA-SET-0009/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Qomush",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Qamish",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 2, p. 18"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3725,
+          "source_claim": "SA-SET-0009/C2",
+          "date": "2025 publication (chart after Kreutzmann 2015); approximate, read from chart axis"
+        },
+        "location_description": "Pasture settlement in the Braldu valley near the former Kuz military post.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-PAS-0011",
+          "SA-SET-0010",
+          "SA-SET-0011"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0009/C3"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Meaning of the name"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0010",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shtür Qomush",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Shtür Qomush is a small herders' camp next to Qomush in the Braldu valley. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Shtür Qomush' with the symbol for a pasture settlement and camp just south of Qomush in the Braldu valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0010/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture settlement next to Qomush in the Braldu valley.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0009"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0011",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Sar-i Laksh",
+        "english_alt": [
+          "Sar-i-laksh",
+          "Sar-i-Laksh"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture settlement mapped by Kreutzmann (2025); place named by Schomberg (1936).",
+      "summary_plain": "Sar-i Laksh means 'top of the plain'. It is a herders' camp in the lower Braldu valley, at about 3,660 m. Herders may call it Sher Lakhash and keep it for hard winters.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Sar-i Laksh' with the symbol for a pasture settlement and camp, with the height 3663 m, in the lower Braldu valley above Jangi Dur.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0011/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Sar-i Laksh is shown at 3,663 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0011/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Schomberg (1934) records that the Ghorjerab valley comes out into the Braldu at Sar-i-laksh.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 165"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0011/C3"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Sar-i-laksh as 'the top of the plain' ('better Sar-i-lakhsh').",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 235"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0011/C4"
+        },
+        {
+          "field": "name_identification",
+          "statement": "Testimony names 'Sher Lakhash', a place reserved for bad winters and the yak breeding season, where a house was built as a nomus around 2001; it may be the same place.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 3, 5"
+            }
+          ],
+          "notes": "Atlas inference from similar spelling; not confirmed.",
+          "id": "SA-SET-0011/C5"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Sar-i-laksh",
+            "source": "S-GEO-0003",
+            "locator": "p. 165; Appendix p. 235"
+          },
+          {
+            "name": "Sar-i Laksh",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3663,
+          "source_claim": "SA-SET-0011/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Pasture settlement in the lower Braldu valley where the Ghorjerab valley comes in.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0012",
+          "SA-SET-0016"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0011/C4"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Is 'Sher Lakhash' the same place?"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0012",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "former look-out post",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Darband (Jangi Dur)",
+        "english_alt": [
+          "Darwaza",
+          "Jangi Dur",
+          "Jang-i-dur",
+          "Durband"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Historic look-out post described in 1934 and mapped by Kreutzmann (2025) as a pasture settlement.",
+      "summary_plain": "Darband is an old stone wall with two watch-towers high above the Braldu River. Long ago, guards from Hunza watched for travellers here. Today herders still use the place, called Jangi Dur, as a camp.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg passed Darband or Darwaza in the Braldu valley, the former look-out post of the men of Hunza: a long wall along the crest of a ridge above a steep nullah, with a watch-tower at either end.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 77-78"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0012/C1"
+        },
+        {
+          "field": "history",
+          "statement": "Schomberg was told that four men once kept watch at Darband and sent word to Hunza when caravans approached; Kirghiz attackers were said to have been defeated in the ravine below, which is called Jang-i-dur, 'Valley of the Combat'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 78"
+            }
+          ],
+          "notes": "Oral tradition as reported to Schomberg; not independently verified.",
+          "id": "SA-SET-0012/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Jangi Dur (old Darwaza Post)' with the symbol for a pasture settlement and camp in the lower Braldu valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0012/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Darband or Darwaza",
+            "source": "S-GEO-0003",
+            "locator": "pp. 77-78"
+          },
+          {
+            "name": "Jang-i-dur (ravine below)",
+            "source": "S-GEO-0003",
+            "locator": "p. 78"
+          },
+          {
+            "name": "Jangi Dur (old Darwaza Post)",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Durband",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 20 (id=579), Section 6"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Historic walled look-out on a ridge in the lower Braldu valley, upstream of Ferok-i-deor.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0005",
+          "SA-SET-0011"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0012/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Present state of the wall and towers"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0013",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Chindrikin",
+        "english_alt": [
+          "Chindrikit",
+          "Chinderikin"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture settlement mapped by Kreutzmann (2025); a camp of this name described by Schomberg (1936).",
+      "summary_plain": "Chindrikin is named after wild clematis, a climbing plant with yellow flowers. It is a low winter camp near where the Braldu meets the Shaksgam River. Here yaks find shelter at about 3,400 m.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Chindrikin' with the symbol for a pasture settlement and camp, with the height 3418 m, near the mouth of the Braldu.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0013/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Chindrikin is shown at 3,418 m on Kreutzmann's map, matching the 'Chindrikit' level on his chart.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0013/C2"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg camped in 1934 at a place 'called Chinderikin or clematis', with good water and brushwood, and later under a fine willow; his place-name list gives Chinderik = wild clematis.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 171, 186; Appendix p. 231"
+            }
+          ],
+          "notes": "Schomberg's camp was on the Mustagh (Shaksgam) side; whether it is exactly the same place as Kreutzmann's Chindrikin is not certain.",
+          "id": "SA-SET-0013/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Chindrikin",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Chindrikit",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 2, p. 18"
+          },
+          {
+            "name": "Chinderikin (camp)",
+            "source": "S-GEO-0003",
+            "locator": "pp. 171, 186"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3418,
+          "source_claim": "SA-SET-0013/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Pasture settlement near the Braldu-Shaksgam confluence (Tarim side).",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0015",
+          "SA-SET-0014"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0013/C3"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Spelling",
+        "Same place as Schomberg's camp?"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0014",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Lamars Keshk",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Lamars Keshk is a herders' camp near the place where the Braldu River meets the Shaksgam. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Lamars Keshk' with the symbol for a pasture settlement and camp near Furzin-e Dasht at the mouth of the Braldu.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0014/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture settlement near the Braldu-Shaksgam confluence.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0015",
+          "SA-SET-0013"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0015",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Furzin-e Dasht (Phurzin-i-dasht)",
+        "english_alt": [
+          "Phurzin-i-dasht",
+          "Shingshal Aghzi"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Named by Schomberg (1936) and mapped by Kreutzmann (2025) as a pasture settlement.",
+      "summary_plain": "Furzin-e Dasht means 'birch trees in the desert'. It lies where the Braldu River flows into the Shaksgam, at the far edge of Shimshal's grazing lands. It is one of the lowest winter camps.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Schomberg (1934) writes that the place where the Braldu joins the Mustagh (Shaksgam) was always called Phurzin-i-dasht, 'the Birch Trees in the Desert', by Shimshalis; maps called it 'Shingshal Aghzi', a name the Shimshalis rejected because the stream there is the Braldu, not the Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 80-81, 225-226"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0015/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Furzin-e Dasht' with the symbol for a pasture settlement and camp, with the height 3370 m, where the yak migration route meets the Shaksgam.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0015/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "Furzin-e Dasht is shown at 3,370 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0015/C3"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg notes that despite the name there were no birch trees at the place itself, though some grew further down the Mustagh river bed.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 81"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0015/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Phurzin-i-dasht",
+            "source": "S-GEO-0003",
+            "locator": "pp. 80-81, 226"
+          },
+          {
+            "name": "Shingshal Aghzi (Turki name, rejected by Shimshalis)",
+            "source": "S-GEO-0003",
+            "locator": "pp. 80, 225-226"
+          },
+          {
+            "name": "Furzin-e Dasht",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3370,
+          "source_claim": "SA-SET-0015/C3",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Pasture settlement at the confluence of the Shimshal Braldu with the Shaksgam (Mustagh) River.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [
+          "SA-SET-0013",
+          "SA-SET-0014"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0015/C4"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Present use",
+        "Scope zone (Z4 vs Z6)"
+      ],
+      "merged_ids": [],
+      "notes": "docs/SCOPE.md lists the Braldu-Shaksgam confluence as Z6 context; this entry is assigned Z4 because Kreutzmann maps it as a Shimshal pasture settlement on the yak migration route. Scope owner should review."
+    },
+    {
+      "id": "SA-SET-0016",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ghorjerav (Ghorjerab)",
+        "english_alt": [
+          "Ghorjerab",
+          "Gorjerav"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Mapped by Kreutzmann (2025) as a winter pasture settlement; valley named by Schomberg (1936).",
+      "summary_plain": "Ghorjerav means 'stony valley'. Its camp by the Shaksgam River is one of the lowest places Shimshal's yaks reach in late winter, at about 3,300 m.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Ghorjerav' with the symbol for a pasture settlement and camp on the Shaksgam River, at the mouth of the 'Ghorjerav Dur' valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0016/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Kreutzmann's chart places 'Gorjerav, Sher Bulak' at about 3,290 m, the lowest winter stage of the hardy yaks, sheep and goats (around February-April).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0016/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Schomberg (1934) records the Ghorjerab valley, which comes out into the Braldu at Sar-i-laksh.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 165"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0016/C3"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Ghorjerab as 'the stony valley. Ghor = stone; Jerab = valley'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 232"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0016/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Ghorjerab",
+            "source": "S-GEO-0003",
+            "locator": "p. 165; Appendix p. 232"
+          },
+          {
+            "name": "Ghorjerav",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Gorjerav",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 2, p. 18"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3290,
+          "source_claim": "SA-SET-0016/C2",
+          "date": "2025 publication (chart after Kreutzmann 2015); approximate, read from chart axis",
+          "note": "Approximate, read from Kreutzmann Fig. 2."
+        },
+        "location_description": "Winter pasture settlement on the Shaksgam side, at the end of the Ghorjerav valley that links to the Braldu at Sar-i Laksh.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0017",
+          "SA-SET-0011"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [
+          "SA-SET-0016/C2"
+        ],
+        "cultural_significance": [
+          "SA-SET-0016/C4"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Present use"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0017",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "winter pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Sher Bulak (Sherbuloq)",
+        "english_alt": [
+          "Sherbuloq"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Mapped by Kreutzmann (2025); described by a winter herder (2001).",
+      "summary_plain": "Sher Bulak is a wide, bare plain beside the Shaksgam River. When deep snow falls, yaks come here for shelter. Herders hope that new water channels could one day make grass grow here.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Sher Bulak' with the symbol for a pasture settlement and camp on the Shaksgam River north of Ghorjerav.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0017/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Kreutzmann's chart places 'Gorjerav, Sher Bulak' at about 3,290 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 2, p. 18 (chart 'after Kreutzmann 2015: 188'; value read from the altitude axis)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0017/C2"
+        },
+        {
+          "field": "seasonal_use",
+          "statement": "A winter herder said that when heavy snow falls the yaks come down to Sherbuloq, a barren plain (dasht) where they may spend days with little grass (2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 2"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0017/C3"
+        },
+        {
+          "field": "history",
+          "statement": "The same herder said a water channel served the Sherbuloq plain before the China-Pakistan border demarcation; herders proposed building a new channel there in the mid-1990s, but the village did not agree.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 2, 8"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0017/C4"
+        },
+        {
+          "field": "measurement",
+          "statement": "Using a local way of measuring land by how many families could settle on it, the herder described Sherbuloq as big enough for about 100 families.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 9-10"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0017/C5"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Sher Bulak",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16; Fig. 2, p. 18"
+          },
+          {
+            "name": "Sherbuloq",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (id=574), Sections 2, 8-10"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3290,
+          "source_claim": "SA-SET-0017/C2",
+          "date": "2025 publication (chart after Kreutzmann 2015); approximate, read from chart axis",
+          "note": "Approximate, read from Kreutzmann Fig. 2."
+        },
+        "location_description": "Wide barren plain on the Shaksgam River used as a snow refuge for yaks.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0016",
+          "SA-PAS-0010"
+        ],
+        "measurements": [
+          {
+            "quantity": "size in local units (families that could settle)",
+            "value": 100,
+            "unit": "families (bongagiga jai)",
+            "date_measured": "2001 (testimony)",
+            "claim": "SA-SET-0017/C5"
+          }
+        ],
+        "drainage": null,
+        "history": [
+          "SA-SET-0017/C4"
+        ],
+        "seasonal_use": [
+          "SA-SET-0017/C3"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Present use and channel"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0018",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "winter pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Khor-e Sar",
+        "english_alt": [
+          "Kor-i-sar"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map.",
+      "summary_plain": "Khor-e Sar is a winter camp on the Shaksgam River near the Chinese border. Its name probably means 'top of the cliff'. It appears on a researcher's map of Shimshal's pastures.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Khor-e Sar' with the symbol for a pasture settlement and camp on the Shaksgam River between Sher-a Lik and Sher Bulak.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0018/C1"
+        },
+        {
+          "field": "name_identification",
+          "statement": "Schomberg (1934) passed a place called Kor-i-sar in the Oprang valley, glossed as 'above the cliff; top of the cliff' (Kor = cliff; Sar = top); it may be the same place.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 96; Appendix p. 233"
+            }
+          ],
+          "notes": "Atlas inference from the name and general location.",
+          "id": "SA-SET-0018/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Winter pasture settlement on the Shaksgam River near the Oprang confluence.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PAS-0010",
+          "SA-SET-0017"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Meaning and present use"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0019",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Abdullah Khan Maidan",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map.",
+      "summary_plain": "Abdullah Khan Maidan is an open, flat place just below the Shimshal Pass. 'Maidan' means a level field. Herders pass it on the way between Shuijerab and Shuwert.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Abdullah Khan Maidan' with the symbol for a pasture settlement and camp on the route just west of the Shimshal Pass, beside a small lake, between Shuijerab and the pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0019/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Open ground ('maidan') below the western side of the Shimshal Pass, between Shuijerab and the pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0001",
+          "SA-SET-0002",
+          "SA-LAK-0001"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Who or what the name commemorates (do not assume)"
+      ],
+      "merged_ids": [],
+      "notes": "The Wave-1 log listed 'Abdullah Khan Maidan' as not found; it is labelled on Kreutzmann's Fig. 1."
+    },
+    {
+      "id": "SA-SET-0020",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Wuljo",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Wuljo is a small herders' camp next to Shuwert, just beyond the Shimshal Pass. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Wuljo' with the symbol for a pasture settlement and camp just east of Shuwert.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0020/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp near Shuwert on the Tarim side of the Shimshal Pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0021",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Buch Pol",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Buch Pol is a herders' camp below Shuwert, on the path the yaks follow down the Braldu valley. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Buch Pol' with the symbol for a pasture settlement and camp below Shuwert on the yak route down the Braldu.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0021/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp near Shuwert on the Tarim side of the Shimshal Pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0022",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Bichboi",
+        "english_alt": [
+          "Bochboya sar"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map; a possible match in testimony.",
+      "summary_plain": "Bichboi is a herders' camp below Shuwert. Women herders may graze summer flocks near here. The name still needs checking with local people.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Bichboi' with the symbol for a pasture settlement and camp south of Buch Pol, below Shuwert.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0022/C1"
+        },
+        {
+          "field": "name_identification",
+          "statement": "Testimony names 'Bochboya sar' among the places where women should graze summer stock near Shuwert; it may be the same place.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (id=574), Section 3"
+            }
+          ],
+          "notes": "Atlas inference from similar spelling; see SA-SET-0003/C5.",
+          "id": "SA-SET-0022/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp below Shuwert on the Tarim side of the Shimshal Pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0003",
+          "SA-SET-0021"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Same place as 'Bochboya sar'?"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0023",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Arbab Parien",
+        "english_alt": [
+          "Arbab-i-purien"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Camp mapped by Kreutzmann (2025); the steep nullah of this name described by Schomberg (1936).",
+      "summary_plain": "Arbab Parien means 'the headman's ladder', after a steep slope on the old path. It is a camp in the upper Pamir-i-Tang, at about 3,850 m, on the way to Shuijerab.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Arbab Parien' with the symbol for a pasture settlement and camp, with the height 3850 m, in the upper Pamir-i-Tang below Shuijerab.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0023/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Arbab Parien is shown at 3,850 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0023/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Schomberg (1934) descended a steep nullah called Arbab-i-purien, 'the Headman's Ladder', on the old route to Shuijerab.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 55"
+            }
+          ],
+          "notes": "See SA-ROU-0003/C2.",
+          "id": "SA-SET-0023/C3"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Purien as 'steps, ladder, stairs'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 234"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0023/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Arbab-i-purien",
+            "source": "S-GEO-0003",
+            "locator": "p. 55"
+          },
+          {
+            "name": "Arbab Parien",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3850,
+          "source_claim": "SA-SET-0023/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Camp in the upper Pamir-i-Tang where the old pass route and the gorge route meet, below Shuijerab.",
+        "parent_features": [
+          "SA-RIV-0002"
+        ],
+        "adjacent_features": [
+          "SA-SET-0024",
+          "SA-SET-0002",
+          "SA-ROU-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0023/C4"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0024",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camps",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Parieniben and Parienisar (Peryen)",
+        "english_alt": [
+          "Peryen",
+          "Peryen sar",
+          "Paryen",
+          "Purien e ben"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Camps mapped by Kreutzmann (2025) and OSM, and named in testimony as stages of the Pamir trek.",
+      "summary_plain": "Parien means 'ladder' or 'steps' in Wakhi. These two camps sit at the bottom and top of a steep climb on the path to the Pamir. Herders have rested here for generations.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map labels two neighbouring pasture camps in the Pamir-i-Tang, 'Parieniben' and 'Parienisar' (the latter with the height 3600 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0024/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Parienisar is shown at 3,600 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0024/C2"
+        },
+        {
+          "field": "route",
+          "statement": "Testimony describes the old trek to the Pamir: from Targeen 'a steep descent down to Peryen and ascent to Peryen sar (top of trek)', then on to Shujerab.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (id=573), Section 2"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0024/C3"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap shows a camp site 'Purien e ben' (node 6598939686) at about 36.469 N, 75.513 E in the Pamir-i-Tang.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6598939686"
+            }
+          ],
+          "notes": "Mapped name and position only.",
+          "id": "SA-SET-0024/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Parieniben; Parienisar",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Peryen; Peryen sar",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 15 (id=573), Section 2"
+          },
+          {
+            "name": "Paryen; Paryen Sar",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 30 (id=590), Section 7"
+          },
+          {
+            "name": "Purien e ben (camp)",
+            "source": "S-GEO-0007",
+            "locator": "node 6598939686"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.469,
+          "lon": 75.5126,
+          "precision": "approximate",
+          "claim": "SA-SET-0024/C4"
+        },
+        "elevation_m": {
+          "value": 3600,
+          "source_claim": "SA-SET-0024/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated",
+          "note": "Height given for Parienisar."
+        },
+        "location_description": "Two camps on the Pamir-i-Tang route; 'ben' (rise) and 'sar' (top) mark the lower and upper ends of a steep 'ladder'.",
+        "parent_features": [
+          "SA-RIV-0002"
+        ],
+        "adjacent_features": [
+          "SA-SET-0023",
+          "SA-SET-0025"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [
+        "Spelling (Parien / Peryen / Purien)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0025",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Targeen (Targeen Dur)",
+        "english_alt": [
+          "Targeen Dur"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Camp mapped by Kreutzmann (2025) and described in testimony.",
+      "summary_plain": "Targeen is named after the tamarisk, a hardy shrub. It was the overnight stop on the old route to the Pamir, below the steep Shatchmerk Pass. Villagers built a safer path here for their animals.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Targeen' with the symbol for a pasture settlement and camp, with the height 3900 m, below the Shatchmerk Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0025/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Targeen is shown at 3,900 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0025/C2"
+        },
+        {
+          "field": "route",
+          "statement": "Testimony: on the old trek, travellers descended from the Shachmerk pass to Targeen ('name of local plant') and stayed there overnight.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (id=573), Section 2"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0025/C3"
+        },
+        {
+          "field": "history",
+          "statement": "A path in the Targeen area for livestock to cross was built as a nomus (community project given in a relative's name).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 20 (id=579), Section 6"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0025/C4"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Targhin as 'the Tamarisk'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 235"
+            }
+          ],
+          "notes": "Matches the testimony gloss 'name of local plant'.",
+          "id": "SA-SET-0025/C5"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Targeen",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Targeen",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 15 (id=573), Section 2; PAKISTAN 20 (id=579), Section 6"
+          },
+          {
+            "name": "Targeen Dur",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 30 (id=590), Section 7"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 3900,
+          "source_claim": "SA-SET-0025/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Overnight camp on the old Pamir route, below the eastern side of the Shatchmerk Pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0004",
+          "SA-SET-0024",
+          "SA-ROU-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0025/C4"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0025/C5"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0026",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Chashkin",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Chashkin is a herders' camp near the Shatchmerk Pass on the old route to the Pamir. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Chashkin' with the symbol for a pasture settlement and camp north of Targeen, near the Shatchmerk Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0026/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Camp near the old Pamir route.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0004",
+          "SA-SET-0025"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0027",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Pamir Maidan",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known from Kreutzmann's (2025) map.",
+      "summary_plain": "Pamir Maidan is a high pasture camp at about 4,350 m. 'Maidan' means a flat open field. From here a path leads north towards the Ghujerav pastures.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Pamir Maidan' with the symbol for a pasture settlement and camp, with the height 4350 m, in a side valley also labelled 'Pamir Maidan' north of the Shatchmerk Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0027/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Pamir Maidan is shown at 4,350 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0027/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 4350,
+          "source_claim": "SA-SET-0027/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "High pasture settlement in the Pamir Maidan side valley, north of the old Pamir route; a track continues north past Bipardapert to the Mai Dur Pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0028",
+          "SA-PSS-0004",
+          "SA-PSS-0008"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Present use"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0028",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Bipardapert",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Bipardapert is a herders' camp north of Pamir Maidan. Its name may end in 'pert', a Wakhi word for a grassy slope. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Bipardapert' with the symbol for a pasture settlement and camp north of Pamir Maidan, on the track to the Mai Dur Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0028/C1"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg's place-name list glosses 'Pert' as 'a grassy slope or alp - a smooth or level grassy place'.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 234"
+            }
+          ],
+          "notes": "That the ending '-pert' in Bipardapert carries this meaning is an atlas inference.",
+          "id": "SA-SET-0028/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp between Pamir Maidan and the Mai Dur Pass.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0027",
+          "SA-PSS-0008"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0028/C2"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Meaning of the name"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0029",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Past Furzeen",
+        "english_alt": [
+          "pasth furzin"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Camp mapped by Kreutzmann (2025) and OSM; Furzeen named in testimony.",
+      "summary_plain": "Furzeen means 'place of birch trees'. Past Furzeen, the lower of two Furzeen camps, sits in the Pamir-i-Tang gorge at about 3,550 m. Villagers have built a shared summer hut in Furzeen.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Past Furzeen' with the symbol for a pasture settlement and camp, with the height 3550 m, in the Pamir-i-Tang.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0029/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Past Furzeen is shown at 3,550 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0029/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap shows 'pasth furzin Camp' (node 6598939386) at about 36.450 N, 75.430 E in the Pamir-i-Tang.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6598939386"
+            }
+          ],
+          "notes": "Mapped name and position only.",
+          "id": "SA-SET-0029/C3"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Testimony mentions 'Furzeen (the place of birch trees) in Pamir', where a community summer hut was built as a nomus.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (id=573), Section 1"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 22 (id=581), Section 4"
+            }
+          ],
+          "notes": "Which of the Furzeen places (Past or Wuch Furzeen) is meant is not stated.",
+          "id": "SA-SET-0029/C4"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Phurz as 'the birch tree' and Phurzin as 'many birch trees', and 'Pas' as 'below, lower'; read together, Past Furzeen would mean 'lower birch grove'.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, pp. 232, 234"
+            }
+          ],
+          "notes": "Combined reading is an atlas inference.",
+          "id": "SA-SET-0029/C5"
+        },
+        {
+          "field": "history",
+          "statement": "In autumn 1934 Schomberg passed 'our old camping-ground of Phurzin in the Pamir-i-tang'.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 193"
+            }
+          ],
+          "notes": "Which Furzeen camp this was is not stated.",
+          "id": "SA-SET-0029/C6"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Past Furzeen",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "pasth furzin Camp",
+            "source": "S-GEO-0007",
+            "locator": "nodes 6598939386, 6604147785"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.45,
+          "lon": 75.4296,
+          "precision": "approximate",
+          "claim": "SA-SET-0029/C3"
+        },
+        "elevation_m": {
+          "value": 3550,
+          "source_claim": "SA-SET-0029/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "Camp in the lower-middle Pamir-i-Tang gorge, below Wuch Furzeen.",
+        "parent_features": [
+          "SA-RIV-0002"
+        ],
+        "adjacent_features": [
+          "SA-SET-0030",
+          "SA-SET-0031"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0029/C6"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0029/C5"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [
+        "Meaning of 'Past' and 'Wuch'"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0030",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Wuch Furzeen",
+        "english_alt": [
+          "wouch furzin"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Camp mapped by Kreutzmann (2025); a bridge of this name in OSM.",
+      "summary_plain": "Wuch Furzeen is the upper of two birch-grove camps in the Pamir-i-Tang gorge. A small bridge nearby carries its name.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Wuch Furzeen' with the symbol for a pasture settlement and camp in the Pamir-i-Tang above Past Furzeen.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0030/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap shows 'wouch furzin bashi bridge' (node 6598939585) at about 36.464 N, 75.453 E in the Pamir-i-Tang.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6598939585"
+            }
+          ],
+          "notes": "A bridge named after the place; not used as the camp's coordinates.",
+          "id": "SA-SET-0030/C2"
+        },
+        {
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses 'Uch' as 'high or upper' and Phurzin as 'many birch trees'; read together, Wuch Furzeen would mean 'upper birch grove'.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, pp. 234-235"
+            }
+          ],
+          "notes": "Combined reading is an atlas inference.",
+          "id": "SA-SET-0030/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Camp in the middle Pamir-i-Tang gorge, above Past Furzeen.",
+        "parent_features": [
+          "SA-RIV-0002"
+        ],
+        "adjacent_features": [
+          "SA-SET-0029",
+          "SA-SET-0024"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-SET-0030/C3"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Meaning of 'Wuch'"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0031",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Garesar (Gare Sar)",
+        "english_alt": [
+          "Gare Sar",
+          "Garsar"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Camp mapped by Kreutzmann (2025) and OSM; named in testimony.",
+      "summary_plain": "Garesar is the first camp on the way from the village to the Pamir, at about 3,170 m. Villagers built the path here bit by bit, as gifts to the community.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Garesar' with the symbol for a pasture settlement and camp, with the height 3170 m, at the mouth of the Pamir-i-Tang east of the village.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0031/C1"
+        },
+        {
+          "field": "elevation",
+          "statement": "Garesar is shown at 3,170 m on Kreutzmann's map.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0031/C2"
+        },
+        {
+          "field": "occurrence",
+          "statement": "OpenStreetMap shows 'Garsar Camp' (node 6598939485) at about 36.427 N, 75.389 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6598939485"
+            }
+          ],
+          "notes": "Mapped name and position only.",
+          "id": "SA-SET-0031/C3"
+        },
+        {
+          "field": "history",
+          "statement": "Testimony: the path towards the Pamir was built in stages as nomus projects, one of them 'till Gare Sar (name of a place)'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 20 (id=579), Section 6"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0031/C4"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Garesar",
+            "source": "S-GEO-0001",
+            "locator": "Fig. 1, p. 16"
+          },
+          {
+            "name": "Gare Sar",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 20 (id=579), Section 6"
+          },
+          {
+            "name": "Garsar Camp",
+            "source": "S-GEO-0007",
+            "locator": "node 6598939485"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4265,
+          "lon": 75.3885,
+          "precision": "approximate",
+          "claim": "SA-SET-0031/C3"
+        },
+        "elevation_m": {
+          "value": 3170,
+          "source_claim": "SA-SET-0031/C2",
+          "date": "2025 publication (map redrawn after Kreutzmann 2015); survey date not stated"
+        },
+        "location_description": "First camp east of Shimshal village, near where the Pamir-i-Tang route leaves the main valley.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0001",
+          "SA-SET-0029",
+          "SA-SET-0032"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0031/C4"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0032",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazben",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Mapped by Kreutzmann (2025); named in testimony.",
+      "summary_plain": "Yazben means a place 'beneath the glacier'. It lies near the end of the Yazghil Glacier, where herders start up the Yazghil valley. Elders remember a forest here before a great flood.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Yazben' with the symbol for a pasture settlement and camp south of the river opposite Garesar, at the start of the route up the Yazghil.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0032/C1"
+        },
+        {
+          "field": "history",
+          "statement": "A narrator described a flood plain (sheeth) that once stretched 'from the Yazben (beneath the glacier) to Rezgeen ben' and was covered by dense forest before a glacier-lake flood (recalled in 2000).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 3 (id=589), Section 15"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0032/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Camp below the snout of the Yazghil Glacier, at the start of the Yazghil pasture route.",
+        "parent_features": [
+          "SA-PAS-0007"
+        ],
+        "adjacent_features": [
+          "SA-GLA-0003",
+          "SA-SET-0033"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0032/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0033",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazian",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Yazian is a herders' camp in the Yazghil valley, on the way to the summer pastures beside the glacier. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Yazian' with the symbol for a pasture settlement and camp in the Yazghil valley between Yazben and Parigoz.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0033/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp in the upper Shimshal valley side valleys.",
+        "parent_features": [
+          "SA-PAS-0007"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0035",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Baruchit Gaz",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Baruchit Gaz is a herders' camp between the Yazghil and Khurdopin glaciers. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Baruchit Gaz' with the symbol for a pasture settlement and camp between the Yazghil and Khurdopin glaciers.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0035/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp in the upper Shimshal valley side valleys.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0036",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Cheng Cheng",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Cheng Cheng is a herders' camp near the Khurdopin Glacier. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Cheng Cheng' with the symbol for a pasture settlement and camp near the Khurdopin Glacier, south of Baruchit Gaz.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0036/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp in the upper Shimshal valley side valleys.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0037",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Past Jilga",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Known only from Kreutzmann's (2025) map.",
+      "summary_plain": "Past Jilga is a camp near the meeting of the Khurdopin and Virjerab glaciers. We know it only from a researcher's map so far.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Past Jilga' with the symbol for a pasture settlement and camp near the Khurdopin and Virjerab glaciers.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0037/C1"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture camp in the upper Shimshal valley side valleys.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling and meaning"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0034",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Parigoz",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Mapped by Kreutzmann (2025); meadow named in a 2009 expedition report.",
+      "summary_plain": "Parigoz is a meadow with a herders' camp high beside the Yazghil Glacier. Climbers pass it on the way to the big peaks.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Parigoz' with the symbol for a pasture settlement and camp high in the Yazghil valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0034/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "A 2008 expedition report mentions 'Parigoz meadow' beside the Yazghil Glacier; the glacier above it had broken up and was impassable in June 2008.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0526",
+              "locator": "text"
+            }
+          ],
+          "notes": "See SA-GLA-0003/C6.",
+          "id": "SA-SET-0034/C2"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Meadow and camp beside the Yazghil Glacier, high in the Yazghil valley.",
+        "parent_features": [
+          "SA-PAS-0007"
+        ],
+        "adjacent_features": [
+          "SA-GLA-0003",
+          "SA-SET-0033"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0038",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture camp",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Rech",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Mapped by Kreutzmann (2025); name also in testimony (location unclear).",
+      "summary_plain": "Rech is a camp near the Virjerab Glacier on a researcher's map. In local stories, Rech is also a barren plain that villagers watered with a new channel. These may be two different places.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Kreutzmann's map of Shimshal's permanent village and seasonal pasture settlements labels 'Rech' with the symbol for a pasture settlement and camp east of the Khurdopin snout, beside the Virjerab Yaz.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "Fig. 1, p. 16 (map 'after Kreutzmann 2015: 481'; label read from the published figure)"
+            }
+          ],
+          "notes": "Kreutzmann's legend marks the symbol as 'pasture settlement and camp'. Position known only from the small-scale map; no coordinates are published.",
+          "id": "SA-SET-0038/C1"
+        },
+        {
+          "field": "history",
+          "statement": "Testimony mentions an irrigation channel built as a nomus 'to irrigate Rech (barren land)' (2000).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 4 (id=596), Section 7"
+            }
+          ],
+          "notes": "It is not certain that this Rech is the place on Kreutzmann's map.",
+          "id": "SA-SET-0038/C2"
+        },
+        {
+          "field": "route",
+          "statement": "Another narrator, travelling up-valley before bridges existed, said that 'upon arriving at Rech' guides showed the way over the glacier to Shimshal, and that they reached Shimshal via the Malungodi glacier (recalled in 2000).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 3 (id=589), Section 3"
+            }
+          ],
+          "notes": "This sequence suggests a place called Rech west of the village, which conflicts with Kreutzmann's position; there may be more than one place of this name.",
+          "id": "SA-SET-0038/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Camp near the Virjerab Glacier east of the Khurdopin snout (Kreutzmann); testimony may refer to another place of the same name.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0038/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Location(s) of Rech"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0039",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Mandiqshlaq (Mandikshlakh)",
+        "english_alt": [
+          "Mandikshlakh"
+        ],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture settlement in Ghujerav documented by Kreutzmann (2025) and a 2023 expedition article.",
+      "summary_plain": "Mandiqshlaq is the main herders' settlement in the Ghujerav pastures, at about 4,100 m. Shepherds walk two days over the Boesam Pass to reach it. They take turns to look after the village's animals here in summer.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Shimshali herders on duty in Ghujerav walk for two days from Shimshal village across the Boesam Pass to the grazing grounds and their huts below Mandiqshlaq; in 2023 about thirty people were on duty.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 27; Fig. 1"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0039/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "On the return from the Ghujerab Mountains in autumn 2022, a climbing party met a shepherd on his way to 'the shieling at Mandikshlakh (4129m)' to tend his sheep.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0602",
+              "locator": "p. 36"
+            }
+          ],
+          "notes": "",
+          "id": "SA-SET-0039/C2"
+        },
+        {
+          "field": "elevation",
+          "statement": "The height of Mandikshlakh is given as 4,129 m in a 2023 expedition article.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0602",
+              "locator": "p. 36"
+            }
+          ],
+          "notes": "Source of the height not stated.",
+          "id": "SA-SET-0039/C3"
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Mandiqshlaq",
+            "source": "S-GEO-0001",
+            "locator": "p. 27; Fig. 1, p. 16"
+          },
+          {
+            "name": "Mandikshlakh",
+            "source": "S-GEO-0602",
+            "locator": "p. 36"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 4129,
+          "source_claim": "SA-SET-0039/C3",
+          "date": "2023 publication (2022 visit)"
+        },
+        "location_description": "Pasture settlement in the Ghujerav valley at the junction of the Mai Dur and Ghujerav streams.",
+        "parent_features": [
+          "SA-PAS-0002"
+        ],
+        "adjacent_features": [
+          "SA-PSS-0005",
+          "SA-VAL-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
       "merged_ids": [],
       "notes": ""
     }

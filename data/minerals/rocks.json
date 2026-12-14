@@ -74,7 +74,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Slate is a dark rock that splits into flat sheets. It began as mud on an ancient sea floor. Much of the lower valley is made of it."
     },
     {
       "id": "SA-ROC-0002",
@@ -132,7 +133,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Dolostone is a pale, hard rock made mostly of the mineral dolomite. It forms the walls of the narrow lower gorge."
     },
     {
       "id": "SA-ROC-0003",
@@ -190,7 +192,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": "Possibly the same rock body that Casnedi & Nicora (1985) described as Karum Kush Dolomites; the correlation is not explicitly made in the sources seen."
+      "notes": "Possibly the same rock body that Casnedi & Nicora (1985) described as Karum Kush Dolomites; the correlation is not explicitly made in the sources seen.",
+      "summary_plain": "Marble is limestone or dolostone changed by heat and pressure. Dolomitic marble is found at the lowest end of the Shimshal valley."
     },
     {
       "id": "SA-ROC-0004",
@@ -275,7 +278,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Limestone near Shimshal holds the shells of animals that lived in a warm sea about 290 million years ago. Today it lies high in the mountains."
     },
     {
       "id": "SA-ROC-0005",
@@ -347,7 +351,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Sandstone is rock made of sand grains pressed together. It forms layers between the slates and in old rock beds near the village."
     },
     {
       "id": "SA-ROC-0006",
@@ -416,7 +421,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Conglomerate is a rock full of rounded pebbles cemented together. The pebbles were once rolled by ancient rivers or sea currents."
     },
     {
       "id": "SA-ROC-0007",
@@ -485,7 +491,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Granodiorite is a speckled rock like granite that cooled slowly underground. It builds the great wall of peaks on the south side of the valley."
     },
     {
       "id": "SA-ROC-0008",
@@ -543,7 +550,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Granite is a speckled rock that formed from cooled magma. Large granite bodies are reported near the Shimshal Pass."
     },
     {
       "id": "SA-ROC-0009",
@@ -618,7 +626,8 @@
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],
-      "notes": ""
+      "notes": "",
+      "summary_plain": "Phyllite is a shiny, wavy rock, a little more changed than slate. It occurs in the lower valley and near the Shimshal Pass."
     },
     {
       "id": "SA-ROC-0010",
@@ -684,6 +693,389 @@
         "names.urdu",
         "attributes.colour",
         "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "",
+      "summary_plain": "Thin walls of once-molten rock, called dykes, cut through the slates and dolomites. Hot water later changed their minerals, so their first make-up is hard to tell."
+    },
+    {
+      "id": "SA-ROC-0011",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "clastic sedimentary",
+      "names": {
+        "scientific": "siltstone",
+        "authority": null,
+        "rank": null,
+        "english": "Siltstone",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Shimshal Slates and the Panjshah Formation at Lupghar.",
+      "summary_plain": "Siltstone is a rock made of very fine grains, finer than sand. In Shimshal it forms thin layers in the dark slates. These layers were laid down by underwater mudflows long ago.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "The Shimshal Slates consist of black shales slightly metamorphosed into slates, with siltstones and fine sandstones in thin repeated (turbidite) sequences.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 465"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-ROC-0011/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Bioturbated, locally fossiliferous quartz-rich siltstones prevail in Member 1 of the Panjshah Formation in the Lupghar area.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 133"
+            }
+          ],
+          "notes": "Scope Z2 (Lupghar).",
+          "id": "SA-ROC-0011/C2"
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Fine silt deposited by dilute turbidity currents on a deep sea floor, or on a shallow shelf.",
+        "associated_rocks": [
+          "slate",
+          "sandstone",
+          "shale"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.colour"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0012",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "sedimentary (mixed carbonate-clay)",
+      "names": {
+        "scientific": "marl",
+        "authority": null,
+        "rank": null,
+        "english": "Marl",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Karum Kush Dolomites section and the Lupghar Formation in the Shimshal valley.",
+      "summary_plain": "Marl is a soft rock made of clay mixed with lime. Green marl layers are found between the pale dolomites of the lower gorge. They formed in a shallow ancient sea.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "In the partial section of the Karum Kush Dolomites along the Shimshal River, nodular limestones and limestones with green marls occur between massive dolomites.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "Fig. 3, p. 467"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-ROC-0012/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Member 2 of the Lupghar Formation, a mixed unit of limestones separated by marls and shales, is about 130 m thick in the Shimshal valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 133"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-ROC-0012/C2"
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": "Green (in the Karum Kush section)",
+        "physical": null,
+        "formation_process": "Mixed lime mud and clay deposited in a shallow sea.",
+        "associated_rocks": [
+          "limestone",
+          "dolostone",
+          "shale"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0013",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "sedimentary/tectonic breccia",
+      "names": {
+        "scientific": "dolomitic breccia",
+        "authority": null,
+        "rank": null,
+        "english": "Dolomitic breccia",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Karum Kush Dolomites (Casnedi & Nicora 1985).",
+      "summary_plain": "Breccia is a rock made of sharp, broken pieces stuck together. In the lower Shimshal gorge, pieces of dolomite form such a breccia. Scientists photographed it next to a dark dyke.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "A dolomitic breccia occurs in the Karum Kush Dolomites along the Shimshal River, photographed beside a vertical dyke (point 3 of the authors' sketch map).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "Fig. 3b, p. 467"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-ROC-0013/C1"
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Broken angular fragments of dolomite cemented together; the source does not state whether the breccia is sedimentary or tectonic.",
+        "associated_rocks": [
+          "dolostone",
+          "dyke rock"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.colour"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0014",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "biogenic sedimentary carbonate",
+      "names": {
+        "scientific": "stromatolitic dolomite",
+        "authority": null,
+        "rank": null,
+        "english": "Stromatolitic dolomite (stromatolites)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Karum Kush Dolomites section (Casnedi & Nicora 1985).",
+      "summary_plain": "Stromatolites are rock layers built up by tiny microbes in warm, shallow water. They are among the oldest kinds of fossil life on Earth. Some are found in the dolomite cliffs of the lower Shimshal gorge.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Stromatolites ('stromatoliths') are marked within massive dolomites in the partial section of the Karum Kush Dolomites along the Shimshal River.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "Fig. 3, p. 467"
+            }
+          ],
+          "notes": "Scope Z2.",
+          "id": "SA-ROC-0014/C1"
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Layered mats built by microbes in shallow, warm water, later turned to dolomite.",
+        "associated_rocks": [
+          "dolostone",
+          "limestone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.colour"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0015",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "metamorphic / quartz-rich clastic",
+      "names": {
+        "scientific": "quartzite",
+        "authority": null,
+        "rank": null,
+        "english": "Quartzite",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded in the Pasu Slates and lower-valley slates.",
+      "summary_plain": "Quartzite is a very hard rock made almost entirely of quartz. In Shimshal it forms thin bands inside the slates near the mouth of the valley. Some bands have been stretched into sausage-like pieces.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "The Pasu Slates, which reach the mouth of the Shimshal valley, are slates with intercalations of limestones and quartzites.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0001",
+              "locator": "p. 468"
+            }
+          ],
+          "notes": "Scope Z2 (mouth of the valley).",
+          "id": "SA-ROC-0015/C1"
+        },
+        {
+          "field": "occurrence",
+          "statement": "Quartzitic layers in the lower Shimshal valley slates show boudinage (stretched into sausage-like pieces).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0002",
+              "locator": "p. 129"
+            }
+          ],
+          "notes": "Scope Z2. Also cited for SA-MIN-0014.",
+          "id": "SA-ROC-0015/C2"
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Quartz-rich sandstone hardened by recrystallisation.",
+        "associated_rocks": [
+          "slate",
+          "limestone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.colour"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROC-0016",
+      "domain": "mineral",
+      "category": "rock",
+      "subcategory": "metamorphic (clasts)",
+      "names": {
+        "scientific": "gneiss",
+        "authority": null,
+        "rank": null,
+        "english": "Gneiss (as pebbles)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "evidence_level": 1,
+      "occurrence_summary": "Recorded only as pebbles in Gircha Formation conglomerates (Gaetani et al. 1995).",
+      "summary_plain": "Gneiss is a striped rock formed deep in the Earth under great heat and pressure. In Shimshal it is found only as rounded pebbles inside an old conglomerate. Rivers carried these pebbles from older mountains long ago.",
+      "claims": [
+        {
+          "field": "occurrence",
+          "statement": "Conglomerate beds in the Gircha Formation include granitoid and gneissic pebbles further to the south in Shimshal.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-MIN-0003",
+              "locator": "p. 113"
+            }
+          ],
+          "notes": "Scope Z2. Gneiss is known here only as pebbles, not as bedrock.",
+          "id": "SA-ROC-0016/C1"
+        }
+      ],
+      "attributes": {
+        "type": "rock",
+        "colour": null,
+        "physical": null,
+        "formation_process": "Banded high-grade metamorphic rock, eroded from an older basement and redeposited as pebbles.",
+        "associated_rocks": [
+          "conglomerate",
+          "sandstone"
+        ],
+        "regional_distribution": null,
+        "general_sources": []
+      },
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "names.wakhi",
+        "names.urdu",
+        "attributes.physical",
+        "attributes.colour"
       ],
       "needs_local_confirmation": [],
       "merged_ids": [],

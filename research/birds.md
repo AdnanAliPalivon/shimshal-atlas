@@ -82,3 +82,84 @@ Bearded Vulture, Himalayan Vulture, Griffon Vulture and Golden Eagle are set to 
 - Sources: Animal Diversity Web species accounts for 24 species (S-FAU-1000 to S-FAU-1035 range, see `fauna-sources.json`; ADW accounts are species-wide and often based on European/North American populations). Wikipedia (last resort; S-FAU-0021, with article URL + revision ID in `attributes.wikipedia_article`, fetched by revision via the MediaWiki API with 3 s spacing and back-off on 429) for the rest.
 - Not accessible: BirdLife DataZone factsheets (Vercel bot checkpoint, not bypassed), eBird species pages (bot check), IUCN Red List pages (JS/API key). HBW/Birds of the World is paywalled.
 - Gaps: *Myophonus caeruleus* left empty (Wikipedia article covers only the split Chinese whistling thrush). Thin stub-based entries: *Leucosticte brandti*, *Phylloscopus sindianus*, *Trochalopteron lineatum*, *Himantopus himantopus*, *Melanocorypha maxima*, *Montifringilla adamsi*. Two ADW figures judged erroneous were not used (cuckoo weight in text, grey heron weight). All text should be checked against a regional field guide (e.g. Grimmett et al.).
+
+## Wave 2 (2026-12-14)
+
+### Queries
+- **GBIF, revised box** (36.00–36.95 N, 74.85–76.05 E, class Aves): 2,577 records, 208 species (S-FAU-2003). **No new record falls inside Z1–Z5.** The additions compared with wave 1 were not usable for Shimshal:
+  - 36.0358 N 75.0092 E "Northern Areas" (2022-10-29; GBIF 4056798942, 4056847914, 4459371961, 4885379578) is a generic point.
+  - MCZ specimens of 1873–1880 at 36.0 N 75.0 E carry "[no specific locality data]".
+  - Osprey GPS fixes 3765650646 and 3765651623 (36.12 N 75.86 E; 36.03 N 75.81 E) are on the Braldu/Shaksgam side, outside the grazing land. 3765859358 (36.747 N 75.949 E) is a migration fix and was not used.
+- **Uncited eBird checklist at location L1301596** (36.5626 N 75.0092 E, 2000-05-30; lower Ghujerab–Khunjerab confluence area, Z6). It holds 8 species that are new to the catalogue, plus 11 species already listed. It was used for Level 4 claims only.
+- **Khunjerab valley and pass** (lat ≥ 36.75, Z6): records of a further 18 species. **Passu–Sost** (Z6) records were used as supporting context.
+- **iNaturalist** re-query (same box): 74 observations, nothing new. Gyps himalayensis 147896575 (32 km uncertainty) and Carduelis caniceps 241625837 (15.6 km) stay excluded.
+- **Literature:**
+  - OpenAlex "Shimshal" (410 works): no new bird paper.
+  - Web searches (surveys, camera traps, Pamir Times, Dawn): nothing new.
+  - Snow Leopard Foundation "Flagship species of Pamir" PDF: mammals only.
+  - Two new usable sources:
+    - **S-FAU-2000**, Ahmed et al. 2025 (PJZ 57(6)): KNP point counts 2021–23, Table II, 51 species. There are no localities inside the park, so this is context only, at most Level 4.
+    - **S-FAU-2001**, Baker, *Fauna of British India, Birds*, 2nd ed., vols I–VI (archive.org OCR). Full-text search found no mention of Shimshal or Khunjerab. Used for regional elevations, nests and habits. Figures in feet were converted to metres and flagged as "1920s account".
+  - **S-FAU-2002** (naturgucker via GBIF): White-winged Snowfinch at "Khunjerab Pass", 1992.
+
+### New species (26, all Level 4; SA-BRD-0085–0110)
+- **Recorded at L1301596 (lower Ghujerab, 2000):**
+  - Cinereous Vulture (NT; marked sensitive)
+  - Alpine Accentor
+  - Rufous-breasted Accentor
+  - Rosy Pipit
+  - Tree Pipit
+  - White-browed Tit-warbler
+  - Pied Wheatear
+  - White-capped Bunting
+- **Khunjerab valley or pass:**
+  - Altai Accentor
+  - Northern Wheatear
+  - Isabelline Wheatear
+  - Ruddy Shelduck
+  - White-winged Snowfinch
+  - Hill Pigeon
+  - Mongolian Finch
+  - Eversmann's Redstart
+  - Hume's Leaf Warbler
+  - Sulphur-bellied Warbler
+  - Red-breasted Flycatcher
+  - European Roller
+  - Booted Eagle (sensitive)
+  - Peregrine Falcon (sensitive)
+  - Eurasian Skylark
+  - Barn Swallow
+  - Eurasian Chaffinch
+  - Cinereous Tit
+- **Reason for inclusion:** each species has a Z6 record next to Shimshal's grazing land, and habitat or elevation matching Shimshal. Each entry states its reason in `attributes.inclusion_reason`. No new species reached Level 1–3.
+- **Not added:**
+  - Passu-only waterbirds and vagrants (e.g. Eurasian Collared Dove).
+  - KNP-only species from Ahmed et al. that look doubtful for the park, such as Gull-billed Tern, Black-crowned Night Heron and Spanish Sparrow.
+  - Radde's Accentor and Oriental Hawk Cuckoo (S-FAU-0002, Z6 localities, doubtful).
+
+### Enrichment
+- Empty attributes of the 84 existing entries were filled from Wikipedia (S-FAU-0021), ADW and Baker (S-FAU-2001). 139 fields were filled in 71 entries.
+- Missing counts before → after:
+
+| Attribute | Before | After |
+|---|---|---|
+| ecological_importance | 67 | 8 |
+| elevation_m | 59 | 33 |
+| behaviour | 29 | 7 |
+| migration | 18 | 10 |
+| breeding | 17 | 8 |
+| diet | 13 | 8 |
+| size | 23 | 17 |
+| habitat | 5 | 3 |
+| description | 1 | 0 |
+
+- Source names were removed from attribute text. Historical figures are now marked "(1920s account)", and sources stay in `general_sources`.
+- All 110 entries now have `summary_plain`. Summaries were checked against each record, and unsupported details were removed (e.g. "most common bird in 2010" became the count reported).
+- 21 synonyms were added: Baker-era names, each checked in the OCR text, and *Oriolus oriolus* from S-FAU-2000.
+
+### Gaps
+- Weight (41 existing entries) and seasonality in Shimshal (30) are still empty. Shimshal-specific phenology needs local observation.
+- Still unobtained: Ali & Khan 2007 (WWF-P), Roberts 1991–92 (Google Books quota and bot checks), and the eBird hotspot pages (location names unknown).
+- The Wikimedia Commons search for Shimshal bird photos was not completed because of rate limits.
+- Wikipedia's Myophonus caeruleus article now covers the split "Chinese whistling thrush". The Baker temminckii account was used instead.
+- Sulphur-bellied Warbler and Black-winged Snowfinch have only stub articles, so their attributes stay sparse.

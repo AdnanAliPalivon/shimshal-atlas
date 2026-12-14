@@ -98,6 +98,150 @@
       "relationship": "synonym",
       "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
       "notes": "Generic reassignment."
+    },
+    {
+      "name_in_source": "Parnassius delphius hunza",
+      "source": "S-FAU-3001",
+      "accepted_name": "Parnassius staudingeri",
+      "entry": "SA-INV-0005",
+      "relationship": "synonym",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "S-FAU-3001 treats staudingeri-group taxa as races of P. delphius (after Tshikolovets 1997); current treatment places 'hunza' under P. staudingeri. Complex unresolved."
+    },
+    {
+      "name_in_source": "Aricia astorica",
+      "source": "S-FAU-3001",
+      "accepted_name": "Eumedonia astorica",
+      "entry": "SA-INV-0027",
+      "relationship": "synonym",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Genus placement disputed; S-FAU-3001 states both Polyommatus and Aricia placements are erroneous."
+    },
+    {
+      "name_in_source": "Colias cocandica kunjerabi",
+      "source": "S-FAU-3001",
+      "accepted_name": "Colias cocandica",
+      "entry": "SA-INV-0013",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies described from Khunjerab (Verhulst 1999); entry at species level."
+    },
+    {
+      "name_in_source": "Colias eogene shandura",
+      "source": "S-FAU-3001",
+      "accepted_name": "Colias eogene",
+      "entry": "SA-INV-0014",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Boloria sipora hunzaica",
+      "source": "S-FAU-3001",
+      "accepted_name": "Boloria sipora",
+      "entry": "SA-INV-0019",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name (Tytler, 1940)."
+    },
+    {
+      "name_in_source": "Parnassius epaphus cachemiriensis",
+      "source": "S-FAU-3001",
+      "accepted_name": "Parnassius epaphus",
+      "entry": "SA-INV-0006",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Parnassius simo saserensis",
+      "source": "S-FAU-3001",
+      "accepted_name": "Parnassius simo",
+      "entry": "SA-INV-0007",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Parnassius actius catilina",
+      "source": "S-FAU-3001",
+      "accepted_name": "Parnassius actius",
+      "entry": "SA-INV-0008",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Pontia callidice kalora",
+      "source": "S-FAU-3001",
+      "accepted_name": "Pontia callidice",
+      "entry": "SA-INV-0009",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Melitaea didyma nadezhdae",
+      "source": "S-FAU-3001",
+      "accepted_name": "Melitaea didyma",
+      "entry": "SA-INV-0017",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Papilio machaon ladakensis",
+      "source": "S-FAU-3001",
+      "accepted_name": "Papilio machaon",
+      "entry": "SA-INV-0004",
+      "relationship": "lumped",
+      "authority": "As used in S-FAU-3001 and current usage (GBIF Backbone / iNaturalist), as stated in entry",
+      "notes": "Subspecies-level name."
+    },
+    {
+      "name_in_source": "Ochotona macrotis",
+      "source": "S-FAU-0004",
+      "accepted_name": "Ochotona roylei",
+      "entry": "SA-MAM-0011",
+      "relationship": "misidentification",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "The 1995 community report names the Shimshal pika O. macrotis; the 2010 survey (S-FAU-0500) recorded O. roylei. Which is correct is unresolved; kept as possible misidentification."
+    },
+    {
+      "name_in_source": "Mustela erminea/Mustela altaica",
+      "source": "S-FAU-0004",
+      "accepted_name": "Mustela erminea",
+      "entry": "SA-MAM-0023",
+      "relationship": "misidentification",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Source gives two species for one animal; description (white winter coat, black tail tip) fits M. erminea. Possibly SA-MAM-0019 instead."
+    },
+    {
+      "name_in_source": "Equus hemionus kyiang",
+      "source": "S-FAU-0004",
+      "accepted_name": "Equus kiang",
+      "entry": "SA-MAM-0006",
+      "relationship": "split",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Kiang formerly treated as a subspecies of E. hemionus; spelling as in source."
+    },
+    {
+      "name_in_source": "Cuon alipnus",
+      "source": "S-FAU-0004",
+      "accepted_name": "Cuon alpinus",
+      "entry": "SA-MAM-0022",
+      "relationship": "misspelling",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Spelling in source."
+    },
+    {
+      "name_in_source": "Canis lupus pallipes",
+      "source": "S-FAU-0004",
+      "accepted_name": "Canis lupus",
+      "entry": "SA-MAM-0002",
+      "relationship": "lumped",
+      "authority": "MDD (mammals) / Reptile Database (reptiles) / Amphibian Species of the World (amphibians), as stated in entry",
+      "notes": "Subspecies-level name."
     }
   ]
 }

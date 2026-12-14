@@ -206,6 +206,186 @@
       "relationship": "synonym",
       "authority": "IOC World Bird List v15.2",
       "notes": "Subspecies name on iNaturalist record 239940216; IOC keeps pallidirostris within L. excubitor (note in IOC suggests a possible split)."
+    },
+    {
+      "name_in_source": "Casarca ferruginea",
+      "source": "S-FAU-2001",
+      "accepted_name": "Tadorna ferruginea",
+      "entry": "SA-BRD-0096",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus used for the Ruddy Shelduck (vol. VI)."
+    },
+    {
+      "name_in_source": "Erythrospiza mongolica",
+      "source": "S-FAU-2001",
+      "accepted_name": "Bucanetes mongolicus",
+      "entry": "SA-BRD-0099",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older name (\"Mongolian Desert-Finch\", vol. III)."
+    },
+    {
+      "name_in_source": "Laiscopus himalayanus",
+      "source": "S-FAU-2001",
+      "accepted_name": "Prunella himalayana",
+      "entry": "SA-BRD-0087",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (\"Altai Hedge-Sparrow\", vol. II)."
+    },
+    {
+      "name_in_source": "Laiscopus collaris",
+      "source": "S-FAU-2001",
+      "accepted_name": "Prunella collaris",
+      "entry": "SA-BRD-0086",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (Alpine accentor, vol. II)."
+    },
+    {
+      "name_in_source": "Siphia parva",
+      "source": "S-FAU-2001",
+      "accepted_name": "Ficedula parva",
+      "entry": "SA-BRD-0103",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. II)."
+    },
+    {
+      "name_in_source": "Hieraetus pennatus",
+      "source": "S-FAU-2001",
+      "accepted_name": "Hieraaetus pennatus",
+      "entry": "SA-BRD-0105",
+      "relationship": "misspelling",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Spelling of the genus used in vol. V."
+    },
+    {
+      "name_in_source": "Parus major",
+      "source": "S-FAU-2001",
+      "accepted_name": "Parus cinereus",
+      "entry": "SA-BRD-0110",
+      "relationship": "lumped",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Baker treated the Asian grey tits as races of Parus major; IOC v15.2 separates Parus cinereus."
+    },
+    {
+      "name_in_source": "Myiophoneus temminckii",
+      "source": "S-FAU-2001",
+      "accepted_name": "Myophonus caeruleus",
+      "entry": "SA-BRD-0003",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older name for the Himalayan whistling thrush (vol. II); IOC v15.2 includes it in Myophonus caeruleus (race temminckii)."
+    },
+    {
+      "name_in_source": "Otocoris alpestris",
+      "source": "S-FAU-2001",
+      "accepted_name": "Eremophila alpestris",
+      "entry": "SA-BRD-0022",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. III)."
+    },
+    {
+      "name_in_source": "Glottis nebularia",
+      "source": "S-FAU-2001",
+      "accepted_name": "Tringa nebularia",
+      "entry": "SA-BRD-0077",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. VI)."
+    },
+    {
+      "name_in_source": "Nettion crecca",
+      "source": "S-FAU-2001",
+      "accepted_name": "Anas crecca",
+      "entry": "SA-BRD-0059",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. VI)."
+    },
+    {
+      "name_in_source": "Dafila acuta",
+      "source": "S-FAU-2001",
+      "accepted_name": "Anas acuta",
+      "entry": "SA-BRD-0060",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. VI)."
+    },
+    {
+      "name_in_source": "Micropus apus",
+      "source": "S-FAU-2001",
+      "accepted_name": "Apus apus",
+      "entry": "SA-BRD-0064",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. IV)."
+    },
+    {
+      "name_in_source": "Acanthis flavirostris",
+      "source": "S-FAU-2001",
+      "accepted_name": "Linaria flavirostris",
+      "entry": "SA-BRD-0071",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. III)."
+    },
+    {
+      "name_in_source": "Molpastes leucogenys",
+      "source": "S-FAU-2001",
+      "accepted_name": "Pycnonotus leucogenys",
+      "entry": "SA-BRD-0029",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. I)."
+    },
+    {
+      "name_in_source": "Cerchneis tinnunculus",
+      "source": "S-FAU-2001",
+      "accepted_name": "Falco tinnunculus",
+      "entry": "SA-BRD-0033",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. V)."
+    },
+    {
+      "name_in_source": "Hippolais caligata",
+      "source": "S-FAU-2001",
+      "accepted_name": "Iduna caligata",
+      "entry": "SA-BRD-0052",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older genus (vol. II)."
+    },
+    {
+      "name_in_source": "Saxicola torquata",
+      "source": "S-FAU-2001",
+      "accepted_name": "Saxicola maurus",
+      "entry": "SA-BRD-0050",
+      "relationship": "lumped",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Baker treated Asian stonechats as races of Saxicola torquata; IOC v15.2 separates Saxicola maurus."
+    },
+    {
+      "name_in_source": "Delichon urbica",
+      "source": "S-FAU-2001",
+      "accepted_name": "Delichon urbicum",
+      "entry": "SA-BRD-0049",
+      "relationship": "synonym",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Older spelling (vol. III)."
+    },
+    {
+      "name_in_source": "Oriolus oriolus",
+      "source": "S-FAU-2000",
+      "accepted_name": "Oriolus kundoo",
+      "entry": "SA-BRD-0017",
+      "relationship": "lumped",
+      "authority": "IOC World Bird List v15.2",
+      "notes": "Ahmed et al. (2025) list \"Eurasian golden oriole, Oriolus oriolus\" for Khunjerab NP; South and Central Asian birds are Oriolus kundoo in IOC v15.2."
     }
   ]
 }

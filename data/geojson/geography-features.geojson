@@ -317,6 +317,182 @@
         "precision": "n/a",
         "note": "Generous query rectangle 36.00-36.95 N, 74.85-76.05 E (see docs/SCOPE.md). Not an administrative, tenure or ecological boundary; records inside must still be assigned zones Z1-Z7."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.786,
+          36.3828
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0006",
+        "name": "Chikor (Chikar)",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z4",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0006/C5",
+        "source": "S-GEO-0007 (OSM node 6064674317)",
+        "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.5126,
+          36.469
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0024",
+        "name": "Parieniben and Parienisar (Peryen)",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0024/C4",
+        "source": "S-GEO-0007 (OSM node 6598939686 'Purien e ben')",
+        "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4296,
+          36.45
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0029",
+        "name": "Past Furzeen",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0029/C3",
+        "source": "S-GEO-0007 (OSM node 6598939386)",
+        "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3885,
+          36.4265
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0031",
+        "name": "Garesar (Gare Sar)",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0031/C3",
+        "source": "S-GEO-0007 (OSM node 6598939485)",
+        "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.576,
+          36.1092
+        ]
+      },
+      "properties": {
+        "id": "SA-PSS-0009",
+        "name": "Khurdopin Pass",
+        "category": "pass",
+        "precision": "approximate",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_claim": "SA-PSS-0009/C3",
+        "source": "S-GEO-0007 (OSM node 8977463185)",
+        "licence": "ODbL 1.0 (© OpenStreetMap contributors)",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6653,
+          36.524
+        ]
+      },
+      "properties": {
+        "id": "SA-GLA-0012",
+        "name": "Shuijerab Glacier (terminus)",
+        "category": "glacier",
+        "precision": "approximate",
+        "scope_zone": "Z5",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-GLA-0012/C2",
+        "source": "S-GEO-0500 (RGI 7.0 RGI2000-v7.0-G-14-22339, terminus point)",
+        "licence": "CC BY 4.0 (RGI Consortium / GLIMS)",
+        "note": "Point position only; not a boundary. Reference point at glacier terminus; outline not published. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.58147,
+          36.60809
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0023",
+        "name": "Yad Sar",
+        "category": "peak",
+        "precision": "approximate",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_claim": "SA-PEA-0023/C1",
+        "source": "S-GEO-0603 (coordinates printed in AAJ 2018 report)",
+        "licence": "Coordinates are factual data from the cited report",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.64537,
+          36.54698
+        ]
+      },
+      "properties": {
+        "id": "SA-PEA-0024",
+        "name": "Halshamas Sar (Peak 5,855 m)",
+        "category": "peak",
+        "precision": "approximate",
+        "scope_zone": "Z5",
+        "evidence_level": 2,
+        "coordinate_claim": "SA-PEA-0024/C1",
+        "source": "S-GEO-0603 (coordinates printed in AAJ 2018 report)",
+        "licence": "Coordinates are factual data from the cited report",
+        "note": "Point position only; not a boundary. Added in research wave 2."
+      }
     }
   ]
 }
