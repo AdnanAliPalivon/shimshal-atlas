@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "S-GEN-0001",
+      "type": "dataset",
+      "authors": "IUCN",
+      "year": 2025,
+      "title": "The IUCN Red List of Threatened Species (global categories, as published in the GBIF IUCN checklist)",
+      "container": "GBIF species API, /v1/species/{key}/iucnRedListCategory",
+      "url": "https://api.gbif.org/v1/species/",
+      "doi": null,
+      "access": "database_query",
+      "accessed": "2026-12-14",
+      "shimshal_specific": false,
+      "notes": "Global Red List category only; regional (Pakistan) assessments not included. Name matched via the GBIF backbone; check the category on iucnredlist.org before publication."
+    }
+  ],
+  "updated": "2026-12-14"
+}

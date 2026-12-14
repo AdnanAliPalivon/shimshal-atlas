@@ -93,7 +93,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0001"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -168,7 +170,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0002"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -233,7 +237,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0003"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -298,7 +304,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0004"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -390,7 +398,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0005"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -530,7 +540,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0006"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -668,7 +680,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0007"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -858,7 +872,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0008"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -919,7 +935,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0009"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -994,7 +1012,9 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0010"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",

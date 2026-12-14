@@ -219,7 +219,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0001"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -232,7 +234,6 @@
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
         "attributes.life_form"
       ],
       "needs_local_confirmation": [],
@@ -455,7 +456,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0002"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -468,7 +471,6 @@
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
         "attributes.life_form"
       ],
       "needs_local_confirmation": [],
@@ -532,7 +534,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0003"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -545,7 +549,6 @@
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
         "attributes.life_form"
       ],
       "needs_local_confirmation": [],
@@ -614,7 +617,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0004"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -627,7 +632,6 @@
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
         "attributes.life_form"
       ],
       "needs_local_confirmation": [],
@@ -691,7 +695,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0005"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -704,7 +710,6 @@
         "attributes.ecological_significance",
         "attributes.toxicity_safety",
         "conservation.iucn",
-        "media",
         "attributes.life_form"
       ],
       "needs_local_confirmation": [],

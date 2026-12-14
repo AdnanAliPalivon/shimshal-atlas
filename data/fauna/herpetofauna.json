@@ -108,13 +108,17 @@
         ]
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Paralaudakia himalayana (Steindachner, 1867)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0085"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.weight",
@@ -126,7 +130,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],
@@ -226,10 +229,12 @@
         ]
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Laudakia pakistanica (Baig, 1989)'."
       },
       "sensitive_location": false,
       "media": [],
@@ -245,7 +250,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],
@@ -324,13 +328,17 @@
         ]
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Laudakia tuberculata (Gray, 1827)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0086"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -347,7 +355,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],
@@ -433,13 +440,17 @@
         ]
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Paralaudakia badakhshana (Anderson & Leviton, 1969)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0087"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.weight",
@@ -456,7 +467,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],
@@ -550,10 +560,12 @@
         "general_sources": []
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Bufotes baturae (Stöck, Schmid, Steinlein & Grosse, 1999)'."
       },
       "sensitive_location": false,
       "media": [],
@@ -577,7 +589,6 @@
         "names.wakhi",
         "names.urdu",
         "attributes.general_sources",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],
@@ -654,13 +665,17 @@
         "general_sources": []
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "DD",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Altiphylax baturensis (Khan & Baig, 1992)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0088"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -681,7 +696,6 @@
         "names.wakhi",
         "names.urdu",
         "attributes.general_sources",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],

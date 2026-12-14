@@ -71,13 +71,17 @@
         ]
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Vanessa cardui (Linnaeus, 1758)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0089"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -94,7 +98,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national",
         "attributes.seasonality"

@@ -106,7 +106,9 @@
         "cites": "I"
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0090"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.elevation_m",
@@ -213,7 +215,9 @@
         "cites": "I (populations of Bhutan, India, Nepal and Pakistan)"
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0091"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -324,7 +328,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0092"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -452,7 +458,9 @@
         "cites": null
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0093"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -630,7 +638,9 @@
         "cites": null
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0094"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -690,6 +700,19 @@
             }
           ],
           "notes": "Published community testimony from the early 1970s; no confirmed record found in any later survey. Khan et al. (S-FAU-0502 sec. 2.1) note that wild ass once occurred along the upper Yarkand and Oprang rivers on the Chinese side."
+        },
+        {
+          "id": "SA-MAM-0006/C2",
+          "field": "occurrence",
+          "statement": "The introduction of Khan et al. (2012) lists Tibetan Wild Ass (Equus kiang) among the wildlife of the Shimshal Pamir lakes area, citing the unpublished WWF-Pakistan baseline (Ali & Khan 2007); the paper also says Marco Polo sheep, ibex and blue sheep have traditionally been hunted. The paper's own 2010 survey (Table 4, large mammals) did not record this species.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 2 (Introduction); Table 4, p. 6; hunting statement p. 8"
+            }
+          ],
+          "notes": "Added during integration 2026-12-14 after reading the full text. Background statement, not a survey record; the underlying WWF baseline (S-FAU-0510, cited only) could not be accessed. Conflicts with the absence of the species in the paper's own survey table — preserved, not resolved. Graded L4 pending access to the baseline report or local records."
         }
       ],
       "attributes": {
@@ -720,7 +743,9 @@
         "cites": "II"
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0095"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -827,6 +852,19 @@
             }
           ],
           "notes": "Z6/Z7."
+        },
+        {
+          "id": "SA-MAM-0007/C5",
+          "field": "occurrence",
+          "statement": "The introduction of Khan et al. (2012) lists Marco Polo Sheep (Ovis ammon polii) among the wildlife of the Shimshal Pamir lakes area, citing the unpublished WWF-Pakistan baseline (Ali & Khan 2007); the paper also says Marco Polo sheep, ibex and blue sheep have traditionally been hunted. The paper's own 2010 survey (Table 4, large mammals) did not record this species.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 2 (Introduction); Table 4, p. 6; hunting statement p. 8"
+            }
+          ],
+          "notes": "Added during integration 2026-12-14 after reading the full text. Background statement, not a survey record; the underlying WWF baseline (S-FAU-0510, cited only) could not be accessed. Conflicts with the absence of the species in the paper's own survey table — preserved, not resolved. Graded L4 pending access to the baseline report or local records."
         }
       ],
       "attributes": {
@@ -857,7 +895,9 @@
         "cites": "II"
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0096"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -872,7 +912,9 @@
         "names.wakhi",
         "names.urdu"
       ],
-      "needs_local_confirmation": [],
+      "needs_local_confirmation": [
+        "Do Marco Polo sheep still visit the Shimshal Pamir (e.g. Sherlik / border pastures)? Published surveys found none in the Shimshal zone; the 2012 paper's introduction lists the species for the area."
+      ],
       "merged_ids": [],
       "notes": "Khunjerab NP was created partly to protect this sheep (S-FAU-0500 p.2). Any Shimshal Pamir report should be verified."
     },
@@ -940,6 +982,19 @@
             }
           ],
           "notes": "Z6 general statement."
+        },
+        {
+          "id": "SA-MAM-0008/C3",
+          "field": "occurrence",
+          "statement": "The introduction of Khan et al. (2012) lists Brown Bear (Ursus arctos) among the wildlife of the Shimshal Pamir lakes area, citing the unpublished WWF-Pakistan baseline (Ali & Khan 2007); the paper also says Marco Polo sheep, ibex and blue sheep have traditionally been hunted. The paper's own 2010 survey (Table 4, large mammals) did not record this species.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-FAU-0500",
+              "locator": "p. 2 (Introduction); Table 4, p. 6; hunting statement p. 8"
+            }
+          ],
+          "notes": "Added during integration 2026-12-14 after reading the full text. Background statement, not a survey record; the underlying WWF baseline (S-FAU-0510, cited only) could not be accessed. Conflicts with the absence of the species in the paper's own survey table — preserved, not resolved. Graded L4 pending access to the baseline report or local records."
         }
       ],
       "attributes": {
@@ -970,7 +1025,9 @@
         "cites": "I (U. a. isabellinus)"
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0097"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1063,7 +1120,9 @@
         "cites": "II"
       },
       "sensitive_location": true,
-      "media": [],
+      "media": [
+        "M-fauna-0098"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1174,7 +1233,9 @@
         "cites": "III (per S-FAU-0500 p.6)"
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0099"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1580,7 +1641,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0100"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1667,10 +1730,12 @@
         ]
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "NT",
         "iucn_assessed": null,
         "national": "Source cites it as Near Threatened (IUCN 2012) - S-FAU-0500 p.6",
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Alticola roylei (Gray, 1842)'."
       },
       "sensitive_location": false,
       "media": [],
@@ -1693,7 +1758,6 @@
         "attributes.tracks",
         "names.wakhi",
         "names.urdu",
-        "conservation.iucn",
         "conservation.cites"
       ],
       "needs_local_confirmation": [
@@ -1894,7 +1958,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0101"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -2083,7 +2149,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0102"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -2169,13 +2237,17 @@
         "general_sources": []
       },
       "conservation": {
-        "iucn": null,
+        "iucn": "LC",
         "iucn_assessed": null,
         "national": null,
-        "cites": null
+        "cites": null,
+        "iucn_source": "S-GEN-0001",
+        "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Apodemus pallipes (Barrett-Hamilton, 1900)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0103"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -2196,7 +2268,6 @@
         "names.wakhi",
         "names.urdu",
         "attributes.general_sources",
-        "conservation.iucn",
         "conservation.cites",
         "conservation.national"
       ],
