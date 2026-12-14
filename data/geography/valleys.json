@@ -1,0 +1,246 @@
+{
+  "collection": "geography/valleys",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-VAL-0001",
+      "domain": "geography",
+      "category": "valley",
+      "subcategory": "main valley and territory",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Valley",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "The Shimshal valley and Shimshal territory are documented by several scholarly sources; territory area c. 2,700 km2 (Butz 1996 via Kreutzmann; Knudsen 1999).",
+      "claims": [
+        {
+          "id": "SA-VAL-0001/C1",
+          "field": "occurrence",
+          "statement": "Empirical evidence on pastoralism was repeatedly collected in the Shimshal Valley between 1985 and 2023; compact village oases contrast with extensive pastures in side valleys (jerav).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 15-17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-VAL-0001/C2",
+          "field": "territory_extent",
+          "statement": "The Shimshal administrative district covers about 2,700 km2, a quarter of the former principality of Hunza, larger than Khunjerab National Park (about 2,300 km2) (Kreutzmann 2025 citing Butz 1996).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            },
+            {
+              "source": "S-GEO-0011",
+              "locator": "cited by Kreutzmann 2025, p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-VAL-0001/C3",
+          "field": "territory_extent",
+          "statement": "Shimshal's pasturelands spread over more than 2,700 km2, extending from the KNP's western boundary eastward towards the Chinese border; c. 120 households have sole ownership of these pastures (3,000-5,000 m).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0004",
+              "locator": "p. 12 and Fig. 1 (figure not seen)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-VAL-0001/C4",
+          "field": "territory_extent",
+          "statement": "Testimony: '...it is 2700 square kilometres - we used for livestock herding'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 35 (Johar Ali, id=595), Section 14"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-VAL-0001/C5",
+          "field": "territory_extent",
+          "statement": "Two-thirds of the KNP area is Shimshal territory, common pastures for livestock herding (Khan 2012, citing Knudsen 1999 and Ali 2008).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0005",
+              "locator": "Section 1.2, p. 12"
+            }
+          ],
+          "notes": "Conflicts in emphasis with Knudsen (pastures 'extending from the KNP's western boundary'); the KNP boundary relative to Shimshal pastures needs an authoritative map."
+        },
+        {
+          "id": "SA-VAL-0001/C6",
+          "field": "dispute",
+          "statement": "Shimshal Nature Trust was founded in response to the inclusion of Shimshal lands in Khunjerab National Park (est. 1975) and the Central Karakoram National Park (1993); Shimshal was the only community not to sign the KNP agreement; SNT agreed in 2001 to share the burden of nature protection with park management.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 26"
+            },
+            {
+              "source": "S-GEO-0004",
+              "locator": "p. 10"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "valley",
+        "alt_names": [
+          {
+            "name": "Shingshal valley",
+            "source": "S-GEO-0003",
+            "locator": "index p. 243"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Valley of the Shimshal River from its confluence with the Hunza River near Passu (≈36.49 N, 74.89 E) east to the Virjerab/Khurdopin glaciers (≈36.34 N, 75.53 E), with side valleys (Lupghar, Malangutti, Momhil, Yazghil, Zardgarben, Pamir-i-Tang). Shimshal territory (pastures) extends beyond the valley to the Shimshal Pamir, Ghujerab and towards the Chinese border.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-RIV-0001",
+          "SA-SET-0001"
+        ],
+        "measurements": [],
+        "drainage": "Hunza -> Indus",
+        "history": [
+          "SA-VAL-0001/C6"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "The OSM 'Khunjerab National Park' multipolygon (relation 17100149, ~4,460 km2 computed) excludes the Ghujerab and the Khunjerab Pass and includes the Shimshal Pamir; it is internally inconsistent with published descriptions and was NOT used to define zones."
+    },
+    {
+      "id": "SA-VAL-0002",
+      "domain": "geography",
+      "category": "valley",
+      "subcategory": "side valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ishpardin (Shipodin)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Side valley on the Boesam route, attested by Schomberg (1936) and testimony.",
+      "claims": [
+        {
+          "id": "SA-VAL-0002/C1",
+          "field": "occurrence",
+          "statement": "Descending from the Boesam Pass towards Shingshal territory, Schomberg (1934) camped at Ishpardin, 'the Place of Rhubarb', 'which the map calls Shipodin', a wide sheltered valley full of rhubarb; a pass of the same name leads into the South Mai Dur valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 137-138; Appendix p. 232 ('Ishpardin. Rhubarb.')"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-VAL-0002/C2",
+          "field": "history",
+          "statement": "A house at Shpodin was built as a nomus project.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 5 (Shafa, id=597), Section 10"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "valley",
+        "alt_names": [
+          {
+            "name": "Ishpardin",
+            "source": "S-GEO-0003",
+            "locator": "p. 138"
+          },
+          {
+            "name": "Shipodin",
+            "source": "S-GEO-0003",
+            "locator": "p. 138 (survey-map spelling)"
+          },
+          {
+            "name": "Shpodin",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 5 (Shafa, id=597), Section 10"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Side valley on the Shimshal side of the Boesam Pass (north of the main valley).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-VAL-0002/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.seasonal_use",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling 'Shpodeen' (from the brief) not found as such; sources print Ishpardin / Shipodin / Shpodin",
+        "Pasture use of Ishpardin"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,636 @@
+{
+  "collection": "geography/rivers",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-RIV-0001",
+      "domain": "geography",
+      "category": "river",
+      "subcategory": "river",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal River",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Main river of Z2; documented by scholarly and historical sources, with a record of glacier-dam outburst floods.",
+      "claims": [
+        {
+          "id": "SA-RIV-0001/C1",
+          "field": "occurrence",
+          "statement": "The Shingshal river flows into the left (east) side of the Hunza river through a narrow gorge opposite Pasu (1934).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 24-25"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0001/C2",
+          "field": "occurrence",
+          "statement": "The Khurdopin Glacier, located in the Shimshal Valley, periodically blocks the river (called the 'Vijerab River' by the authors) forming an ice-dammed lake (Steiner et al. 2018).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0006",
+              "locator": "pp. 95-97"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0001/C3",
+          "field": "occurrence",
+          "statement": "OSM maps the Shimshāl River (relation 15426183; ways 347985649, 682021793, 7917421, 75641541, 682021794, 75641507) from about 36.337 N, 75.535 E to its confluence with the Hunza River at about 36.492 N, 74.895 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "relation 15426183; way 75641507 (downstream end)"
+            }
+          ],
+          "notes": "Mapped length of these ways ≈ 78 km (computed by the atlas from OSM geometry; approximate, not a surveyed figure)."
+        },
+        {
+          "id": "SA-RIV-0001/C4",
+          "field": "glof_history",
+          "statement": "Floods possibly caused by drainage of the Khurdopin ice-dammed lake are reported after surges in 1901 or 1904, 1923, 1944 and 1960; surges were observed in 1979, 1999 and 2017. In 2017 the lake drained from about 21 July to 5 August; the river washed away the road at multiple locations, destroyed at least one main bridge and eroded farmland, making the valley inaccessible for a week. Most reported drainages were not catastrophic.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0006",
+              "locator": "pp. 96-97, citing Hewitt and Liu 2010 and Iturrizaga 2005"
+            },
+            {
+              "source": "S-GEO-0015",
+              "locator": "cited by Steiner et al. 2018, p. 96"
+            },
+            {
+              "source": "S-GEO-0014",
+              "locator": "cited by Steiner et al. 2018, p. 96"
+            }
+          ],
+          "notes": "Historic flood years are from Hewitt and Liu (2010), seen only as cited by Steiner et al."
+        },
+        {
+          "id": "SA-RIV-0001/C5",
+          "field": "glof_history",
+          "statement": "Sudden drainage of the Khurdopin lake has destroyed downstream villages before, leading to an early warning system with bonfires along the slopes of the entire Shimshal Valley (Steiner et al. 2018 citing Iturrizaga 2005).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0006",
+              "locator": "p. 96"
+            },
+            {
+              "source": "S-GEO-0014",
+              "locator": "cited by Steiner et al. 2018, p. 96"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0001/C6",
+          "field": "glof_history",
+          "statement": "Testimony: the narrator witnessed the 'Shimshal [glacial] lake' burst about three times, once washing away half the village (orchards, houses, fields); warnings were relayed by fire or smoke between lookouts (Yazghel Sar Gharsar, Baland Sam, Waeen Sar, 'Nazuk Saman Loopghar', the top of Abdegar) down to Hunza. Another narrator recalls a flood that destroyed forest and fields at Shimshal and also land at Gulmit and Passu.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 13 (Chughbai, id=571), Section 12"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 3 (Asmat, id=589), Section 15"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 34 (Raza, id=594), Section 11"
+            }
+          ],
+          "notes": "Dates of these floods are not given."
+        },
+        {
+          "id": "SA-RIV-0001/C7",
+          "field": "glof_history",
+          "statement": "Schomberg (1934): 'the famous Shingshal flood' completed the destruction of Pasu village, leaving a wide stony river bed.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 24"
+            }
+          ],
+          "notes": "Date of that flood not given in the passage read."
+        }
+      ],
+      "attributes": {
+        "feature_type": "river",
+        "alt_names": [
+          {
+            "name": "Shingshal river",
+            "source": "S-GEO-0003",
+            "locator": "p. 24"
+          },
+          {
+            "name": "Shimshāl River",
+            "source": "S-GEO-0007",
+            "locator": "relation 15426183"
+          },
+          {
+            "name": "Vijerab River (reach blocked by Khurdopin)",
+            "source": "S-GEO-0006",
+            "locator": "pp. 96-97",
+            "note": "Name used by Steiner et al. for the reach dammed by Khurdopin; OSM labels that reach Shimshal River"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.492,
+          "lon": 74.8949,
+          "precision": "approximate",
+          "claim": "SA-RIV-0001/C3"
+        },
+        "elevation_m": null,
+        "location_description": "Main river of the Shimshal valley, from the Virjerab/Khurdopin glacier area past Shimshal village to the Hunza River near Passu. Coordinates given are the mapped confluence (mouth).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0001",
+          "SA-LAK-0002",
+          "SA-RIV-0002",
+          "SA-RIV-0005"
+        ],
+        "measurements": [],
+        "drainage": "Hunza River -> Gilgit River -> Indus.",
+        "history": [
+          "SA-RIV-0001/C4",
+          "SA-RIV-0001/C5",
+          "SA-RIV-0001/C6",
+          "SA-RIV-0001/C7"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "flow_direction": "East to west"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Local Wakhi name(s) of the river and of its upper reach ('Vijerab'/'Virjerab')"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-RIV-0002",
+      "domain": "geography",
+      "category": "river",
+      "subcategory": "tributary river / gorge",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Pamir-i-Tang",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Stream/gorge linking the village to the Pamir, documented by Schomberg (1936), Kreutzmann (2025) and OSM.",
+      "claims": [
+        {
+          "id": "SA-RIV-0002/C1",
+          "field": "occurrence",
+          "statement": "Schomberg describes the Pamir-i-tang gorge leading from the Shingshal valley towards the Shingshal Pass; it was impassable at high water in summer, crossed by a good bridge near Shuijerab, and its head lay about twelve miles from Shuijerab; Younghusband's 1887 cairn stands in it.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 49, 55-60 and plate facing p. 56"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0002/C2",
+          "field": "occurrence",
+          "statement": "OSM maps the 'Pamir-i-Tang' waterway (ways 1244219110, 645052370, 1244219109, 645052355) from about 36.515 N, 75.661 E to its junction with the Shimshal River near 36.426 N, 75.380 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "ways 1244219110, 645052370, 1244219109, 645052355"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0002/C3",
+          "field": "route",
+          "statement": "Since 1996 the approach to the Shimshal Pamir has followed the Pamir-e Tang, a route built by communal effort (nomos).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "river",
+        "alt_names": [
+          {
+            "name": "Pamir-i-tang",
+            "source": "S-GEO-0003",
+            "locator": "p. 49"
+          },
+          {
+            "name": "Pamir-i-Tang",
+            "source": "S-GEO-0007",
+            "locator": "way 645052355"
+          },
+          {
+            "name": "Pamir-e Tang",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4264,
+          "lon": 75.3802,
+          "precision": "approximate",
+          "claim": "SA-RIV-0002/C2"
+        },
+        "elevation_m": null,
+        "location_description": "Gorge and stream draining the Indus side of the Shimshal Pamir to the Shimshal River at Shimshal village; coordinates are the mapped junction.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0001",
+          "SA-SET-0002",
+          "SA-PSS-0001",
+          "SA-ROU-0004"
+        ],
+        "measurements": [],
+        "drainage": "Shimshal River -> Hunza -> Indus.",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "scope_zones_spanned": [
+          "Z2",
+          "Z3"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-RIV-0003",
+      "domain": "geography",
+      "category": "river",
+      "subcategory": "river (Tarim basin)",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Braldu River",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "River draining the north-eastern side of the Shimshal Pamir to the Shaksgam; part of Shimshal's historical grazing range.",
+      "claims": [
+        {
+          "id": "SA-RIV-0003/C1",
+          "field": "occurrence",
+          "statement": "Beyond the Shingshal Pass Schomberg (1934) descended past Shuwert and the plain of Zhit Badav to Chikar (grassy lawns, spring water, willow) at the mouth of the broad (North) Braldu valley, fording 'the insignificant stream that flowed from the Shingshal Pass'; the Braldu joins the Mustagh (Shaksgam) river.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 62-65, 145"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0003/C2",
+          "field": "seasonal_use",
+          "statement": "In the Braldu valley the grass patches by the river 'were all grazing grounds, and all held a rough hut and a sheep-fold'; people drove sheep between them as pasture was eaten down (1934).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 75"
+            }
+          ],
+          "notes": "Schomberg does not name the users in this sentence; his Shingshali companions are the context."
+        },
+        {
+          "id": "SA-RIV-0003/C3",
+          "field": "occurrence",
+          "statement": "OSM maps 'Shimshal Braldu River' (way 681738362) from about 36.386 N, 75.769 E, continuing as 'Braldu River' (ways 368789299, 202062120) to the Shaksgam River at about 36.451 N, 76.018 E; a locality 'Chikhor' is mapped at 36.3828 N, 75.786 E (node 6064674317).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "ways 681738362, 368789299, 202062120; node 6064674317"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0003/C4",
+          "field": "drainage",
+          "statement": "The Shaksgam receives the Shimshal Braldu and the Oprang; the stretch between them forms the China-Pakistan border; the Shaksgam area is said to be used as winter pastures by Shimshal yak herders.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0009",
+              "locator": "lead and Geography sections"
+            }
+          ],
+          "notes": "Tertiary, unreferenced in the extract seen."
+        }
+      ],
+      "attributes": {
+        "feature_type": "river",
+        "alt_names": [
+          {
+            "name": "Braldu (North Braldu)",
+            "source": "S-GEO-0003",
+            "locator": "pp. 63-64"
+          },
+          {
+            "name": "Shimshal Braldu River",
+            "source": "S-GEO-0007",
+            "locator": "way 681738362"
+          },
+          {
+            "name": "Shimshal Braldu River",
+            "source": "S-GEO-0009",
+            "locator": "lead"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4505,
+          "lon": 76.0182,
+          "precision": "approximate",
+          "claim": "SA-RIV-0003/C3"
+        },
+        "elevation_m": null,
+        "location_description": "Valley draining the Tarim side of the Shimshal Pass (via Shuwert, Chikar, Darband, Ferok-i-deor) to the Shaksgam; coordinates are the mapped confluence with the Shaksgam (Z6).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0003",
+          "SA-SET-0005",
+          "SA-PSS-0001"
+        ],
+        "measurements": [],
+        "drainage": "Shaksgam (Mustagh) -> Yarkand -> Tarim basin (endorheic).",
+        "history": [],
+        "seasonal_use": [
+          "SA-RIV-0003/C2"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "scope_zones_spanned": [
+          "Z3",
+          "Z4",
+          "Z6"
+        ],
+        "flow_direction": "Generally north-east/east"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Extent of present-day Shimshali grazing in the Braldu valley",
+        "Local name of the river"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-RIV-0004",
+      "domain": "geography",
+      "category": "river",
+      "subcategory": "river",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ghujerab River",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "River of the Ghujerab valley; upper valley used by Shimshal herders (Z4), lower course Z6.",
+      "claims": [
+        {
+          "id": "SA-RIV-0004/C1",
+          "field": "occurrence",
+          "statement": "The Ghujerab is the main tributary of the Khunjerab (Schomberg 1936); access to the Ghujerav Valley from where it meets the Khunjerab River near the Karakoram Highway is difficult (Kreutzmann 2025).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 118-119"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 27"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0004/C2",
+          "field": "occurrence",
+          "statement": "OSM maps the Ghujerāb River (ways 682024177, 28778967) from about 36.695 N, 75.496 E to its confluence with the Khunjerab River at about 36.791 N, 74.956 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "ways 682024177, 28778967"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "river",
+        "alt_names": [
+          {
+            "name": "Ghujerab",
+            "source": "S-GEO-0003",
+            "locator": "p. 118"
+          },
+          {
+            "name": "Ghujerāb River",
+            "source": "S-GEO-0007",
+            "locator": "way 28778967"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.7913,
+          "lon": 74.9563,
+          "precision": "approximate",
+          "claim": "SA-RIV-0004/C2"
+        },
+        "elevation_m": null,
+        "location_description": "River of the Ghujerab/Ghujerav valley (Shimshal grazing territory, Z4); lower course and confluence near the KKH are Z6. Coordinates are the mapped confluence.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PAS-0002"
+        ],
+        "measurements": [],
+        "drainage": "Khunjerab River -> Hunza -> Indus.",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": "data/geojson/geography-features.geojson",
+        "scope_zones_spanned": [
+          "Z4",
+          "Z6"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-RIV-0005",
+      "domain": "geography",
+      "category": "river",
+      "subcategory": "stream",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Lupghar stream",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Tributary stream of the lower Shimshal valley.",
+      "claims": [
+        {
+          "id": "SA-RIV-0005/C1",
+          "field": "occurrence",
+          "statement": "Schomberg camped by 'the black water from the Lupghar stream' after crossing the Shingshal river below the Karun Pir descent (1934).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 33"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-RIV-0005/C2",
+          "field": "occurrence",
+          "statement": "OSM 'Lupghar Yaz Stream' (way 61964477) from about 36.479 N, 75.021 E to the Shimshal River at about 36.534 N, 75.006 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "way 61964477"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "river",
+        "alt_names": [
+          {
+            "name": "Lupghar stream",
+            "source": "S-GEO-0003",
+            "locator": "p. 33"
+          },
+          {
+            "name": "Lupghar Yaz Stream",
+            "source": "S-GEO-0007",
+            "locator": "way 61964477"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.5342,
+          "lon": 75.0064,
+          "precision": "approximate",
+          "claim": "SA-RIV-0005/C2"
+        },
+        "elevation_m": null,
+        "location_description": "Tributary joining the lower Shimshal River from the Lupghar side valley; coordinates are the mapped confluence.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PAS-0003"
+        ],
+        "measurements": [],
+        "drainage": "Shimshal River.",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

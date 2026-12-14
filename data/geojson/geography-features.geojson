@@ -1,0 +1,322 @@
+{
+  "type": "FeatureCollection",
+  "name": "Shimshal Atlas geography features (points) and research bounding box",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3629,
+          36.4725
+        ]
+      },
+      "properties": {
+        "id": "SA-PAS-0004",
+        "name": "Zardgarben",
+        "category": "pasture",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-PAS-0004/C3",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1949,
+          36.494
+        ]
+      },
+      "properties": {
+        "id": "SA-PAS-0005",
+        "name": "Malangutti",
+        "category": "pasture",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-PAS-0005/C2",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3167,
+          36.4375
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0001",
+        "name": "Shimshal",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z1",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0001/C4",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6336,
+          36.4727
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0002",
+        "name": "Shuijerab",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z3",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0002/C3",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6962,
+          36.4225
+        ]
+      },
+      "properties": {
+        "id": "SA-SET-0003",
+        "name": "Shuwert",
+        "category": "settlement",
+        "precision": "approximate",
+        "scope_zone": "Z3",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-SET-0003/C3",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6877,
+          36.4342
+        ]
+      },
+      "properties": {
+        "id": "SA-PSS-0001",
+        "name": "Shimshal Pass",
+        "category": "pass",
+        "precision": "approximate",
+        "scope_zone": "Z3",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-PSS-0001/C3",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3413,
+          36.5449
+        ]
+      },
+      "properties": {
+        "id": "SA-PSS-0005",
+        "name": "Boesam Pass",
+        "category": "pass",
+        "precision": "approximate",
+        "scope_zone": "Z4",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-PSS-0005/C3",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8949,
+          36.492
+        ]
+      },
+      "properties": {
+        "id": "SA-RIV-0001",
+        "name": "Shimshal River",
+        "category": "river",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-RIV-0001/C3",
+        "note": "Point position only; not a boundary. Mouth/confluence of the river."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3802,
+          36.4264
+        ]
+      },
+      "properties": {
+        "id": "SA-RIV-0002",
+        "name": "Pamir-i-Tang",
+        "category": "river",
+        "precision": "approximate",
+        "scope_zone": "Z3",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-RIV-0002/C2",
+        "note": "Point position only; not a boundary. Mouth/confluence of the river."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0182,
+          36.4505
+        ]
+      },
+      "properties": {
+        "id": "SA-RIV-0003",
+        "name": "Shimshal Braldu River",
+        "category": "river",
+        "precision": "approximate",
+        "scope_zone": "Z4",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-RIV-0003/C3",
+        "note": "Point position only; not a boundary. Mouth/confluence of the river."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9563,
+          36.7913
+        ]
+      },
+      "properties": {
+        "id": "SA-RIV-0004",
+        "name": "Ghujerab River",
+        "category": "river",
+        "precision": "approximate",
+        "scope_zone": "Z4",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-RIV-0004/C2",
+        "note": "Point position only; not a boundary. Mouth/confluence of the river."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0064,
+          36.5342
+        ]
+      },
+      "properties": {
+        "id": "SA-RIV-0005",
+        "name": "Lupghar stream",
+        "category": "river",
+        "precision": "approximate",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-RIV-0005/C2",
+        "note": "Point position only; not a boundary. Mouth/confluence of the river."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.6858,
+          36.4395
+        ]
+      },
+      "properties": {
+        "id": "SA-LAK-0001",
+        "name": "Shimshal Pass lakes (Shimshal Pamir lakes)",
+        "category": "lake",
+        "precision": "approximate",
+        "scope_zone": "Z3",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-LAK-0001/C2",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.4675,
+          36.3383
+        ]
+      },
+      "properties": {
+        "id": "SA-LAK-0002",
+        "name": "Khurdopin glacier-dammed lake",
+        "category": "lake",
+        "precision": "uncertain",
+        "scope_zone": "Z2",
+        "evidence_level": 1,
+        "coordinate_claim": "SA-LAK-0002/C1",
+        "note": "Point position only; not a boundary. "
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.85,
+              36.0
+            ],
+            [
+              76.05,
+              36.0
+            ],
+            [
+              76.05,
+              36.95
+            ],
+            [
+              74.85,
+              36.95
+            ],
+            [
+              74.85,
+              36.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "kind": "research_bbox",
+        "name": "Shimshal Atlas provisional database query box (not a boundary)",
+        "precision": "n/a",
+        "note": "Generous query rectangle 36.00-36.95 N, 74.85-76.05 E (see docs/SCOPE.md). Not an administrative, tenure or ecological boundary; records inside must still be assigned zones Z1-Z7."
+      }
+    }
+  ]
+}

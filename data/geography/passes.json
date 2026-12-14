@@ -1,0 +1,657 @@
+{
+  "collection": "geography/passes",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-PSS-0001",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "watershed pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Pass",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Major pass of the Shimshal Pamir on the Indus-Tarim divide, documented since the 1930s; elevation values conflict.",
+      "claims": [
+        {
+          "id": "SA-PSS-0001/C1",
+          "field": "occurrence",
+          "statement": "Shimshal Pass is named by Kreutzmann (2025): China once controlled the Shimshal Pass and winter pastures.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 22"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0001/C2",
+          "field": "occurrence",
+          "statement": "Schomberg (1934) crossed the Shingshal Pass from Shuijerab: 'on the watershed between Central Asia and India', 'a mere saddle', 'a pleasant grassy down', the easiest crossing he knew from India into Central Asia; two lakes lie below the crest; height recorded as 15,900 ft. A second, rarely used crossing of the watershed from Shuijerab is the Shuijerab-i-dest Pass.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 49, 57-61"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0001/C3",
+          "field": "occurrence",
+          "statement": "OSM node 6598939587 'Shimshal Pass' (natural=saddle, ele=4700) at 36.4342 N, 75.6877 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6598939587"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0001/C4",
+          "field": "local_elevation",
+          "statement": "Wikipedia: 4,735 m at 36°26′0″N 75°41′15″E, on the watershed between the Indus and Tarim basins, leading to the valley of the Shimshal Braldu River.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0008",
+              "locator": "section 'Shimshal Pass'"
+            }
+          ],
+          "notes": "Unreferenced figure in the revision seen."
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [
+          {
+            "name": "Shingshal Pass",
+            "source": "S-GEO-0003",
+            "locator": "p. 60"
+          },
+          {
+            "name": "Shingshal pass",
+            "source": "S-GEO-0016",
+            "locator": "p. 4"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4342,
+          "lon": 75.6877,
+          "precision": "approximate",
+          "claim": "SA-PSS-0001/C3"
+        },
+        "elevation_m": {
+          "value": null,
+          "source_claim": null,
+          "date": null,
+          "note": "Conflicting: 15,900 ft (~4,846 m; Schomberg 1934 hypsometer), 4,735 m (Wikipedia), 4,700 m (OSM tag). No authoritative survey value found."
+        },
+        "location_description": "Grassy saddle at the head of the Shimshal Pamir on the Indus-Tarim watershed.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-SET-0002",
+          "SA-SET-0003",
+          "SA-LAK-0001",
+          "SA-RIV-0002",
+          "SA-RIV-0003"
+        ],
+        "measurements": [],
+        "drainage": "Divide between the Pamir-i-Tang (Shimshal River -> Hunza -> Indus) and the Shimshal Braldu (-> Shaksgam -> Yarkand -> Tarim basin).",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m.value"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PSS-0002",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "watershed pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shuijerab-i-dest Pass",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Attested only by Schomberg (1936).",
+      "claims": [
+        {
+          "id": "SA-PSS-0002/C1",
+          "field": "occurrence",
+          "statement": "An alternative crossing of the main watershed from Shuijerab, over a glacier and snow-field, 'practically never used except by men after game' (1934).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 57-59"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Glaciated col on the main watershed near Shuijerab (exact position not given).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Whether the name and route are still known locally"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PSS-0003",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Zard-i-gar Pass (Zardgarben pass)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historic pass on the old Pamir route (Kreutzmann 2025; Schomberg 1936).",
+      "claims": [
+        {
+          "id": "SA-PSS-0003/C1",
+          "field": "occurrence",
+          "statement": "In former times the Shimshal Pamir was reached via the Zardgarben and Shatchmerk passes.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0003/C2",
+          "field": "occurrence",
+          "statement": "Schomberg (1934) climbed to the top of the Zard-i-gar Pass on the detour route to the Shingshal Pass used when the Pamir-i-tang gorge was closed by high water.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 50-51"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0003/C3",
+          "field": "route",
+          "statement": "Old livestock route stage 'Zerth garben (beneath the yellow rock)' then 'Wayeen sar (top of the pass)' (testimony).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+            }
+          ],
+          "notes": "Whether Waeen sar is the Zard-i-gar crest is not explicit."
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [
+          {
+            "name": "Zardgarben pass",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Zard-i-gar Pass",
+            "source": "S-GEO-0003",
+            "locator": "p. 51"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pass at the head of the Zard-i-gar side valley on the old route from Shimshal village to the Pamir.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m",
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PSS-0004",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shach Mirk Pass (Shatchmerk; 'Dead Dog Pass')",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historic pass on the old Pamir route.",
+      "claims": [
+        {
+          "id": "SA-PSS-0004/C1",
+          "field": "occurrence",
+          "statement": "In former times the Shimshal Pamir was reached via the Zardgarben and Shatchmerk passes.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0004/C2",
+          "field": "occurrence",
+          "statement": "Schomberg crossed 'the Shach Mirk or Dead Dog Pass (14,460 feet)' east of the Zard-i-gar Pass in 1934.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 51"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0004/C3",
+          "field": "route",
+          "statement": "Testimony: after descending to Yarzeen (place of juniper) the old route ascended 'Shachmerk sam (dogs death pass)' and descended to Targeen.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0004/C4",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses 'Shach Mirk, Shech Mirk' as 'Shach or shech = dog; Mirk = dead. The dead dog. Name of pass.'",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 234"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [
+          {
+            "name": "Shatchmerk",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Shach Mirk",
+            "source": "S-GEO-0003",
+            "locator": "p. 51"
+          },
+          {
+            "name": "Shachmerk sam",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 4407,
+          "source_claim": "SA-PSS-0004/C2",
+          "date": "1934",
+          "note": "14,460 ft as given by Schomberg, converted"
+        },
+        "location_description": "Second pass on the old route between the Zard-i-gar valley and the Pamir-i-Tang.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PSS-0004/C4"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Current use"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PSS-0005",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Boesam Pass",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Route pass to Ghujerav pastures, documented 1934 and 2023.",
+      "claims": [
+        {
+          "id": "SA-PSS-0005/C1",
+          "field": "occurrence",
+          "statement": "Shimshal herders walk two days from the village across the Boesam Pass to reach Ghujerav pastures (2023).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 27"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0005/C2",
+          "field": "occurrence",
+          "statement": "Schomberg left the Ghujerab by the Boesam Pass (15,700 ft) in 1934; there was 'a pretty lake' on top; on the Shimshal side he descended to Ishpardin (Shipodin).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 136-138"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0005/C3",
+          "field": "occurrence",
+          "statement": "OSM node 12987808318 'Boisum Pass' (natural=saddle) at 36.5449 N, 75.3413 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 12987808318"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0005/C4",
+          "field": "place_name_meaning",
+          "statement": "Schomberg: 'Pronounced Boy-i-sam. Sam = a water course where the water collects in pools but does not flow. Boy = narrow in Shingshali.'",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 231"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [
+          {
+            "name": "Boesam Pass",
+            "source": "S-GEO-0001",
+            "locator": "p. 27"
+          },
+          {
+            "name": "Boesam Pass",
+            "source": "S-GEO-0003",
+            "locator": "p. 136"
+          },
+          {
+            "name": "Boisum Pass",
+            "source": "S-GEO-0007",
+            "locator": "node 12987808318"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.5449,
+          "lon": 75.3413,
+          "precision": "approximate",
+          "claim": "SA-PSS-0005/C3"
+        },
+        "elevation_m": {
+          "value": 4785,
+          "source_claim": "SA-PSS-0005/C2",
+          "date": "1934",
+          "note": "15,700 ft as given by Schomberg, converted"
+        },
+        "location_description": "Pass north of Shimshal village linking the Shimshal side (Ishpardin) with the Ghujerab valley; Z2/Z4 boundary.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PAS-0002",
+          "SA-VAL-0002"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PSS-0005/C4"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [
+        "Spelling 'Boisam' (brief) vs Boesam/Boisum"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PSS-0006",
+      "domain": "geography",
+      "category": "pass",
+      "subcategory": "pass",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Karun Pir",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historic summer route pass into the Shimshal valley (Schomberg 1936); 'Qoroon/Qaroon' in testimony is probably the same pass.",
+      "claims": [
+        {
+          "id": "SA-PSS-0006/C1",
+          "field": "occurrence",
+          "statement": "Schomberg (1 June 1934) crossed the Karun Pir, 'only 12 feet short of 16,000 feet', from Morkhun/Puryar in the Hunza valley; on the other side lay the Shingshal valley. It is named after Karun, a famous athlete said to be the first to cross it.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 25, 30"
+            }
+          ],
+          "notes": "Page numbers per printed index (Karun Pir 23, 25, 30)."
+        },
+        {
+          "id": "SA-PSS-0006/C2",
+          "field": "route",
+          "statement": "Testimony: before the road, men sometimes travelled to and from 'down-country' in summer via the 'Qoroon (name of a high pass)' side; the narrator crossed via Oston, Voheen ben and Chook Vort.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 21 (Roshan, id=580), Section 10"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 21 (Roshan, id=580), Section 11"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PSS-0006/C3",
+          "field": "history",
+          "statement": "Oral history: the ancestor Mamu Singh, living at Afgarchi, went up to the 'Qaroon Pass' and saw a settlement across the river.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 13 (Chughbai, id=571), Section 8"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pass",
+        "alt_names": [
+          {
+            "name": "Karun Pir",
+            "source": "S-GEO-0003",
+            "locator": "p. 30"
+          },
+          {
+            "name": "Qoroon",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 21 (Roshan, id=580), Section 10"
+          },
+          {
+            "name": "Qaroon Pass",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 13 (Chughbai, id=571), Section 8"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": {
+          "value": 4873,
+          "source_claim": "SA-PSS-0006/C1",
+          "date": "1934",
+          "note": "15,988 ft as given by Schomberg, converted"
+        },
+        "location_description": "High pass on the northern rim of the lower Shimshal valley between Morkhun (Hunza valley) and the Shimshal valley.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PSS-0006/C3"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [
+        "Equivalence of Qoroon/Qaroon (testimony) with Karun Pir (Schomberg) is an atlas inference"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

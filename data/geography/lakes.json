@@ -1,0 +1,250 @@
+{
+  "collection": "geography/lakes",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-LAK-0001",
+      "domain": "geography",
+      "category": "lake",
+      "subcategory": "high-altitude lakes and wetland",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Pass lakes (Shimshal Pamir lakes)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Two (plus minor) lakes below the Shimshal Pass, described in 1934, mapped in OSM and mentioned in testimony; the 2012 wetland paper could not be accessed.",
+      "claims": [
+        {
+          "id": "SA-LAK-0001/C1",
+          "field": "occurrence",
+          "statement": "Schomberg (1934) passed two lakes below the crest of the Shingshal Pass, frozen in June and 'dazzling blue' in late summer; their size varies with snowmelt; there was no visible drainage from them, the drainage into the Pamir-i-tang emerging well below ('a drainageless area beneath the top of the pass').",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 60-61"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-LAK-0001/C2",
+          "field": "occurrence",
+          "statement": "OSM maps water bodies just north-west of the Shimshal Pass node: way 645052302 (centroid ≈36.4395 N, 75.6858 E; ≈28.5 ha), way 645052307 (≈36.4444 N, 75.6789 E; ≈6.7 ha) and way 645052142 (≈0.5 ha); node 6598939685 is labelled 'Shimshal Pass Lake' (tagged natural=spring, probably a tagging error).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "ways 645052302, 645052307, 645052142; node 6598939685"
+            }
+          ],
+          "notes": "Centroids and areas computed by the atlas from OSM polygons (approximate; snapshot of mapped extent, date of imagery unknown)."
+        },
+        {
+          "id": "SA-LAK-0001/C3",
+          "field": "occurrence",
+          "statement": "Testimony describes the main Pamir as 'a huge meadow with two lakes in the middle'; another narrator says there are lakes and scenic places in the Pamir.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 7 (Bari, id=599), Section 9"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-LAK-0001/C4",
+          "field": "occurrence",
+          "statement": "The 'Shimshal Pamir Lakes' were the subject of a 2012 survey paper proposing them as a high-altitude wetland site for China-Pakistan transboundary collaboration (title and citation only seen).",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0010",
+              "locator": "title"
+            }
+          ],
+          "notes": "Area (32 km2 vs 29 ha), elevation (4,755 m) and the local name 'Shuvorth' attributed to this or related WWF reports were seen only in search-engine snippets and are NOT accepted; the 29 ha figure is consistent in magnitude with the largest OSM polygon (~28.5 ha), the 32 km2 figure is not."
+        }
+      ],
+      "attributes": {
+        "feature_type": "lake",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.4395,
+          "lon": 75.6858,
+          "precision": "approximate",
+          "claim": "SA-LAK-0001/C2"
+        },
+        "elevation_m": null,
+        "location_description": "Lakes in the meadow below the crest of the Shimshal Pass, Shimshal Pamir.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0001",
+          "SA-PAS-0001",
+          "SA-SET-0002"
+        ],
+        "measurements": [
+          {
+            "quantity": "area of largest mapped lake (OSM way 645052302)",
+            "value": 28.5,
+            "unit": "ha",
+            "date_measured": "OSM data retrieved 2026-12-14 (imagery date unknown)",
+            "claim": "SA-LAK-0001/C2"
+          }
+        ],
+        "drainage": "No visible surface outflow (Schomberg 1934); lies on the Pamir-i-Tang (Indus) side just below the watershed according to OSM positions. Needs verification.",
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m",
+        "names.wakhi"
+      ],
+      "needs_local_confirmation": [
+        "Local (Wakhi) name(s) of the lakes - 'Shuvorth' seen only in an unverified snippet",
+        "Surface outflow direction"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-LAK-0002",
+      "domain": "geography",
+      "category": "lake",
+      "subcategory": "recurrent glacier-dammed lake",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Khurdopin glacier-dammed lake",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Recurrent ice-dammed lake documented in detail for 2017 (Steiner et al. 2018); historical outburst floods recorded.",
+      "claims": [
+        {
+          "id": "SA-LAK-0002/C1",
+          "field": "occurrence",
+          "statement": "During Khurdopin Glacier surges the tongue blocks the river ('Vijerab River') and an ice-dammed lake forms. A lake formed in two consecutive melt seasons after the 1999 surge; in 2000 its level was about 10 m higher than in 2017. In 2017 it formed in late April, grew from 72,000 m3 (early May) to 1×10^6 m3 a month later, peaked at 2×10^6 m3 on 28 June, began draining about 21 July and had disappeared by 5 August 2017.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0006",
+              "locator": "pp. 96-97, Fig. 3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-LAK-0002/C2",
+          "field": "projection",
+          "statement": "Steiner et al. (2018) showed potential lake extents that could exceed 1 km2 or 10×10^6 m3, possibly in the 2018 or 2019 melt season.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0006",
+              "locator": "p. 97"
+            }
+          ],
+          "notes": "Projection, not an observation."
+        },
+        {
+          "id": "SA-LAK-0002/C3",
+          "field": "glof_history",
+          "statement": "Community testimony recalls repeated bursts of the 'Shimshal lake', one washing away half the village, and a fire/smoke relay warning system along the valley.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 13 (Chughbai, id=571), Section 12"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 34 (Raza, id=594), Section 11"
+            }
+          ],
+          "notes": "Testimony does not name the glacier; attribution to Khurdopin follows Steiner et al. (2018) and Iturrizaga (2005, cited)."
+        }
+      ],
+      "attributes": {
+        "feature_type": "lake",
+        "alt_names": [],
+        "coordinates": {
+          "lat": 36.3383,
+          "lon": 75.4675,
+          "precision": "uncertain",
+          "claim": "SA-LAK-0002/C1"
+        },
+        "elevation_m": null,
+        "location_description": "Ephemeral lake at the Khurdopin Glacier tongue across the upper Shimshal (Vijerab) valley. Coordinates are those given by Steiner et al. for the Khurdopin Glacier (36°20'18\"N, 75°28'03\"E), not a surveyed lake position.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-RIV-0001"
+        ],
+        "measurements": [
+          {
+            "quantity": "lake volume (peak)",
+            "value": 2000000,
+            "unit": "m3",
+            "date_measured": "2017-06-28",
+            "claim": "SA-LAK-0002/C1"
+          },
+          {
+            "quantity": "lake volume",
+            "value": 72000,
+            "unit": "m3",
+            "date_measured": "2017-05 (beginning of May)",
+            "claim": "SA-LAK-0002/C1"
+          },
+          {
+            "quantity": "lake volume",
+            "value": 1000000,
+            "unit": "m3",
+            "date_measured": "2017-06 (about one month after early May)",
+            "claim": "SA-LAK-0002/C1"
+          }
+        ],
+        "drainage": null,
+        "history": [
+          "SA-LAK-0002/C3"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Glacier itself belongs to the glacier inventory (other agent)."
+    }
+  ]
+}

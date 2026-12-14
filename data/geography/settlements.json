@@ -1,0 +1,720 @@
+{
+  "collection": "geography/settlements",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-SET-0001",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "permanent village",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Shimshal village is documented by multiple scholarly sources; elevation and household counts differ between sources and dates.",
+      "claims": [
+        {
+          "id": "SA-SET-0001/C1",
+          "field": "occurrence",
+          "statement": "Permanent village of Shimshal, at about 3,000 m, with about 300 ha of irrigated cropland (barley, wheat, potatoes, fodder) cultivated by 266 households; settled, according to local historiography, seventeen generations ago by the ancestor Mamusing.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 15-17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0001/C2",
+          "field": "occurrence",
+          "statement": "Shimshal: c. 120 households with sole ownership of pastures ranging 3,000-5,000 m; the Shimshal valley (2,700-3,200 m) is arid and village agriculture relies on gravity-fed irrigation from glacial meltwater; reached by a 60 km two-day hike (pre-road).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0004",
+              "locator": "pp. 11-12"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0001/C3",
+          "field": "occurrence",
+          "statement": "Shimshal valley ~62 km from Pasu at approximately 3,352 m; 179 households (~1,500 people) in four adjoining hamlets: Shimshal Centre, Khizirabad, Aminabad and Farmanabad.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0005",
+              "locator": "Section 3.3.2.1, p. 86"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0001/C4",
+          "field": "occurrence",
+          "statement": "OSM node 737315377 'Shimshal' (place=village) at 36.4375 N, 75.3167 E; a hamlet 'Farmanabad Shimshal' is mapped at 36.4615 N, 75.2463 E (node 772503780).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 737315377; node 772503780"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0001/C5",
+          "field": "local_elevation",
+          "statement": "The village lies at 3,100 m and most cultivable land lies between 3,000 and 3,300 m; the short season allows one crop a year (wheat, barley, potatoes, peas).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "Pakistan collection introduction page"
+            }
+          ],
+          "notes": "Editorial text of the Panos/SNT project."
+        },
+        {
+          "id": "SA-SET-0001/C6",
+          "field": "local_elevation",
+          "statement": "Wikipedia gives 3,113 m.",
+          "level": 5,
+          "sources": [
+            {
+              "source": "S-GEO-0008",
+              "locator": "lead section"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0001/C7",
+          "field": "history",
+          "statement": "Testimony and project text trace Shimshalis back 14 generations to Mamusing; Kreutzmann (2025) gives seventeen generations.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "Pakistan collection introduction page"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 15"
+            }
+          ],
+          "notes": "Conflicting generation counts preserved."
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Shingshal",
+            "source": "S-GEO-0003",
+            "locator": "passim"
+          },
+          {
+            "name": "Shimshal",
+            "source": "S-GEO-0001",
+            "locator": "passim"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4375,
+          "lon": 75.3167,
+          "precision": "approximate",
+          "claim": "SA-SET-0001/C4"
+        },
+        "elevation_m": null,
+        "location_description": "Main permanent settlement (cluster of hamlets) on the Shimshal River at the mouth of the Pamir-i-Tang, upper Shimshal valley, Gojal (Upper Hunza), Hunza District.",
+        "parent_features": [
+          "SA-VAL-0001"
+        ],
+        "adjacent_features": [
+          "SA-RIV-0001",
+          "SA-RIV-0002"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0001/C7"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z1",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Hamlet names and extent of cultivated land (Z1 boundary)"
+      ],
+      "merged_ids": [],
+      "notes": "Elevation conflicts: ~3,000 m (Kreutzmann 2025), 3,100 m (Panos), ~3,352 m (Khan 2012), 3,113 m (Wikipedia); valley 2,700-3,200 m (Knudsen 1999). Household counts: ~120 (Knudsen, c. 1990), 179 (Khan, 2006-08), 266 (Kreutzmann 2025)."
+    },
+    {
+      "id": "SA-SET-0002",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shuijerab",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Documented seasonal pasture settlement (1934 to 2023).",
+      "claims": [
+        {
+          "id": "SA-SET-0002/C1",
+          "field": "occurrence",
+          "statement": "Shuijerab is one of the two main pasture settlements of the Shimshal Pamir; herds were moved (kuch) from Shimshal to Shuijerab on 16 May 2023.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 18, 25"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0002/C2",
+          "field": "occurrence",
+          "statement": "In 1934 Shuijerab, below the Shingshal Pass, had forty-two stone huts with large animal pens; height given as 13,620 ft.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 56"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0002/C3",
+          "field": "occurrence",
+          "statement": "OSM node 6064676349 'Shuijerab' (place=isolated_dwelling) at 36.4727 N, 75.6336 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6064676349"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0002/C4",
+          "field": "seasonal_use",
+          "statement": "Herders spend about one month in the 'lower pasture called Shujerab' before and after the high pasture; offering butter is distributed when migrating from Shujerab to Shuwert ('from the lower to the higher pasture').",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 8 (Chiragh Ali, id=600), Section 4"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0002/C5",
+          "field": "history",
+          "statement": "An animal shelter at Shujerab was built as a nomus project.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 14 (Bashi, id=572), Section 1"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0002/C6",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Shuijerab as 'The black valley. Shu = black; Jerab = valley'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 235"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Shuijerab",
+            "source": "S-GEO-0001",
+            "locator": "p. 18"
+          },
+          {
+            "name": "Shuijerab",
+            "source": "S-GEO-0003",
+            "locator": "p. 56"
+          },
+          {
+            "name": "Shujerab",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+          },
+          {
+            "name": "Shuzerav",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (Laili, id=574), Section 3",
+            "note": "probable variant; needs confirmation"
+          },
+          {
+            "name": "Shevjerab",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 21 (Roshan, id=580), Section 7",
+            "note": "possible variant ('lower pasture'); needs confirmation"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4727,
+          "lon": 75.6336,
+          "precision": "approximate",
+          "claim": "SA-SET-0002/C3"
+        },
+        "elevation_m": {
+          "value": 4151,
+          "source_claim": "SA-SET-0002/C2",
+          "date": "1934",
+          "note": "13,620 ft as given by Schomberg, converted"
+        },
+        "location_description": "Lower of the two Shimshal Pamir pasture settlements, in the upper Pamir-i-Tang on the Indus side below the Shimshal Pass.",
+        "parent_features": [
+          "SA-PAS-0001"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0002/C5"
+        ],
+        "seasonal_use": [
+          "SA-SET-0002/C4"
+        ],
+        "cultural_significance": [
+          "SA-SET-0002/C6"
+        ],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [
+        "Whether Shuzerav and Shevjerab in testimony translations denote Shuijerab"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0003",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "seasonal pasture settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shuwert",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Documented seasonal pasture settlement; lies on the Tarim side of the Shimshal Pass according to Schomberg and OSM.",
+      "claims": [
+        {
+          "id": "SA-SET-0003/C1",
+          "field": "occurrence",
+          "statement": "Shuwert, at 4,600 m, is the highest-lying summer pasture settlement of Shimshal, with about fifty huts and stone-walled night pens; in the late 1980s about 6,800 sheep and goats, 460 yaks and 300 cattle were counted there; in 2023 ten to fifteen persons were present at a time.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 19-20 (Fig. 3 note), p. 25"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0003/C2",
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg passed 'the hamlet of Shuwert, occupied only for a few weeks every year' below the Shingshal Pass on the descent towards the Braldu; a villager listed forty-two houses. He noted plenty of good grass at Shuwert later in the season.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 62, 144"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0003/C3",
+          "field": "occurrence",
+          "statement": "OSM node 6064676316 'Shuvert' (place=locality) at 36.4225 N, 75.6962 E, south-east of the mapped Shimshal Pass node (36.4342 N, 75.6877 E).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 6064676316; node 6598939587"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0003/C4",
+          "field": "watershed_position",
+          "statement": "Both Schomberg's route description and the OSM positions place Shuwert on the north-eastern (Shimshal Braldu, Tarim-basin) side of the Shimshal Pass, i.e. across the Indus-Tarim divide from Shuijerab.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 60-63"
+            },
+            {
+              "source": "S-GEO-0007",
+              "locator": "nodes 6064676316, 6598939587; way 681738362"
+            }
+          ],
+          "notes": "Atlas synthesis of two sources; not stated in these words by either. Needs local/field verification."
+        },
+        {
+          "id": "SA-SET-0003/C5",
+          "field": "seasonal_use",
+          "statement": "Winter-reserved places (Quz, Zarsunik) near Shuwert must not be grazed in summer; women graze summer stock in Quz-a-ser-Door, Loopzui-a-sar or Bochboya sar.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0003/C6",
+          "field": "history",
+          "statement": "A yak shelter at Shuwert and bridges there were built as nomus projects.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 14 (Bashi, id=572), Section 1"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 20 (Khayal Baig, id=579), Section 6"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0003/C7",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Shuwert as 'From Shu = black, Wert = rock, stone, especially a millstone. The black millstone'; Showertsar is the summit above the hamlet.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 235"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Shuwert",
+            "source": "S-GEO-0001",
+            "locator": "p. 19"
+          },
+          {
+            "name": "Shuwert",
+            "source": "S-GEO-0003",
+            "locator": "p. 62"
+          },
+          {
+            "name": "Showert",
+            "source": "S-GEO-0003",
+            "locator": "p. 234 ('See Shuwert')"
+          },
+          {
+            "name": "Shuvert",
+            "source": "S-GEO-0007",
+            "locator": "node 6064676316"
+          },
+          {
+            "name": "Shevvert",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 20 (Khayal Baig, id=579), Section 5",
+            "note": "translation variant"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4225,
+          "lon": 75.6962,
+          "precision": "approximate",
+          "claim": "SA-SET-0003/C3"
+        },
+        "elevation_m": {
+          "value": 4600,
+          "source_claim": "SA-SET-0003/C1",
+          "date": "2025 publication"
+        },
+        "location_description": "Highest Shimshal summer pasture settlement, just beyond the Shimshal Pass on the Shimshal Braldu side.",
+        "parent_features": [
+          "SA-PAS-0001"
+        ],
+        "adjacent_features": [
+          "SA-PSS-0001",
+          "SA-RIV-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0003/C6"
+        ],
+        "seasonal_use": [
+          "SA-SET-0003/C5"
+        ],
+        "cultural_significance": [
+          "SA-SET-0003/C7"
+        ],
+        "scope_zone": "Z3",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [],
+      "needs_local_confirmation": [
+        "Watershed position of Shuwert (field check)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-SET-0004",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "former settlement / cultivated land",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Raskam (former Shimshali fields)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historical Shimshali cultivation outside present territory (context, Z6).",
+      "claims": [
+        {
+          "id": "SA-SET-0004/C1",
+          "field": "occurrence",
+          "statement": "Testimony: Shimshalis owned settlement and agricultural land at Raskam, on the Chinese side (described as 'on the bank of Shaksgam River'), which became part of China in the 1963 boundary demarcation; until 1963 people travelled there frequently.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 35 (Johar Ali, id=595), Section 10"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 35 (Johar Ali, id=595), Section 14"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0004/C2",
+          "field": "occurrence",
+          "statement": "In 1934 Schomberg found old terraces in the Raskam valley, the lower of which was 'still ploughed by the ... Shingshalis'; a post of the Mir of Hunza stood in Raskam.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 176 (plate), 178-179"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Raskam (upper Yarkand) valley, Xinjiang, China - outside present Shimshal territory; context only.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z6",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Not part of the present research area; records from Raskam are not Shimshal evidence."
+    },
+    {
+      "id": "SA-SET-0005",
+      "domain": "geography",
+      "category": "settlement",
+      "subcategory": "abandoned settlement",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ferok-i-deor",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historic settlement site in the Braldu valley attested in 1934 and in testimony.",
+      "claims": [
+        {
+          "id": "SA-SET-0005/C1",
+          "field": "occurrence",
+          "statement": "Below Darband in the Braldu valley Schomberg (1934) found a plain with ruins of at least twelve dwellings and traces of considerable cultivation, called Ferok-i-deor ('the abode of Ferok').",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 78-79; Appendix p. 232"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0005/C2",
+          "field": "history",
+          "statement": "Testimony names Farukh-e-Deyor as the place where nomus projects began (a nomus project of Ghulam Nasir), with the walled valley 'Durband' further upstream.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 20 (Khayal Baig, id=579), Section 6"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-SET-0005/C3",
+          "field": "history",
+          "statement": "Darband (Darwaza), a former Hunza look-out post with a long wall and watch-towers commanding caravan routes, lies just upstream in the Braldu valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 77-78"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "settlement",
+        "alt_names": [
+          {
+            "name": "Ferok-i-deor",
+            "source": "S-GEO-0003",
+            "locator": "p. 78"
+          },
+          {
+            "name": "Farukh-e-Deyor",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 20 (Khayal Baig, id=579), Section 6"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Lower Braldu (Shimshal Braldu) valley, downstream of Darband; Pakistan-administered Tarim-side drainage.",
+        "parent_features": [
+          "SA-RIV-0003"
+        ],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-SET-0005/C2",
+          "SA-SET-0005/C3"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Exact location; current use"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

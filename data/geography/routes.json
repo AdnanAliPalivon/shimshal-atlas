@@ -1,0 +1,452 @@
+{
+  "collection": "geography/routes",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-ROU-0001",
+      "domain": "geography",
+      "category": "route",
+      "subcategory": "jeep road",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Valley Road (Passu-Shimshal road)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "The community-built road completed in 2003 is documented; its length is reported variously (≈53-62 km).",
+      "claims": [
+        {
+          "id": "SA-ROU-0001/C1",
+          "field": "occurrence",
+          "statement": "The Shimshal road, opened in 2003, connected Shimshal village with the Karakoram Highway and allowed regular vehicular traffic for the first time.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 15"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0001/C2",
+          "field": "occurrence",
+          "statement": "In 2003, after 20 years of continuous struggle, the community completed a 62 km single-lane road on a self-help basis, with meagre support from government and NGOs.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0005",
+              "locator": "p. 87"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0001/C3",
+          "field": "history",
+          "statement": "Panos project text: in 2003 a road linking Shimshal with the Karakoram Highway was completed 'after 17 years'. Testimony (2001): the road reached Ziarat and jeeps could travel almost half the way.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "Pakistan collection introduction page"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 27 (Gulbika, id=586), Section 7"
+            }
+          ],
+          "notes": "17 vs 20 years: conflicting durations preserved."
+        },
+        {
+          "id": "SA-ROU-0001/C4",
+          "field": "occurrence",
+          "statement": "OSM maps 'Shimshal Valley Road' (relation 20362381; highway=secondary) from the KKH near Passu (≈36.500 N, 74.887 E) to Shimshal village (≈36.439 N, 75.316 E); the mapped ways total ≈52.7 km.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "relation 20362381; ways 347966995 ... 369097276"
+            }
+          ],
+          "notes": "Length computed by the atlas from OSM geometry; Wikipedia gives 56 km from Passu, Khan (2012) 62 km."
+        }
+      ],
+      "attributes": {
+        "feature_type": "route",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Single-lane jeep road along the Shimshal River gorge from the Karakoram Highway at Passu to Shimshal village.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-RIV-0001",
+          "SA-SET-0001"
+        ],
+        "measurements": [
+          {
+            "quantity": "length",
+            "value": 62,
+            "unit": "km",
+            "date_measured": "reported 2012",
+            "claim": "SA-ROU-0001/C2"
+          },
+          {
+            "quantity": "length (mapped OSM ways)",
+            "value": 52.7,
+            "unit": "km",
+            "date_measured": "OSM 2026-12-14",
+            "claim": "SA-ROU-0001/C4"
+          }
+        ],
+        "drainage": null,
+        "history": [
+          "SA-ROU-0001/C3"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": "Butz & Cook (2011) is the dedicated scholarly source but was not accessed."
+    },
+    {
+      "id": "SA-ROU-0002",
+      "domain": "geography",
+      "category": "route",
+      "subcategory": "footpath (historical)",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Old Passu-Shimshal footpath",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historical foot route documented by Knudsen (1999), Schomberg (1936) and testimony.",
+      "claims": [
+        {
+          "id": "SA-ROU-0002/C1",
+          "field": "occurrence",
+          "statement": "Before the road the 60 km hike to the village took two days through steep granite gorges and across shifting scree slopes, rivers and glaciers.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0004",
+              "locator": "p. 11"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0002/C2",
+          "field": "occurrence",
+          "statement": "Testimony: people carried heavy loads while staying three days in different camps; huts, trails and bridges were built as nomus along the way from Dut to Ziarat; the slide area at Ziarat required a rope crossing of the river.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 21 (Roshan, id=580), Section 10"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 17 (Gulshad, id=575), Section 7"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 3 (Asmat, id=589), Section 3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0002/C3",
+          "field": "occurrence",
+          "statement": "Schomberg lists Dut as a bridge/crossing on the Shingshal route (plate 'Sheep and tiffin basket crossing Dut').",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "index 'Dut (bridge)' pp. 14, 161, 163; plate facing p. 164"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0002/C4",
+          "field": "route",
+          "statement": "Alternative summer routes to Passu crossed the Qoroon pass (see SA-PSS-0006) or Lupghar and Afdeghar.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 21 (Roshan, id=580), Section 10"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "route",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Footpath through the Shimshal River gorge between Passu and Shimshal (largely superseded by the road).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Locations of Dut, Ziarat, Rech, Afdeghar"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ROU-0003",
+      "domain": "geography",
+      "category": "route",
+      "subcategory": "herding route (historical)",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Old Pamir route via Zardgarben and Shach Mirk passes",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Historical route to the Pamir documented by Kreutzmann (2025), Schomberg (1936) and testimony.",
+      "claims": [
+        {
+          "id": "SA-ROU-0003/C1",
+          "field": "occurrence",
+          "statement": "In former times the Shimshal Pamir was reached via the Zardgarben and Shatchmerk passes.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0003/C2",
+          "field": "occurrence",
+          "statement": "Schomberg (1934) followed this detour when the Pamir-i-tang gorge was closed by high water: Zard-i-gar valley and pass, Shach Mirk Pass (14,460 ft), Purien, the steep nullah Arbab-i-purien ('the Headman's Ladder') where Younghusband (1887) and later Cockerill built cairns, then up the Pamir-i-tang past Ganj-i-dur to Shuijerab.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 50-56"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0003/C3",
+          "field": "route",
+          "statement": "Testimony (2001): the old trek took about three to four days with livestock: village -> Zerth garben (4 h) -> Waeen sar -> Yarzeen (place of juniper) -> Shachmerk sam -> Targeen (overnight) -> Peryen -> Peryen sar -> Shujerab, with no fodder along the way.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "route",
+        "alt_names": [
+          {
+            "name": "Arbab-i-purien (stage)",
+            "source": "S-GEO-0003",
+            "locator": "p. 55"
+          },
+          {
+            "name": "Peryen / Peryen sar (stage)",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+          },
+          {
+            "name": "Purien e ben (camp)",
+            "source": "S-GEO-0007",
+            "locator": "node 6598939686"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Historical high route from Shimshal village over two passes to the Pamir-i-Tang and Shuijerab.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0003",
+          "SA-PSS-0004",
+          "SA-PAS-0004"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "scope_zones_spanned": [
+          "Z2",
+          "Z3"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "'Arbab Purin' (from the brief) corresponds to Schomberg's 'Arbab-i-purien', a steep nullah on this route, not a pasture - confirm locally"
+      ],
+      "merged_ids": [],
+      "notes": "Cockerill's visit is dated '1002' in the OCR text; read as 1892 (Kreutzmann cites Cockerill 1895). Treat date as uncertain."
+    },
+    {
+      "id": "SA-ROU-0004",
+      "domain": "geography",
+      "category": "route",
+      "subcategory": "herding route",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Pamir-e Tang route / Okhar sar route",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Modern herding route to the Pamir (since 1996) documented by Kreutzmann (2025); testimony describes the Okhar sar route.",
+      "claims": [
+        {
+          "id": "SA-ROU-0004/C1",
+          "field": "occurrence",
+          "statement": "Since 1996 the approach route to the Shimshal Pamir has followed the Pamir-e Tang, a new access route built by communal efforts (nomos).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0004/C2",
+          "field": "occurrence",
+          "statement": "Testimony (2001): the new route along Okhar sar takes people with livestock two days to reach Shujerab, with water and fodder throughout, replacing the four-day old trek.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ROU-0004/C3",
+          "field": "history",
+          "statement": "The trek of Okharsar was built and later reconstructed as nomus projects.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 14 (Bashi, id=572), Section 1"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 5 (Shafa, id=597), Section 10"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "route",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Route from Shimshal village up the Pamir-i-Tang to Shuijerab.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-RIV-0002",
+          "SA-SET-0002"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-ROU-0004/C3"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null,
+        "scope_zones_spanned": [
+          "Z2",
+          "Z3"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Whether the Okhar sar route (testimony) is the same as Kreutzmann's Pamir-e Tang route"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

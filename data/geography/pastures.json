@@ -1,0 +1,1437 @@
+{
+  "collection": "geography/pastures",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-PAS-0001",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "high-altitude pasture complex",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal Pamir",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Documented by scholarly fieldwork (Kreutzmann 2025) and community testimony as Shimshal's principal summer pasture area.",
+      "claims": [
+        {
+          "id": "SA-PAS-0001/C1",
+          "field": "occurrence",
+          "statement": "Kreutzmann (2025) identifies the Shimshal Pamir as the most important pasture area of Shimshal and lists it first among the pasture valleys used by the community.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0001/C2",
+          "field": "seasonal_use",
+          "statement": "Flocks leave village pens from mid-May; in most cases lower mid-level pastures are visited first and the summer is spent at the highest elevations; non-lactating yaks and robust sheep and goats are kept outside the village for most of the year (Kreutzmann 2025).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17 and Fig. 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0001/C3",
+          "field": "seasonal_use",
+          "statement": "Summer pasturing in the Shimshal Pamir has been mainly women's work (shepherdesses spending about five months in Shuijerab and Shuwert); winter herding far from the village is a male domain. Shepherdesses declined from >40 (1935, late 1980s) to 20 (2013), 15 (2017) and 2 full-season shepherdesses (2023), replaced by a rotational shift (sur) system; in 2023 about 130 persons served in the Shimshal Pamir; herds moved (kuch) to Shuijerab on 16 May with return scheduled 10 October 2023.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 19, 21-25"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0001/C4",
+          "field": "seasonal_use",
+          "statement": "Community testimony (2000): herders spend about one month in the lower pasture Shujerab, then three months on the high pasture ('Shur' as printed), then return to Shujerab for about a month as grass regrows; in winter many small pastures 'on the Chinese border side' are used.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+            }
+          ],
+          "notes": "Printed as 'Shur'; probably Shuwert but not stated - needs local confirmation."
+        },
+        {
+          "id": "SA-PAS-0001/C5",
+          "field": "seasonal_use",
+          "statement": "Winter yak herding (testimony of a winter herder, 2001): in the Pamir yaks go first to Ganjdoor (about two months), then Shuraghel (about two months); male yaks are taken to Sherelik; in the breeding season males are taken to Ghujerab for about one and a half months while pregnant females stay in the main pasture.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0001/C6",
+          "field": "history",
+          "statement": "Oral tradition: Shimshal's rights over the Pamir were secured by the ancestor Sher, who won a polo match (played with yaks) against Kyrgyz herders who also claimed it; the match was played on the plain of Pamir between 'Waraow (the pass towards China)' and 'Gulchinwashk (the pass towards Shimshal)'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 3 (Asmat, id=589), Section 21"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "Pakistan collection introduction page"
+            }
+          ],
+          "notes": "Pass names Waraow and Gulchinwashk not located in any other source."
+        },
+        {
+          "id": "SA-PAS-0001/C7",
+          "field": "history",
+          "statement": "For a period the Shimshal Pass and winter pastures were controlled by China, and Pakistan established a military post at Kuz; women were then encouraged not to stay alone in Shuwert (Kreutzmann 2025). Testimony states the 'main Pamir' was occupied by the Chinese for about 20 years, during which villagers used Ghujerab instead.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 22"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 13 (Chughbai, id=571), Section 2"
+            }
+          ],
+          "notes": "Dates of the period are not given in these sources."
+        },
+        {
+          "id": "SA-PAS-0001/C8",
+          "field": "occurrence",
+          "statement": "Testimony describes the main Pamir as 'a huge meadow with two lakes in the middle'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0001/C9",
+          "field": "name_usage",
+          "statement": "'Pamir' is glossed as 'Shimshal's mountain pastures' in the Shimshal oral-testimony glossary; Kreutzmann gives 'pamer' as the Wakhi word for high pastures.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "Pakistan glossary (pa_glossary.html), entry 'Pamir'"
+            },
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 21"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Pamir",
+            "source": "S-GEO-0002",
+            "locator": "glossary and passim"
+          },
+          {
+            "name": "Shimshal Pamir",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "High pasture complex around the Shimshal Pass at the head of the Pamir-i-Tang, including the pasture settlements Shuijerab and Shuwert and the pass lakes; extends across the Indus-Tarim watershed (Shuwert lies on the Braldu side, see SA-SET-0003).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0001",
+          "SA-SET-0002",
+          "SA-SET-0003",
+          "SA-LAK-0001",
+          "SA-RIV-0002"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PAS-0001/C6",
+          "SA-PAS-0001/C7"
+        ],
+        "seasonal_use": [
+          "SA-PAS-0001/C2",
+          "SA-PAS-0001/C3",
+          "SA-PAS-0001/C4",
+          "SA-PAS-0001/C5"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Extent/boundaries of 'Shimshal Pamir' as used locally",
+        "Identity of 'Shur' (Inayat testimony)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0002",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ghujerav (Ghujerab)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Documented Shimshal pasture valley (Kreutzmann 2025; Schomberg 1936) outside the Shimshal valley proper; use is legally disputed.",
+      "claims": [
+        {
+          "id": "SA-PAS-0002/C1",
+          "field": "occurrence",
+          "statement": "Ghujerav is one of Shimshal's pasture valleys; flocks are brought there from mid-May (Kreutzmann 2025).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17 and Fig. 1"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0002/C2",
+          "field": "occurrence",
+          "statement": "Schomberg (1936) describes the Ghujerab as the main tributary of the Khunjerab, holding 'a number of winter settlements and summer pastures of the Shingshalis'; its open valley had much juniper and level stretches of grass used by Shingshalis as winter pastures, with numerous huts.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 118-119, 135"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0002/C3",
+          "field": "seasonal_use",
+          "statement": "2023: about thirty people on sur duty walked two days from Shimshal village across the Boesam Pass to huts below Mandiqshlaq; up to 30 yaks and 2,000 sheep and goats grazed in summer (p. 27). Elsewhere: only 25-30 yaks and about 1,000 sheep and goats herded from mid-May to mid-September, two shepherds at a time (p. 19).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 19, 27"
+            }
+          ],
+          "notes": "The two herd figures differ within the same article; both preserved."
+        },
+        {
+          "id": "SA-PAS-0002/C4",
+          "field": "seasonal_use",
+          "statement": "Male yaks are taken to Ghujerab for about one and a half months during the breeding season (testimony, 2001).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0002/C5",
+          "field": "history",
+          "statement": "In 1935, twelve Shimshal households' shepherds went to Ghujerav (42 to the Pamir); by 1985 six persons herded flocks there (Kreutzmann 2025, citing Qudratullah Beg 1935, Schomberg 1936, Shipton et al. 1938).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 18"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0002/C6",
+          "field": "dispute",
+          "statement": "Shimshal's use of the Ghujerav Valley is challenged by the Abgerchi villages of Upper Gojal; the dispute is in a court case still pending (2025).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 27"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0002/C7",
+          "field": "history",
+          "statement": "Testimony: when the Pamir was under dispute, Ghujerab was used as Shimshal's main pasture.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 13 (Chughbai, id=571), Section 2"
+            },
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 2 (Inayat, id=578), Section 14"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0002/C8",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Ghujerab as 'The cow valley. Ghui = cow; Jerab = valley'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 232"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Ghujerav",
+            "source": "S-GEO-0001",
+            "locator": "pp. 17-27"
+          },
+          {
+            "name": "Ghujerab",
+            "source": "S-GEO-0003",
+            "locator": "pp. 118-139"
+          },
+          {
+            "name": "Ghujerab",
+            "source": "S-GEO-0002",
+            "locator": "passim"
+          },
+          {
+            "name": "Ghujerāb River",
+            "source": "S-GEO-0007",
+            "locator": "way 28778967 (river name)"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Valley north of the Shimshal valley, reached from Shimshal across the Boesam Pass; its river joins the Khunjerab River near the Karakoram Highway. Lies largely within or adjoining Khunjerab National Park (KNP boundary not verified from an authoritative map).",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0005",
+          "SA-RIV-0004"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PAS-0002/C5",
+          "SA-PAS-0002/C6",
+          "SA-PAS-0002/C7"
+        ],
+        "seasonal_use": [
+          "SA-PAS-0002/C3",
+          "SA-PAS-0002/C4"
+        ],
+        "cultural_significance": [
+          "SA-PAS-0002/C8"
+        ],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Location of Mandiqshlaq",
+        "Which parts of the Ghujerab are used by Shimshal today"
+      ],
+      "merged_ids": [],
+      "notes": "Z4 traditional grazing territory; records from Ghujerab are not automatically Shimshal-valley records."
+    },
+    {
+      "id": "SA-PAS-0003",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Lupghar",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Shimshal pasture valley documented by scholarly fieldwork and community testimony.",
+      "claims": [
+        {
+          "id": "SA-PAS-0003/C1",
+          "field": "occurrence",
+          "statement": "Lupghar, in the lower Shimshal Valley, is one of Shimshal's pasture valleys; in 2023 about 20 persons served there, and animals and shepherds spend the summer in two camps high in the valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 17, 19, 25"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0003/C2",
+          "field": "occurrence",
+          "statement": "Seasonal settlements of the Shimshal community are located in the alpine pastures of Pamir, Ghujerab and Lupgar.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0005",
+              "locator": "Section 3.3.2.1, p. 86"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0003/C3",
+          "field": "occurrence",
+          "statement": "Testimony recorded at 'Lupghar pasture, Shimshal' on 5 August 2000; the narrator had gone to Lupghar regularly for 22 years after earlier going to the Pamir.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 4 (Qandoon, id=596), Section 1"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0003/C4",
+          "field": "seasonal_use",
+          "statement": "A household uses huts in Pamir, Ghujerab and Lupghur; Lupghur pasture is reached from 'the hills above Dut'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 1 (Khaliq, id=567), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0003/C5",
+          "field": "route",
+          "statement": "Before the road, people sometimes crossed Lupghar and Afdeghar to reach Passu in summer.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 21 (Roshan, id=580), Section 10"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Lupghar",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Lupgar",
+            "source": "S-GEO-0005",
+            "locator": "p. 86"
+          },
+          {
+            "name": "Lupghur",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 1 (Khaliq, id=567), Section 2"
+          },
+          {
+            "name": "Loopghar",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 13 (Chughbai, id=571), Section 12"
+          },
+          {
+            "name": "Lupghar Yaz (glacier/stream)",
+            "source": "S-GEO-0007",
+            "locator": "way 61964477, way 369097271"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Side valley of the lower Shimshal valley (north side); OSM maps the Lupghar Yaz stream joining the Shimshal River near 36.534 N, 75.006 E.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-RIV-0005",
+          "SA-RIV-0001"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [
+          "SA-PAS-0003/C4"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Position of the two summer camps"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0004",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Zardgarben",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture valley named by Kreutzmann (2025); described on the old Pamir route by Schomberg (1936) and testimony.",
+      "claims": [
+        {
+          "id": "SA-PAS-0004/C1",
+          "field": "occurrence",
+          "statement": "Zardgarben is listed among Shimshal's pasture valleys; in former times the Shimshal Pamir was reached via the Zardgarben and Shatchmerk passes.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0004/C2",
+          "field": "occurrence",
+          "statement": "Schomberg (1934 journey) ascended 'the Zard-i-gar, or Yellow Rock' valley from the main Shingshal valley; a long stone wall across it was used to snare ibex with nets.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "pp. 50-51"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0004/C3",
+          "field": "occurrence",
+          "statement": "A building mapped as 'Zardgarbeen Shelter' (OSM way 1413263903) lies at about 36.4725 N, 75.3629 E.",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "way 1413263903"
+            }
+          ],
+          "notes": "Locality text 'Zardgarbeen Shelter'; centroid computed by the atlas from OSM geometry."
+        },
+        {
+          "id": "SA-PAS-0004/C4",
+          "field": "route",
+          "statement": "Old livestock route: the first day's stage from the village was to 'Zerth garben (beneath the yellow rock)', about four hours.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0004/C5",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses 'Zard-i-gar Ben' as 'The yellow valley, pass or ascent. Zard = yellow; Gar = valley; Ben = rise'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 236"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Zardgarben",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Zard-i-gar",
+            "source": "S-GEO-0003",
+            "locator": "pp. 50-51"
+          },
+          {
+            "name": "Zerth garben",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 15 (Wafa, id=573), Section 2"
+          },
+          {
+            "name": "Zardgarbeen",
+            "source": "S-GEO-0007",
+            "locator": "way 1413263903"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.4725,
+          "lon": 75.3629,
+          "precision": "approximate",
+          "claim": "SA-PAS-0004/C3"
+        },
+        "elevation_m": null,
+        "location_description": "Side valley rising from the Shimshal valley towards the Zard-i-gar Pass on the old route to the Shimshal Pamir.",
+        "parent_features": [],
+        "adjacent_features": [
+          "SA-PSS-0003",
+          "SA-ROU-0003"
+        ],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PAS-0004/C5"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Spelling 'Zardgarbin' (from the brief) not found in any source consulted; sources print Zardgarben / Zard-i-gar / Zerth garben / Zardgarbeen"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0005",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Malangutti",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture valley named by Kreutzmann (2025); hamlet mapped in OSM; important in Shimshal oral history.",
+      "claims": [
+        {
+          "id": "SA-PAS-0005/C1",
+          "field": "occurrence",
+          "statement": "Malangutti is listed among Shimshal's pasture valleys.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0005/C2",
+          "field": "occurrence",
+          "statement": "OSM maps a hamlet 'Mulungūtti' at 36.494 N, 75.1949 E (node 772484626).",
+          "level": 2,
+          "sources": [
+            {
+              "source": "S-GEO-0007",
+              "locator": "node 772484626 (place=hamlet)"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0005/C3",
+          "field": "history",
+          "statement": "Oral history: the founding ancestor Mamu Singh moved to a settlement called Malungodi before crossing the Malungodi glacier to the present village site.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 13 (Chughbai, id=571), Section 8"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0005/C4",
+          "field": "occurrence",
+          "statement": "Testimony (March 2001) describes an overnight stop at Cuk (hot spring) hut facing the Malungodi glacier on the way between the road camp and the village.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 14 (Bashi, id=572), Section 1"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Malangutti",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Malungodi",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 13 (Chughbai, id=571), Section 8"
+          },
+          {
+            "name": "Mulungūtti",
+            "source": "S-GEO-0007",
+            "locator": "node 772484626"
+          },
+          {
+            "name": "Mulungutti (glacier)",
+            "source": "S-GEO-0003",
+            "locator": "index p. 241"
+          }
+        ],
+        "coordinates": {
+          "lat": 36.494,
+          "lon": 75.1949,
+          "precision": "approximate",
+          "claim": "SA-PAS-0005/C2"
+        },
+        "elevation_m": null,
+        "location_description": "South-side tributary valley of the Shimshal River below the village, at the snout of the Mulungutti (Malangutti) Glacier.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PAS-0005/C3"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z2",
+        "geojson_ref": "data/geojson/geography-features.geojson"
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.seasonal_use",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Seasonal use of Malangutti pasture (not described in sources seen)"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0006",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Momhel",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture valley named by Kreutzmann (2025); no further local detail found.",
+      "claims": [
+        {
+          "id": "SA-PAS-0006/C1",
+          "field": "occurrence",
+          "statement": "Momhel is listed among Shimshal's pasture valleys.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0006/C2",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Momhil as 'the summer pasture of the old woman. Mom = mother, old woman; Hil or Hel = summer pasture'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 233"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Momhel",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Momhil",
+            "source": "S-GEO-0003",
+            "locator": "p. 233"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Side valley of the Shimshal valley drained from the Momhil Glacier (glacier handled in the glacier inventory).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PAS-0006/C2"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.seasonal_use",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Current use of Momhel pasture"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0007",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture valley",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Yazghil",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture valley with seasonal settlements per Kreutzmann (2025).",
+      "claims": [
+        {
+          "id": "SA-PAS-0007/C1",
+          "field": "occurrence",
+          "statement": "Yazghil is one of Shimshal's pasture valleys; flocks are brought to Ghujerav and Yazghil from mid-May; Figure 1 shows seasonal pasture settlements in the Yazghil valley.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17 and Fig. 1 caption, p. 16"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0007/C2",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses Yazghil as 'The round or curving glacier' (Yaz = ice, snow, especially a glacier).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 236"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Yazghil",
+            "source": "S-GEO-0001",
+            "locator": "p. 17"
+          },
+          {
+            "name": "Yazghail",
+            "source": "S-GEO-0008",
+            "locator": "Geography section"
+          },
+          {
+            "name": "Yazghel",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 13 (Chughbai, id=571), Section 12"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "South-side valley of the Shimshal valley at the Yazghil Glacier, near the village.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PAS-0007/C2"
+        ],
+        "scope_zone": "Z2",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.seasonal_use",
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0008",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Ganj-i-dur (Ganjdoor)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Named pasture in the Shimshal Pamir, attested in 1934 and in 2001 testimony.",
+      "claims": [
+        {
+          "id": "SA-PAS-0008/C1",
+          "field": "occurrence",
+          "statement": "Schomberg was told that a valley coming in from the north-west near Shuijerab was the Ganj-i-dur or 'Valley of Wealth', named for the abundant milk yielded by the flocks pastured there.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 56; Appendix p. 232 ('The valley of plenty')"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0008/C2",
+          "field": "seasonal_use",
+          "statement": "In the Pamir, yaks are first taken to Ganjdoor pasture for about two months; young yaks with their mothers stay there while larger males go to Sherelik.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Ganj-i-dur",
+            "source": "S-GEO-0003",
+            "locator": "p. 56"
+          },
+          {
+            "name": "Ganjdoor",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Valley entering from the north-west in the Pamir-i-Tang near Shuijerab (Schomberg).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [
+          "SA-PAS-0008/C2"
+        ],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Equivalence of Ganj-i-dur (Schomberg) and Ganjdoor (testimony) is inferred from spelling and context"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0009",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "pasture",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shuraghel",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 3,
+      "occurrence_summary": "Known only from community testimony.",
+      "claims": [
+        {
+          "id": "SA-PAS-0009/C1",
+          "field": "occurrence",
+          "statement": "Shuraghel is a pasture used for winter yak grazing (about two months, after Ganjdoor).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0009/C2",
+          "field": "occurrence",
+          "statement": "A bridge was once built (as nomus) across 'the river of Shuraghel (name of a pasture)'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 20 (Khayal Baig, id=579), Section 6"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Pasture in the Pamir area (exact location not given).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Location of Shuraghel",
+        "Spelling"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0010",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "winter pasture area",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Sherelik",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 3,
+      "occurrence_summary": "Winter yak pastures known from community testimony; location uncertain.",
+      "claims": [
+        {
+          "id": "SA-PAS-0010/C1",
+          "field": "occurrence",
+          "statement": "Sherelik is a winter yak pasture: large males are herded there, with a place called Shireen Iloq (five days from Ganjdoor) and side valleys Arab-a-Door, Rost-a-Door, Chap-a-Door and Ghorsuw; Sherelik carries no more than about 200 yaks in poor weather; a barren place called Sherbuloq is used in heavy snow. The narrator notes a channel existed there 'before the border demarcation [with China]'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0010/C2",
+          "field": "occurrence",
+          "statement": "Schomberg mentions the Shirin Yailaq, whose head meets the head of the Pamir-i-tang towards the South Oprang; OSM maps a stream 'Shirin Yailaq' (way 1433935879) from about 36.590 N, 75.821 E to 36.632 N, 75.907 E in the Shaksgam drainage.",
+          "level": 4,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "p. 58"
+            },
+            {
+              "source": "S-GEO-0007",
+              "locator": "way 1433935879"
+            }
+          ],
+          "notes": "Identification of Shireen Iloq (testimony) with Shirin Yailaq (Schomberg/OSM) is an atlas inference from spelling only; graded Level 4 pending local verification."
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Sherelik",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+          },
+          {
+            "name": "Shireen Iloq (place within Sherelik)",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (Laili, id=574), Section 2"
+          },
+          {
+            "name": "Shirin Yailaq (valley; possible match)",
+            "source": "S-GEO-0003",
+            "locator": "p. 58"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Winter pastures towards the Chinese border beyond the main Pamir (testimony); possibly in the Shirin Yailaq valley draining to the Shaksgam (unverified).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z4",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Location of Sherelik and Shireen Iloq",
+        "Whether Shireen Iloq = Shirin Yailaq",
+        "Spellings of Arab-a-Door, Rost-a-Door, Chap-a-Door, Ghorsuw, Sherbuloq"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0011",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "winter reserve pasture",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Quz (Kuz)",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 3,
+      "occurrence_summary": "Winter-reserved grazing place in the Pamir, attested in testimony; a military post 'Kuz' is mapped by Kreutzmann.",
+      "claims": [
+        {
+          "id": "SA-PAS-0011/C1",
+          "field": "occurrence",
+          "statement": "Testimony: 'For the winter season we have a specific place called Quz in Shuzerav as well as in Shuwert'; summer grazing by women in Shuwert should use Quz-a-ser-Door and Loopzui-a-sar (and Bochboya sar or the Quz area) rather than winter-reserved ground.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-PAS-0011/C2",
+          "field": "history",
+          "statement": "Pakistan established a military post at Kuz (shown on Kreutzmann's Figure 1).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 22 and Fig. 1"
+            }
+          ],
+          "notes": "That the military post Kuz and the pasture Quz are the same place is inferred from spelling; Schomberg gives 'Kus = Kuz'."
+        },
+        {
+          "id": "SA-PAS-0011/C3",
+          "field": "place_name_meaning",
+          "statement": "Schomberg glosses 'Kus = Kuz' as 'a sort of grass that grows in damp, swampy places. Also = shade'.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0003",
+              "locator": "Appendix of place-names, p. 233"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [
+          {
+            "name": "Quz",
+            "source": "S-GEO-0002",
+            "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+          },
+          {
+            "name": "Kuz",
+            "source": "S-GEO-0001",
+            "locator": "p. 22"
+          },
+          {
+            "name": "Kus",
+            "source": "S-GEO-0003",
+            "locator": "p. 233"
+          }
+        ],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Place(s) in the Shimshal Pamir near Shuijerab ('Shuzerav') and Shuwert reserved for winter grazing.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [
+          "SA-PAS-0011/C2"
+        ],
+        "seasonal_use": [],
+        "cultural_significance": [
+          "SA-PAS-0011/C3"
+        ],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Whether 'Shuzerav' = Shuijerab",
+        "Whether Quz pasture and Kuz post coincide"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-PAS-0012",
+      "domain": "geography",
+      "category": "pasture",
+      "subcategory": "winter reserve pasture (vushdon)",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Zarsunik",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 3,
+      "occurrence_summary": "Known only from community testimony (2001).",
+      "claims": [
+        {
+          "id": "SA-PAS-0012/C1",
+          "field": "occurrence",
+          "statement": "Zarsunik, near Shuwert, is a 'vushdon' (area where grass is saved for winter) designated by forefathers; summer herders must not graze it.",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "PAKISTAN 16 (Laili, id=574), Section 3"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "pasture",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": null,
+        "location_description": "Near Shuwert, Shimshal Pamir (testimony).",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates",
+        "attributes.elevation_m"
+      ],
+      "needs_local_confirmation": [
+        "Location and spelling of Zarsunik"
+      ],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}

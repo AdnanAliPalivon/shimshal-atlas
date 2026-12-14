@@ -1,0 +1,192 @@
+{
+  "collection": "geography/ecozones",
+  "schema_version": "1",
+  "updated": "2026-12-14",
+  "entries": [
+    {
+      "id": "SA-ECO-0001",
+      "domain": "geography",
+      "category": "ecozone",
+      "subcategory": "irrigated agricultural oasis",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal irrigated village oasis",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Irrigated cropland zone of Shimshal village documented by Kreutzmann (2025) and Knudsen (1999).",
+      "claims": [
+        {
+          "id": "SA-ECO-0001/C1",
+          "field": "occurrence",
+          "statement": "Irrigated cultivation of food crops close to permanent hamlets around the main oasis at about 3,000 m: about 300 ha of irrigated cropland (barley, wheat, potatoes, fodder crops).",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "pp. 16-17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ECO-0001/C2",
+          "field": "occurrence",
+          "statement": "The Shimshal valley (2,700-3,200 m) is an arid area; village agriculture depends on gravity-fed irrigation of glacial meltwater.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0004",
+              "locator": "p. 12"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ECO-0001/C3",
+          "field": "occurrence",
+          "statement": "Cultivable area mostly between 3,000 and 3,300 m; one crop a year (wheat, barley, potatoes, peas).",
+          "level": 3,
+          "sources": [
+            {
+              "source": "S-GEO-0002",
+              "locator": "Pakistan collection introduction page"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "ecozone",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": null,
+          "source_claim": null,
+          "date": null,
+          "note": "Reported range c. 3,000-3,300 m (Panos); valley 2,700-3,200 m (Knudsen)."
+        },
+        "location_description": "Irrigated fields and hamlets of Shimshal village.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z1",
+        "geojson_ref": null
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    },
+    {
+      "id": "SA-ECO-0002",
+      "domain": "geography",
+      "category": "ecozone",
+      "subcategory": "high-altitude pastures",
+      "names": {
+        "scientific": null,
+        "authority": null,
+        "rank": null,
+        "english": "Shimshal high-altitude pastures",
+        "english_alt": [],
+        "wakhi": null,
+        "urdu": null,
+        "local_alt": []
+      },
+      "taxonomy": null,
+      "evidence_level": 1,
+      "occurrence_summary": "Pasture zone documented by Kreutzmann (2025) and Knudsen (1999).",
+      "claims": [
+        {
+          "id": "SA-ECO-0002/C1",
+          "field": "occurrence",
+          "statement": "Pastoral resources range up to around the 5,000 m contour; pastures are scattered in side valleys (jerav) reached by one to three days' walking, none accessible by vehicle.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 17"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ECO-0002/C2",
+          "field": "occurrence",
+          "statement": "Shimshal's pastures range from 3,000 to 5,000 m; summer alpine pastures used by women are above 4,000 m.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0004",
+              "locator": "pp. 1, 12"
+            }
+          ],
+          "notes": ""
+        },
+        {
+          "id": "SA-ECO-0002/C3",
+          "field": "occurrence",
+          "statement": "Shimshal Pamir offers the most valuable resource and the most complex system of pasturing.",
+          "level": 1,
+          "sources": [
+            {
+              "source": "S-GEO-0001",
+              "locator": "p. 21"
+            }
+          ],
+          "notes": ""
+        }
+      ],
+      "attributes": {
+        "feature_type": "ecozone",
+        "alt_names": [],
+        "coordinates": null,
+        "elevation_m": {
+          "value": null,
+          "source_claim": null,
+          "date": null,
+          "note": "c. 3,000-5,000 m (Knudsen 1999; Kreutzmann 2025)."
+        },
+        "location_description": "Alpine and sub-alpine grazing lands of the Shimshal Pamir, side valleys and Ghujerab.",
+        "parent_features": [],
+        "adjacent_features": [],
+        "measurements": [],
+        "drainage": null,
+        "history": [],
+        "seasonal_use": [],
+        "cultural_significance": [],
+        "scope_zone": "Z3",
+        "geojson_ref": null,
+        "scope_zones_spanned": [
+          "Z2",
+          "Z3",
+          "Z4"
+        ]
+      },
+      "conservation": null,
+      "sensitive_location": false,
+      "media": [],
+      "missing": [
+        "attributes.coordinates"
+      ],
+      "needs_local_confirmation": [],
+      "merged_ids": [],
+      "notes": ""
+    }
+  ]
+}
