@@ -7,6 +7,7 @@ import { Home } from "@/screens/Home";
 import { Welcome } from "@/screens/Welcome";
 import { Search } from "@/screens/Search";
 import { Group } from "@/screens/Group";
+import { Places } from "@/screens/Places";
 import { EntryPage } from "@/screens/Entry";
 import { Quiz } from "@/screens/Quiz";
 import { MapScreen, ZoneList } from "@/screens/Map";
@@ -67,7 +68,7 @@ export function App() {
     case "home": screen = <Home away={away} />; break;
     case "welcome": screen = <Welcome />; break;
     case "search": screen = <Search q={r.q} />; break;
-    case "group": screen = <Group k={r.key} />; break;
+    case "group": screen = r.key === "places" ? <Places /> : <Group k={r.key} />; break;
     case "entry": screen = <EntryPage id={r.id} />; break;
     case "quiz": screen = <Quiz />; break;
     case "map": screen = <MapScreen />; break;
@@ -87,7 +88,7 @@ export function App() {
   const tabIndex = TABS.indexOf(r.name as (typeof TABS)[number]);
   return (
     <div className="app">
-      <main key={key} className="screen" onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
+      <main key={key} className={noTabs ? "screen full" : "screen"} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
         style={slide && tabIndex >= 0 ? { animation: `${slide} .45s cubic-bezier(.2,.8,.2,1) both` } : undefined}>{screen}</main>
       {!noTabs && <TabBar />}
     </div>

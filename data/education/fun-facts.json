@@ -1,0 +1,910 @@
+{
+  "generated": "2026-12-14",
+  "note": "Plain-language restatements of key facts in topics.json; each points to its origin.",
+  "topics": {
+    "EDU-001": [
+      {
+        "big": "≈50 million years",
+        "text": "ago, India, the Kohistan island arc and Asia collided.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0001",
+        "locator": "Abstract"
+      },
+      {
+        "big": "About 2,000 km",
+        "text": "India and Asia have moved this much closer since they collided, and GPS shows they still are.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0001",
+        "locator": "Section 'India–Kohistan–Asia collision'"
+      },
+      {
+        "big": "Older than the crash",
+        "text": "Rocks in the Shimshal valley record a time long before India hit Asia, when the Karakoram broke off Gondwana.",
+        "from": "shimshal_connection",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "Not a volcano",
+        "text": "The Karakoram's granites cooled deep underground and were exposed later by uplift and erosion.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "Not the Himalaya",
+        "text": "Geologically, the Karakoram belongs to the Asian plate; the Himalaya is built from the Indian plate.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0001",
+        "locator": null
+      }
+    ],
+    "EDU-002": [
+      {
+        "big": "Sea shells up high",
+        "text": "Fossil shells in the mountains formed at sea level; the rocks were lifted up later.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "≈250–300 million yrs",
+        "text": "Age of the Permian rocks; the mountains were uplifted only during the last ~50 million years.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "17 rock sections",
+        "text": "Measured from the Upper Yarkhun valley to the Shimshal valley, with about 700 rock and fossil samples.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0002",
+        "locator": "Introduction"
+      },
+      {
+        "big": "Bridge to Zardgar Bin",
+        "text": "Geologists sampled a rock section up the gully from the Shimshal bridge toward the Zardgar Bin meadows.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0002",
+        "locator": "Fig. 11 caption"
+      },
+      {
+        "big": "Brachiopods",
+        "text": "Fossils of these shelled animals from the Lupghar Formation are pictured from the Shimshal section.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0002",
+        "locator": "Plate captions (e.g. specimens KL 19-49, KL 19-5)"
+      }
+    ],
+    "EDU-003": [
+      {
+        "big": "Neither India nor Asia",
+        "text": "Kohistan was an island arc, a chain of volcanic islands, trapped between the two continents.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "Mantle to volcanoes",
+        "text": "Kohistan's rocks expose a whole island arc, from mantle rock up to volcanic rock of the upper crust.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0001",
+        "locator": "Section 'India–Kohistan–Asia collision'"
+      },
+      {
+        "big": "Pushed south",
+        "text": "The Kohistan arc was shoved onto India's edge, probably before India's final collision with Asia.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0001",
+        "locator": "Section 'India–Kohistan–Asia collision'"
+      },
+      {
+        "big": "≈40.4 million years",
+        "text": "One study proposed that the seam between Kohistan and Asia, the Shyok suture, closed about this long ago.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0001",
+        "locator": "Section 'India–Kohistan–Asia collision'"
+      },
+      {
+        "big": "On the Asian side",
+        "text": "Shimshal lies north of this boundary, in the Karakoram; the Kohistan arc lies well to the south.",
+        "from": "shimshal_connection",
+        "source": "S-EDU-0001",
+        "locator": null
+      }
+    ],
+    "EDU-004": [
+      {
+        "big": "Up to ≈120 km",
+        "text": "Largest estimated sideways slip on the central Karakoram Fault; the smallest estimate is 17–25 km.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0001",
+        "locator": "Section on Karakoram Fault"
+      },
+      {
+        "big": "Not one crack",
+        "text": "A fault is a zone where rocks slide past each other, often for millions of years.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "30–55 km deep",
+        "text": "About 20 million years ago, crust from this deep was brought up in the Pamir.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0001",
+        "locator": "Abstract"
+      },
+      {
+        "big": "Still moving",
+        "text": "GPS data from 1998–2011 show India and Asia still converging across the western Himalaya and Pamir.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0001",
+        "locator": "Section 'India–Kohistan–Asia collision'"
+      },
+      {
+        "big": "17 km vs 150 km",
+        "text": "Different slip estimates are not guesswork; they come from different markers, fault segments and methods.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0001",
+        "locator": null
+      }
+    ],
+    "EDU-005": [
+      {
+        "big": "Grey, not dirty",
+        "text": "Grey glacier river water is not pollution; it is mostly fine rock flour ground by glaciers.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "80–85% in 2 months",
+        "text": "Share of a year's river sediment that moves in July–August in snow- and ice-melt basins like the Hunza.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0015",
+        "locator": "Abstract"
+      },
+      {
+        "big": "10–25%",
+        "text": "Share of glacier area in the Karakoram and Himalaya that is covered by rock debris.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0013",
+        "locator": "Section 7.3.1.1"
+      },
+      {
+        "big": "355 → 1,197 t/km²",
+        "text": "Sediment carried per square km each year rises downstream on the upper Indus, from Kharmong to Besham Qila.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0015",
+        "locator": "Abstract"
+      },
+      {
+        "big": "Always wearing down",
+        "text": "Mountains are not permanent; even while they rise, they are constantly being worn down.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0001",
+        "locator": null
+      }
+    ],
+    "EDU-006": [
+      {
+        "big": "≈13,700 glaciers",
+        "text": "The Karakoram holds about this many, covering ~22,800 km² with ~2,200 km³ of ice.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0005",
+        "locator": "Section on glacier inventory"
+      },
+      {
+        "big": "Two-thirds",
+        "text": "Share of high-altitude snowfall in the Karakoram that comes from westerly storms, mainly in winter.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0012",
+        "locator": "Section 'Regional variations of Himalayan climate'"
+      },
+      {
+        "big": "≈5,360 m",
+        "text": "Average height of Himalaya–Karakoram glaciers, a rough guide to where snow gain and melt balance out.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0012",
+        "locator": "Section 'Regional variations of Himalayan climate'"
+      },
+      {
+        "big": "Not going backwards",
+        "text": "A retreating glacier is not flowing backwards; its front melts back faster than new ice arrives.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0005",
+        "locator": null
+      },
+      {
+        "big": "≈+3.6% per decade",
+        "text": "Karakoram glaciers flowed a little faster each decade from 2000 to 2016.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0005",
+        "locator": "Section on ice flow"
+      }
+    ],
+    "EDU-007": [
+      {
+        "big": "Over 5,000 m a year",
+        "text": "Peak speed of Khurdopin Glacier in the Shimshal valley during its surge in May 2017.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0009",
+        "locator": "Abstract"
+      },
+      {
+        "big": "1979, 1999, 2017",
+        "text": "Khurdopin Glacier surged in these years, a return period of about 20 years.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0009",
+        "locator": "Abstract/Introduction"
+      },
+      {
+        "big": "10 to 100× faster",
+        "text": "Surging glaciers flow this much faster than in calm periods, and the cause is still largely unknown.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0013",
+        "locator": "Section 7.3.1.1"
+      },
+      {
+        "big": "221 glaciers",
+        "text": "Surge-type or surge-like glaciers in the Karakoram; their basins cover ~43% of its glacier area.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0007",
+        "locator": "Abstract"
+      },
+      {
+        "big": "Every ≈8 years",
+        "text": "Yazghil Glacier's surges peaked in 1990, 1998 and 2006, suggesting a short surge cycle.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0007",
+        "locator": "Results (glacier ID 42)"
+      }
+    ],
+    "EDU-008": [
+      {
+        "big": "Growing a little",
+        "text": "While most mountain glaciers shrank, many Karakoram glaciers stayed about the same size or grew slightly.",
+        "from": "levels.child",
+        "source": "S-EDU-0005",
+        "locator": null
+      },
+      {
+        "big": "Cooler summers",
+        "text": "Karakoram air temperature fell, mainly because summers got cooler, while the Himalaya warmed.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0012",
+        "locator": "Section 'Regional variations of Himalayan climate'"
+      },
+      {
+        "big": "Not a disproof",
+        "text": "The anomaly does not disprove global warming; it is a regional exception that is expected to end.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0005",
+        "locator": null
+      },
+      {
+        "big": "Melting still happens",
+        "text": "A balanced glacier still melts a lot; the melt has just been matched by new snow and ice.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0005",
+        "locator": null
+      },
+      {
+        "big": "Unlikely to last",
+        "text": "Given the warming that is projected, the anomaly seems unlikely to persist in the long term.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0005",
+        "locator": "Abstract"
+      }
+    ],
+    "EDU-009": [
+      {
+        "big": "100+ years",
+        "text": "People in Shimshal have lived with floods from Khurdopin Glacier's ice-dammed lake for over a century.",
+        "from": "levels.child",
+        "source": "S-EDU-0009",
+        "locator": null
+      },
+      {
+        "big": "Bonfire warnings",
+        "text": "Past floods from Khurdopin's ice-dammed lake led to a bonfire early-warning system.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0009",
+        "locator": "Introduction"
+      },
+      {
+        "big": "≈2 million m³",
+        "text": "Khurdopin's lake at its peak on 28 June 2017; it drained between ~21 July and 5 August.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0009",
+        "locator": "Results"
+      },
+      {
+        "big": "≈1 week cut off",
+        "text": "In 2017 the lake's drainage washed away roads and at least one main bridge, cutting off the valley.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0009",
+        "locator": "Results"
+      },
+      {
+        "big": "Advancing ice",
+        "text": "In the Karakoram, many glacier floods come from surging glaciers blocking rivers, not only from melt lakes.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0009",
+        "locator": null
+      }
+    ],
+    "EDU-010": [
+      {
+        "big": "Glacier-fed",
+        "text": "The Shimshal River is fed by glaciers and flows into the Hunza River, part of the upper Indus system.",
+        "from": "shimshal_connection",
+        "source": "S-EDU-0009",
+        "locator": null
+      },
+      {
+        "big": "Mud, not pollution",
+        "text": "Muddy glacier rivers are not polluted; their colour comes from suspended rock flour.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0009",
+        "locator": null
+      },
+      {
+        "big": "Peak water",
+        "text": "As glaciers shrink, their melt first increases and later declines; it is not an endless supply.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0009",
+        "locator": null
+      },
+      {
+        "big": "Timing, not total",
+        "text": "Melting ice will change when big rivers flow during the year much more than their yearly total.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0013",
+        "locator": "Key finding 1"
+      },
+      {
+        "big": "Ice dams",
+        "text": "Khurdopin Glacier's tongue has repeatedly blocked the Virjerab River.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0009",
+        "locator": "Introduction"
+      }
+    ],
+    "EDU-011": [
+      {
+        "big": "≈600 °C",
+        "text": "The Hunza gems formed at about this temperature and a pressure of about 7 kilobars.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0016",
+        "locator": "Section 'Geology'"
+      },
+      {
+        "big": "Not from volcanoes",
+        "text": "Hunza rubies grew in solid rock as it was changed by heat and pressure (metamorphism).",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "Ruby = sapphire",
+        "text": "Both are the same mineral, corundum; their colour comes from tiny amounts of other elements.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0001",
+        "locator": null
+      },
+      {
+        "big": "Gems in marble",
+        "text": "In the Hunza valley, corundum and spinel occur in marble beds enclosed by gneiss and mica schist.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0016",
+        "locator": "Abstract/summary column"
+      },
+      {
+        "big": "Hunza ≠ Shimshal",
+        "text": "A gem site in Hunza does not mean the same gems occur in Shimshal.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0001",
+        "locator": null
+      }
+    ],
+    "EDU-012": [
+      {
+        "big": "1,251 blue sheep",
+        "text": "Counted in Shimshal's community-controlled hunting area in November 2023.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0027",
+        "locator": "Table 3"
+      },
+      {
+        "big": "43 medicinal plants",
+        "text": "Species recorded from Dhee, Barkhun, Shimshal and Khunjerab pastures in 2006–2008.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0029",
+        "locator": "Abstract"
+      },
+      {
+        "big": "≈3 dozen pastures",
+        "text": "Used by Shimshal herders in 1995, including three large and highly productive alpine areas.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0030",
+        "locator": "p. 27"
+      },
+      {
+        "big": "Below 0 °C: no growth",
+        "text": "No grass, flower or other vascular plant grows below freezing; below 5 °C growth is negligible.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0017",
+        "locator": "Section on growth limitation"
+      },
+      {
+        "big": "Not empty",
+        "text": "Alpine zones hold many specialised plants, insects and animals.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0014",
+        "locator": null
+      }
+    ],
+    "EDU-013": [
+      {
+        "big": "25–30 °C",
+        "text": "How warm a cushion plant's leaves may get on a bright day when the air is only about 8 °C.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0017",
+        "locator": "Section on plant stature"
+      },
+      {
+        "big": "Cold, not hunger",
+        "text": "Alpine plants are not small for lack of sugar from sunlight; low temperature limits growth itself.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0017",
+        "locator": null
+      },
+      {
+        "big": "Snow as a blanket",
+        "text": "Snow is not only an enemy: for many plants it is insulation against deep frost.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0017",
+        "locator": null
+      },
+      {
+        "big": "5–6 °C",
+        "text": "Often seen as the 'zero point' of plant growth; no vascular plant grows below 0 °C.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0017",
+        "locator": "Section on growth"
+      },
+      {
+        "big": "Warmer near the ground",
+        "text": "Weather station air temperatures underestimate what low-growing plants actually experience.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0017",
+        "locator": null
+      }
+    ],
+    "EDU-014": [
+      {
+        "big": "Half the oxygen",
+        "text": "At 5,000–6,000 m, the oxygen pressure in the air is roughly half of the sea-level value.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0019",
+        "locator": "Main text"
+      },
+      {
+        "big": "7,290 m",
+        "text": "One tracked bar-headed goose was recorded this high crossing the Himalaya; most flew at 5,000–6,000 m.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0019",
+        "locator": "Main text"
+      },
+      {
+        "big": "Not over Everest",
+        "text": "Bar-headed geese do not routinely fly over Everest; most crossings are lower, following valleys.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0019",
+        "locator": null
+      },
+      {
+        "big": "Thicker isn't better",
+        "text": "Very thick blood can be harmful, so many highland natives avoid large rises in haemoglobin.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0019",
+        "locator": null
+      },
+      {
+        "big": "Born for altitude",
+        "text": "Many animals' high-altitude traits are genetic adaptations, not just getting used to the height.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0019",
+        "locator": null
+      }
+    ],
+    "EDU-015": [
+      {
+        "big": "Siberia → Maldives",
+        "text": "The Central Asian Flyway links Siberia with wintering grounds in West and South Asia, including the Maldives.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0021",
+        "locator": "Page introduction"
+      },
+      {
+        "big": "Not a sky road",
+        "text": "A flyway is not a narrow road in the sky; it is a broad region with many routes.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0019",
+        "locator": null
+      },
+      {
+        "big": "Valley shortcuts",
+        "text": "Bar-headed geese use lower routes like river valleys and updrafts when they can, to cut flight costs.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0019",
+        "locator": "Main text"
+      },
+      {
+        "big": "Pakistan is in it",
+        "text": "Pakistan is one of the range states of the Central Asian Flyway.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0021",
+        "locator": "Range states list"
+      },
+      {
+        "big": "Still unknown",
+        "text": "No source consulted documents which migrating birds pass through Shimshal itself, or when.",
+        "from": "shimshal_connection",
+        "source": "S-EDU-0019",
+        "locator": null
+      }
+    ],
+    "EDU-016": [
+      {
+        "big": "≈88% of sites",
+        "text": "Snow leopard site occupancy in Khunjerab NP, its buffer and Shimshal (2010), the highest surveyed in Pakistan.",
+        "from": "key_facts[5]",
+        "source": "S-EDU-0025",
+        "locator": "Section 3.1"
+      },
+      {
+        "big": "≈70% livestock",
+        "text": "Share of snow leopard food (by biomass) that was livestock in Baltistan; Siberian ibex made up 21%.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0022",
+        "locator": "Abstract"
+      },
+      {
+        "big": "269 ibex",
+        "text": "Himalayan ibex counted in Shimshal's community-controlled hunting area in the 2023–24 survey.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0027",
+        "locator": "Table 4"
+      },
+      {
+        "big": "More prey, more cats",
+        "text": "More wild prey can mean more snow leopards, which may not reduce livestock losses.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0022",
+        "locator": null
+      },
+      {
+        "big": "A web, not a chain",
+        "text": "Real food systems are webs that also include scavengers and decomposers.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0022",
+        "locator": null
+      }
+    ],
+    "EDU-017": [
+      {
+        "big": "9 snow leopards",
+        "text": "Individuals identified from camera-trap photos in Shimshal and Khunjerab.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0025",
+        "locator": "Section 3.2"
+      },
+      {
+        "big": "23 snow leopards",
+        "text": "Identified by DNA from droppings collected mainly in Khunjerab NP, Shimshal, Misgar and Chapursan.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0025",
+        "locator": "Section 3.3"
+      },
+      {
+        "big": "1,251 + 269",
+        "text": "Blue sheep and Himalayan ibex counted in Shimshal's community-controlled hunting area in 2023–24.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0027",
+        "locator": "Tables 3-4"
+      },
+      {
+        "big": "Unseen ≠ absent",
+        "text": "Not finding a species in surveys does not prove it is absent.",
+        "from": "misconceptions[2]",
+        "source": "S-EDU-0014",
+        "locator": null
+      },
+      {
+        "big": "Region ≠ Shimshal",
+        "text": "A species list for Gilgit-Baltistan or Khunjerab National Park is not a species list for Shimshal.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0014",
+        "locator": null
+      }
+    ],
+    "EDU-018": [
+      {
+        "big": "0.3 °C per decade",
+        "text": "Average warming of mountain air, faster than the global 0.2 °C per decade.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0014",
+        "locator": "Section 2.2.1.1"
+      },
+      {
+        "big": "5 days per decade",
+        "text": "On average, snow cover now lasts about this much less in nearly all regions.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0014",
+        "locator": "Executive Summary"
+      },
+      {
+        "big": "Up to 90%",
+        "text": "Projected loss of glacier volume in the Hindu Kush Himalaya through the 21st century.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0013",
+        "locator": "Key findings 2-3"
+      },
+      {
+        "big": "+0.19 °C",
+        "text": "Average rise in permafrost (frozen ground) temperature at about 28 sites over the past decade.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0014",
+        "locator": "Executive Summary"
+      },
+      {
+        "big": "Cold winters happen",
+        "text": "A cold winter or a growing glacier does not disprove global warming.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0013",
+        "locator": null
+      }
+    ],
+    "EDU-019": [
+      {
+        "big": "Like a bank account",
+        "text": "Snow added is money in, melting is money out; if more melts than is added, the glacier shrinks.",
+        "from": "levels.child",
+        "source": "S-EDU-0005",
+        "locator": null
+      },
+      {
+        "big": "50–160 m higher",
+        "text": "Khurdopin Glacier's surface rose this much between km 3 and km 12 in 2015–2017, before its surge.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0009",
+        "locator": "Results"
+      },
+      {
+        "big": "Advancing ≠ healthy",
+        "text": "Surges can push a glacier forward even while it is losing mass overall.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0005",
+        "locator": null
+      },
+      {
+        "big": "17,946–21,475 km²",
+        "text": "Range of Karakoram glacier area estimates across different glacier inventories.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0013",
+        "locator": "Table 7.1"
+      },
+      {
+        "big": "Not exact",
+        "text": "Satellite measurements come with uncertainty ranges, and those ranges matter.",
+        "from": "misconceptions[1]",
+        "source": "S-EDU-0005",
+        "locator": null
+      }
+    ],
+    "EDU-020": [
+      {
+        "big": "≈4,500 goats",
+        "text": "Plus ~2,500 sheep, 1,000 yaks, 400 cattle and 30 donkeys, recorded in Shimshal's pastures in 1995.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0030",
+        "locator": "p. 27"
+      },
+      {
+        "big": "≈800 yaks",
+        "text": "A Shimshal herder reported this many around 2001, compared with 100–150 in the past.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0034",
+        "locator": "p. 111-112"
+      },
+      {
+        "big": "2,700 km²",
+        "text": "Shimshal's territory, home to about 110 extended households who farm and herd.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0030",
+        "locator": "p. 17 and p. 25"
+      },
+      {
+        "big": "Rogan, qurut, pulos",
+        "text": "A herder lists butter (rogan), cheese (qurut) and rugs (pulos), with milk and meat, as yak products.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0034",
+        "locator": "p. 110"
+      },
+      {
+        "big": "More than grazing",
+        "text": "Pastures are places for spiritual renewal and celebrations, and hold Shimshal's history.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0030",
+        "locator": "p. 27"
+      }
+    ],
+    "EDU-021": [
+      {
+        "big": "≈5 months",
+        "text": "Wakhi women lead summer grazing, with a few men, in a settlement above 4,600 m.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0037",
+        "locator": "Photo essay captions"
+      },
+      {
+        "big": "2 + 2 months",
+        "text": "A herder says yaks spend about two months at Ganjdoor pasture, then about two at Shuraghel.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0034",
+        "locator": "p. 110"
+      },
+      {
+        "big": "Saved pastures",
+        "text": "Some Pamir pastures are left ungrazed in summer so yaks, especially females, are not weak before winter.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0034",
+        "locator": "p. 112"
+      },
+      {
+        "big": "5 + 3 herders",
+        "text": "A herder says five stay at the main Pamir pasture and three at Sheralik with the larger male yaks.",
+        "from": "key_facts[1]",
+        "source": "S-EDU-0034",
+        "locator": "p. 110"
+      },
+      {
+        "big": "Not nomads",
+        "text": "Shimshalis have a permanent village and move their herds with the seasons.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0034",
+        "locator": null
+      }
+    ],
+    "EDU-022": [
+      {
+        "big": "1997",
+        "text": "Shimshal drafted rules to look after its own 2,700 km² that summer; they grew into the Shimshal Nature Trust.",
+        "from": "key_facts[0]",
+        "source": "S-EDU-0030",
+        "locator": "p. 25"
+      },
+      {
+        "big": "About two-thirds",
+        "text": "Share of Shimshal's territory designated as part of a national park.",
+        "from": "key_facts[2]",
+        "source": "S-EDU-0030",
+        "locator": "p. 16"
+      },
+      {
+        "big": "Since 1974",
+        "text": "Plans to put most Shimshal pastures in Khunjerab National Park go back this far, without proper consultation.",
+        "from": "key_facts[4]",
+        "source": "S-EDU-0034",
+        "locator": "Introduction, p. 110"
+      },
+      {
+        "big": "Old customs",
+        "text": "The Trust's plan says local customs need only be formalised and explained to gain support.",
+        "from": "key_facts[3]",
+        "source": "S-EDU-0030",
+        "locator": "p. 26"
+      },
+      {
+        "big": "Rules, not none",
+        "text": "Community conservation relies on detailed local rules and institutions.",
+        "from": "misconceptions[0]",
+        "source": "S-EDU-0027",
+        "locator": null
+      }
+    ]
+  },
+  "meta": {
+    "EDU-001": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-002": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-003": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-004": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-005": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-006": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-007": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-008": {
+      "minutes": 1,
+      "kind": "compare"
+    },
+    "EDU-009": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-010": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-011": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-012": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-013": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-014": {
+      "minutes": 1,
+      "kind": "compare"
+    },
+    "EDU-015": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-016": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-017": {
+      "minutes": 1,
+      "kind": "basics"
+    },
+    "EDU-018": {
+      "minutes": 1,
+      "kind": "compare"
+    },
+    "EDU-019": {
+      "minutes": 1,
+      "kind": "compare"
+    },
+    "EDU-020": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-021": {
+      "minutes": 1,
+      "kind": "story"
+    },
+    "EDU-022": {
+      "minutes": 1,
+      "kind": "story"
+    }
+  }
+}

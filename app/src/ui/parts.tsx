@@ -39,7 +39,7 @@ export function Trust({ level, small }: { level: Level; small?: boolean }) {
     <span style={{ display: "inline-flex", alignItems: "center", gap: 7, fontSize: small ? 11 : 12, fontWeight: 600, letterSpacing: ".02em", color: col, whiteSpace: "nowrap" }}>
       <span style={{ display: "inline-flex", gap: 3 }} aria-hidden="true">
         {[1, 2, 3, 4, 5].map((i) => (
-          <span key={i} style={{ width: 5, height: 5, borderRadius: 3, background: i <= 6 - level ? col : "var(--hair)" }} />
+          <span key={i} className="tdot" style={{ width: 5, height: 5, borderRadius: 3, background: i <= 6 - level ? col : "var(--hair)", animationDelay: `${0.25 + i * 0.08}s` }} />
         ))}
       </span>
       {t.level[level]}

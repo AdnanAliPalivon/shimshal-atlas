@@ -31,6 +31,7 @@ export function Quiz() {
   const idx = useIndex(), med = useMedia();
   const birds = useAsync(() => loadGroup("birds"), []), mammals = useAsync(() => loadGroup("mammals"), []);
   const p = usePersonal();
+  const [playedBefore] = useState(() => !!p.quiz[today()]);
   const [round, setRound] = useState(0);
   const [wrong, setWrong] = useState<string[]>([]);
   const [done, setDone] = useState(false);
@@ -45,7 +46,6 @@ export function Quiz() {
 
   const full: Record<string, Entry> = { ...birds.data, ...mammals.data };
   const finished = round >= rounds.length;
-  const playedToday = p.quiz[today()];
 
   if (finished) {
     return (
@@ -80,60 +80,67 @@ export function Quiz() {
   const fam = answer?.taxonomy?.family ? String(answer.taxonomy.family) : null;
   const idText = (e?: Entry | null) => (e && typeof e.attributes.identification === "string" ? firstSentence(e.attributes.identification) : e && typeof e.attributes.description === "string" ? firstSentence(e.attributes.description) : "");
 
+  const said = done ? idText(answer) : lastEntry ? `That would be the ${lastEntry.names.english?.toLowerCase()}: ${idText(lastEntry).replace(/^./, (c) => c.toLowerCase())}` : "";
+
+  // One phone screen, no scrolling: the photo takes what the answer panel leaves.
   return (
-    <div style={{ position: "relative", minHeight: "100dvh", background: "#0C100F", color: "#EEF0EC", overflow: "hidden" }}>
-      <div style={{ position: "absolute", left: 0, top: 0, right: 0, height: 470, overflow: "hidden" }}>
-        <div key={m.id} style={{ position: "absolute", inset: 0, transition: `transform 1.4s ${E}`, transform: done ? "scale(1.08)" : "scale(1)" }}>
+    <div className="quiz" style={{ height: "100dvh", display: "flex", flexDirection: "column", background: "#0C100F", color: "#EEF0EC", overflow: "hidden" }}>
+      <div style={{ position: "relative", flex: "1 1 auto", minHeight: 0, overflow: "hidden" }}>
+        <div key={m.id} style={{ position: "absolute", inset: 0, transition: `transform 1.4s ${E}`, transform: done ? "scale(1.06)" : "scale(1)", animation: `fade .6s ease both` }}>
           <Photo m={m} alt="The animal to guess" priority />
         </div>
+        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.55) 0%,rgba(8,12,12,0) 26%,rgba(8,12,12,0) 78%,#0C100F 100%)" }} />
+        <header style={{ position: "absolute", left: 16, right: 16, top: "calc(12px + var(--safe-top))", display: "flex", alignItems: "center", gap: 12 }}>
+          <button onClick={() => back(href.learn)} aria-label="Close" className="iconbtn glass"><Icon name="close" size={16} stroke={1.8} /></button>
+          <div style={{ flex: 1, height: 3, borderRadius: 2, background: "rgba(255,255,255,.25)", overflow: "hidden" }} role="progressbar" aria-valuemin={0} aria-valuemax={ROUNDS} aria-valuenow={round + (done ? 1 : 0)}>
+            <span style={{ display: "block", height: "100%", background: "#D8A877", transition: `width .8s ${E}`, width: `${((round + (done ? 1 : 0)) / ROUNDS) * 100}%` }} />
+          </div>
+          <span className="lab" style={{ color: "#E3B98C" }}>{playedBefore && round === 0 ? "Again today" : `${round + 1} of ${ROUNDS}`}</span>
+        </header>
+        <span style={{ position: "absolute", right: 14, bottom: 8, fontSize: 9.5, opacity: 0.65 }}>{credit(m)}</span>
+        {done && <span style={{ position: "absolute", left: 0, right: 0, bottom: 40, height: 1 }}><Burst /></span>}
       </div>
-      <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.55) 0%,rgba(8,12,12,.05) 30%,rgba(8,12,12,.3) 40vh,rgba(12,16,15,.97) 470px)" }} />
-      <span className="grain" />
-      <header style={{ position: "absolute", left: 20, right: 20, top: "calc(14px + var(--safe-top))", display: "flex", alignItems: "center", gap: 14, zIndex: 2 }}>
-        <button onClick={() => back(href.learn)} aria-label="Close" className="iconbtn glass"><Icon name="close" size={16} stroke={1.8} /></button>
-        <div style={{ flex: 1, height: 3, borderRadius: 2, background: "rgba(255,255,255,.25)", overflow: "hidden" }} role="progressbar" aria-valuemin={0} aria-valuemax={ROUNDS} aria-valuenow={round + (done ? 1 : 0)}>
-          <span style={{ display: "block", height: "100%", background: "#D8A877", transition: `width .8s ${E}`, width: `${((round + (done ? 1 : 0)) / ROUNDS) * 100}%` }} />
-        </div>
-        <span className="lab" style={{ color: "#E3B98C" }}>{playedToday && round === 0 ? "Again today" : `${round + 1} of ${ROUNDS}`}</span>
-      </header>
-      <span style={{ position: "absolute", right: 16, top: "calc(66px + var(--safe-top))", fontSize: 10, opacity: 0.7, zIndex: 2 }}>{credit(m)}</span>
-      {hint && !done && (
-        <div className="glass" style={{ position: "absolute", left: 20, right: 20, top: "calc(100px + var(--safe-top))", padding: "10px 14px", borderRadius: 16, fontSize: 14, animation: `pop .45s ${E} both`, zIndex: 2 }}>
-          <span className="lab" style={{ color: "var(--goldText)" }}>Hint</span><br />It is a {r.answer.g === "birds" ? "bird" : "mammal"}{fam ? ` of the family ${fam}` : ""}.{r.answer.lo !== null && r.answer.hi !== null ? ` It lives between ${r.answer.lo.toLocaleString("en")} and ${r.answer.hi.toLocaleString("en")} m.` : ""}
-        </div>
-      )}
-      {done && <span style={{ position: "absolute", left: 0, right: 0, top: 260, height: 1 }}><Burst /></span>}
-      <div style={{ position: "relative", padding: "430px 24px calc(40px + var(--safe-bottom))" }}>
-        <div className="lab" style={{ color: "#E2AE70" }}>{r.answer.g === "birds" ? "Birds" : "Mammals"} · photo {round + 1} of {ROUNDS}</div>
-        <h1 className="d" style={{ fontSize: 40, lineHeight: 1, marginTop: 8 }}>Who is this?</h1>
-        <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 18 }}>
-          {r.options.map((o) => {
-            const isW = wrong.includes(o.id), isR = done && o.id === r.answer.id;
-            return (
-              <button key={o.id} onClick={() => pick(o)} aria-disabled={done || isW}
-                style={{ height: 56, borderRadius: 28, fontWeight: 600, fontSize: 16, cursor: "pointer", textAlign: "left", padding: "0 22px", transition: `all .5s ${E}`,
-                  ...(isR ? { background: "#EEF0EC", color: "#0C100F", border: "1px solid #EEF0EC" }
-                    : isW ? { background: "transparent", color: "rgba(238,240,236,.4)", border: "1px dashed rgba(238,240,236,.25)", textDecoration: "line-through", animation: "wiggle .35s ease-in-out" }
-                    : done ? { background: "transparent", color: "rgba(238,240,236,.4)", border: "1px solid rgba(238,240,236,.15)" }
-                    : { background: "rgba(255,255,255,.06)", color: "#EEF0EC", border: "1px solid rgba(238,240,236,.22)" }) }}>
-                {o.n}
-              </button>
-            );
-          })}
-        </div>
-        {!done && !hint && <button onClick={() => setHint(true)} style={{ marginTop: 10, height: 44, padding: 0, border: 0, background: "transparent", color: "#E3B98C", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>Give me a hint</button>}
-        {last && (
-          <div key={last} style={{ marginTop: 12, animation: `up .6s ${E} both` }} aria-live="polite">
-            <div className="d" style={{ fontSize: 24, color: done ? "#8CC8B0" : "#E3B98C" }}>{done ? (wrong.length ? "You got there." : "First try.") : "Not this one. Try again."}</div>
-            <p style={{ fontSize: 15, lineHeight: 1.5, marginTop: 6, color: "#C9D0CC" }}>
-              {done ? `The ${r.answer.n.toLowerCase()}. ${idText(answer)}` : lastEntry ? `That would be the ${lastEntry.names.english?.toLowerCase()}: ${idText(lastEntry).replace(/^./, (c) => c.toLowerCase())}` : ""}
-            </p>
-            {done && (
-              <div style={{ display: "flex", gap: 10, marginTop: 16, flexWrap: "wrap" }}>
-                <button className="primary" style={{ background: "#EEF0EC", color: "#0C100F" }} onClick={next}>{round + 1 < ROUNDS ? "Next photo" : "See how you did"}</button>
-                <a href={href.entry(r.answer.id)} className="secondary" style={{ color: "#EEF0EC", borderColor: "rgba(238,240,236,.3)", display: "inline-flex", alignItems: "center", textDecoration: "none", height: 56 }}>Read about it</a>
-              </div>
-            )}
+
+      <div style={{ flex: "0 0 auto", minHeight: 290, padding: "4px 20px calc(16px + var(--safe-bottom))", display: "flex", flexDirection: "column" }}>
+        {!done ? (
+          <>
+            <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 10 }}>
+              <h1 className="d" style={{ fontSize: 30, lineHeight: 1 }}>Who is this?</h1>
+              <span className="lab" style={{ color: "#E2AE70", fontSize: 10 }}>{r.answer.g === "birds" ? "Bird" : "Mammal"}</span>
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 12 }}>
+              {r.options.map((o) => {
+                const isW = wrong.includes(o.id);
+                return (
+                  <button key={o.id} onClick={() => pick(o)} aria-disabled={isW}
+                    style={{ height: 50, borderRadius: 25, fontWeight: 600, fontSize: 16, cursor: "pointer", textAlign: "left", padding: "0 20px", transition: `all .5s ${E}`,
+                      ...(isW ? { background: "transparent", color: "rgba(238,240,236,.4)", border: "1px dashed rgba(238,240,236,.25)", textDecoration: "line-through", animation: "wiggle .35s ease-in-out" }
+                        : { background: "rgba(255,255,255,.06)", color: "#EEF0EC", border: "1px solid rgba(238,240,236,.22)" }) }}>
+                    {o.n}
+                  </button>
+                );
+              })}
+            </div>
+            <div style={{ minHeight: 54, marginTop: 8 }} aria-live="polite">
+              {last ? (
+                <p key={last} className="clamp2" style={{ fontSize: 14, lineHeight: 1.4, color: "#C9D0CC", animation: `up .5s ${E} both` }}><b style={{ color: "#E3B98C" }}>Not this one.</b> {said}</p>
+              ) : hint ? (
+                <p className="clamp2" style={{ fontSize: 14, lineHeight: 1.4, color: "#C9D0CC", animation: `up .5s ${E} both` }}><b style={{ color: "#E3B98C" }}>Hint.</b> A {r.answer.g === "birds" ? "bird" : "mammal"}{fam ? ` of the family ${fam}` : ""}.{r.answer.lo !== null && r.answer.hi !== null ? ` Lives at ${r.answer.lo.toLocaleString("en")}–${r.answer.hi.toLocaleString("en")} m.` : ""}</p>
+              ) : (
+                <button onClick={() => setHint(true)} style={{ height: 40, padding: 0, border: 0, background: "transparent", color: "#E3B98C", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>Give me a hint</button>
+              )}
+            </div>
+          </>
+        ) : (
+          <div key="done" style={{ display: "flex", flexDirection: "column", flex: 1, animation: `up .6s ${E} both` }} aria-live="polite">
+            <div className="lab" style={{ color: "#8CC8B0" }}>{wrong.length ? "You got there" : "First try"}</div>
+            <h1 className="d" style={{ fontSize: 32, lineHeight: 1.02, marginTop: 6 }}>{r.answer.n}</h1>
+            {answer?.names.scientific && <div className="di" style={{ fontSize: 15, opacity: 0.75, marginTop: 2 }}>{answer.names.scientific}</div>}
+            <p className="clamp3" style={{ fontSize: 15, lineHeight: 1.45, marginTop: 10, color: "#C9D0CC" }}>{said}</p>
+            <div style={{ display: "flex", gap: 10, marginTop: "auto", paddingTop: 14 }}>
+              <button className="primary" style={{ flex: 1, background: "#EEF0EC", color: "#0C100F", height: 52 }} onClick={next}>{round + 1 < ROUNDS ? "Next photo" : "See how you did"}</button>
+              <a href={href.entry(r.answer.id)} className="secondary" style={{ flex: 1, color: "#EEF0EC", borderColor: "rgba(238,240,236,.3)", display: "inline-flex", alignItems: "center", justifyContent: "center", textDecoration: "none", height: 52 }}>Read about it</a>
+            </div>
           </div>
         )}
       </div>

@@ -46,9 +46,11 @@ test.describe("returning visitor", () => {
   test("satellite map pins open a place; the valley list groups cards", async ({ page }) => {
     await page.route("https://tiles.maps.eox.at/**", (r) => r.fulfill({ status: 204 })); // no network needed
     await page.goto("./#/map");
-    await page.locator('[title="Distaghil Sar"]').click();
-    await expect(page.getByRole("dialog", { name: "Distaghil Sar" })).toBeVisible();
-    await page.getByRole("button", { name: "Peaks" }).click();
+    await page.getByRole("button", { name: "Distaghil Sar", exact: true }).dispatchEvent("click"); // pins can overlap before zooming in
+    await expect(page.getByRole("link", { name: "Open Distaghil Sar" })).toBeVisible();
+    await page.getByRole("radio", { name: "Altitude" }).click();
+    await page.getByRole("button", { name: /Layers/ }).click();
+    await page.getByRole("switch", { name: /Peaks/ }).click();
     await expect(page.locator('[title="Distaghil Sar"]')).toHaveCount(0);
     await page.goto("./#/zone/all");
     await expect(page.getByRole("heading", { name: "Everything recorded here" })).toBeVisible();
@@ -57,8 +59,27 @@ test.describe("returning visitor", () => {
     await page.goto("./#/learn");
     await expect(page.getByRole("heading", { name: "Wakhi words" })).toBeVisible();
     await page.getByRole("link", { name: /Formation of the Karakoram/ }).click();
-    await page.getByRole("radio", { name: "Full detail" }).click();
+    await expect(page.getByRole("heading", { name: "Did you know?" })).toBeVisible();
+    await page.getByText("Read the full version").click();
     await expect(page.getByText(/Searle & Hacker/).first()).toBeVisible();
+  });
+
+  test("short stories: glacier slider, gold or pyrite, trust mark", async ({ page }) => {
+    await page.goto("./#/learn");
+    await page.getByRole("link", { name: /Why glaciers surge/ }).click();
+    await expect(page.getByRole("heading", { name: "Khurdopin Glacier", level: 1 })).toBeVisible();
+    await expect(page.getByLabel("Slide between 2015 and 2017")).toBeAttached();
+    await expect(page.getByRole("heading", { name: "Surge after surge" })).toBeVisible();
+    await page.getByRole("button", { name: "1979", exact: true }).click();
+    await expect(page.getByText(/Ice raced over 5 km in a year/)).toBeVisible();
+    await expect(page.getByText("A hundred years ago")).toBeVisible();
+    await expect(page.getByText(/From the valley · local knowledge/)).toBeVisible();
+    await page.goto("./#/learn/gold");
+    await expect(page.getByRole("heading", { name: "Scratch test" })).toBeVisible();
+    await page.goto("./#/learn/trust");
+    await expect(page.getByText("People here know it.")).toBeVisible();
+    await page.goto("./#/g/places");
+    await expect(page.getByRole("heading", { name: "Glaciers" })).toBeVisible();
   });
 
   test("daily guess gives kind feedback and moves on", async ({ page }) => {
@@ -68,10 +89,13 @@ test.describe("returning visitor", () => {
     await expect(options).toHaveCount(3);
     for (let i = 0; i < 3; i++) {
       await options.nth(i).click();
-      if (await page.getByText(/First try\.|You got there\./).isVisible()) break;
-      await expect(page.getByText("Not this one. Try again.")).toBeVisible();
+      if (await page.getByRole("button", { name: /Next photo/ }).isVisible()) break;
+      await expect(page.getByText("Not this one.")).toBeVisible();
     }
     await expect(page.getByRole("button", { name: "Next photo" })).toBeVisible();
+    await expect(page.getByText(/^(First try|You got there)$/)).toBeVisible();
+    // the answer, its buttons and the photo all fit on one phone screen
+    expect(await page.evaluate(() => document.scrollingElement!.scrollHeight <= innerHeight + 1)).toBe(true);
   });
 
   test("works offline after the first visit", async ({ page, context, browserName }) => {

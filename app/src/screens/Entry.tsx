@@ -5,6 +5,8 @@ import { href } from "@/lib/router";
 import { toggle, update, usePersonal } from "@/lib/store";
 import type { Claim, Entry, IndexEntry, Media, Source } from "@/lib/types";
 import { t } from "@/strings/en";
+import { Glance } from "@/screens/Glance";
+import { SurgeFacts, SurgeTimeline, ThenCard, Wipe, hasSurge } from "@/screens/Surge";
 import { Altitude, AltitudeScale, BackButton, E, Failed, Icon, Loading, Photo, Section, Thumb, Trust, credit, groupVar } from "@/ui/parts";
 
 const CLAIM_REF = /^SA-[A-Z]{3}-\d{4}\/C\d+$/;
@@ -26,8 +28,11 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
   const p = usePersonal();
   const [trustOpen, setTrustOpen] = useState(false);
   const photos = e.media.map((m) => media[m]).filter(Boolean);
-  const hero = photos.find((m) => !m.pair && m.kind !== "map") || photos[0];
   const pair = photos.find((m) => m.pair);
+  const after = pair?.pairWith ? media[pair.pairWith] : undefined;
+  const old = photos.find((m) => /\b(18\d\d|19[0-4]\d)\b/.test(m.taken || "") && m.kind === "photograph");
+  const hero = after ? pair : photos.find((m) => !m.pair && m.kind !== "map" && m !== old) || photos.find((m) => !m.pair && m.kind !== "map") || photos[0];
+  const surge = hasSurge(e.id);
   const claims = Object.fromEntries(e.claims.map((c) => [c.id, c]));
   const a = e.attributes;
   const name = e.names.english || e.names.scientific || e.id;
@@ -43,33 +48,36 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
   const lo = typeof el?.min === "number" ? el.min : null, hi = typeof el?.max === "number" ? el.max : null;
   const mohs = mohsRange(a.mohs);
   // Local-knowledge records told as stories; names have their own place, and claims shown in the details are not repeated.
-  const referenced = new Set(JSON.stringify(a).match(/SA-[A-Z]{3}-\d{4}\/C\d+/g) || []);
-  const stories = e.claims.filter((c) => c.level === 3 && !/name/.test(c.field) && !referenced.has(c.id));
+  // A detail made only of local-knowledge claims is told once, as the story card, and left out of the details.
+  const isStory = (c?: Claim) => !!c && c.level === 3 && !/name/.test(c.field);
+  const storyKeys = new Set(Object.keys(a).filter((k) => k !== "traditional_uses" && Array.isArray(a[k]) && (a[k] as unknown[]).length > 0 && (a[k] as unknown[]).every((v) => typeof v === "string" && isStory(claims[v]))));
+  const referenced = new Set(JSON.stringify(Object.fromEntries(Object.entries(a).filter(([k]) => !storyKeys.has(k)))).match(/SA-[A-Z]{3}-\d{4}\/C\d+/g) || []);
+  const stories = e.claims.filter((c) => isStory(c) && !referenced.has(c.id));
   const beacons = stories.some((c) => /beacon|bonfire/i.test(c.statement));
   const dark = document.documentElement.classList.contains("dark");
 
   return (
     <article>
       <div className="hero" style={{ height: hero ? heroHeight(hero) : 300 }}>
-        {hero ? <Photo m={hero} alt={`${name}${hero.inShimshal ? ", photographed in Shimshal" : ""}`} priority position="50% 42%" style={{ animation: `settle 3s ${E} both` }} />
+        {after && pair ? <Wipe a={pair} b={after} /> : hero ? <Photo m={hero} alt={`${name}${hero.inShimshal ? ", photographed in Shimshal" : ""}`} priority position="50% 42%" style={{ animation: `settle 3s ${E} both` }} />
           : <span className="contour" style={{ position: "absolute", inset: 0 }} />}
-        {hero && <span className="shade" />}
+        {hero && <span className="shade" style={after ? { pointerEvents: "none" } : undefined} />}
         {hero && <span className="grain" />}
         <div className="topbar">
           <BackButton to={href.group(e.group)} onPhoto={!!hero} />
           <span style={{ display: "flex", gap: 8 }}>
             <button className={`iconbtn ${hero ? "glass" : "solid"}`} aria-pressed={saved} aria-label={saved ? "Remove from saved" : "Save"} onClick={() => toggle("saved", e.id)} style={{ color: saved ? "var(--goldText)" : "var(--ink)" }}>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" /></svg>
+              <svg key={String(saved)} className="savepop" width="18" height="18" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" /></svg>
             </button>
             <button className={`${hero ? "glass" : "card"}`} onClick={() => update((s) => ({ ...s, dark: !dark }))} style={{ height: 44, padding: "0 16px", borderRadius: 22, border: hero ? undefined : 0, fontWeight: 600, fontSize: 13, cursor: "pointer" }}>{dark ? "Light" : "Dark"}</button>
           </span>
         </div>
-        <div style={{ position: "absolute", left: 24, right: 24, bottom: 26, color: hero ? "#fff" : "var(--ink)" }}>
+        <div style={{ position: "absolute", left: 24, right: 24, bottom: 26, color: hero ? "#fff" : "var(--ink)", pointerEvents: "none" }}>
           <div className="lab" style={{ display: "flex", alignItems: "center", gap: 8, opacity: 0.92 }}><span style={{ width: 6, height: 6, borderRadius: 3, background: groupVar(e.group) }} />{kindLabel(e.category)}{e.subcategory && e.group !== "places" ? ` · ${e.subcategory}` : ""}</div>
           <h1 className="d" style={{ fontSize: name.length > 22 ? 40 : 54, lineHeight: 0.96, marginTop: 8, animation: `up 1s ${E} .2s both` }}>{name}</h1>
           {sci && <div className="di" style={{ fontSize: 18, marginTop: 8, opacity: 0.9 }}>{sci}</div>}
         </div>
-        {hero && <span className="credit" style={{ bottom: "auto", top: "calc(66px + var(--safe-top))" }}>{credit(hero)}</span>}
+        {hero && !after && <span className="credit" style={{ bottom: "auto", top: "calc(66px + var(--safe-top))" }}>{credit(hero)}</span>}
       </div>
 
       <div className="pad24" style={{ paddingTop: 18 }}>
@@ -91,11 +99,9 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           {urdu && <><dt className="soft">Urdu</dt><dd style={{ margin: 0 }}>{urdu}</dd></>}
           {(e.names.english_alt?.length ?? 0) > 0 && <><dt className="soft">Also called</dt><dd style={{ margin: 0 }}>{e.names.english_alt!.join(", ")}</dd></>}
         </dl>
-        <hr className="hair" style={{ margin: "16px 0" }} />
-        <QuickFacts e={e} />
-        <div style={{ marginTop: 20 }}>
+        <div style={{ marginTop: 18 }}>
           {!met ? (
-            <button className="primary" style={{ width: "100%" }} onClick={() => toggle("met", e.id)}>{meetLabel}<span className="sheen" aria-hidden="true" /></button>
+            <button className="primary invite" style={{ width: "100%" }} onClick={() => toggle("met", e.id)}>{meetLabel}<span className="sheen" aria-hidden="true" /></button>
           ) : (
             <div style={{ display: "flex", alignItems: "center", gap: 16 }} aria-live="polite">
               <span style={{ flexShrink: 0, width: 76, height: 76, borderRadius: 38, border: "1.5px solid var(--gold)", boxShadow: "inset 0 0 0 4px var(--bg), inset 0 0 0 5px var(--gold)", color: "var(--goldText)", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", font: "600 10px/1.3 inherit", letterSpacing: ".16em", textTransform: "uppercase", animation: "stamp .7s cubic-bezier(.2,.9,.3,1.25) both" }}>
@@ -112,9 +118,13 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
       </div>
 
       <section className="pad" style={{ paddingTop: 22 }}>
-        {pair && <PairCompare m={pair} />}
+        {pair && !after && <PairCompare m={pair} />}
+        {after && <p className="ref" style={{ marginTop: -10, marginBottom: 14 }}>Drag to compare {pair!.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]} with {after.taken?.match(/\d{1,2} \w+ \d{4}/)?.[0]}. {pair!.attribution}</p>}
 
-        {lo !== null && hi !== null && (
+        {surge ? <SurgeFacts id={e.id} claims={claims} /> : <Glance e={e} />}
+        {surge && <SurgeTimeline id={e.id} claims={claims} />}
+
+        {!isLiving && lo !== null && hi !== null && (
           <Section>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}><h2 className="d" style={{ fontSize: 24 }}>{isLiving ? "How high it lives" : "Height"}</h2><span className="small soft">{num(lo)}–{num(hi)} m</span></div>
             <div style={{ marginTop: 12 }}><Altitude lo={lo} hi={hi} colour={groupVar(e.group)} /></div>
@@ -150,16 +160,18 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
           </div>
         )}
 
-        <Details e={e} claims={claims} index={index} />
+        {old && <ThenCard m={old} />}
+
+        <Details e={e} claims={claims} index={index} skip={storyKeys} />
 
         {e.conservation && (e.conservation.iucn || e.conservation.national || e.conservation.cites) && (
-          <Section title="Conservation">
+          <Fold icon={FOLD_ICON.shield} title="Conservation" preview={conservationLine(e)}>
             <dl style={{ display: "grid", gridTemplateColumns: "auto 1fr", gap: "6px 14px", margin: 0, fontSize: 15 }}>
               {e.conservation.iucn && <><dt className="soft">Worldwide (IUCN)</dt><dd style={{ margin: 0 }}>{IUCN[e.conservation.iucn] || e.conservation.iucn}{e.conservation.iucn_assessed ? ` (${e.conservation.iucn_assessed})` : ""}</dd></>}
               {e.conservation.national && <><dt className="soft">Pakistan</dt><dd style={{ margin: 0 }}><Rich text={e.conservation.national} /></dd></>}
               {e.conservation.cites && <><dt className="soft">CITES</dt><dd style={{ margin: 0 }}>Appendix {e.conservation.cites}</dd></>}
             </dl>
-          </Section>
+          </Fold>
         )}
 
         <Evidence e={e} sources={sources} />
@@ -191,35 +203,40 @@ function conservationLine(e: Entry) {
   return bits.length ? bits.join("; ") + "." : "";
 }
 
-function QuickFacts({ e }: { e: Entry }) {
-  const a = e.attributes;
-  const facts: [string, ReactNode][] = [];
-  if (e.group === "rocks") {
-    if (a.formula) facts.push(["Formula", String(a.formula)]);
-    if (a.mohs) facts.push(["Hardness", String(a.mohs)]);
-    if (a.lustre) facts.push(["Lustre", String(a.lustre)]);
-    if (!a.formula && a.type) facts.push(["Type", String(a.type)]);
-  } else if (e.group === "places") {
-    const el = a.elevation_m as { value?: number; date?: string } | undefined;
-    if (el?.value) facts.push(["Height", `${num(el.value)} m`]);
-    const ms = (a.measurements as { quantity: string; value: number; unit: string }[] | undefined) || [];
-    for (const m of ms.slice(0, el?.value ? 2 : 3)) facts.push([m.quantity.replace(/\s*\(.*\)/, ""), `${num(m.value)} ${m.unit.replace("km2", "km²")}`]);
-  } else {
-    if (typeof a.life_form === "string") facts.push(["Life form", a.life_form]);
-    if (typeof a.flowering === "string") facts.push(["Flowers", a.flowering.replace(/\s*\(.*\)\s*$/, "")]);
-    if (e.taxonomy?.family) facts.push(["Family", String(e.taxonomy.family)]);
-  }
-  if (!facts.length) return null;
-  return (
-    <div style={{ display: "grid", gridTemplateColumns: `repeat(${Math.min(3, facts.length)}, 1fr)`, gap: 12 }}>
-      {facts.slice(0, 3).map(([k, v]) => (
-        <div key={k}><div className="lab soft" style={{ fontSize: 10 }}>{k}</div><div className="d" style={{ fontSize: 19, lineHeight: 1.15, marginTop: 4, overflowWrap: "anywhere" }}>{v}</div></div>
-      ))}
-    </div>
-  );
-}
-
 const SKIP_IN_DETAILS = new Set(["behaviour", "calls", "elevation_m", "elevation_note", "life_form", "mohs", "formula", "lustre", "general_sources", "wikipedia_article", "coordinates", "geojson_ref", "scope_zone", "scope_zones_spanned", "alt_names", "feature_type", "rgi_ids", "satellite_scenes"]);
+
+const OPEN = 2; // themes shown open; the rest fold into one-line rows
+const IN_GLANCE = new Set(["size", "weight", "flowering"]); // shown in full on the At a glance cards
+const preview = (v: unknown, claims: Record<string, Claim>): string => {
+  if (typeof v === "string") return CLAIM_REF.test(v) ? claims[v]?.statement || "" : v;
+  if (Array.isArray(v)) return v.map((x) => preview(x, claims)).filter(Boolean).join(" · ");
+  if (v && typeof v === "object") return "value" in (v as object) ? String((v as { value: unknown }).value) : "";
+  return typeof v === "number" ? num(v) : "";
+};
+export const FOLD_ICON = {
+  shield: "M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z",
+  photo: "M4 6h16v12H4zM4 15l5-5 4 4 3-3 4 4",
+  gap: "M12 8v5M12 16h.01M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z",
+};
+/** A one-line row that opens in place to show everything at once. */
+export function Fold({ icon, title, preview, children, bare, first }: { icon: string; title: string; preview?: string; children: ReactNode; bare?: boolean; first?: boolean }) {
+  const [open, setOpen] = useState(false);
+  const inner = (
+    <>
+      <button className="foldrow" onClick={() => setOpen(!open)} aria-expanded={open}>
+        <span className="foldicon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={icon} /></svg></span>
+        <span style={{ flex: 1, minWidth: 0 }}>
+          <span style={{ display: "block", fontWeight: 600, fontSize: 15 }}>{title}</span>
+          {!open && preview && <span className="foldprev">{preview.replace(/\s*\([^)]*\d{4}[^)]*\)/g, "")}</span>}
+        </span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--soft)" strokeWidth="2" aria-hidden="true" style={{ transition: "transform .3s", transform: open ? "rotate(180deg)" : "none", flexShrink: 0 }}><path d="M6 9l6 6 6-6" /></svg>
+      </button>
+      {open && <div style={{ padding: "0 16px 16px", animation: `up .4s ${E} both` }}>{children}</div>}
+    </>
+  );
+  if (bare) return <div style={{ borderTop: first ? 0 : "1px solid var(--hair)" }}>{inner}</div>;
+  return <section className="card" style={{ marginTop: 12, overflow: "hidden" }}>{inner}</section>;
+}
 
 const THEMES: [string, string[]][] = [
   ["What it looks like", ["description", "identification", "size", "weight", "sex_differences", "seasonal_plumage", "tracks", "colour", "crystal_system", "physical", "type", "glacier_type"]],
@@ -248,24 +265,30 @@ function ThemeTitle({ title }: { title: string }) {
     </span>
   );
 }
-function Details({ e, claims, index }: { e: Entry; claims: Record<string, Claim>; index: IndexEntry[] }) {
+function Details({ e, claims, index, skip }: { e: Entry; claims: Record<string, Claim>; index: IndexEntry[]; skip: Set<string> }) {
   const a = e.attributes;
-  const present = (k: string) => k in a && !SKIP_IN_DETAILS.has(k) && !empty(a[k]);
+  const living = e.domain === "fauna" || e.domain === "flora";
+  const present = (k: string) => k in a && !SKIP_IN_DETAILS.has(k) && !skip.has(k) && !(living && IN_GLANCE.has(k)) && !empty(a[k]);
   const known = new Set(THEMES.flatMap(([, ks]) => ks));
   const themes: [string, string[]][] = [...THEMES.map(([t2, ks]) => [t2, ks.filter(present)] as [string, string[]]), ["More", Object.keys(a).filter((k) => !known.has(k) && present(k))]];
+  const shown = themes.filter(([, ks]) => ks.length);
+  const body = (ks: string[]) => ks.map((k, i) => (
+    <div key={k} style={{ marginTop: i ? 18 : 6 }}>
+      <h3 className="lab" style={{ color: k === "traditional_uses" ? "var(--goldText)" : "var(--soft)" }}>{LABEL[k] || k.replace(/_/g, " ")}</h3>
+      <div style={{ marginTop: 6, fontSize: 15, lineHeight: 1.5 }}><Value k={k} v={a[k]} claims={claims} index={index} /></div>
+      {k === "traditional_uses" && <p className="ref" style={{ marginTop: 6 }}>{t.traditional}</p>}
+    </div>
+  ));
   return (
     <>
-      {themes.filter(([, ks]) => ks.length).map(([title, ks]) => (
-        <Section key={title} title={<ThemeTitle title={title} />}>
-          {ks.map((k, i) => (
-            <div key={k} style={{ marginTop: i ? 18 : 6 }}>
-              <h3 className="lab" style={{ color: k === "traditional_uses" ? "var(--goldText)" : "var(--soft)" }}>{LABEL[k] || k.replace(/_/g, " ")}</h3>
-              <div style={{ marginTop: 6, fontSize: 15, lineHeight: 1.5 }}><Value k={k} v={a[k]} claims={claims} index={index} /></div>
-              {k === "traditional_uses" && <p className="ref" style={{ marginTop: 6 }}>{t.traditional}</p>}
-            </div>
+      {shown.slice(0, OPEN).map(([title, ks]) => <Section key={title} title={<ThemeTitle title={title} />}>{body(ks)}</Section>)}
+      {shown.length > OPEN && (
+        <div className="card" style={{ marginTop: 12, overflow: "hidden" }}>
+          {shown.slice(OPEN).map(([title, ks], i) => (
+            <Fold key={title} bare first={i === 0} icon={THEME_ICON[title] || THEME_ICON.More} title={title} preview={preview(a[ks[0]], claims)}>{body(ks)}</Fold>
           ))}
-        </Section>
-      ))}
+        </div>
+      )}
     </>
   );
 }
@@ -290,11 +313,11 @@ function Points({ text }: { text: string }) {
   const [open, setOpen] = useState(false);
   const pts = sentences(text);
   if (pts.length === 1) return <p style={{ margin: 0 }}><Rich text={pts[0]} /></p>;
-  const shown = open ? pts : pts.slice(0, 3);
+  const shown = open ? pts : pts.slice(0, 2);
   return (
     <>
       <ul className="points">{shown.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
-      {pts.length > 3 && <button className="link" style={{ marginTop: 6, fontSize: 13 }} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Less" : `${pts.length - 3} more`}</button>}
+      {pts.length > 2 && <button className="link" style={{ marginTop: 6, fontSize: 13, background: "none", border: 0, padding: 0, cursor: "pointer" }} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Less" : `${pts.length - 2} more`}</button>}
     </>
   );
 }
@@ -419,7 +442,7 @@ function Evidence({ e, sources }: { e: Entry; sources: Record<string, Source> })
 
 function Credits({ photos }: { photos: Media[] }) {
   return (
-    <Section kicker="Pictures">
+    <Fold icon={FOLD_ICON.photo} title="Pictures and credits" preview={`${photos.length} ${photos.length === 1 ? "picture" : "pictures"} · ${photos.some((m) => m.inShimshal) ? "some taken in Shimshal" : "not taken in Shimshal"}`}>
       {photos.length > 1 && (
         <div className="chips" style={{ gap: 10, marginBottom: 12 }}>
           {photos.map((m) => <a key={m.id} href={`./media/full/${m.id}.webp`} target="_blank" rel="noopener" style={{ position: "relative", flexShrink: 0, width: 96, height: 72, borderRadius: 14, overflow: "hidden" }} aria-label="Open picture"><img src={thumb(m.id)} alt="" className="cover" loading="lazy" /></a>)}
@@ -435,7 +458,7 @@ function Credits({ photos }: { photos: Media[] }) {
         ))}
       </ul>
       <p className="tiny soft" style={{ marginTop: 8 }}>Pictures show what it looks like. They are not evidence that it lives in Shimshal unless marked.</p>
-    </Section>
+    </Fold>
   );
 }
 

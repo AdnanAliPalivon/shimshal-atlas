@@ -128,7 +128,8 @@ details > summary::-webkit-details-marker { display: none; }
 @keyframes fill { from { width: 0; } }
 @keyframes flicker { 0%, 100% { opacity: .85; transform: scale(1); } 40% { opacity: 1; transform: scale(1.12); } 70% { opacity: .7; transform: scale(.95); } }
 .up { animation: up .9s var(--e) both; }
-.sheen { position: absolute; top: 0; left: 0; width: 60px; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent); animation: sheen 3.5s ease-in-out 1.5s infinite; pointer-events: none; }
+.sheen { position: absolute; top: 0; left: 0; width: 42%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.5), transparent); animation: sheen 3.2s cubic-bezier(.4,0,.2,1) 1s infinite; pointer-events: none; }
+:root.dark .sheen { background: linear-gradient(90deg, transparent, rgba(185,134,79,.55), transparent); }
 g.unlit .bc { opacity: .12; transition: opacity .5s; }
 g.lit .bc { opacity: 1; animation: flicker 1.4s ease-in-out var(--d) infinite; transform-box: fill-box; transform-origin: center; transition: opacity .5s; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
@@ -141,20 +142,123 @@ ul.points > li:first-child { margin-top: 0; }
 ul.points > li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 3px; background: var(--gold); }
 .topbar .glass, .floatback { box-shadow: 0 4px 18px rgba(0,0,0,.14); }
 
-/* satellite map */
-.satmap { position: relative; height: 100dvh; margin: 0 calc(50% - 50vw); width: 100vw; max-width: none; }
-@media (min-width: 560px) { .satmap { margin: 0; width: auto; } }
-.satmap-canvas { position: absolute; inset: 0; background: #1b2224; }
-.satmap-top { position: absolute; left: 0; right: 0; top: 0; z-index: 500; padding: calc(14px + var(--safe-top)) 14px 0; pointer-events: none; }
-.satmap-top > * { pointer-events: auto; }
-.satmap-sheet { position: absolute; left: 12px; right: 12px; bottom: calc(96px + var(--safe-bottom)); z-index: 1100; border-radius: 26px; padding: 18px; animation: up .35s cubic-bezier(.2,.8,.2,1) both; }
-.satmap-x { position: absolute; right: 10px; top: 8px; width: 36px; height: 36px; border: 0; background: none; color: inherit; font-size: 24px; cursor: pointer; }
-.satmap .leaflet-bottom { bottom: calc(86px + var(--safe-bottom)); }
-.satmap .leaflet-control-attribution { font-size: 9px; background: rgba(255,255,255,.7); max-width: 72vw; }
-.satmap .leaflet-control-zoom a { border-radius: 12px !important; }
-.pin { position: relative; display: block; width: 30px; height: 30px; }
-.pin i { position: absolute; left: 9px; top: 9px; width: 12px; height: 12px; border-radius: 6px; background: var(--c); box-shadow: 0 0 0 2px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.5); }
-.pin-peak i { left: 8px; top: 7px; width: 0; height: 0; border-radius: 0; background: none; border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 13px solid var(--c); box-shadow: none; filter: drop-shadow(0 0 1.5px rgba(0,0,0,.8)); }
-.pin.rough::before { content: ""; position: absolute; inset: 0; border-radius: 15px; border: 1.5px dashed var(--c); opacity: .8; }
-.satmap .leaflet-tile-container img { mix-blend-mode: plus-lighter; } /* hide hairline seams between tiles */
+/* map screen: the map sits in a card; the chosen place shows below it */
+.mapscreen { display: flex; flex-direction: column; height: 100dvh; padding-bottom: calc(92px + var(--safe-bottom)); box-sizing: border-box; }
+.mapscreen-head { display: flex; align-items: center; gap: 12px; padding: calc(14px + var(--safe-top)) 16px 0; }
+.layersbtn { display: flex; align-items: center; gap: 7px; height: 42px; padding: 0 14px; border-radius: 21px; border: 0; font: 600 13px Figtree, system-ui, sans-serif; cursor: pointer; background: var(--card); color: var(--ink); box-shadow: var(--sh); }
+.layersbtn.open { background: var(--ink); color: var(--bg); }
+.mapcard { position: relative; flex: 1; min-height: 320px; margin: 12px 16px 0; border-radius: 28px; overflow: hidden; box-shadow: var(--sh); background: #1b2224; isolation: isolate; }
+.mapcard-canvas { position: absolute; inset: 0; background: #1b2224; }
+.mapcard-canvas.lightbase { background: #ECE7DA; }
+.mapcard .seg { position: absolute; left: 10px; right: 10px; top: 10px; z-index: 800; display: flex; gap: 2px; padding: 3px; border-radius: 16px; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+.mapcard .seg button { flex: 1; height: 34px; border: 0; border-radius: 13px; background: none; color: var(--ink); font: 600 12.5px Figtree, system-ui, sans-serif; cursor: pointer; transition: background .3s, color .3s; }
+.mapcard .seg button[aria-checked="true"] { background: var(--ink); color: var(--bg); }
+.altkey { position: absolute; left: 10px; bottom: 26px; z-index: 800; border-radius: 12px; padding: 6px 9px; font-size: 10px; font-weight: 600; display: flex; gap: 7px; align-items: center; }
+.altramp { width: 70px; height: 8px; border-radius: 4px; background: linear-gradient(90deg,#C4A878,#DEC492,#AAB896,#80988C,#96AAB6,#C6D4E0,#fff); }
+.layerdrawer { background: var(--card) !important; position: absolute; right: 10px; top: 54px; z-index: 900; width: min(240px, calc(100% - 20px)); max-height: calc(100% - 70px); overflow-y: auto; border-radius: 22px; padding: 6px; box-shadow: 0 18px 40px -12px rgba(0,0,0,.45); animation: up .35s cubic-bezier(.2,.8,.2,1) both; }
+.layerrow { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; border: 0; background: none; padding: 0 10px; font: 500 14px Figtree, system-ui, sans-serif; color: var(--ink); cursor: pointer; border-radius: 12px; }
+.layerrow:active { background: var(--hair); }
+.layerrow .sw { width: 12px; height: 12px; border-radius: 6px; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+.tog { position: relative; width: 38px; height: 23px; border-radius: 12px; background: var(--hair); transition: background .3s; flex-shrink: 0; }
+.tog > span { position: absolute; top: 2.5px; left: 2.5px; width: 18px; height: 18px; border-radius: 9px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: left .3s cubic-bezier(.2,.8,.2,1); }
+.tog.on { background: var(--juniper); }
+.tog.on > span { left: 17.5px; }
+.mapcard-below { min-height: 84px; padding: 10px 16px 0; box-sizing: border-box; }
+.placecard { display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 10px; color: var(--ink); text-decoration: none; animation: up .35s cubic-bezier(.2,.8,.2,1) both; }
+.placecard-img { width: 58px; height: 58px; border-radius: 16px; object-fit: cover; flex-shrink: 0; display: block; }
+.zoneimg { background: radial-gradient(circle at 35% 40%, #FFD98A 0 18%, transparent 19%), linear-gradient(135deg, var(--juniper), #2F6B57); }
+.placecard-txt { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.placecard-txt .lab { font-size: 10px; }
+.placecard-name { font-size: 20px; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.placecard-go { height: 38px; padding: 0 16px; border-radius: 19px; border: 0; background: var(--ink); color: var(--bg); display: flex; align-items: center; font: 600 13px Figtree, system-ui, sans-serif; flex-shrink: 0; cursor: pointer; }
+.mapcard .leaflet-control-attribution { font-size: 8.5px; line-height: 1.3; background: rgba(255,255,255,.72); max-width: 100%; }
+.mapcard .leaflet-tile-container img { mix-blend-mode: plus-lighter; }
+.zonelab { display: block; width: 140px; text-align: center; font: 700 10px Figtree, system-ui, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.85); padding: 7px 0; border-radius: 40px; background: radial-gradient(closest-side, rgba(185,134,79,.6), rgba(185,134,79,0)); }
+.lightbase .zonelab { color: #3B2A14; text-shadow: 0 0 6px rgba(255,255,255,.9); }
+.pin { position: relative; display: block; width: 32px; height: 32px; animation: pindrop .5s cubic-bezier(.2,.8,.2,1) var(--d, 0s) both; }
+.pin i { position: absolute; left: 10px; top: 10px; width: 12px; height: 12px; border-radius: 6px; background: var(--c); box-shadow: 0 0 0 2px rgba(0,0,0,.45), 0 2px 8px rgba(0,0,0,.5); transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+.lightbase .pin-peak i { border-bottom-color: #3A3F3E !important; }
+.pin-peak i { left: 9px; top: 8px; width: 0; height: 0; border-radius: 0; background: none; border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 13px solid var(--c); box-shadow: none; filter: drop-shadow(0 0 1.5px rgba(0,0,0,.8)); }
+.pin.rough::before { content: ""; position: absolute; inset: 1px; border-radius: 15px; border: 1.5px dashed var(--c); opacity: .8; }
+.pin.picked i { transform: scale(1.45); box-shadow: 0 0 0 2.5px #fff, 0 2px 10px rgba(0,0,0,.6); }
+.pin.picked::after { content: ""; position: absolute; inset: 6px; border-radius: 50%; border: 2px solid var(--c); animation: ping 1.6s ease-out infinite; }
+@keyframes pindrop { 0% { transform: translateY(-14px) scale(.6); opacity: 0 } 70% { transform: translateY(2px) scale(1.05) } 100% { transform: none; opacity: 1 } }
+@keyframes ping { 0% { transform: scale(.7); opacity: .8 } 100% { transform: scale(2.3); opacity: 0 } }
 a.primary, a.secondary { text-decoration: none; }
+.placecard-txt .ref { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* greeting */
+.rise { display: inline-block; animation: rise 1.1s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(.5em) rotate(2deg); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+.sunarc { animation: sunarc 4.5s cubic-bezier(.2,.8,.2,1) .2s both; }
+@keyframes sunarc { from { transform: rotate(-80deg); } to { transform: rotate(var(--end, 0deg)); } }
+.breathe { animation: breathe 3s ease-in-out infinite; }
+@keyframes breathe { 0%,100% { transform: scale(1); } 50% { transform: scale(1.18); } }
+.greetline { display: block; height: 1.5px; width: 120px; margin-top: 14px; background: linear-gradient(90deg, #F2D9B5, transparent); transform-origin: left; animation: underline 1.2s cubic-bezier(.2,.8,.2,1) 1s both; }
+@keyframes underline { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* places */
+.hscroll { display: flex; gap: 10px; overflow-x: auto; padding: 12px 16px 6px; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.hscroll::-webkit-scrollbar { display: none; }
+.hscroll > * { scroll-snap-align: start; scroll-margin-left: 16px; }
+.placetile { flex-shrink: 0; position: relative; display: block; height: 196px; border-radius: 22px; overflow: hidden; text-decoration: none; color: #fff; box-shadow: var(--sh); animation: up .8s cubic-bezier(.2,.8,.2,1) both; }
+.placetile-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,.75)); }
+.placetile-tag { position: absolute; left: 8px; top: 8px; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 4px 8px; border-radius: 10px; }
+.placetile-met { position: absolute; right: 8px; top: 8px; width: 24px; height: 24px; border-radius: 12px; background: var(--gold); color: #fff; font-size: 13px; display: grid; place-items: center; }
+.placetile-txt { position: absolute; left: 12px; right: 10px; bottom: 11px; }
+
+/* micro-animations */
+.primary.invite { animation: pulse 2.4s ease-out 1.4s 2; }
+.tabbar a[aria-current="page"] svg { animation: bob .9s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes bob { 0% { transform: translateY(0); } 40% { transform: translateY(-4px); } 100% { transform: none; } }
+.tdot { animation: pop .45s cubic-bezier(.2,.8,.2,1) both; }
+.savepop { animation: pop .5s cubic-bezier(.2,.8,.2,1) both; }
+.countup { animation: up .8s cubic-bezier(.2,.8,.2,1) both; }
+.grow { animation: grow 1.4s cubic-bezier(.2,.8,.2,1) .4s both; transform-origin: left; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.card.tap, a.card { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
+@media (hover: hover) { a.card:hover { transform: translateY(-2px); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.growup { transform-origin: bottom; animation: growup 1.1s cubic-bezier(.2,.8,.2,1) .3s both; transform-box: fill-box; }
+@keyframes growup { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+svg .grow { transform-box: fill-box; }
+.dash { animation: dash 1.4s cubic-bezier(.2,.8,.2,1) .3s both; }
+@keyframes dash { from { stroke-dasharray: 0 100; } }
+.needle { animation: needle 1.4s cubic-bezier(.2,.8,.2,1) .3s both; }
+@keyframes needle { from { transform: rotate(-90deg); } }
+.foldrow { all: unset; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 12px; padding: 14px 16px; cursor: pointer; }
+.foldrow:focus-visible { outline: 2px solid var(--juniper); outline-offset: -2px; border-radius: 12px; }
+.foldicon { width: 34px; height: 34px; border-radius: 17px; flex-shrink: 0; display: grid; place-items: center; background: color-mix(in srgb, var(--juniper) 12%, transparent); color: var(--juniper); }
+.foldprev { display: block; font-size: 12.5px; color: var(--soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-top: 1px; }
+.wipe-tag { position: absolute; top: calc(70px + var(--safe-top)); padding: 6px 10px; border-radius: 12px; pointer-events: none; }
+.wipe-knob { position: absolute; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 22px; background: #fff; display: grid; place-items: center; box-shadow: 0 6px 20px rgba(0,0,0,.35); pointer-events: none; animation: nudge 2.4s ease-in-out 1s 2; }
+@keyframes nudge { 0%,100% { transform: translateX(0); } 30% { transform: translateX(-10px); } 60% { transform: translateX(10px); } }
+.hero .shade, .hero .grain { pointer-events: none; }
+/* learn art */
+.art .a-breathe { animation: breathe 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.art.big .a-push-r { animation: pushr 4s ease-in-out infinite alternate; }
+.art.big .a-push-l { animation: pushl 4s ease-in-out infinite alternate; }
+.art.big .a-rise { animation: risepk 4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+@keyframes pushr { from { transform: translateX(-6px); } to { transform: translateX(2px); } }
+@keyframes pushl { from { transform: translateX(6px); } to { transform: translateX(-2px); } }
+@keyframes risepk { from { transform: scaleY(.8); } to { transform: scaleY(1.05); } }
+.art .a-flow { animation: flow 3s linear infinite; }
+@keyframes flow { from { transform: translateY(-16px); opacity: 0; } 30% { opacity: 1; } to { transform: translateY(16px); opacity: 0; } }
+.art .a-wave { animation: wave 4s linear infinite; }
+.art .a-wave.slow { animation-duration: 7s; }
+@keyframes wave { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+.art .a-sway { animation: sway 3s ease-in-out infinite alternate; }
+@keyframes sway { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+.art .a-fly { animation: fly 9s linear infinite; }
+.art .a-fly.late { animation-delay: -4s; animation-duration: 11s; }
+@keyframes fly { from { transform: translate(-30px, 40px); } 50% { transform: translate(80px, 18px); } to { transform: translate(190px, 30px); } }
+.art .a-melt { animation: melt 5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+@keyframes melt { from { transform: scaleY(1); } to { transform: scaleY(.3); } }
+.art .a-temp { animation: temp 5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+@keyframes temp { from { transform: scaleY(.5); } to { transform: scaleY(1.1); } }
+.art .a-walk { animation: walk 14s linear infinite; }
+@keyframes walk { from { transform: translate(60px, 76px); } to { transform: translate(180px, 74px); } }
+.clamp2, .clamp3 { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.clamp2 { -webkit-line-clamp: 2; }
+.clamp3 { -webkit-line-clamp: 3; }
+.screen.full { padding-bottom: 0; }

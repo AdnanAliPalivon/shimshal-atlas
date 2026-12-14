@@ -38,11 +38,11 @@ export function Home({ away }: { away: number | null }) {
 
   return (
     <>
-      <div className="hero" style={{ height: "min(560px, 120vw)", background: "var(--bg)" }}>
+      <div className="hero" style={{ height: "min(600px, 140vw)", background: "var(--bg)" }}>
         {hero && <Photo m={hero} alt="A view of Shimshal" priority style={{ animation: "drift 18s ease-in-out infinite alternate" }} />}
-        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.28) 0%,rgba(8,12,12,0) 22%,rgba(8,12,12,0) 62%,var(--bg) 100%)" }} />
+        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.42) 0%,rgba(8,12,12,0) 36%,rgba(8,12,12,0) 60%,var(--bg) 100%)" }} />
         <span className="grain" />
-        <h1 className="d" style={{ position: "absolute", left: 24, top: "calc(22px + var(--safe-top))", fontSize: 24, color: "#fff", textShadow: "0 1px 12px rgba(0,0,0,.35)", animation: `up 1s ${E} .3s both` }}>{t.greeting(now.getHours())}</h1>
+        <Greeting hour={now.getHours()} />
         {hero && <span style={{ position: "absolute", right: 16, top: "calc(28px + var(--safe-top))", fontSize: 10, color: "#fff", opacity: 0.75 }}>{credit(hero)}</span>}
       </div>
 
@@ -113,5 +113,28 @@ function Tile({ k, label, total, met, cover, big, i }: { k: GroupKey; label: str
         <span className="d" style={{ display: "block", fontSize: big ? 26 : 21, lineHeight: 1.02, marginTop: 4 }}>{label}</span>
       </span>
     </a>
+  );
+}
+
+/** Big greeting that rises word by word under a sun (or moon) moving along its arc. */
+function Greeting({ hour }: { hour: number }) {
+  const words = t.greeting(hour).split(" ");
+  const night = hour < 5 || hour >= 19;
+  const end = night ? 0 : Math.max(-70, Math.min(70, ((hour - 12) / 7) * 70)); // where the sun sits now
+  return (
+    <div style={{ position: "absolute", left: 22, right: 22, top: "calc(18px + var(--safe-top))", color: "#fff" }}>
+      <svg width="60" height="34" viewBox="0 0 60 34" style={{ overflow: "visible", display: "block" }} aria-hidden="true">
+        <path d="M3 31 A27 27 0 0 1 57 31" fill="none" stroke="rgba(255,255,255,.4)" strokeWidth="1" strokeDasharray="2 4" />
+        <g className="sunarc" style={{ transformOrigin: "30px 31px", ["--end" as string]: `${end}deg` }}>
+          <circle cx="30" cy="4" r="10" fill={night ? "#DDE6F0" : "#F2D9B5"} opacity=".25" className="breathe" style={{ transformOrigin: "30px 4px" }} />
+          <circle cx="30" cy="4" r="5" fill={night ? "#E9EEF4" : "#F2D9B5"} />
+          {night && <circle cx="32.5" cy="2.5" r="4.2" fill="rgba(20,28,32,.9)" />}
+        </g>
+      </svg>
+      <h1 className="d" style={{ fontSize: "clamp(38px, 11.5vw, 50px)", lineHeight: 1, marginTop: 12, textShadow: "0 2px 24px rgba(0,0,0,.35)" }}>
+        {words.map((w, i) => <span key={i} className="rise" style={{ animationDelay: `${0.3 + i * 0.18}s` }}>{w}&nbsp;</span>)}
+      </h1>
+      <span className="greetline" />
+    </div>
   );
 }

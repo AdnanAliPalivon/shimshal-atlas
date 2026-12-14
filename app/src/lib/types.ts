@@ -73,6 +73,8 @@ export interface Media {
   identification: string | null;
   taken: string | null;
   pair: boolean;
+  /** For the "before" picture of a pair: the id of the "after" picture. */
+  pairWith: string | null;
   w: number;
   h: number;
 }
@@ -102,4 +104,8 @@ export interface Topic {
   related_entry_hints: string[];
   sources: string[];
   open_questions: string[];
+  /** Short fun facts drawn from key_facts and the rest, each naming its source. */
+  fun: { big: string; text: string; from: string; source: string; locator: string | null }[];
+  minutes: number;
+  kind: "story" | "compare" | "basics";
 }

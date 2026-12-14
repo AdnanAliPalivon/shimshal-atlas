@@ -97,6 +97,7 @@ for (const m of mediaRaw) {
     identification: m.subject_identification || null,
     taken: sensitiveIds.has(m.subject) ? null : m.location_taken || null,
     pair: /before\/after pair/i.test(m.notes || ""),
+    pairWith: (m.notes || "").match(/^Before image of a before\/after pair with (M-[\w-]+)/)?.[1] || null,
     w: manifest[m.id].w,
     h: manifest[m.id].h,
   };
@@ -194,7 +195,12 @@ for (const [g, v] of Object.entries(byGroup)) writeFileSync(join(OUT, "entries",
 writeFileSync(join(OUT, "index.json"), JSON.stringify({ stats, groups: GROUPS, entries: index }));
 writeFileSync(join(OUT, "media.json"), JSON.stringify(media));
 writeFileSync(join(OUT, "sources.json"), JSON.stringify(sources));
-writeFileSync(join(OUT, "topics.json"), JSON.stringify(read("education/topics.json").topics));
+{
+  // Fun facts: short plain restatements of each topic's facts; each names the source it rests on.
+  const fun = read("education/fun-facts.json");
+  const topics = read("education/topics.json").topics.map((tp) => ({ ...tp, fun: fun.topics[tp.id] || [], minutes: fun.meta[tp.id]?.minutes ?? 1, kind: fun.meta[tp.id]?.kind || "story" }));
+  writeFileSync(join(OUT, "topics.json"), JSON.stringify(topics));
+}
 // Map: catalogue points (never for sensitive entries) plus sourced outlines from data/geojson/map-layers.geojson.
 const points = full.filter((e) => !e.sensitive_location && e.attributes?.coordinates?.lat != null).map((e) => {
   const c = e.attributes.coordinates;

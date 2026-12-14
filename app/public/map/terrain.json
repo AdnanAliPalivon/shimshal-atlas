@@ -1,0 +1,17 @@
+{
+ "bounds": [
+  [
+   35.96022296929668,
+   74.794921875
+  ],
+  [
+   37.020098201368114,
+   76.11328125
+  ]
+ ],
+ "zoom": 12,
+ "bands_m": 500,
+ "min_m": 2303,
+ "max_m": 7833,
+ "attribution": "Elevation: Mapzen Terrain Tiles (AWS Open Data) from SRTM (NASA), GMTED2010 (USGS) and ETOPO1 (NOAA)"
+}

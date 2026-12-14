@@ -1,8 +1,12 @@
 import { useState } from "react";
-import { nameText, useIndex, useMedia, useSources, useTopics } from "@/lib/data";
+import { loadEntry, nameText, useAsync, useIndex, useMedia, useSources, useTopics } from "@/lib/data";
 import { href } from "@/lib/router";
 import { today, usePersonal } from "@/lib/store";
-import { BackButton, E, Failed, Loading, Section, Thumb } from "@/ui/parts";
+import type { Level, Source } from "@/lib/types";
+import { mohsRange } from "@/lib/format";
+import { t } from "@/strings/en";
+import { ThemeArt } from "@/screens/LearnArt";
+import { BackButton, E, Failed, Loading, Photo, Section, Thumb, Trust, credit } from "@/ui/parts";
 
 const THEME_LABEL: Record<string, string> = { geology: "Rocks and mountains", glaciers: "Ice", glaciology: "Ice", ecology: "Living things", climate: "Weather and climate", hydrology: "Water", culture: "People and land", biogeography: "Where things live" };
 
@@ -40,6 +44,26 @@ export function Learn() {
         </div>
         <p className="small soft" style={{ marginTop: 8 }}>{used <= 1 ? "Today counts. Rest days are part of it too." : `${used} days this week. Rest days are part of it.`}</p>
       </header>
+
+      <section style={{ paddingTop: 22 }}>
+        <h2 className="d" style={{ fontSize: 24, padding: "0 20px" }}>Short stories</h2>
+        <div className="hscroll" data-noswipe>
+          {SHORT.map((x, k) => {
+            const m = media[x.img];
+            return (
+              <a key={x.title} href={x.href} className="tap placetile" style={{ width: 210, height: 250, animationDelay: `${k * 0.08}s` }}>
+                {m && <Photo m={m} alt="" />}
+                <span className="placetile-shade" style={{ background: "linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.8))" }} />
+                <span className="placetile-txt">
+                  <span className="lab" style={{ fontSize: 9, color: "#E3B98C" }}>{x.kicker}</span>
+                  <span className="d" style={{ display: "block", fontSize: 24, lineHeight: 1.05, marginTop: 6 }}>{x.title}</span>
+                  {m && <span style={{ display: "block", fontSize: 9, opacity: 0.6, marginTop: 6 }}>{credit(m)}</span>}
+                </span>
+              </a>
+            );
+          })}
+        </div>
+      </section>
 
       {w && (
         <section className="pad" style={{ paddingTop: 22 }}>
@@ -85,9 +109,9 @@ export function Learn() {
         <h2 className="d" style={{ fontSize: 24, margin: "26px 4px 0" }}>Stories of the valley</h2>
         <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 12 }}>
           {top.data.map((tp, k) => (
-            <a key={tp.id} href={href.topic(tp.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: "14px 16px", textDecoration: "none", animation: `up .7s ${E} ${(Math.min(k, 10) * 0.04).toFixed(2)}s both` }}>
-              <span className="d" style={{ width: 36, fontSize: 22, color: "var(--goldText)", flexShrink: 0 }}>{String(k + 1).padStart(2, "0")}</span>
-              <span style={{ flex: 1 }}><span className="d" style={{ display: "block", fontSize: 19, lineHeight: 1.2 }}>{tp.title}</span><span className="tiny soft">{THEME_LABEL[tp.theme] || tp.theme}</span></span>
+            <a key={tp.id} href={href.topic(tp.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: 10, textDecoration: "none", animation: `up .7s ${E} ${(Math.min(k, 10) * 0.04).toFixed(2)}s both` }}>
+              <span style={{ width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}><ThemeArt theme={tp.theme} /></span>
+              <span style={{ flex: 1, minWidth: 0 }}><span className="d" style={{ display: "block", fontSize: 18, lineHeight: 1.15 }}>{short(tp.title)}</span><span className="tiny soft">{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</span></span>
               <span className="soft" aria-hidden="true">›</span>
             </a>
           ))}
@@ -97,55 +121,189 @@ export function Learn() {
   );
 }
 
-const LEVELS = [["child", "Simple"], ["intermediate", "More"], ["advanced", "Full detail"]] as const;
+const SHORT = [
+  { title: "Why glaciers surge", kicker: "4 min · story", img: "M-geography-0053", href: href.entry("SA-GLA-0001") },
+  { title: "Gold or fool's gold?", kicker: "2 min · compare", img: "M-minerals-0002", href: href.topic("gold") },
+  { title: "Reading the trust mark", kicker: "1 min · basics", img: "M-geography-0041", href: href.topic("trust") },
+];
+/** Story titles without the technical tail after a colon. */
+const short = (s: string) => s.split(":")[0];
+
 export function TopicPage({ id }: { id: string }) {
+  if (id === "trust") return <TrustPage />;
+  if (id === "gold") return <GoldPage />;
+  return <Story id={id} />;
+}
+
+function Story({ id }: { id: string }) {
   const top = useTopics(), src = useSources();
-  const [lvl, setLvl] = useState<(typeof LEVELS)[number][0]>("child");
   if (top.error || src.error) return <Failed error={(top.error || src.error)!} />;
   if (!top.data || !src.data) return <Loading />;
   const tp = top.data.find((x) => x.id === id);
   if (!tp) return <Failed error={new Error("No such story")} />;
   const sources = src.data;
+  const next = top.data[(top.data.indexOf(tp) + 1) % top.data.length];
   return (
     <article>
-      <header className="pad" style={{ paddingTop: "calc(18px + var(--safe-top))", paddingLeft: 20, paddingRight: 20 }}>
-        <BackButton to={href.learn} />
-        <div className="lab" style={{ color: "var(--goldText)", marginTop: 18 }}>{THEME_LABEL[tp.theme] || tp.theme}</div>
-        <h1 className="d" style={{ fontSize: 38, lineHeight: 1.02, marginTop: 8 }}>{tp.title}</h1>
-        <div role="radiogroup" aria-label="How much detail" className="chips" style={{ marginTop: 16 }}>
-          {LEVELS.map(([k, l]) => <button key={k} role="radio" aria-checked={lvl === k} className="pill" onClick={() => setLvl(k)}>{l}</button>)}
-        </div>
+      <div className="hero" style={{ height: 260, background: "var(--bg)" }}>
+        <span style={{ position: "absolute", inset: 0 }}><ThemeArt theme={tp.theme} big /></span>
+        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(0,0,0,0) 50%,var(--bg))" }} />
+        <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
+      </div>
+      <header style={{ padding: "0 20px", marginTop: -30, position: "relative" }}>
+        <div className="lab" style={{ color: "var(--goldText)" }}>{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</div>
+        <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8, animation: `up .9s ${E} both` }}>{short(tp.title)}</h1>
       </header>
       <div className="pad">
-        <Section style={{ marginTop: 16 }}>
-          <div key={lvl} className="prose" style={{ animation: `fade .5s ease both` }}>{tp.levels[lvl].split(/\n\n+/).map((para, k) => <p key={k}>{para}</p>)}</div>
-        </Section>
-        {tp.shimshal_connection && <Section kicker="In Shimshal" ><p className="prose">{tp.shimshal_connection}</p></Section>}
-        {tp.key_facts?.length > 0 && (
-          <Section kicker="Key facts">
-            <ul style={{ margin: 0, paddingLeft: 18 }}>
-              {tp.key_facts.map((f, k) => <li key={k} style={{ marginTop: k ? 8 : 0, lineHeight: 1.5 }}>{f.fact} <span className="tiny soft">({sources[f.source] ? cite(sources[f.source]) : f.source}{f.locator ? `, ${f.locator}` : ""})</span></li>)}
-            </ul>
-          </Section>
+        <div className="prose" style={{ marginTop: 14, fontSize: 17, lineHeight: 1.6, animation: `up .9s ${E} .15s both` }}>{tp.levels.child.split(/\n\n+/).map((para, k) => <p key={k}>{para}</p>)}</div>
+        {tp.fun.length > 0 && (
+          <>
+            <h2 className="d" style={{ fontSize: 24, margin: "24px 4px 0" }}>Did you know?</h2>
+            <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 12 }}>
+              {tp.fun.map((f, k) => (
+                <div key={k} className="card" style={{ padding: "16px 18px", animation: `up .7s ${E} ${0.06 * k}s both` }}>
+                  <div className="d" style={{ fontSize: 26, lineHeight: 1.05, color: k % 2 ? "var(--juniper)" : "var(--goldText)" }}>{f.big}</div>
+                  <p style={{ fontSize: 15, lineHeight: 1.45, marginTop: 6 }}>{f.text}</p>
+                  <p className="ref" style={{ marginTop: 6 }}>{sources[f.source] ? cite(sources[f.source]) : f.source}{f.locator ? `, ${f.locator}` : ""}</p>
+                </div>
+              ))}
+            </div>
+          </>
         )}
+        {tp.shimshal_connection && <Section kicker="In Shimshal"><p style={{ fontSize: 15, lineHeight: 1.55 }}>{tp.shimshal_connection}</p></Section>}
+        {tp.id === "EDU-007" && <a className="primary" href={href.entry("SA-GLA-0001")} style={{ display: "flex", alignItems: "center", justifyContent: "center", marginTop: 12 }}>See one surge: Khurdopin<span className="sheen" aria-hidden="true" /></a>}
+        <details className="card" style={{ marginTop: 12, padding: "14px 16px" }}>
+          <summary style={{ fontWeight: 600, cursor: "pointer" }}>Read the full version</summary>
+          <div className="prose" style={{ fontSize: 15, marginTop: 10 }}>{tp.levels.advanced.split(/\n\n+/).map((para, k) => <p key={k}>{para}</p>)}</div>
+        </details>
         {tp.misconceptions?.length > 0 && (
-          <Section kicker="Not quite">
-            <ul style={{ margin: 0, paddingLeft: 18 }}>{tp.misconceptions.map((m, k) => <li key={k} style={{ marginTop: k ? 8 : 0, lineHeight: 1.5 }}>{m}</li>)}</ul>
-          </Section>
+          <details className="card" style={{ marginTop: 10, padding: "14px 16px" }}>
+            <summary style={{ fontWeight: 600, cursor: "pointer" }}>Not quite ({tp.misconceptions.length})</summary>
+            <ul className="points" style={{ marginTop: 8 }}>{tp.misconceptions.map((m, k) => <li key={k}>{m}</li>)}</ul>
+          </details>
         )}
         {tp.open_questions?.length > 0 && (
-          <Section kicker="Still unknown">
-            <ul style={{ margin: 0, paddingLeft: 18 }}>{tp.open_questions.map((m, k) => <li key={k} style={{ marginTop: k ? 8 : 0, lineHeight: 1.5 }}>{m}</li>)}</ul>
-          </Section>
+          <details className="card" style={{ marginTop: 10, padding: "14px 16px" }}>
+            <summary style={{ fontWeight: 600, cursor: "pointer" }}>Still unknown ({tp.open_questions.length})</summary>
+            <ul className="points" style={{ marginTop: 8 }}>{tp.open_questions.map((m, k) => <li key={k}>{m}</li>)}</ul>
+          </details>
         )}
         <details style={{ margin: "16px 4px 0" }}>
           <summary className="link" style={{ fontSize: 14 }}>Sources ({tp.sources.length})</summary>
           <ol style={{ paddingLeft: 18, fontSize: 13, lineHeight: 1.5 }}>
-            {tp.sources.map((sid) => { const s = sources[sid]; return <li key={sid} style={{ marginTop: 6 }}>{s ? <>{s.authors ? `${s.authors} ` : ""}{s.year ? `(${s.year}) ` : ""}<i>{s.title}</i>{s.url && <> · <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">Open</a></>}</> : sid}</li>; })}
+            {tp.sources.map((sid) => <li key={sid} style={{ marginTop: 6 }}><SourceLine s={sources[sid]} id={sid} /></li>)}
           </ol>
         </details>
+        <a href={href.topic(next.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: 10, marginTop: 20, textDecoration: "none" }}>
+          <span style={{ width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}><ThemeArt theme={next.theme} /></span>
+          <span style={{ flex: 1 }}><span className="lab soft" style={{ fontSize: 10 }}>Next story</span><span className="d" style={{ display: "block", fontSize: 18 }}>{short(next.title)}</span></span>
+          <span className="soft" aria-hidden="true">›</span>
+        </a>
       </div>
     </article>
   );
 }
+function SourceLine({ s, id }: { s?: Source; id: string }) {
+  if (!s) return <>{id}</>;
+  return <>{s.authors ? `${s.authors} ` : ""}{s.year ? `(${s.year}) ` : ""}<i>{s.title}</i>{s.url && <> · <a className="link" href={s.url} target="_blank" rel="noopener noreferrer">Open</a></>}</>;
+}
 const cite = (s: { authors: string | null; year: number | string | null; title: string }) => (s.authors ? `${s.authors.split(/[;,]/)[0]}${s.authors.includes(";") ? " et al." : ""} ${s.year ?? ""}`.trim() : s.title);
+
+/* ---------- Reading the trust mark ---------- */
+function TrustPage() {
+  const med = useMedia();
+  const m = med.data?.["M-geography-0041"];
+  const rows: [number, string][] = [[1, "A scientist or survey wrote it down."], [2, "Someone saw it here, with proof."], [3, "People here know it."], [4, "Found next door, maybe here too."], [5, "We are not sure yet."]];
+  return (
+    <article>
+      <div className="hero" style={{ height: 240, background: "var(--bg)" }}>
+        {m && <Photo m={m} alt="Shimshal village in autumn" priority />}
+        <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 40%,var(--bg))" }} />
+        <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
+        {m && <span className="credit" style={{ bottom: "auto", top: "calc(66px + var(--safe-top))" }}>{credit(m)}</span>}
+      </div>
+      <div className="pad">
+        <div className="lab" style={{ color: "var(--goldText)" }}>1 min · basics</div>
+        <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8 }}>Reading the trust mark</h1>
+        <p style={{ fontSize: 17, lineHeight: 1.55, marginTop: 12 }}>Every entry carries five dots. More dots, more sure. Doubt is allowed here.</p>
+        <div className="card" style={{ marginTop: 16, padding: "6px 0" }}>
+          {rows.map(([L, line], k) => (
+            <div key={L} style={{ display: "flex", alignItems: "center", gap: 14, padding: "12px 16px", borderTop: k ? "1px solid var(--hair)" : 0, animation: `up .6s ${E} ${0.1 * k}s both` }}>
+              <span style={{ width: 140, flexShrink: 0 }}><Trust level={L as Level} small /></span>
+              <span style={{ fontSize: 14.5, lineHeight: 1.35 }}>{line}</span>
+            </div>
+          ))}
+        </div>
+        <details className="card" style={{ marginTop: 12, padding: "14px 16px" }}>
+          <summary style={{ fontWeight: 600, cursor: "pointer" }}>Exactly what each level means</summary>
+          <ul className="points" style={{ marginTop: 8 }}>{[1, 2, 3, 4, 5].map((L) => <li key={L}><b>{t.level[L]}.</b> {t.levelLong[L]}</li>)}</ul>
+        </details>
+        <a className="primary" href={href.welcome} style={{ display: "flex", alignItems: "center", justifyContent: "center", marginTop: 16 }}>See the welcome again</a>
+      </div>
+    </article>
+  );
+}
+
+/* ---------- Gold or fool's gold? ---------- */
+function GoldPage() {
+  const gold = useAsync(() => loadEntry("SA-MIN-0001"), []), pyr = useAsync(() => loadEntry("SA-MIN-0002"), []);
+  const med = useMedia();
+  const err = gold.error || pyr.error || med.error;
+  if (err) return <Failed error={err} />;
+  if (!gold.data || !pyr.data || !med.data) return <Loading />;
+  const pair = [gold.data, pyr.data];
+  const pic = (e: typeof gold.data) => (e.media[0] ? med.data![e.media[0]] : undefined);
+  const hard = pair.map((e) => mohsRange(e.attributes.mohs));
+  const row = (k: string, lab: string) => (
+    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, padding: "10px 0", borderTop: "1px solid var(--hair)" }}>
+      {pair.map((e) => <div key={e.id}><div className="lab soft" style={{ fontSize: 9.5 }}>{lab}</div><div style={{ fontSize: 15, marginTop: 3 }}>{String(e.attributes[k] ?? "—").replace(/\s*\(webmineral\)/, "")}</div></div>)}
+    </div>
+  );
+  return (
+    <article>
+      <header className="pad" style={{ paddingTop: "calc(18px + var(--safe-top))" }}>
+        <BackButton to={href.learn} />
+        <div className="lab" style={{ color: "var(--goldText)", marginTop: 18 }}>2 min · compare</div>
+        <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8 }}>Gold or fool's gold?</h1>
+        <p style={{ fontSize: 17, lineHeight: 1.55, marginTop: 10 }}>Both turn up in Shimshal's river gravels. Both shine yellow. One scratch tells them apart.</p>
+      </header>
+      <div className="pad">
+        <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginTop: 16 }}>
+          {pair.map((e, k) => {
+            const m = pic(e);
+            return (
+              <a key={e.id} href={href.entry(e.id)} className="tap placetile" style={{ height: 200, animationDelay: `${k * 0.1}s` }}>
+                {m && <Photo m={m} alt="" />}<span className="placetile-shade" />
+                <span className="placetile-txt"><span className="d" style={{ fontSize: 22 }}>{k ? "Pyrite" : "Gold"}</span><span style={{ display: "block", fontSize: 12, opacity: 0.8 }}>{e.attributes.formula as string}</span></span>
+              </a>
+            );
+          })}
+        </div>
+        <Section title="Scratch test">
+          <p style={{ fontSize: 15, lineHeight: 1.5 }}>A steel knife scratches gold easily. Pyrite is harder than the knife and can even scratch glass.</p>
+          <div style={{ position: "relative", height: 70, marginTop: 14 }}>
+            <div style={{ position: "absolute", left: 0, right: 0, top: 34, height: 8, borderRadius: 4, background: "linear-gradient(90deg,var(--hair),var(--rocks))" }} />
+            {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => <span key={n} className="tiny soft" style={{ position: "absolute", top: 50, left: `calc(${((n - 1) / 9) * 100}% - 4px)` }}>{n}</span>)}
+            {hard.map((r, k) => r && (
+              <span key={k} className="tdot" style={{ position: "absolute", top: 0, left: `calc(${(((r[0] + r[1]) / 2 - 1) / 9) * 100}% - 26px)`, width: 52, textAlign: "center", animationDelay: `${0.4 + k * 0.3}s` }}>
+                <span className="lab" style={{ fontSize: 9.5, color: k ? "var(--ink)" : "var(--goldText)" }}>{k ? "Pyrite" : "Gold"}</span>
+                <span style={{ display: "block", width: 16, height: 16, margin: "3px auto 0", borderRadius: 8, background: k ? "#B9A26A" : "#E2B33C", border: "2px solid var(--card)", boxShadow: "0 2px 8px rgba(0,0,0,.3)" }} />
+              </span>
+            ))}
+          </div>
+          <p className="ref" style={{ marginTop: 6 }}>Mohs hardness: gold {String(gold.data.attributes.mohs)}, pyrite {String(pyr.data.attributes.mohs)} (webmineral, as recorded in each entry).</p>
+        </Section>
+        <Section title="Side by side">
+          {row("colour", "Colour")}
+          {row("lustre", "Shine")}
+          {row("crystal_system", "Crystal shape")}
+        </Section>
+        <div className="card" style={{ padding: "16px 18px", marginTop: 12 }}>
+          <div className="d" style={{ fontSize: 22, color: "var(--goldText)" }}>A twist</div>
+          <p style={{ fontSize: 15, lineHeight: 1.5, marginTop: 6 }}>The pyrite found in Shimshal's gravels carries a little gold inside it.</p>
+          <p className="ref" style={{ marginTop: 6 }}>{pyr.data.summary}</p>
+        </div>
+      </div>
+    </article>
+  );
+}
