@@ -3,6 +3,7 @@ import { dayPick, useIndex, useMedia, useTopics } from "@/lib/data";
 import { href } from "@/lib/router";
 import { today, update, usePersonal } from "@/lib/store";
 import type { GroupKey, IndexEntry, Media } from "@/lib/types";
+import { PLACE_SETS } from "@/lib/placeSets";
 import { t } from "@/strings/en";
 import { E, Failed, Icon, Loading, Photo, Ring, Thumb, credit, groupVar, upAt } from "@/ui/parts";
 
@@ -81,10 +82,12 @@ export function Home({ away }: { away: number | null }) {
           <span className="small soft">{metCount ? `${metCount} met so far` : "Mark what you meet"}</span>
         </div>
         <div className="grid2" style={{ marginTop: 14 }}>
-          {groups.map((g, i) => (
-            <Tile key={g.key} k={g.key} label={g.label} total={stats.groups[g.key].total} met={entries.filter((e) => e.g === g.key && p.met[e.id]).length}
-              cover={coverFor(entries, g.key, media)} big={i < 2} i={i} />
-          ))}
+          {groups.flatMap((g): Shelf[] => g.key !== "places" ? [{ key: g.key as string, g: g.key, label: g.label, list: entries.filter((e) => e.g === g.key), cover: COVERS[g.key] }]
+            : PLACE_SETS.map((ps) => ({ key: ps.key as string, g: g.key, label: ps.label, list: entries.filter((e) => e.g === "places" && (ps.cats as readonly string[]).includes(e.c)), cover: ps.cover as string })))
+            .map((x, i) => (
+              <Tile key={x.key} to={x.key} k={x.g} label={x.label} total={x.list.length} met={x.list.filter((e) => p.met[e.id]).length}
+                cover={coverFor(x.list, x.cover, media)} big={i < 2} i={i} />
+            ))}
         </div>
       </div>
     </>
@@ -92,16 +95,16 @@ export function Home({ away }: { away: number | null }) {
 }
 
 const COVERS: Partial<Record<GroupKey, string>> = { birds: "SA-BRD-0035", mammals: "SA-MAM-0002", plants: "SA-FLO", rocks: "SA-MIN-0002", places: "SA-LAK-0001" };
-function coverFor(entries: IndexEntry[], g: GroupKey, media: Record<string, Media>): Media | undefined {
-  const inG = entries.filter((e) => e.g === g && e.img && media[e.img]);
-  const preferred = inG.find((e) => COVERS[g] && e.id.startsWith(COVERS[g]!) && e.L <= 2);
-  const e = preferred || inG[0];
+type Shelf = { key: string; g: GroupKey; label: string; list: IndexEntry[]; cover?: string };
+function coverFor(list: IndexEntry[], prefer: string | undefined, media: Record<string, Media>): Media | undefined {
+  const inG = list.filter((e) => e.img && media[e.img] && media[e.img].kind !== "satellite_image" && media[e.img].kind !== "map");
+  const e = inG.find((x) => prefer && x.id.startsWith(prefer) && x.L <= 2) || inG[0];
   return e?.img ? media[e.img] : undefined;
 }
 
-function Tile({ k, label, total, met, cover, big, i }: { k: GroupKey; label: string; total: number; met: number; cover?: Media; big: boolean; i: number }) {
+function Tile({ to, k, label, total, met, cover, big, i }: { to: string; k: GroupKey; label: string; total: number; met: number; cover?: Media; big: boolean; i: number }) {
   return (
-    <a href={href.group(k)} className="tap" style={{ position: "relative", display: "block", height: big ? 196 : 150, borderRadius: 24, overflow: "hidden", textDecoration: "none", boxShadow: "var(--sh)", ...upAt(i, 0.35) }}>
+    <a href={href.group(to)} className="tap" style={{ position: "relative", display: "block", height: big ? 196 : 150, borderRadius: 24, overflow: "hidden", textDecoration: "none", boxShadow: "var(--sh)", ...upAt(i, 0.35) }}>
       {cover ? <Thumb m={cover} /> : <span className="contour" style={{ position: "absolute", inset: 0 }} />}
       <span style={{ position: "absolute", inset: 0, background: cover ? "linear-gradient(180deg,rgba(8,12,12,.05) 30%,rgba(8,12,12,.72))" : "none" }} />
       <span className="grain" />

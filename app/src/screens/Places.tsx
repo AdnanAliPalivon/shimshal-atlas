@@ -4,6 +4,7 @@ import { href } from "@/lib/router";
 import { usePersonal } from "@/lib/store";
 import type { IndexEntry } from "@/lib/types";
 import { loadMap, TILE_URL } from "@/screens/SatMap";
+import { PLACE_SETS } from "@/lib/placeSets";
 import { BackButton, E, Failed, Loading, Photo, Trust } from "@/ui/parts";
 
 // Places & ice, grouped by kind. Places without a photo show their own satellite view.
@@ -17,7 +18,7 @@ const KINDS: { label: string; cats: string[] }[] = [
   { label: "Valleys & land", cats: ["valley", "ecozone"] },
 ];
 
-export function Places() {
+export function Places({ set }: { set?: string }) {
   const idx = useIndex(), med = useMedia();
   const map = useAsync(loadMap, []);
   const p = usePersonal();
@@ -26,9 +27,11 @@ export function Places() {
   if (err) return <Failed error={err} />;
   if (!idx.data || !med.data || !map.data) return <Loading />;
   const media = med.data;
-  const all = idx.data.entries.filter((e) => e.g === "places");
+  const ps = PLACE_SETS.find((x) => x.key === set);
+  const all = idx.data.entries.filter((e) => e.g === "places" && (!ps || (ps.cats as readonly string[]).includes(e.c)));
   const where = Object.fromEntries(map.data.points.map((x) => [x.id, x]));
-  const cover = all.find((e) => e.img && media[e.img] && e.c === "lake") || all.find((e) => e.img && media[e.img]);
+  const withPic = all.filter((e) => e.img && media[e.img] && media[e.img].kind === "photograph");
+  const cover = withPic.find((e) => (ps ? e.id.startsWith(ps.cover) : e.c === "lake")) || withPic[0] || all.find((e) => e.img && media[e.img]);
   const rows = KINDS.map((k) => ({ ...k, list: all.filter((e) => k.cats.includes(e.c)) })).filter((k) => k.list.length);
   const shown = kind ? rows.filter((r) => r.label === kind) : rows;
   const met = all.filter((e) => p.met[e.id]).length;
@@ -60,7 +63,7 @@ export function Places() {
         <div className="topbar"><BackButton to={href.home} onPhoto /></div>
         <div style={{ position: "absolute", left: 20, bottom: 18 }}>
           <div className="lab" style={{ color: "var(--places)" }}>{all.length} entries{met ? ` · ${met} visited` : ""}</div>
-          <h1 className="d" style={{ fontSize: 44, lineHeight: 1, marginTop: 4 }}>Places &amp; ice</h1>
+          <h1 className="d" style={{ fontSize: 44, lineHeight: 1, marginTop: 4 }}>{ps ? ps.label : "Places & ice"}</h1>
         </div>
       </div>
       <nav className="chips" aria-label="Kinds of place" style={{ padding: "4px 16px 0" }} data-noswipe>

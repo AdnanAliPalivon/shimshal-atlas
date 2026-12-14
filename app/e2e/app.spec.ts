@@ -78,8 +78,10 @@ test.describe("returning visitor", () => {
     await expect(page.getByRole("heading", { name: "Scratch test" })).toBeVisible();
     await page.goto("./#/learn/trust");
     await expect(page.getByText("People here know it.")).toBeVisible();
-    await page.goto("./#/g/places");
-    await expect(page.getByRole("heading", { name: "Glaciers" })).toBeVisible();
+    await page.goto("./#/");
+    await page.getByRole("link", { name: /Glaciers & water/ }).click();
+    await expect(page.getByRole("heading", { name: "Glaciers & water", level: 1 })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Peaks" })).toHaveCount(0);
   });
 
   test("daily guess gives kind feedback and moves on", async ({ page }) => {

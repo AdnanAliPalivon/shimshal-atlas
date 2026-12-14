@@ -8,6 +8,8 @@ import { Welcome } from "@/screens/Welcome";
 import { Search } from "@/screens/Search";
 import { Group } from "@/screens/Group";
 import { Places } from "@/screens/Places";
+import { PLACE_SETS } from "@/lib/placeSets";
+import type { GroupKey } from "@/lib/types";
 import { EntryPage } from "@/screens/Entry";
 import { Quiz } from "@/screens/Quiz";
 import { MapScreen, ZoneList } from "@/screens/Map";
@@ -68,7 +70,7 @@ export function App() {
     case "home": screen = <Home away={away} />; break;
     case "welcome": screen = <Welcome />; break;
     case "search": screen = <Search q={r.q} />; break;
-    case "group": screen = r.key === "places" ? <Places /> : <Group k={r.key} />; break;
+    case "group": screen = r.key === "places" || PLACE_SETS.some((x) => x.key === r.key) ? <Places set={r.key} /> : <Group k={r.key as GroupKey} />; break;
     case "entry": screen = <EntryPage id={r.id} />; break;
     case "quiz": screen = <Quiz />; break;
     case "map": screen = <MapScreen />; break;

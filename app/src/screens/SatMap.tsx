@@ -158,6 +158,83 @@ export function SatMap() {
     }
   }, [on, data.data, idx.data, terr.data]);
 
+  // Finger scrub: pins near the finger (or mouse) grow and their names show in a small label.
+  // On a phone, press and hold to stop the map moving, then slide to read the pins; lift on one to open it.
+  const [tip, setTip] = useState<{ x: number; y: number; items: { n: string; c: string }[] } | null>(null);
+  const [scrubbing, setScrubbing] = useState(false);
+  const ready = !!(data.data && idx.data && terr.data);
+  useEffect(() => {
+    const el = box.current;
+    if (!ready || !el) return;
+    let pt: { x: number; y: number } | null = null, raf = 0, hold = 0, scrub = false, start: { x: number; y: number } | null = null, hide = 0;
+    const R = 56, NAME = 26;
+    const pins = () => [...el.querySelectorAll<HTMLElement>(".leaflet-marker-icon")].filter((m) => m.querySelector(".pin"));
+    const near = () => {
+      if (!pt) return [];
+      const r = el.getBoundingClientRect();
+      return pins().map((m) => {
+        const b = m.getBoundingClientRect();
+        return { m, d: Math.hypot(b.left + b.width / 2 - r.left - pt!.x, b.top + b.height / 2 - r.top - pt!.y) };
+      });
+    };
+    const paint = () => {
+      raf = 0;
+      const all = near();
+      for (const { m, d } of all) {
+        const s = d < R ? 1 + 0.9 * (1 - d / R) ** 1.5 : 1;
+        (m.querySelector(".pin") as HTMLElement).style.setProperty("--s", s.toFixed(2));
+        m.style.zIndex = d < R ? String(10000 - Math.round(d)) : "";
+      }
+      const close = all.filter((x) => x.d < NAME).sort((a, b) => a.d - b.d).slice(0, 4);
+      setTip(pt && close.length ? { x: pt.x, y: pt.y, items: close.map(({ m }) => ({ n: m.title, c: (m.querySelector(".pin") as HTMLElement).style.getPropertyValue("--c") })) } : null);
+    };
+    const queue = () => { if (!raf) raf = requestAnimationFrame(paint); };
+    const at = (ev: PointerEvent) => { const r = el.getBoundingClientRect(); return { x: ev.clientX - r.left, y: ev.clientY - r.top }; };
+    const reset = () => { pt = null; for (const m of pins()) { (m.querySelector(".pin") as HTMLElement).style.removeProperty("--s"); m.style.zIndex = ""; } setTip(null); };
+    const endScrub = () => { if (scrub) { scrub = false; setScrubbing(false); map.current?.dragging.enable(); } };
+    const down = (ev: PointerEvent) => {
+      clearTimeout(hide);
+      pt = at(ev); start = pt; queue();
+      if (ev.pointerType !== "mouse") {
+        clearTimeout(hold);
+        hold = window.setTimeout(() => { scrub = true; setScrubbing(true); map.current?.dragging.disable(); navigator.vibrate?.(8); queue(); }, 260);
+      }
+    };
+    const move = (ev: PointerEvent) => {
+      pt = at(ev);
+      if (start && !scrub && Math.hypot(pt.x - start.x, pt.y - start.y) > 8) clearTimeout(hold); // moved first: an ordinary pan
+      if (scrub) ev.stopPropagation();
+      queue();
+    };
+    const up = (ev: PointerEvent) => {
+      clearTimeout(hold); start = null;
+      if (scrub) {
+        const best = near().filter((x) => x.d < NAME).sort((a, b) => a.d - b.d)[0];
+        endScrub();
+        if (best) best.m.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+        ev.stopPropagation();
+      }
+      if (ev.pointerType !== "mouse") hide = window.setTimeout(reset, 900);
+    };
+    const leave = (ev: PointerEvent) => { if (ev.pointerType === "mouse") reset(); };
+    const noMenu = (ev: Event) => ev.preventDefault();
+    const onMove = () => queue(); // pins slide under a still finger while the map glides
+    el.addEventListener("pointerdown", down, true);
+    el.addEventListener("pointermove", move, true);
+    el.addEventListener("pointerup", up, true);
+    el.addEventListener("pointercancel", up, true);
+    el.addEventListener("pointerleave", leave);
+    el.addEventListener("contextmenu", noMenu);
+    map.current?.on("move zoom", onMove);
+    return () => {
+      cancelAnimationFrame(raf); clearTimeout(hold); clearTimeout(hide); endScrub();
+      el.removeEventListener("pointerdown", down, true); el.removeEventListener("pointermove", move, true);
+      el.removeEventListener("pointerup", up, true); el.removeEventListener("pointercancel", up, true);
+      el.removeEventListener("pointerleave", leave); el.removeEventListener("contextmenu", noMenu);
+      map.current?.off("move zoom", onMove);
+    };
+  }, [ready]);
+
   useEffect(() => { if (!pick) box.current?.querySelectorAll(".picked").forEach((el) => el.classList.remove("picked")); }, [pick]);
 
   const err = data.error || idx.error || terr.error;
@@ -178,7 +255,18 @@ export function SatMap() {
       </header>
 
       <div className="mapcard" data-noswipe>
-        <div ref={box} className="mapcard-canvas" role="application" aria-label="Map of Shimshal" />
+        <div ref={box} className={`mapcard-canvas${scrubbing ? " scrubbing" : ""}`} role="application" aria-label="Map of Shimshal" />
+        {tip && (
+          <div className="scrubtip" aria-hidden="true" style={(() => {
+            const W = box.current?.clientWidth ?? 300;
+            const side = tip.x > W * 0.62 ? "calc(-100% + 18px)" : tip.x < W * 0.38 ? "-18px" : "-50%";
+            const below = tip.y < 130; // near the top: show the names under the finger instead
+            return { left: tip.x, top: tip.y, transform: `translate(${side}, ${below ? "34px" : "calc(-100% - 34px)"})` };
+          })()}>
+            {tip.items.map((x) => <span key={x.n}><i style={{ background: x.c }} />{x.n}</span>)}
+          </div>
+        )}
+        {!pick && !tip && <div className="glass scrubhint" aria-hidden="true">Hold and slide to read the pins</div>}
         <div className="seg glass" role="radiogroup" aria-label="Map view">
           {VIEWS.map(([k, label]) => <button key={k} role="radio" aria-checked={view === k} onClick={() => setView(k)}>{label}</button>)}
         </div>

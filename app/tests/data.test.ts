@@ -5,6 +5,7 @@ import { join } from "node:path";
 import { search, dayPick } from "../src/lib/data";
 import { mohsRange } from "../src/lib/format";
 import { parse } from "../src/lib/router";
+import { placeSet } from "../src/lib/placeSets";
 import type { Entry, Index, Media, Source } from "../src/lib/types";
 
 const root = join(__dirname, "..");
@@ -132,5 +133,13 @@ describe("map", () => {
     expect(sens.size).toBeGreaterThan(0);
     for (const p of map.points) expect(sens.has(p.id)).toBe(false);
     for (const f of map.layers.features) expect(sens.has(f.properties.entry_id)).toBe(false);
+  });
+});
+
+describe("explore shelves", () => {
+  it("puts every place on exactly one of the three place shelves", () => {
+    const index: Index = JSON.parse(readFileSync(join(__dirname, "../public/data/index.json"), "utf8"));
+    const loose = index.entries.filter((e) => e.g === "places" && placeSet(e.c) === "places").map((e) => `${e.id} (${e.c})`);
+    expect(loose).toEqual([]);
   });
 });

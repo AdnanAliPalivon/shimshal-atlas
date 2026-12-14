@@ -262,3 +262,15 @@ svg .grow { transform-box: fill-box; }
 .clamp2 { -webkit-line-clamp: 2; }
 .clamp3 { -webkit-line-clamp: 3; }
 .screen.full { padding-bottom: 0; }
+/* map finger scrub */
+.pin i { transform: scale(var(--s, 1)); }
+.pin.picked i { transform: scale(calc(var(--s, 1) * 1.45)); }
+.leaflet-marker-icon:has(.pin) { transition: none; }
+.scrubtip { position: absolute; z-index: 900; display: flex; max-width: 78%; flex-direction: column; gap: 3px; pointer-events: none; animation: fade .2s ease both; }
+.scrubtip span { display: flex; align-items: center; gap: 7px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; padding: 6px 11px; border-radius: 14px; background: rgba(16,22,24,.88); color: #fff; font: 600 13px Figtree, system-ui, sans-serif; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.scrubtip span i { width: 8px; height: 8px; border-radius: 4px; flex-shrink: 0; box-shadow: 0 0 0 1.5px rgba(255,255,255,.7); }
+.mapcard-canvas.scrubbing { cursor: crosshair; }
+.mapcard-canvas.scrubbing::after { content: ""; position: absolute; inset: 0; z-index: 650; pointer-events: none; box-shadow: inset 0 0 0 3px rgba(255,217,138,.7); border-radius: 28px; }
+.scrubhint { position: absolute; left: 50%; bottom: 34px; z-index: 800; transform: translateX(-50%); padding: 6px 12px; border-radius: 14px; font-size: 11.5px; font-weight: 600; white-space: nowrap; pointer-events: none; animation: hintfade 6s ease 1.5s both; }
+@keyframes hintfade { 0% { opacity: 0; } 10%, 75% { opacity: 1; } 100% { opacity: 0; } }
+@media (hover: hover) { .scrubhint { display: none; } }

@@ -6,6 +6,7 @@ import { toggle, update, usePersonal } from "@/lib/store";
 import type { Claim, Entry, IndexEntry, Media, Source } from "@/lib/types";
 import { t } from "@/strings/en";
 import { Glance } from "@/screens/Glance";
+import { placeSet } from "@/lib/placeSets";
 import { SurgeFacts, SurgeTimeline, ThenCard, Wipe, hasSurge } from "@/screens/Surge";
 import { Altitude, AltitudeScale, BackButton, E, Failed, Icon, Loading, Photo, Section, Thumb, Trust, credit, groupVar } from "@/ui/parts";
 
@@ -64,7 +65,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
         {hero && <span className="shade" style={after ? { pointerEvents: "none" } : undefined} />}
         {hero && <span className="grain" />}
         <div className="topbar">
-          <BackButton to={href.group(e.group)} onPhoto={!!hero} />
+          <BackButton to={href.group(e.group === "places" ? placeSet(e.category) : e.group)} onPhoto={!!hero} />
           <span style={{ display: "flex", gap: 8 }}>
             <button className={`iconbtn ${hero ? "glass" : "solid"}`} aria-pressed={saved} aria-label={saved ? "Remove from saved" : "Save"} onClick={() => toggle("saved", e.id)} style={{ color: saved ? "var(--goldText)" : "var(--ink)" }}>
               <svg key={String(saved)} className="savepop" width="18" height="18" viewBox="0 0 24 24" fill={saved ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" /></svg>
