@@ -1,0 +1,1406 @@
+[
+ {
+  "lesson": "EDU-001",
+  "title": "How the Mountains Were Made",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-001-1.mp4",
+    "source_url": "https://eol.jsc.nasa.gov/Videos/CrewEarthObservationsVideos/SEAsia.htm#iranIndia_iss_20150109",
+    "download_url": "https://eol.jsc.nasa.gov/Videos/CrewEarthObservationsVideos/videos/iranIndia_iss_20150109/iranIndia_iss_20150109HD.mp4",
+    "creator": "ISS Expedition 42 crew; Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+    "license": "Public domain (NASA)",
+    "license_url": "https://eol.jsc.nasa.gov/FAQ/default.htm#terms",
+    "attribution": "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center (public domain)",
+    "width": 1616,
+    "height": 1072,
+    "duration_s": 38.38,
+    "use_from_s": 2,
+    "use_to_s": 12,
+    "shows": "Time-lapse from the ISS looking southeast over Afghanistan/Pakistan: snowy Hindu Kush-Himalaya ranges along the horizon, ISS solar array and arm intrude at frame edges (crop needed); title/NASA end cards to trim | For this lesson: Real view from orbit of the snowy Hindu Kush-Karakoram-Himalaya belt rising out of the plains: a good opener before a Blender plate-collision render.",
+    "filmed_in": "From orbit over Afghanistan, Pakistan and northern India",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-029-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm.1080p.vp9.webm (trimmed locally to source 71.8-186 s, stream copy)",
+    "creator": "Amit Haware",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 114.21,
+    "use_from_s": 8,
+    "use_to_s": 16,
+    "shows": "Strongly HDR-graded time-lapses (times in this trimmed file): 8-16 s Everest-Lhotse-Nuptse wall with clouds; 18-22 s valley pasture with tiny grazing yaks; 50-56 s Ama Dablam with clouds; 65-73 s rock peaks with rolling cloud; 75-91 s clouds pouring over the Nuptse face and the Khumbu icefall/glacier; 95-101 s base-camp tents lit red at night; 101-114 s stars over the peaks | For this lesson: Time-lapse of the Everest-Lhotse-Nuptse wall: shows the scale of the mountains the collision built (Himalaya, not Karakoram).",
+    "filmed_in": "Khumbu, Everest region, Nepal Himalaya",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-002",
+  "title": "Shimshal's Ancient Sea Floor",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of Permian marine strata, fossils in Shimshal or comparable layered sea-floor rocks in high Asia was found; the ancient-sea story needs a Blender/illustrated render (shallow sea to layered rock to uplift) or photo-motion over existing gorge photos."
+ },
+ {
+  "lesson": "EDU-003",
+  "title": "The Lost Island Chain",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of an active volcanic island arc suitable here was found in the time available; the Kohistan arc story needs a Blender render (arc over subduction zone, then squeezed)."
+ },
+ {
+  "lesson": "EDU-004",
+  "title": "The Great Sliding Crack",
+  "clips": [],
+  "no_footage_reason": "No footage can show the Karakoram Fault itself; strike-slip motion is best shown as a Blender block-diagram render."
+ },
+ {
+  "lesson": "EDU-005",
+  "title": "Mountains Up, Mountains Down",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-048-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Made_in_Ladakh_1.webm",
+    "creator": "pani (Vimeo user, via YouTube CC import)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 167.41,
+    "use_from_s": 48,
+    "use_to_s": 53,
+    "shows": "Compilation of time-lapses (1280x720) from 12 places in Ladakh: cloud shadows racing over bare brown and red ranges (approx. 21-26, 48-53, 57-62, 69-74 s), a flower meadow below snowy peaks (33-35 s), day-to-night over jagged peaks (81-89 s), a storm cloud over Pangong (90-92 s), dusk on a snowy range (105-110 s), the Milky Way rising over a snow peak (143-153 s); title text 0-24 s and credits from 155 s; some cuts show camels, a car or a monastery (avoid) | For this lesson: Cloud shadows racing over bare, eroding brown ranges (720p).",
+    "filmed_in": "Ladakh, India (trans-Himalaya; Pangong, Tso Moriri, Nubra, Khardung La etc.)",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-010-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Braided_River_in_Tibet_Redraws_Its_Channels_(154747).webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Braided_River_in_Tibet_Redraws_Its_Channels_%28154747%29.webm/Braided_River_in_Tibet_Redraws_Its_Channels_%28154747%29.webm.1080p.vp9.webm",
+    "creator": "NASA Earth Observatory (Michala Garrison, Ross Walter), Landsat data USGS",
+    "license": "Public domain (NASA/USGS)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Earth Observatory images by Michala Garrison and animations by Ross Walter, using Landsat data from the USGS (public domain), via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 47.99,
+    "use_from_s": 0,
+    "use_to_s": 12,
+    "shows": "Natural-colour Landsat time series 1988-2025 of a wide braided river shifting its many channels across a gravel floodplain between dry mountain spurs; several sections, each with the year burned in white at bottom centre | For this lesson: Satellite time series of a braided river carrying eroded gravel away: the \"mountains down\" side.",
+    "filmed_in": "Yarlung Zangbo valley, Tibetan Plateau (satellite view)",
+    "fit": 3,
+    "quality": 4
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-006",
+  "title": "Rivers Made of Ice",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-029-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm.1080p.vp9.webm (trimmed locally to source 71.8-186 s, stream copy)",
+    "creator": "Amit Haware",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 114.21,
+    "use_from_s": 75,
+    "use_to_s": 91,
+    "shows": "Strongly HDR-graded time-lapses (times in this trimmed file): 8-16 s Everest-Lhotse-Nuptse wall with clouds; 18-22 s valley pasture with tiny grazing yaks; 50-56 s Ama Dablam with clouds; 65-73 s rock peaks with rolling cloud; 75-91 s clouds pouring over the Nuptse face and the Khumbu icefall/glacier; 95-101 s base-camp tents lit red at night; 101-114 s stars over the peaks | For this lesson: Clouds pouring over the Nuptse face and Khumbu icefall: real Himalayan glacier ice, but heavily HDR-graded and the glacier flow itself is not visible.",
+    "filmed_in": "Khumbu, Everest region, Nepal Himalaya",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-007-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-9-2201-2015-supplement",
+    "download_url": "https://tc.copernicus.org/articles/9/2201/2015/tc-9-2201-2015-supplement.zip (anim_region2_panmah.gif)",
+    "creator": "Frank Paul (University of Zurich); Landsat imagery USGS/NASA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "F. Paul, The Cryosphere 9, 2201-2214 (2015) supplement, CC BY 3.0; Landsat imagery courtesy USGS",
+    "width": 1736,
+    "height": 1231,
+    "duration_s": 1.5,
+    "use_from_s": 0,
+    "use_to_s": 1.5,
+    "shows": "Landsat false-colour (glaciers cyan) animation 1990-2015 of the Panmah/Choktoi surge-type glaciers advancing and retreating; 15 frames only (1.5 s at 10 fps), needs frame interpolation or slow cross-fades; small \"F. Paul\" and \"Image credits: USGS\" text in corners | For this lesson: Satellite animation where tributary glaciers visibly creep and bulge (Karakoram).",
+    "filmed_in": "Panmah region, central Karakoram, Pakistan (satellite view)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-007",
+  "title": "Glaciers That Suddenly Rush",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-007-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-9-2201-2015-supplement",
+    "download_url": "https://tc.copernicus.org/articles/9/2201/2015/tc-9-2201-2015-supplement.zip (anim_region2_panmah.gif)",
+    "creator": "Frank Paul (University of Zurich); Landsat imagery USGS/NASA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "F. Paul, The Cryosphere 9, 2201-2214 (2015) supplement, CC BY 3.0; Landsat imagery courtesy USGS",
+    "width": 1736,
+    "height": 1231,
+    "duration_s": 1.5,
+    "use_from_s": 0,
+    "use_to_s": 1.5,
+    "shows": "Landsat false-colour (glaciers cyan) animation 1990-2015 of the Panmah/Choktoi surge-type glaciers advancing and retreating; 15 frames only (1.5 s at 10 fps), needs frame interpolation or slow cross-fades; small \"F. Paul\" and \"Image credits: USGS\" text in corners | For this lesson: Real Karakoram surge-type glaciers advancing in 25 years of Landsat frames; interpolate to 10-16 s.",
+    "filmed_in": "Panmah region, central Karakoram, Pakistan (satellite view)",
+    "fit": 4,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-043-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-12-95-2018-supplement",
+    "download_url": "https://tc.copernicus.org/articles/12/95/2018/tc-12-95-2018-supplement.zip (Khurdopin_GIF.gif)",
+    "creator": "Jakob F. Steiner, Philip D. A. Kraaijenbrink, Sergiu G. Jiduc, Walter W. Immerzeel (Utrecht University); imagery Landsat (USGS) and Planet",
+    "license": "CC BY 4.0 (supplement; title page notes copyright of individual parts may differ, Planet frames should be double-checked)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Steiner et al., The Cryosphere 12, 95-101 (2018) supplement, CC BY 4.0; Landsat imagery courtesy USGS, Planet imagery Planet Team",
+    "width": 372,
+    "height": 526,
+    "duration_s": 26.2,
+    "use_from_s": 0,
+    "use_to_s": 24.4,
+    "shows": "Greyscale satellite time series 1972-2017 of the Khurdopin glacier tongue, each frame labelled Quiescent / Surge / Build-up, ending with the 2017 surge and the ice-dammed lake; 372x526 portrait, 61 frames at 2.5 fps | For this lesson: The actual Khurdopin glacier 1972-2017, frames labelled quiescent/surge/build-up; low resolution, best used small or as a side panel.",
+    "filmed_in": "Khurdopin glacier, Shimshal valley (satellite view)",
+    "fit": 4,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-008",
+  "title": "The Glaciers That Didn't Shrink",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-008-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-9-2201-2015-supplement",
+    "download_url": "https://tc.copernicus.org/articles/9/2201/2015/tc-9-2201-2015-supplement.zip (anim_region4_shaksgam.gif)",
+    "creator": "Frank Paul (University of Zurich); Landsat imagery USGS/NASA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "F. Paul, The Cryosphere 9, 2201-2214 (2015) supplement, CC BY 3.0; Landsat imagery courtesy USGS",
+    "width": 1736,
+    "height": 1231,
+    "duration_s": 1.0,
+    "use_from_s": 0,
+    "use_to_s": 1.0,
+    "shows": "Landsat false-colour animation 1990-2015 of glaciers in the Shaksgam valley (just east of the Shimshal Pass); 10 frames only (1.0 s), needs interpolation; corner credit text | For this lesson: Karakoram glaciers just east of the Shimshal Pass holding steady 1990-2015.",
+    "filmed_in": "Shaksgam valley, Karakoram (satellite view), neighbouring Shimshal",
+    "fit": 4,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-007-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-9-2201-2015-supplement",
+    "download_url": "https://tc.copernicus.org/articles/9/2201/2015/tc-9-2201-2015-supplement.zip (anim_region2_panmah.gif)",
+    "creator": "Frank Paul (University of Zurich); Landsat imagery USGS/NASA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "F. Paul, The Cryosphere 9, 2201-2214 (2015) supplement, CC BY 3.0; Landsat imagery courtesy USGS",
+    "width": 1736,
+    "height": 1231,
+    "duration_s": 1.5,
+    "use_from_s": 0,
+    "use_to_s": 1.5,
+    "shows": "Landsat false-colour (glaciers cyan) animation 1990-2015 of the Panmah/Choktoi surge-type glaciers advancing and retreating; 15 frames only (1.5 s at 10 fps), needs frame interpolation or slow cross-fades; small \"F. Paul\" and \"Image credits: USGS\" text in corners | For this lesson: Karakoram glaciers changing in place without the general retreat seen elsewhere.",
+    "filmed_in": "Panmah region, central Karakoram, Pakistan (satellite view)",
+    "fit": 4,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-009",
+  "title": "Ice Dams and Floods",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-043-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-12-95-2018-supplement",
+    "download_url": "https://tc.copernicus.org/articles/12/95/2018/tc-12-95-2018-supplement.zip (Khurdopin_GIF.gif)",
+    "creator": "Jakob F. Steiner, Philip D. A. Kraaijenbrink, Sergiu G. Jiduc, Walter W. Immerzeel (Utrecht University); imagery Landsat (USGS) and Planet",
+    "license": "CC BY 4.0 (supplement; title page notes copyright of individual parts may differ, Planet frames should be double-checked)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Steiner et al., The Cryosphere 12, 95-101 (2018) supplement, CC BY 4.0; Landsat imagery courtesy USGS, Planet imagery Planet Team",
+    "width": 372,
+    "height": 526,
+    "duration_s": 26.2,
+    "use_from_s": 18,
+    "use_to_s": 24.4,
+    "shows": "Greyscale satellite time series 1972-2017 of the Khurdopin glacier tongue, each frame labelled Quiescent / Surge / Build-up, ending with the 2017 surge and the ice-dammed lake; 372x526 portrait, 61 frames at 2.5 fps | For this lesson: Final frames show the 2017 Khurdopin surge blocking the Virjerab valley and the ice-dammed lake.",
+    "filmed_in": "Khurdopin glacier, Shimshal valley (satellite view)",
+    "fit": 4,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-010",
+  "title": "How Rivers Carve Valleys",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-010-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Braided_River_in_Tibet_Redraws_Its_Channels_(154747).webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Braided_River_in_Tibet_Redraws_Its_Channels_%28154747%29.webm/Braided_River_in_Tibet_Redraws_Its_Channels_%28154747%29.webm.1080p.vp9.webm",
+    "creator": "NASA Earth Observatory (Michala Garrison, Ross Walter), Landsat data USGS",
+    "license": "Public domain (NASA/USGS)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Earth Observatory images by Michala Garrison and animations by Ross Walter, using Landsat data from the USGS (public domain), via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 47.99,
+    "use_from_s": 0,
+    "use_to_s": 16,
+    "shows": "Natural-colour Landsat time series 1988-2025 of a wide braided river shifting its many channels across a gravel floodplain between dry mountain spurs; several sections, each with the year burned in white at bottom centre | For this lesson: Braided channels shifting across a gravel floodplain 1988-2025 (year labels burned in).",
+    "filmed_in": "Yarlung Zangbo valley, Tibetan Plateau (satellite view)",
+    "fit": 4,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-032-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chandra_river_flowing_in_Sissu_Valley.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Chandra_river_flowing_in_Sissu_Valley.webm",
+    "creator": "Simrank0599",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Simrank0599, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 720,
+    "height": 1280,
+    "duration_s": 14.03,
+    "use_from_s": 0,
+    "use_to_s": 14,
+    "shows": "Portrait (720x1280) low-angle shot of a cold, fast glacier-and-snow-fed river rushing over boulders, snow-dusted rocky peaks under a clear blue sky behind; steady, loopable | For this lesson: Cold glacier-fed river rushing over boulders below snowy peaks (portrait clip).",
+    "filmed_in": "Chandra river, Sissu, Lahaul, Himachal Pradesh, India",
+    "fit": 3,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-011",
+  "title": "How Crystals Grow",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of crystal growth relevant to metamorphic rocks/corundum was found; needs a Blender lattice render."
+ },
+ {
+  "lesson": "EDU-012",
+  "title": "Life Above the Trees",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: Real alpine zone above the trees: pasture slopes, boulder fields, glacier-streaked peaks.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 4,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-048-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Made_in_Ladakh_1.webm",
+    "creator": "pani (Vimeo user, via YouTube CC import)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 167.41,
+    "use_from_s": 33,
+    "use_to_s": 35.5,
+    "shows": "Compilation of time-lapses (1280x720) from 12 places in Ladakh: cloud shadows racing over bare brown and red ranges (approx. 21-26, 48-53, 57-62, 69-74 s), a flower meadow below snowy peaks (33-35 s), day-to-night over jagged peaks (81-89 s), a storm cloud over Pangong (90-92 s), dusk on a snowy range (105-110 s), the Milky Way rising over a snow peak (143-153 s); title text 0-24 s and credits from 155 s; some cuts show camels, a car or a monastery (avoid) | For this lesson: Brief time-lapse of a flower meadow under snowy peaks (720p).",
+    "filmed_in": "Ladakh, India (trans-Himalaya; Pangong, Tso Moriri, Nubra, Khardung La etc.)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-013",
+  "title": "Plants That Beat the Cold",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-048-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Made_in_Ladakh_1.webm",
+    "creator": "pani (Vimeo user, via YouTube CC import)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 167.41,
+    "use_from_s": 33,
+    "use_to_s": 35.5,
+    "shows": "Compilation of time-lapses (1280x720) from 12 places in Ladakh: cloud shadows racing over bare brown and red ranges (approx. 21-26, 48-53, 57-62, 69-74 s), a flower meadow below snowy peaks (33-35 s), day-to-night over jagged peaks (81-89 s), a storm cloud over Pangong (90-92 s), dusk on a snowy range (105-110 s), the Milky Way rising over a snow peak (143-153 s); title text 0-24 s and credits from 155 s; some cuts show camels, a car or a monastery (avoid) | For this lesson: Alpine flowers in a meadow below snowy peaks, but only ~3 s at 720p.",
+    "filmed_in": "Ladakh, India (trans-Himalaya; Pangong, Tso Moriri, Nubra, Khardung La etc.)",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-044-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snow-capped_mountains_Rasuwa.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Snow-capped_mountains_Rasuwa.webm/Snow-capped_mountains_Rasuwa.webm.1080p.vp9.webm",
+    "creator": "Pustam.EGR",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Pustam.EGR, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 6.88,
+    "use_from_s": 0,
+    "use_to_s": 6.9,
+    "shows": "Slow pan under an overcast sky across a slope of low, wind-browned dwarf shrubs and patchy snow with a small icy stream, to freshly snow-dusted rock peaks; no trees in view | For this lesson: Low wind-browned dwarf shrubs and patchy snow near 3,900 m.",
+    "filmed_in": "Near Kyanjin Gompa (~3,900 m), Langtang National Park, Nepal",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-014",
+  "title": "Animals of the Thin Air",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-039-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yak_in_Langtang_Valley.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Yak_in_Langtang_Valley.webm/Yak_in_Langtang_Valley.webm.1080p.vp9.webm",
+    "creator": "Pustam.EGR",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Pustam.EGR, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 2.81,
+    "use_from_s": 0,
+    "use_to_s": 2.8,
+    "shows": "A dark yak walking left to right across a dry stony high valley floor with scree slopes and a snowy peak behind; yak is small in frame; only 2.8 s long (needs slow-motion/hold or use as a still-motion plate) | For this lesson: A yak walking at altitude (very short).",
+    "filmed_in": "Langtang Valley, Rasuwa, Nepal Himalaya",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-033-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_New_Year's_Snow_Leopard_Encounter_in_India.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/A_New_Year%27s_Snow_Leopard_Encounter_in_India.webm",
+    "creator": "Tanzin Thinley, NCF India, Snow Leopard Trust",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tanzin Thinley / NCF India / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 81.67,
+    "use_from_s": 15,
+    "use_to_s": 45,
+    "shows": "Two wild snow leopards resting together on a rocky cliff ledge, handheld long-lens footage; title text on first ~12 s | For this lesson: Snow leopards resting on a high cliff ledge.",
+    "filmed_in": "Spiti Valley, Himachal Pradesh, India",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-015",
+  "title": "Birds on the Sky Road",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of migrating birds over high Asian mountains was found; the only bar-headed goose videos on Commons are single captive birds on zoo lawns (Wuppertal, Hellabrunn), rejected as untruthful for a migration story. Flyway story needs an animated map."
+ },
+ {
+  "lesson": "EDU-016",
+  "title": "Who Eats Whom",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-016-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Griffon_vulture_flight.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Griffon_vulture_flight.webm/Griffon_vulture_flight.webm.1080p.vp9.webm",
+    "creator": "Scarabinol",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Scarabinol, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 26.12,
+    "use_from_s": 12,
+    "use_to_s": 26,
+    "shows": "Wild griffon vultures soaring along a steep mountain valley in autumn (handheld follow shots; a photographer's head passes through frame around 6-10 s) | For this lesson: Scavengers on the wing: griffon vultures soaring along a mountain valley (France; Himalayan griffons are a close relative).",
+    "filmed_in": "Remuzat, Baronnies Provencales Regional Natural Park, France",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-038-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bearded_vulture_(Gypaetus_barbatus)_swallowing_goat_bones_I.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Bearded_vulture_%28Gypaetus_barbatus%29_swallowing_goat_bones_I.webm/Bearded_vulture_%28Gypaetus_barbatus%29_swallowing_goat_bones_I.webm.1080p.vp9.webm",
+    "creator": "Scarabinol",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Scarabinol, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 74.41,
+    "use_from_s": 5,
+    "use_to_s": 30,
+    "shows": "Wild adult bearded vulture on a feeding meadow choosing and swallowing goat bones whole, griffon vultures around it; limestone cliffs behind; close-up head shots near the end; end-title text from ~68 s | For this lesson: A scavenger at work: bearded vulture swallowing bones beside griffon vultures.",
+    "filmed_in": "Solsona region, Catalonia, Spain (Pyrenean foothills)",
+    "fit": 3,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-033-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snow_leopard_family,_Spiti,_Himachal_Pradesh,_India.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Snow_leopard_family%2C_Spiti%2C_Himachal_Pradesh%2C_India.webm",
+    "creator": "Rishi Sharma, Nature Conservation Foundation (India) / Snow Leopard Trust",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rishi Sharma (Nature Conservation Foundation, India) / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 83.34,
+    "use_from_s": 8,
+    "use_to_s": 40,
+    "shows": "Camera-trap sequence (4:3 inside 16:9, burned-in date/temperature strip and small camera-maker logo) of a snow leopard mother and two cubs on a grassy ridge with mountains behind; end credits from ~45 s | For this lesson: Top predator: snow leopard mother and cubs.",
+    "filmed_in": "Spiti Valley, Himachal Pradesh, India",
+    "fit": 3,
+    "quality": 2
+   },
+   {
+    "file": ".video-cache/src/EDU-035-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_zoologisk_hage_2026-04-07_mov10.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/96/Berlin_zoologisk_hage_2026-04-07_mov10.webm/Berlin_zoologisk_hage_2026-04-07_mov10.webm.1080p.vp9.webm",
+    "creator": "LarsMueller",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "LarsMueller, CC0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 74.21,
+    "use_from_s": 10,
+    "use_to_s": 30,
+    "shows": "Several young Siberian ibex (Capra sibirica) picking their way across ledges of a steep artificial rock face; a zoo hut corner appears top right (crop) | For this lesson: Prey species: Siberian ibex (captive).",
+    "filmed_in": "Berlin Zoological Garden, Germany (captive)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-017",
+  "title": "So Many Kinds of Life",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: Habitat mosaic: pasture, boulders, stream, glaciers.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-018",
+  "title": "Warming Mountains",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-018-1.mp4",
+    "source_url": "https://svs.gsfc.nasa.gov/5207/",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005200/a005207/2023GISTEMP_Map_HD.mp4",
+    "creator": "NASA Scientific Visualization Studio; data NASA GISS (GISTEMP)",
+    "license": "Public domain (NASA)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Scientific Visualization Studio / NASA GISS, public domain, via NASA SVS",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 30.0,
+    "use_from_s": 0,
+    "use_to_s": 30,
+    "shows": "World map of temperature anomalies 1880-2023 turning from blues to deep reds, with year counter and colour bar | For this lesson: Global warming 1880-2023 (global map, not mountain-specific).",
+    "filmed_in": "CG data visualization (global)",
+    "fit": 3,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-018-2.mp4",
+    "source_url": "https://svs.gsfc.nasa.gov/4834/",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004834/imja_final_4k_NO_CITY_LABELS_2160p59-94.mp4",
+    "creator": "NASA Goddard Space Flight Center Scientific Visualization Studio (Greg Shirah, Helen-Nicole Kostis)",
+    "license": "Public domain (NASA)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Goddard Space Flight Center Scientific Visualization Studio, public domain, via NASA SVS",
+    "width": 3840,
+    "height": 2160,
+    "duration_s": 18.39,
+    "use_from_s": 0,
+    "use_to_s": 18,
+    "shows": "Satellite-textured globe pushing in from Asia to the Himalaya, then down over snowy Everest-region terrain; ends with a lifted 3D terrain block (no labels version) | For this lesson: Push-in from a globe to the snowy Himalaya (NASA).",
+    "filmed_in": "CG visualization from Landsat/DEM data, Nepal Himalaya (Everest/Imja region)",
+    "fit": 3,
+    "quality": 4
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-019",
+  "title": "Checking a Glacier's Health",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-008-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-9-2201-2015-supplement",
+    "download_url": "https://tc.copernicus.org/articles/9/2201/2015/tc-9-2201-2015-supplement.zip (anim_region4_shaksgam.gif)",
+    "creator": "Frank Paul (University of Zurich); Landsat imagery USGS/NASA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "F. Paul, The Cryosphere 9, 2201-2214 (2015) supplement, CC BY 3.0; Landsat imagery courtesy USGS",
+    "width": 1736,
+    "height": 1231,
+    "duration_s": 1.0,
+    "use_from_s": 0,
+    "use_to_s": 1.0,
+    "shows": "Landsat false-colour animation 1990-2015 of glaciers in the Shaksgam valley (just east of the Shimshal Pass); 10 frames only (1.0 s), needs interpolation; corner credit text | For this lesson: Satellite image series: the way scientists track glacier change from space.",
+    "filmed_in": "Shaksgam valley, Karakoram (satellite view), neighbouring Shimshal",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-020",
+  "title": "Living With Herds",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-020-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm.1080p.vp9.webm (first 18 s kept, stream copy)",
+    "creator": "Florenz (floren-z.com)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 18.02,
+    "use_from_s": 7,
+    "use_to_s": 12,
+    "shows": "First 18 s of a short film: 0-7 s title text over a mirror lake (skip); 7-12 s a mixed herd of pashmina goats and sheep walking across a stony steppe with snowy ranges behind (the usable shot); 12-18 s close-up of hands spinning raw wool with a drop spindle (hands only) | For this lesson: A herd of pashmina goats and sheep walking across high steppe below snowy ranges.",
+    "filmed_in": "Changthang plateau, Ladakh (herd shot); Kashmir (spinning)",
+    "fit": 4,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-020-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm.1080p.vp9.webm (first 18 s kept, stream copy)",
+    "creator": "Florenz (floren-z.com)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 18.02,
+    "use_from_s": 12.5,
+    "use_to_s": 17.5,
+    "shows": "First 18 s of a short film: 0-7 s title text over a mirror lake (skip); 7-12 s a mixed herd of pashmina goats and sheep walking across a stony steppe with snowy ranges behind (the usable shot); 12-18 s close-up of hands spinning raw wool with a drop spindle (hands only) | For this lesson: Hands spinning raw wool on a drop spindle (a herd product).",
+    "filmed_in": "Changthang plateau, Ladakh (herd shot); Kashmir (spinning)",
+    "fit": 3,
+    "quality": 4
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-021",
+  "title": "Moving Herds With the Seasons",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-020-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm.1080p.vp9.webm (first 18 s kept, stream copy)",
+    "creator": "Florenz (floren-z.com)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 18.02,
+    "use_from_s": 7,
+    "use_to_s": 12,
+    "shows": "First 18 s of a short film: 0-7 s title text over a mirror lake (skip); 7-12 s a mixed herd of pashmina goats and sheep walking across a stony steppe with snowy ranges behind (the usable shot); 12-18 s close-up of hands spinning raw wool with a drop spindle (hands only) | For this lesson: Herd moving across a high pasture.",
+    "filmed_in": "Changthang plateau, Ladakh (herd shot); Kashmir (spinning)",
+    "fit": 4,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: The kind of summer pasture herds move up to.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-021-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Muguthang_Valley.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Muguthang_Valley.webm",
+    "creator": "RaiNJL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "RaiNJL, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 10.67,
+    "use_from_s": 0,
+    "use_to_s": 7,
+    "shows": "Handheld pan across a wide, cloudy high pasture with a braided stream and a cluster of herders' summer huts (green/rusty tin roofs, prayer flags); no animals in shot; last 3 s point at stony ground | For this lesson: Herders' summer huts on a high pasture.",
+    "filmed_in": "Muguthang valley, Lhonak, North Sikkim, India (Dokpa yak-herders' settlement)",
+    "fit": 3,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-022",
+  "title": "Shimshal Cares for Its Land",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: Unspoiled pastures that a community manages.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-033-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_New_Year's_Snow_Leopard_Encounter_in_India.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/A_New_Year%27s_Snow_Leopard_Encounter_in_India.webm",
+    "creator": "Tanzin Thinley, NCF India, Snow Leopard Trust",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tanzin Thinley / NCF India / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 81.67,
+    "use_from_s": 15,
+    "use_to_s": 45,
+    "shows": "Two wild snow leopards resting together on a rocky cliff ledge, handheld long-lens footage; title text on first ~12 s | For this lesson: The wildlife the trust protects.",
+    "filmed_in": "Spiti Valley, Himachal Pradesh, India",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-023",
+  "title": "The Big Pamir Journey",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-020-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm.1080p.vp9.webm (first 18 s kept, stream copy)",
+    "creator": "Florenz (floren-z.com)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 18.02,
+    "use_from_s": 7,
+    "use_to_s": 12,
+    "shows": "First 18 s of a short film: 0-7 s title text over a mirror lake (skip); 7-12 s a mixed herd of pashmina goats and sheep walking across a stony steppe with snowy ranges behind (the usable shot); 12-18 s close-up of hands spinning raw wool with a drop spindle (hands only) | For this lesson: A herd walking across a wide high grassland.",
+    "filmed_in": "Changthang plateau, Ladakh (herd shot); Kashmir (spinning)",
+    "fit": 4,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-021-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Muguthang_Valley.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Muguthang_Valley.webm",
+    "creator": "RaiNJL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "RaiNJL, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 10.67,
+    "use_from_s": 0,
+    "use_to_s": 7,
+    "shows": "Handheld pan across a wide, cloudy high pasture with a braided stream and a cluster of herders' summer huts (green/rusty tin roofs, prayer flags); no animals in shot; last 3 s point at stony ground | For this lesson: Summer huts on a high pasture.",
+    "filmed_in": "Muguthang valley, Lhonak, North Sikkim, India (Dokpa yak-herders' settlement)",
+    "fit": 3,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-024",
+  "title": "Butter Under the Stars",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-024-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ladakh_Traditional_Buttermilk_,_Zanskar.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ladakh_Traditional_Buttermilk_%2C_Zanskar.webm",
+    "creator": "Tseringangchuk502",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Tseringangchuk502, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 720,
+    "height": 1280,
+    "duration_s": 11.8,
+    "use_from_s": 0,
+    "use_to_s": 8.5,
+    "shows": "Portrait (720x1280) phone clip inside a dark dry-stone herders' hut: a tall wooden churn whose plunger is turning, separating butter from curd, daylight from a roof opening; from ~9 s the camera swings to a religious poster on the wall (do not use) | For this lesson: A wooden churn separating butter from curd in a herders' stone hut (portrait).",
+    "filmed_in": "Near Pensi La, Zanskar, Ladakh, India (nomadic herders' camp)",
+    "fit": 4,
+    "quality": 2
+   },
+   {
+    "file": ".video-cache/src/EDU-048-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Made_in_Ladakh_1.webm",
+    "creator": "pani (Vimeo user, via YouTube CC import)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 167.41,
+    "use_from_s": 143,
+    "use_to_s": 153,
+    "shows": "Compilation of time-lapses (1280x720) from 12 places in Ladakh: cloud shadows racing over bare brown and red ranges (approx. 21-26, 48-53, 57-62, 69-74 s), a flower meadow below snowy peaks (33-35 s), day-to-night over jagged peaks (81-89 s), a storm cloud over Pangong (90-92 s), dusk on a snowy range (105-110 s), the Milky Way rising over a snow peak (143-153 s); title text 0-24 s and credits from 155 s; some cuts show camels, a car or a monastery (avoid) | For this lesson: Milky Way over a snow peak: the \"under the stars\" part.",
+    "filmed_in": "Ladakh, India (trans-Himalaya; Pangong, Tso Moriri, Nubra, Khardung La etc.)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-025",
+  "title": "Pasture Festivals",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of Wakhi pasture festivals (Mirgichig etc.) exists in the sources searched, and festival footage of other communities would be untruthful and shows identifiable people."
+ },
+ {
+  "lesson": "EDU-026",
+  "title": "The Road Built by Hand",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of the Shimshal road or comparable hand-built cliff roads in the Karakoram was found."
+ },
+ {
+  "lesson": "EDU-027",
+  "title": "Speaking Wakhi",
+  "clips": [],
+  "no_footage_reason": "Language story; no suitable footage (speaker videos would show identifiable private people)."
+ },
+ {
+  "lesson": "EDU-028",
+  "title": "Inside a Wakhi House",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of a Wakhi house interior was found."
+ },
+ {
+  "lesson": "EDU-029",
+  "title": "Born to Climb",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-029-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm.1080p.vp9.webm (trimmed locally to source 71.8-186 s, stream copy)",
+    "creator": "Amit Haware",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 114.21,
+    "use_from_s": 75,
+    "use_to_s": 91,
+    "shows": "Strongly HDR-graded time-lapses (times in this trimmed file): 8-16 s Everest-Lhotse-Nuptse wall with clouds; 18-22 s valley pasture with tiny grazing yaks; 50-56 s Ama Dablam with clouds; 65-73 s rock peaks with rolling cloud; 75-91 s clouds pouring over the Nuptse face and the Khumbu icefall/glacier; 95-101 s base-camp tents lit red at night; 101-114 s stars over the peaks | For this lesson: High Himalayan icefall and peaks where expedition climbers work.",
+    "filmed_in": "Khumbu, Everest region, Nepal Himalaya",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-029-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm.1080p.vp9.webm (trimmed locally to source 71.8-186 s, stream copy)",
+    "creator": "Amit Haware",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 114.21,
+    "use_from_s": 95,
+    "use_to_s": 114,
+    "shows": "Strongly HDR-graded time-lapses (times in this trimmed file): 8-16 s Everest-Lhotse-Nuptse wall with clouds; 18-22 s valley pasture with tiny grazing yaks; 50-56 s Ama Dablam with clouds; 65-73 s rock peaks with rolling cloud; 75-91 s clouds pouring over the Nuptse face and the Khumbu icefall/glacier; 95-101 s base-camp tents lit red at night; 101-114 s stars over the peaks | For this lesson: Base-camp tents at night under the stars.",
+    "filmed_in": "Khumbu, Everest region, Nepal Himalaya",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-030",
+  "title": "A Plan Made by Shimshal",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: Pasture landscape of the kind zoned in the plan.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-031",
+  "title": "Building Together",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of community-built bridges/channels in the Karakoram was found (the only Hussaini bridge video is a vlog with people as main subject)."
+ },
+ {
+  "lesson": "EDU-032",
+  "title": "Glacier Water for Fields",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-032-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chandra_river_flowing_in_Sissu_Valley.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Chandra_river_flowing_in_Sissu_Valley.webm",
+    "creator": "Simrank0599",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Simrank0599, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 720,
+    "height": 1280,
+    "duration_s": 14.03,
+    "use_from_s": 0,
+    "use_to_s": 14,
+    "shows": "Portrait (720x1280) low-angle shot of a cold, fast glacier-and-snow-fed river rushing over boulders, snow-dusted rocky peaks under a clear blue sky behind; steady, loopable | For this lesson: Snow- and glacier-fed river below snowy peaks.",
+    "filmed_in": "Chandra river, Sissu, Lahaul, Himachal Pradesh, India",
+    "fit": 3,
+    "quality": 2
+   },
+   {
+    "file": ".video-cache/src/EDU-010-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Braided_River_in_Tibet_Redraws_Its_Channels_(154747).webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/51/Braided_River_in_Tibet_Redraws_Its_Channels_%28154747%29.webm/Braided_River_in_Tibet_Redraws_Its_Channels_%28154747%29.webm.1080p.vp9.webm",
+    "creator": "NASA Earth Observatory (Michala Garrison, Ross Walter), Landsat data USGS",
+    "license": "Public domain (NASA/USGS)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Earth Observatory images by Michala Garrison and animations by Ross Walter, using Landsat data from the USGS (public domain), via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 47.99,
+    "use_from_s": 16,
+    "use_to_s": 32,
+    "shows": "Natural-colour Landsat time series 1988-2025 of a wide braided river shifting its many channels across a gravel floodplain between dry mountain spurs; several sections, each with the year burned in white at bottom centre | For this lesson: Meltwater rivers seen from space.",
+    "filmed_in": "Yarlung Zangbo valley, Tibetan Plateau (satellite view)",
+    "fit": 3,
+    "quality": 4
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-033",
+  "title": "The Ghost Cat",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-033-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_New_Year's_Snow_Leopard_Encounter_in_India.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/A_New_Year%27s_Snow_Leopard_Encounter_in_India.webm",
+    "creator": "Tanzin Thinley, NCF India, Snow Leopard Trust",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tanzin Thinley / NCF India / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 81.67,
+    "use_from_s": 12,
+    "use_to_s": 75,
+    "shows": "Two wild snow leopards resting together on a rocky cliff ledge, handheld long-lens footage; title text on first ~12 s | For this lesson: Two wild snow leopards on a cliff ledge in the Himalaya.",
+    "filmed_in": "Spiti Valley, Himachal Pradesh, India",
+    "fit": 5,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-033-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snow_leopard_family,_Spiti,_Himachal_Pradesh,_India.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Snow_leopard_family%2C_Spiti%2C_Himachal_Pradesh%2C_India.webm",
+    "creator": "Rishi Sharma, Nature Conservation Foundation (India) / Snow Leopard Trust",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rishi Sharma (Nature Conservation Foundation, India) / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 83.34,
+    "use_from_s": 5,
+    "use_to_s": 42,
+    "shows": "Camera-trap sequence (4:3 inside 16:9, burned-in date/temperature strip and small camera-maker logo) of a snow leopard mother and two cubs on a grassy ridge with mountains behind; end credits from ~45 s | For this lesson: Camera-trap sequence of a mother and cubs: matches the camera-trap idea.",
+    "filmed_in": "Spiti Valley, Himachal Pradesh, India",
+    "fit": 4,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-034",
+  "title": "Sheep With Giant Horns",
+  "clips": [],
+  "no_footage_reason": "No openly licensed video of Marco Polo sheep / argali (Ovis ammon) was found on Commons, NASA/USGS or Internet Archive."
+ },
+ {
+  "lesson": "EDU-035",
+  "title": "The Cliff-Climbing Ibex",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-035-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_zoologisk_hage_2026-04-07_mov10.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/96/Berlin_zoologisk_hage_2026-04-07_mov10.webm/Berlin_zoologisk_hage_2026-04-07_mov10.webm.1080p.vp9.webm",
+    "creator": "LarsMueller",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution": "LarsMueller, CC0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 74.21,
+    "use_from_s": 5,
+    "use_to_s": 40,
+    "shows": "Several young Siberian ibex (Capra sibirica) picking their way across ledges of a steep artificial rock face; a zoo hut corner appears top right (crop) | For this lesson: Right species (Capra sibirica) climbing ledges, but captive on artificial rock.",
+    "filmed_in": "Berlin Zoological Garden, Germany (captive)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-036",
+  "title": "Blue Sheep on the Rocks",
+  "clips": [],
+  "no_footage_reason": "No openly licensed video of blue sheep/bharal (Pseudois nayaur) was found."
+ },
+ {
+  "lesson": "EDU-037",
+  "title": "The Whistling Marmot",
+  "clips": [],
+  "no_footage_reason": "No openly licensed video of long-tailed or Himalayan marmots was found; available marmot clips are Alpine/North American species (wrong species)."
+ },
+ {
+  "lesson": "EDU-038",
+  "title": "The Bird That Eats Bones",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-038-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bearded_vulture_(Gypaetus_barbatus)_swallowing_goat_bones_I.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Bearded_vulture_%28Gypaetus_barbatus%29_swallowing_goat_bones_I.webm/Bearded_vulture_%28Gypaetus_barbatus%29_swallowing_goat_bones_I.webm.1080p.vp9.webm",
+    "creator": "Scarabinol",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Scarabinol, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 74.41,
+    "use_from_s": 5,
+    "use_to_s": 60,
+    "shows": "Wild adult bearded vulture on a feeding meadow choosing and swallowing goat bones whole, griffon vultures around it; limestone cliffs behind; close-up head shots near the end; end-title text from ~68 s | For this lesson: Wild bearded vulture choosing and swallowing whole bones.",
+    "filmed_in": "Solsona region, Catalonia, Spain (Pyrenean foothills)",
+    "fit": 4,
+    "quality": 4
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-039",
+  "title": "Yaks of the High Pastures",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-039-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Yak_in_Langtang_Valley.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Yak_in_Langtang_Valley.webm/Yak_in_Langtang_Valley.webm.1080p.vp9.webm",
+    "creator": "Pustam.EGR",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Pustam.EGR, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 2.81,
+    "use_from_s": 0,
+    "use_to_s": 2.8,
+    "shows": "A dark yak walking left to right across a dry stony high valley floor with scree slopes and a snowy peak behind; yak is small in frame; only 2.8 s long (needs slow-motion/hold or use as a still-motion plate) | For this lesson: A yak walking across a Himalayan valley floor (2.8 s only).",
+    "filmed_in": "Langtang Valley, Rasuwa, Nepal Himalaya",
+    "fit": 4,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-029-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm/The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm.1080p.vp9.webm (trimmed locally to source 71.8-186 s, stream copy)",
+    "creator": "Amit Haware",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 114.21,
+    "use_from_s": 18,
+    "use_to_s": 22,
+    "shows": "Strongly HDR-graded time-lapses (times in this trimmed file): 8-16 s Everest-Lhotse-Nuptse wall with clouds; 18-22 s valley pasture with tiny grazing yaks; 50-56 s Ama Dablam with clouds; 65-73 s rock peaks with rolling cloud; 75-91 s clouds pouring over the Nuptse face and the Khumbu icefall/glacier; 95-101 s base-camp tents lit red at night; 101-114 s stars over the peaks | For this lesson: Yaks grazing in a Khumbu valley (tiny in frame).",
+    "filmed_in": "Khumbu, Everest region, Nepal Himalaya",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-040",
+  "title": "Sharing Land With Hunters",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-033-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snow_leopard_family,_Spiti,_Himachal_Pradesh,_India.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Snow_leopard_family%2C_Spiti%2C_Himachal_Pradesh%2C_India.webm",
+    "creator": "Rishi Sharma, Nature Conservation Foundation (India) / Snow Leopard Trust",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rishi Sharma (Nature Conservation Foundation, India) / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 83.34,
+    "use_from_s": 5,
+    "use_to_s": 42,
+    "shows": "Camera-trap sequence (4:3 inside 16:9, burned-in date/temperature strip and small camera-maker logo) of a snow leopard mother and two cubs on a grassy ridge with mountains behind; end credits from ~45 s | For this lesson: Snow leopards on a pasture ridge.",
+    "filmed_in": "Spiti Valley, Himachal Pradesh, India",
+    "fit": 3,
+    "quality": 2
+   },
+   {
+    "file": ".video-cache/src/EDU-020-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/82/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm/Pashmina%2C_The_Gold_of_Kashmir_%26_The_Himalaya.webm.1080p.vp9.webm (first 18 s kept, stream copy)",
+    "creator": "Florenz (floren-z.com)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 18.02,
+    "use_from_s": 7,
+    "use_to_s": 12,
+    "shows": "First 18 s of a short film: 0-7 s title text over a mirror lake (skip); 7-12 s a mixed herd of pashmina goats and sheep walking across a stony steppe with snowy ranges behind (the usable shot); 12-18 s close-up of hands spinning raw wool with a drop spindle (hands only) | For this lesson: The livestock at stake.",
+    "filmed_in": "Changthang plateau, Ladakh (herd shot); Kashmir (spinning)",
+    "fit": 3,
+    "quality": 4
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-041",
+  "title": "Birds Passing Through",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of migrating birds over the Karakoram/Himalaya was found."
+ },
+ {
+  "lesson": "EDU-042",
+  "title": "The Lake on the Roof",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-042-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Pangong_lake,_Ladakh.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Panorama_of_Pangong_lake%2C_Ladakh.webm/Panorama_of_Pangong_lake%2C_Ladakh.webm.1080p.vp9.webm",
+    "creator": "Yann Forget",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Yann Forget, CC BY 3.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 22.13,
+    "use_from_s": 0,
+    "use_to_s": 22,
+    "shows": "Slow handheld pan over a vast turquoise high-altitude lake under cumulus clouds, bare brown ranges on the far shore, stony shore in foreground; a pole intrudes briefly mid-pan and a vehicle edge appears at the very end | For this lesson: A vast high-altitude lake ringed by bare ranges.",
+    "filmed_in": "Pangong Tso, 4,225 m, Ladakh, India",
+    "fit": 4,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-043",
+  "title": "A Glacier Makes a Lake",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-043-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-12-95-2018-supplement",
+    "download_url": "https://tc.copernicus.org/articles/12/95/2018/tc-12-95-2018-supplement.zip (Khurdopin_GIF.gif)",
+    "creator": "Jakob F. Steiner, Philip D. A. Kraaijenbrink, Sergiu G. Jiduc, Walter W. Immerzeel (Utrecht University); imagery Landsat (USGS) and Planet",
+    "license": "CC BY 4.0 (supplement; title page notes copyright of individual parts may differ, Planet frames should be double-checked)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Steiner et al., The Cryosphere 12, 95-101 (2018) supplement, CC BY 4.0; Landsat imagery courtesy USGS, Planet imagery Planet Team",
+    "width": 372,
+    "height": 526,
+    "duration_s": 26.2,
+    "use_from_s": 0,
+    "use_to_s": 24.4,
+    "shows": "Greyscale satellite time series 1972-2017 of the Khurdopin glacier tongue, each frame labelled Quiescent / Surge / Build-up, ending with the 2017 surge and the ice-dammed lake; 372x526 portrait, 61 frames at 2.5 fps | For this lesson: The real Khurdopin glacier and its 2017 lake, from satellite.",
+    "filmed_in": "Khurdopin glacier, Shimshal valley (satellite view)",
+    "fit": 5,
+    "quality": 2
+   },
+   {
+    "file": ".video-cache/src/EDU-007-1.gif",
+    "source_url": "https://doi.org/10.5194/tc-9-2201-2015-supplement",
+    "download_url": "https://tc.copernicus.org/articles/9/2201/2015/tc-9-2201-2015-supplement.zip (anim_region2_panmah.gif)",
+    "creator": "Frank Paul (University of Zurich); Landsat imagery USGS/NASA",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "F. Paul, The Cryosphere 9, 2201-2214 (2015) supplement, CC BY 3.0; Landsat imagery courtesy USGS",
+    "width": 1736,
+    "height": 1231,
+    "duration_s": 1.5,
+    "use_from_s": 0,
+    "use_to_s": 1.5,
+    "shows": "Landsat false-colour (glaciers cyan) animation 1990-2015 of the Panmah/Choktoi surge-type glaciers advancing and retreating; 15 frames only (1.5 s at 10 fps), needs frame interpolation or slow cross-fades; small \"F. Paul\" and \"Image credits: USGS\" text in corners | For this lesson: Neighbouring Karakoram surges.",
+    "filmed_in": "Panmah region, central Karakoram, Pakistan (satellite view)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-044",
+  "title": "Tiny Plants, Big Cold",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-044-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Snow-capped_mountains_Rasuwa.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Snow-capped_mountains_Rasuwa.webm/Snow-capped_mountains_Rasuwa.webm.1080p.vp9.webm",
+    "creator": "Pustam.EGR",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Pustam.EGR, CC BY 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 6.88,
+    "use_from_s": 0,
+    "use_to_s": 6.9,
+    "shows": "Slow pan under an overcast sky across a slope of low, wind-browned dwarf shrubs and patchy snow with a small icy stream, to freshly snow-dusted rock peaks; no trees in view | For this lesson: Treeless slope of dwarf shrubs and snow near the snowline.",
+    "filmed_in": "Near Kyanjin Gompa (~3,900 m), Langtang National Park, Nepal",
+    "fit": 3,
+    "quality": 3
+   },
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: Alpine pasture above the trees.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-045",
+  "title": "Plants People Use",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of juniper, sea buckthorn or fuel-wood collecting in the region was found."
+ },
+ {
+  "lesson": "EDU-046",
+  "title": "Seashells in the Mountains",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of Permian brachiopod fossils in the Karakoram was found."
+ },
+ {
+  "lesson": "EDU-047",
+  "title": "Red Gems in White Rock",
+  "clips": [],
+  "no_footage_reason": "No openly licensed footage of Hunza ruby-in-marble was found."
+ },
+ {
+  "lesson": "EDU-048",
+  "title": "A Sky Full of Stars",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-048-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_timelapse_of_the_Milky_Way%27s_movement_against_the_backdrop_of_the_Assy-Turgen_Observatory_at_an_altitude_of_2%2C750_m._Kazakhstan.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/A_timelapse_of_the_Milky_Way%27s_movement_against_the_backdrop_of_the_Assy-Turgen_Observatory_at_an_altitude_of_2%2C750_m._Kazakhstan.webm/A_timelapse_of_the_Milky_Way%27s_movement_against_the_backdrop_of_the_Assy-Turgen_Observatory_at_an_altitude_of_2%2C750_m._Kazakhstan.webm.1080p.vp9.webm",
+    "creator": "Astrobond",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Astrobond, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1620,
+    "height": 1080,
+    "duration_s": 19.29,
+    "use_from_s": 0,
+    "use_to_s": 19,
+    "shows": "Night time-lapse: the Milky Way core rises and wheels over a high grassy plateau with a distant mountain skyline; a tall observatory tower dominates the right third of the frame (crop to the left two-thirds to lose most of it). Northern-hemisphere summer sky, as seen from Shimshal latitudes | For this lesson: The Milky Way wheeling over a 2,750 m Central Asian plateau.",
+    "filmed_in": "Assy-Turgen Observatory, 2,750 m, Trans-Ili Alatau (Tien Shan), Kazakhstan",
+    "fit": 5,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-048-2.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Made_in_Ladakh_1.webm",
+    "creator": "pani (Vimeo user, via YouTube CC import)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons",
+    "width": 1280,
+    "height": 720,
+    "duration_s": 167.41,
+    "use_from_s": 143,
+    "use_to_s": 153,
+    "shows": "Compilation of time-lapses (1280x720) from 12 places in Ladakh: cloud shadows racing over bare brown and red ranges (approx. 21-26, 48-53, 57-62, 69-74 s), a flower meadow below snowy peaks (33-35 s), day-to-night over jagged peaks (81-89 s), a storm cloud over Pangong (90-92 s), dusk on a snowy range (105-110 s), the Milky Way rising over a snow peak (143-153 s); title text 0-24 s and credits from 155 s; some cuts show camels, a car or a monastery (avoid) | For this lesson: The Milky Way rising over a snow peak in Ladakh (720p).",
+    "filmed_in": "Ladakh, India (trans-Himalaya; Pangong, Tso Moriri, Nubra, Khardung La etc.)",
+    "fit": 5,
+    "quality": 3
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-049",
+  "title": "Shimshal's Year",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-049-1.mp4",
+    "source_url": "https://svs.gsfc.nasa.gov/14366/",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014366/SummerSolstice_textless_Twitter1080.mp4",
+    "creator": "NASA Goddard Space Flight Center Scientific Visualization Studio",
+    "license": "Public domain (NASA)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Goddard Space Flight Center Scientific Visualization Studio, public domain, via NASA SVS",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 30.0,
+    "use_from_s": 0,
+    "use_to_s": 30,
+    "shows": "Rendered Earth with tilted axis and tropic/latitude lines turning beside the Sun (northern summer solstice), textless version | For this lesson: Earth's tilt toward the Sun at the June solstice.",
+    "filmed_in": "CG visualization (Earth/Sun)",
+    "fit": 4,
+    "quality": 4
+   },
+   {
+    "file": ".video-cache/src/EDU-049-2.webm",
+    "source_url": "https://svs.gsfc.nasa.gov/2485/",
+    "download_url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a002400/a002485/a002485-webmhd.webm",
+    "creator": "NASA Goddard Space Flight Center Scientific Visualization Studio; MODIS Snow & Ice team",
+    "license": "Public domain (NASA)",
+    "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "attribution": "NASA Goddard Space Flight Center Scientific Visualization Studio, public domain, via NASA SVS",
+    "width": 720,
+    "height": 480,
+    "duration_s": 29.48,
+    "use_from_s": 0,
+    "use_to_s": 29,
+    "shows": "Globe view of Asia with MODIS snow cover spreading south over the continent and the high mountains through winter 2001-02 and melting back; small date bar lower right; 720x480 only | For this lesson: Snow spreading over Asia and the high mountains in winter and melting back.",
+    "filmed_in": "CG/satellite visualization of Asia (Karakoram-Himalaya-Tibet in view)",
+    "fit": 4,
+    "quality": 2
+   }
+  ]
+ },
+ {
+  "lesson": "EDU-050",
+  "title": "Learning Together",
+  "clips": [],
+  "no_footage_reason": "School/children story; footage would show identifiable minors, and none of Shimshal exists under open licence."
+ },
+ {
+  "lesson": "EDU-051",
+  "title": "Being a Kind Visitor",
+  "clips": [
+   {
+    "file": ".video-cache/src/EDU-012-1.webm",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himalayan_alpine_pastures.webm",
+    "creator": "Highland.dogs",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons",
+    "width": 1920,
+    "height": 1080,
+    "duration_s": 23.01,
+    "use_from_s": 0,
+    "use_to_s": 23,
+    "shows": "Slow 360-degree pan across green alpine pasture slopes and boulder fields above the tree line, glacier-streaked grey peaks and a braided stream valley under fair-weather clouds; no animals or people | For this lesson: Quiet pasture landscape that visitors walk through.",
+    "filmed_in": "Miyar valley, Lahaul, Himachal Pradesh, India (summer pastures of migratory sheep and goat herders)",
+    "fit": 3,
+    "quality": 3
+   }
+  ]
+ }
+]

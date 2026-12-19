@@ -1,0 +1,58 @@
+{
+ "id": "EDU-033",
+ "seconds": 15.5,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "The snow leopard is so shy that people call it the ghost of the mountains."
+  },
+  {
+   "t": 3.75,
+   "text": "Big furry paws work like snowshoes, and a long tail helps it balance."
+  },
+  {
+   "t": 7.25,
+   "text": "A mother raises her cubs alone for about a year and a half."
+  },
+  {
+   "t": 11.25,
+   "text": "Shimshal and Khunjerab are some of the best places for snow leopards in Pakistan."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: two wild snow leopards resting on a cliff ledge, Spiti (India)",
+   "creator": "Tanzin Thinley, NCF India, Snow Leopard Trust",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_New_Year's_Snow_Leopard_Encounter_in_India.webm",
+   "attribution": "Tanzin Thinley / NCF India / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: snow leopard on rocks, tail curled",
+   "creator": "Bishwarup Paul",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/59672908",
+   "attribution": "Bishwarup Paul, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: camera-trap video of a snow leopard mother and cubs, Spiti (India)",
+   "creator": "Rishi Sharma, Nature Conservation Foundation (India) / Snow Leopard Trust",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snow_leopard_family,_Spiti,_Himachal_Pradesh,_India.webm",
+   "attribution": "Rishi Sharma (Nature Conservation Foundation, India) / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: snow leopard walking in snow",
+   "creator": "Bernard Landgraf",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+   "attribution": "Bernard Landgraf, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: paws like snowshoes, long tail for balance, cubs raised alone ~18 months, highest occupancy in Khunjerab NP and Shimshal (key_facts). Footage is from Spiti, India; the camera-trap clip is cropped to remove its date strip and logo."
+}

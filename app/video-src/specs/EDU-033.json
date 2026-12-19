@@ -1,0 +1,77 @@
+{
+ "id": "EDU-033",
+ "shots": [
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-033-1.webm",
+   "from": 22.0,
+   "seconds": 4.25,
+   "crop": [
+    0.55,
+    0.42,
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-fauna-0351.webp",
+   "seconds": 3.5,
+   "move": [
+    [
+     0.45,
+     0.6,
+     1.0
+    ],
+    [
+     0.4,
+     0.62,
+     1.12
+    ]
+   ]
+  },
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-033-2.webm",
+   "from": 16.0,
+   "seconds": 4.0,
+   "crop": [
+    0.5,
+    0.5,
+    1.0,
+    1.04
+   ],
+   "src_crop": [
+    0.135,
+    0.06,
+    0.865,
+    0.94
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-fauna-0090.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.5,
+     0.28,
+     1.0
+    ],
+    [
+     0.5,
+     0.34,
+     1.05
+    ]
+   ]
+  }
+ ],
+ "xfade": 1.0,
+ "grade": "neutral",
+ "poster_at": 1.5,
+ "crf": [
+  27,
+  29,
+  31
+ ]
+}

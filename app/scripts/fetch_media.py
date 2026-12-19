@@ -40,10 +40,13 @@ def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=60) as r: return r.read()
 
-manifest = {}
+MAN = os.path.join(OUT, 'manifest.json')
+manifest = json.load(open(MAN)) if os.path.exists(MAN) else {}
 items = [m for f in sorted(glob.glob(os.path.join(DATA, '*.json'))) for m in json.load(open(f))['media']]
 for i, m in enumerate(items):
     mid = m['id']; raw_path = os.path.join(CACHE, mid)
+    if mid in manifest and all(os.path.exists(os.path.join(OUT, s, mid + '.webp')) for s in SIZES):
+        continue  # already have both copies (new pictures are written straight to WebP, without a raw cache)
     try:
         if not os.path.exists(raw_path):
             # Prefer the standard-size CDN thumbnail recorded in the catalogue (Wikimedia's guidance).

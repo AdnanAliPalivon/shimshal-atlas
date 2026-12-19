@@ -1,0 +1,58 @@
+{
+ "id": "EDU-041",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Twice a year, birds pass high over the Karakoram."
+  },
+  {
+   "t": 3.25,
+   "text": "In 2010, scientists counted 1,069 birds of 48 kinds at the Shimshal Pamir lake."
+  },
+  {
+   "t": 7.0,
+   "text": "Some, like the little stint, were just passing through."
+  },
+  {
+   "t": 10.5,
+   "text": "Nine kinds had never been recorded there before."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: aerial view of Yukshin Gardan Sar and Kanjut Sar, Karakoram",
+   "creator": "*_* (Flickr user)",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Kanjut_Sar.jpg",
+   "attribution": "*_* (Flickr user), CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: little stint",
+   "creator": "Imran Shah",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/61212029",
+   "attribution": "Imran Shah, CC BY-SA 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: Tibetan lark",
+   "creator": "Zihan Wang",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/516992071",
+   "attribution": "Zihan Wang, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: July 2010 survey, 1,069 birds of 48 species; Little Stint passage migrant; 9 first records incl. Tibetan Lark (key_facts). Bird photos are not from Shimshal."
+}

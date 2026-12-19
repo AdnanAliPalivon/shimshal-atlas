@@ -1,0 +1,42 @@
+{
+ "id": "EDU-049",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Earth is tilted. As it travels around the Sun, its tilt keeps pointing the same way."
+  },
+  {
+   "t": 2.2,
+   "text": "In June the northern half leans toward the Sun, so Shimshal gets long, warm days."
+  },
+  {
+   "t": 8.4,
+   "text": "In December it leans away: short, cold days. At Gilgit the longest day is about 14 and a half hours, the shortest under 10."
+  },
+  {
+   "t": 11.8,
+   "text": "It is not about distance: Earth is actually closest to the Sun in January."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Satellite image of the whole Earth wrapped on the globe",
+   "creator": "EOX IT Services GmbH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://s2maps.eu/",
+   "attribution": "Sentinel-2 cloudless 2016 by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)"
+  },
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept animation (globe textured with Sentinel-2 cloudless 2016); sizes and distances not to scale",
+ "notes": "Facts checked against topics.json key_facts (EDU-049): tilt causes seasons; perihelion in January; Gilgit day length 14 h 36 min (21 June) and 9 h 43 min (21 December). The orbit is drawn as the near-circle it is; Earth spins only a few times per loop for clarity; the gold ring marks Shimshal's latitude (about 36.4 N)."
+}

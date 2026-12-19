@@ -1,0 +1,34 @@
+{
+ "id": "EDU-001",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Long ago, an ocean lay between India and Asia, with a chain of volcanic islands in it."
+  },
+  {
+   "t": 3.5,
+   "text": "India moved slowly north, and the ocean floor slid down beneath Asia."
+  },
+  {
+   "t": 7.0,
+   "text": "By about 50 million years ago the ocean was gone. India, the islands and Asia were pressed together."
+  },
+  {
+   "t": 10.5,
+   "text": "The squeezed rocks folded, thickened and rose into the Karakoram. India is still pushing north today."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-001): India-Kohistan arc-Asia collision c. 50 Ma; convergence continues (GPS 1998-2011); crustal thickening and melting at depth continue. India moves north (left to right); Shimshal is marked on the Asian side. Proportions are illustrative."
+}

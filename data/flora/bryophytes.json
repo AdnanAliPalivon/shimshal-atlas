@@ -60,7 +60,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0200",
+        "M-flora-0438",
+        "M-flora-0439"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -143,7 +147,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0201",
+        "M-flora-0440",
+        "M-flora-0441"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -226,7 +234,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-flora-0001"
+        "M-flora-0001",
+        "M-flora-0442",
+        "M-flora-0443"
       ],
       "missing": [
         "names.english",
@@ -383,7 +393,10 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0202",
+        "M-flora-0444"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",
@@ -466,7 +479,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-flora-0002"
+        "M-flora-0002",
+        "M-flora-0445",
+        "M-flora-0446"
       ],
       "missing": [
         "names.english",
@@ -545,7 +560,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-flora-0003"
+        "M-flora-0003",
+        "M-flora-0447",
+        "M-flora-0448"
       ],
       "missing": [
         "names.english",
@@ -629,7 +646,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-flora-0004"
+        "M-flora-0004",
+        "M-flora-0449",
+        "M-flora-0450"
       ],
       "missing": [
         "names.wakhi",
@@ -707,7 +726,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-flora-0005"
+        "M-flora-0005",
+        "M-flora-0451",
+        "M-flora-0452"
       ],
       "missing": [
         "names.english",
@@ -784,7 +805,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-flora-0203",
+        "M-flora-0453",
+        "M-flora-0454"
+      ],
       "missing": [
         "names.english",
         "names.wakhi",

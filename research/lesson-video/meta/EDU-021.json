@@ -1,0 +1,58 @@
+{
+ "id": "EDU-021",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Moving herds with the seasons is called transhumance."
+  },
+  {
+   "t": 3.75,
+   "text": "In summer, Shimshal's yaks, sheep and goats go up to the wide Shimshal Pamir."
+  },
+  {
+   "t": 7.5,
+   "text": "Women have long done much of the milking and butter-making there."
+  },
+  {
+   "t": 11.0,
+   "text": "In autumn, most animals return toward the village for winter."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: herd of goats and sheep moving across high steppe, Changthang (Ladakh)",
+   "creator": "Florenz (floren-z.com)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+   "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake (Shimshal Pass lake)",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: domestic yak grazing beside the Shimshal Pass lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal in autumn, sheep and goats under poplars",
+   "creator": "Goharanwar14",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG",
+   "attribution": "Goharanwar14, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-021 story. Herd footage from Changthang, Ladakh; the photos are from Shimshal. Summer-hut footage (EDU-021-1, Sikkim/Lahaul, prayer flags) was not used because it is not a Shimshal scene."
+}

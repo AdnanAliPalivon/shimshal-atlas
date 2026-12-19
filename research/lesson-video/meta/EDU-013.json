@@ -1,0 +1,58 @@
+{
+ "id": "EDU-013",
+ "seconds": 14.5,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Frost, strong wind and strong sun make life hard for mountain plants."
+  },
+  {
+   "t": 3.25,
+   "text": "Many stay small and grow as low cushions, where the air is calmer and warmer."
+  },
+  {
+   "t": 6.75,
+   "text": "Others grow as flat rosettes or mats close to the ground."
+  },
+  {
+   "t": 10.25,
+   "text": "They grow fast when the snow melts, then flower and make seeds quickly."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Leontopodium ochroleucum on alpine gravel",
+   "creator": "yakovlev.alexey from Moscow, Russia",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leontopodium_ochroleucum_(Asteraceae)_(27292071754).jpg",
+   "attribution": "yakovlev.alexey from Moscow, Russia, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: cushion plant Androsace muscoidea",
+   "creator": "Ghislain118 https://www.fleurs-des-montagnes.net",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Androsace_muscoidea_%27Breviscapa%27_1.JPG",
+   "attribution": "Ghislain118 https://www.fleurs-des-montagnes.net, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: rosette of Saussurea gnaphalodes in scree",
+   "creator": "Aleksandr Naumenko",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/60917735",
+   "attribution": "Aleksandr Naumenko, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: Oxytropis chionobia flowering mat",
+   "creator": "Ilya Ishchenko",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/503350928",
+   "attribution": "Ilya Ishchenko, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-013 story text (cushions, rosettes, mats; warmer near the ground; quick flowering after snowmelt). Species shown are alpine plants listed in the atlas; photos are not claimed as Shimshal."
+}

@@ -1,0 +1,71 @@
+{
+ "id": "EDU-018",
+ "shots": [
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-018-1.mp4",
+   "from": 21.0,
+   "seconds": 3.75,
+   "crop": [
+    0.5,
+    0.48,
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-018-2.mp4",
+   "from": 1.0,
+   "seconds": 4.0,
+   "crop": [
+    0.5,
+    0.5,
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0023.webp",
+   "seconds": 3.5,
+   "move": [
+    [
+     0.5,
+     0.6,
+     1.0
+    ],
+    [
+     0.5,
+     0.6,
+     1.12
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0042.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.08
+    ],
+    [
+     0.55,
+     0.5,
+     1.08
+    ]
+   ]
+  }
+ ],
+ "xfade": 1.0,
+ "grade": "neutral",
+ "poster_at": 1.5,
+ "crf": [
+  29,
+  31,
+  33
+ ]
+}

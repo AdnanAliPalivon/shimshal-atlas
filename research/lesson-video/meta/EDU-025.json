@@ -1,0 +1,58 @@
+{
+ "id": "EDU-025",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "In Shimshal, the herding year is full of special days."
+  },
+  {
+   "t": 3.0,
+   "text": "When the women reach the Pamir, they hold Mirgichig, a festival of giving thanks."
+  },
+  {
+   "t": 6.75,
+   "text": "A yearly yak race on the Pamir, called Woolio, stands for happiness."
+  },
+  {
+   "t": 10.5,
+   "text": "When the herders come home in autumn, the village celebrates for about a week."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: traditional dance at a public festival in Shimshal",
+   "creator": "Spiture",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Traditional_Dance_of_Shimshal.jpg",
+   "attribution": "Spiture, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: yak race at Shimshal Pass",
+   "creator": "Pm.pfeiffer",
+   "license": "Public domain",
+   "license_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:YakRace.jpg",
+   "attribution": "Pm.pfeiffer, Public domain, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal village in October",
+   "creator": "Spiture",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vibrant_Colours_of_Autumn_in_Shimshal%2C_Hunza_Pakistan.JPG",
+   "attribution": "Spiture, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Mirgichig purification/thanksgiving festival; Woolio yak race (thesis glossary); return celebrated for about a week (key_facts). The dance photo is a public festival in Shimshal (not identified as a specific festival); the yak-race photo is captioned 'Yak Race - Shimshal Pass' on Commons."
+}

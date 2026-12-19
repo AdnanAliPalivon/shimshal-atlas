@@ -1,0 +1,46 @@
+{
+ "id": "EDU-034",
+ "seconds": 14.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Marco Polo sheep are wild sheep with huge, spiral horns."
+  },
+  {
+   "t": 4.25,
+   "text": "The traveller Marco Polo wrote about them more than 700 years ago."
+  },
+  {
+   "t": 9.0,
+   "text": "Fewer now visit Khunjerab each summer: 168 in 1992, only 41 in 2012."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Marco Polo sheep ram",
+   "creator": "Fábio Olmos",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/124168591",
+   "attribution": "Fábio Olmos, CC BY 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: Marco Polo sheep",
+   "creator": "Fábio Olmos",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Marco_Polo_sheep_pair_by_F%C3%A1bio_Olmos_(cropped).jpg",
+   "attribution": "Fábio Olmos, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Marco Polo sheep running across snow",
+   "creator": "Fábio Olmos",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/124168606",
+   "attribution": "Fábio Olmos, CC BY 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Marco Polo's description; counts 168 (1992) and 41 (2012) (key_facts). Photos by Fabio Olmos (location not stated as Pakistan). No video of argali exists under open licence."
+}

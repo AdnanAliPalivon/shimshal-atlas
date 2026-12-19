@@ -4,7 +4,7 @@ import { firstSentence } from "@/lib/format";
 import { back, href } from "@/lib/router";
 import { recordQuiz, today, usePersonal } from "@/lib/store";
 import type { Entry, IndexEntry, Media } from "@/lib/types";
-import { Burst, E, Failed, Icon, Loading, Photo } from "@/ui/parts";
+import { Burst, E, Failed, Icon, Loading, Photo, useReducedMotion } from "@/ui/parts";
 
 const ROUNDS = 5;
 
@@ -28,6 +28,7 @@ function buildRounds(entries: IndexEntry[], media: Record<string, Media>, date =
 }
 
 export function Quiz() {
+  const rm = useReducedMotion();
   const idx = useIndex(), med = useMedia();
   const birds = useAsync(() => loadGroup("birds"), []), mammals = useAsync(() => loadGroup("mammals"), []);
   const p = usePersonal();
@@ -86,7 +87,7 @@ export function Quiz() {
   return (
     <div className="quiz" style={{ height: "100dvh", display: "flex", flexDirection: "column", background: "#0C100F", color: "#EEF0EC", overflow: "hidden" }}>
       <div style={{ position: "relative", flex: "1 1 auto", minHeight: 0, overflow: "hidden" }}>
-        <div key={m.id} style={{ position: "absolute", inset: 0, transition: `transform 1.4s ${E}`, transform: done ? "scale(1.06)" : "scale(1)", animation: `fade .6s ease both` }}>
+        <div key={m.id} style={{ position: "absolute", inset: 0, transition: rm ? "none" : `transform 1.4s ${E}`, transform: done && !rm ? "scale(1.06)" : "scale(1)", animation: `fade .6s ease both` }}>
           <Photo m={m} alt="The animal to guess" priority />
         </div>
         <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg,rgba(8,12,12,.55) 0%,rgba(8,12,12,0) 26%,rgba(8,12,12,0) 78%,#0C100F 100%)" }} />

@@ -1,0 +1,50 @@
+{
+ "id": "EDU-038",
+ "seconds": 15.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Adult bearded vultures turn orange by bathing in iron-rich water or mud."
+  },
+  {
+   "t": 3.0,
+   "text": "Up to nine-tenths of its food is bone!"
+  },
+  {
+   "t": 7.25,
+   "text": "Fresh bones hold even more energy than fresh meat."
+  },
+  {
+   "t": 11.0,
+   "text": "Bearded vultures have been seen near Shimshal in summer and winter."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: adult bearded vulture",
+   "creator": "petermcintyre",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/277408147",
+   "attribution": "petermcintyre, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: wild bearded vulture choosing and swallowing bones, Catalonia (Spain)",
+   "creator": "Scarabinol",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bearded_vulture_(Gypaetus_barbatus)_swallowing_goat_bones_I.webm",
+   "attribution": "Scarabinol, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: bearded vulture",
+   "creator": "Francesco Veronesi from Italy",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Catalan_Pyrenees_-_Spain_(25098398432).jpg",
+   "attribution": "Francesco Veronesi from Italy, CC BY-SA 2.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: iron-oxide staining; up to 90% of diet bone; fresh bone ~108% of the energy of fresh meat; GBIF summer and winter records in the Shimshal valley system (key_facts). Footage from Catalonia."
+}

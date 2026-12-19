@@ -1,0 +1,3038 @@
+[
+ {
+  "id": "SA-BRD-0001",
+  "category": "bird",
+  "english": "Black Redstart",
+  "scientific": "Phoenicurus ochruros",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Black Redstart is a small bird with a bright orange-red tail. Scientists and birdwatchers have seen it in Shimshal village and the valley in summer. It catches insects among stones, walls and fields.",
+  "current_media": [
+   {
+    "id": "M-fauna-0001",
+    "w": 1024,
+    "h": 641,
+    "sharp": 439.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Redstart_bird.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26755 ('Phoenicurus ochruros'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0200",
+    "w": 1280,
+    "h": 855,
+    "sharp": 1249.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Phoenicurus_ochruros_(iNaturalist_53609028).jpg",
+    "identification": "listed in Commons category 'Category:Phoenicurus ochruros'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0002",
+  "category": "bird",
+  "english": "White-capped Redstart",
+  "scientific": "Phoenicurus leucocephalus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The White-capped Redstart has a snowy white cap, a black back and a rich chestnut belly and tail. It lives beside rushing mountain streams. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0002",
+    "w": 800,
+    "h": 573,
+    "sharp": 2447.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:White-capped_Redstart_I_IMG_7401.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q27075688 ('Phoenicurus leucocephalus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0003",
+  "category": "bird",
+  "english": "Blue Whistling Thrush",
+  "scientific": "Myophonus caeruleus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Blue Whistling Thrush is a big, dark blue bird of mountain streams. Its song sounds like someone whistling a tune. Surveys in 2006 and 2010 listed it for Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0003",
+    "w": 1920,
+    "h": 1536,
+    "sharp": 1144.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Myophonus_caeruleus_-_Ang_Khang_edit1.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q73427 ('Myophonus caeruleus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0004",
+  "category": "bird",
+  "english": "Blue Rock Thrush",
+  "scientific": "Monticola solitarius",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Blue Rock Thrush is a quiet bird of rocky slopes; the male is slate-blue all over. It sits on a rock, then darts down to catch insects. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0004",
+    "w": 1239,
+    "h": 1172,
+    "sharp": 1282.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Monticola_solitarius_29-August-2015.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q152144 ('Monticola solitarius'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0005",
+  "category": "bird",
+  "english": "Desert Wheatear",
+  "scientific": "Oenanthe deserti",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Desert Wheatear is a sandy-coloured bird with a black tail; the male has a black throat. It likes bare, stony ground. It has been recorded in Shimshal by surveys and birdwatchers, though how often it comes is not clear.",
+  "current_media": [
+   {
+    "id": "M-fauna-0005",
+    "w": 1920,
+    "h": 1309,
+    "sharp": 1125.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Desert_Wheatear_Oenanthe_deserti_by_Dr._Raju_Kasambe_DSCN9430_(1).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q769934 ('Oenanthe deserti'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0006",
+  "category": "bird",
+  "english": "Güldenstädt's Redstart",
+  "scientific": "Phoenicurus erythrogastrus",
+  "alt": [
+   "White-winged Redstart"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Guldenstadt's Redstart is a big redstart with a white cap, black face and chestnut belly. It lives very high up, near water and open hillsides. Surveys in 2006 and 2010 listed it for Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0006",
+    "w": 1600,
+    "h": 1200,
+    "sharp": 976.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Phoenicurus_erythrogastrus,_Stepantsminda,_Georgia_1.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q796484 ('Phoenicurus erythrogastrus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0007",
+  "category": "bird",
+  "english": "Common Rosefinch",
+  "scientific": "Carpodacus erythrinus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Rosefinch is a small finch; the male has a rosy-red head and breast. It nests in bushes near water in summer and flies far south for winter. It has been seen in Shimshal by surveys and birdwatchers.",
+  "current_media": [
+   {
+    "id": "M-fauna-0007",
+    "w": 1024,
+    "h": 683,
+    "sharp": 1377.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Carpodacus_erythrinus_20060623.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q46143 ('Carpodacus erythrinus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0208",
+    "w": 1024,
+    "h": 767,
+    "sharp": 1608.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/31202749",
+    "identification": "iNaturalist research-grade observation 31202749: community identification 'Carpodacus erythrinus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0008",
+  "category": "bird",
+  "english": "Red-fronted Serin",
+  "scientific": "Serinus pusillus",
+  "alt": [
+   "Fire-fronted Serin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Red-fronted Serin is a tiny dark finch with a red forehead. It lives high in the mountains and likes thistle patches. Surveys and birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0008",
+    "w": 1920,
+    "h": 1260,
+    "sharp": 2295.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Serinus_pusillus_-_Red-fronted_serin_01.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q621833 ('Serinus pusillus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0209",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1229.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935817",
+    "identification": "iNaturalist research-grade observation 191935817: community identification 'Serinus pusillus' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0009",
+  "category": "bird",
+  "english": "Great Rosefinch",
+  "scientific": "Carpodacus rubicilla",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Great Rosefinch is a large finch; the male is deep red with white spots. It lives very high up, on rocky slopes near the snow. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0009",
+    "w": 1920,
+    "h": 1080,
+    "sharp": 6366.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Rosefinch.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q819706 ('Carpodacus rubicilla'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0210",
+    "w": 1024,
+    "h": 768,
+    "sharp": 858.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247602892",
+    "identification": "iNaturalist research-grade observation 247602892: community identification 'Carpodacus rubicilla' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0010",
+  "category": "bird",
+  "english": "Plain Mountain Finch",
+  "scientific": "Leucosticte nemoricola",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Plain Mountain Finch is a brown, streaky finch that lives high in the mountains. In winter it gathers in flocks in high valleys and fields. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0010",
+    "w": 317,
+    "h": 222,
+    "sharp": 4388.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Plain_Mountain_Finch_DSC02659.JPG",
+    "identification": "Image designated (P18) for Wikidata item Q739777 ('Leucosticte nemoricola'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0211",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1299.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935778",
+    "identification": "iNaturalist research-grade observation 191935778: community identification 'Leucosticte nemoricola' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0011",
+  "category": "bird",
+  "english": "Grey Wagtail",
+  "scientific": "Motacilla cinerea",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Grey Wagtail has a grey back, a yellow belly and a very long tail that it wags up and down. It lives by fast, rushing streams. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0011",
+    "w": 1920,
+    "h": 1387,
+    "sharp": 2716.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_Wagtail_Motacilla_cinerea_(39682090233).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q201316 ('Motacilla cinerea'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0212",
+    "w": 1024,
+    "h": 576,
+    "sharp": 302.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/18432983",
+    "identification": "iNaturalist research-grade observation 18432983: community identification 'Motacilla cinerea' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0012",
+  "category": "bird",
+  "english": "Citrine Wagtail",
+  "scientific": "Motacilla citreola",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Citrine Wagtail is a slim bird; the male has a bright lemon-yellow head. It loves wet meadows and marshy ground. Surveys and birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0012",
+    "w": 726,
+    "h": 600,
+    "sharp": 755.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Citrine_Wagtail_(Motacilla_citreola)-_Breeding_Male_of_calcarata_race_at_Bharatpur_I_IMG_5752.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q206540 ('Motacilla citreola'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0213",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1919.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935790",
+    "identification": "iNaturalist research-grade observation 191935790: community identification 'Motacilla citreola calcarata' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0013",
+  "category": "bird",
+  "english": "White Wagtail",
+  "scientific": "Motacilla alba",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The White Wagtail is a black, white and grey bird that runs quickly and wags its long tail. It likes open ground near water and houses. It has been seen many times in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0013",
+    "w": 1920,
+    "h": 1280,
+    "sharp": 1212.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:20180415_015_Winterswijk_Witte_kwikstaart_(40785272624).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25399 ('Motacilla alba'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0214",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1611.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935818",
+    "identification": "iNaturalist research-grade observation 191935818: community identification 'Motacilla alba' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0014",
+  "category": "bird",
+  "english": "Red-billed Chough",
+  "scientific": "Pyrrhocorax pyrrhocorax",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "qarga",
+   "claim": "SA-BRD-0014/C4"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Red-billed Chough is a glossy black crow with a curved red bill and red legs. Flocks call loudly over cliffs and pastures. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0014",
+    "w": 1288,
+    "h": 771,
+    "sharp": 849.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpenkr%C3%A4he-Pyrrhocorax.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q643836 ('Pyrrhocorax pyrrhocorax'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0015",
+  "category": "bird",
+  "english": "Alpine Chough",
+  "scientific": "Pyrrhocorax graculus",
+  "alt": [
+   "Yellow-billed Chough"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "qarga",
+   "claim": "SA-BRD-0015/C5"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Alpine Chough is a black crow with a short yellow bill. Playful flocks ride the mountain winds. It has been seen in Shimshal by surveys and birdwatchers.",
+  "current_media": [
+   {
+    "id": "M-fauna-0015",
+    "w": 1920,
+    "h": 1440,
+    "sharp": 1228.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpine_Chough.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q191386 ('Pyrrhocorax graculus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0016",
+  "category": "bird",
+  "english": "Northern Raven",
+  "scientific": "Corvus corax",
+  "alt": [
+   "Common Raven"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "shend",
+   "claim": "SA-BRD-0016/C5"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Northern Raven is a huge, all-black bird with a deep croaking call. It is clever and lives in many kinds of places. It has been seen in Shimshal, and people there call it shend.",
+  "current_media": [
+   {
+    "id": "M-fauna-0016",
+    "w": 1656,
+    "h": 1069,
+    "sharp": 1504.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_ad_berlin_090516.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25357 ('Corvus corax'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0215",
+    "w": 550,
+    "h": 459,
+    "sharp": 660.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74408838",
+    "identification": "iNaturalist research-grade observation 74408838: community identification 'Corvus corax' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0017",
+  "category": "bird",
+  "english": "Indian Golden Oriole",
+  "scientific": "Oriolus kundoo",
+  "alt": [
+   "Golden Oriole (as in source)"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Indian Golden Oriole is a bright yellow bird with black on its wings. It sings a loud, fluty song from tall trees. It has been seen in Shimshal in summer, although Shimshal is higher than where it usually lives.",
+  "current_media": [
+   {
+    "id": "M-fauna-0017",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1070.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:IndianGoldenOriole_F.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1308173 ('Oriolus kundoo'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0216",
+    "w": 1024,
+    "h": 683,
+    "sharp": 721.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/223764844",
+    "identification": "iNaturalist research-grade observation 223764844: community identification 'Oriolus kundoo' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0018",
+  "category": "bird",
+  "english": "Lesser Whitethroat",
+  "scientific": "Curruca curruca",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Lesser Whitethroat is a small grey-brown warbler with a white throat. It hides in bushes and is easier to hear than to see. Surveys in 2006 and 2010 listed it for Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0018",
+    "w": 1920,
+    "h": 1211,
+    "sharp": 1146.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Klappergrasm%C3%BCcke_(Curruca_curruca)_3,_Filey,_North_Yorkshire.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q110257504 ('Curruca curruca'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0019",
+  "category": "bird",
+  "english": "Brown Dipper",
+  "scientific": "Cinclus pallasii",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Brown Dipper is a chocolate-brown bird that walks and swims underwater in fast streams. It bobs up and down on rocks in the river. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0019",
+    "w": 1920,
+    "h": 1411,
+    "sharp": 3149.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown_Dipper_(Cinclus_pallasii)_(28097428172).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1034960 ('Cinclus pallasii'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0021",
+  "category": "bird",
+  "english": "Greenish Warbler",
+  "scientific": "Phylloscopus trochiloides",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Greenish Warbler is a tiny olive-green bird with a pale stripe over its eye. It hunts insects among leaves and branches. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0020",
+    "w": 900,
+    "h": 600,
+    "sharp": 2809.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Greenish_Warbler_Sikkim_India_11.05.2014.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q460229 ('Phylloscopus trochiloides'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0217",
+    "w": 1024,
+    "h": 683,
+    "sharp": 177.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/225268016",
+    "identification": "iNaturalist research-grade observation 225268016: community identification 'Phylloscopus trochiloides' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0022",
+  "category": "bird",
+  "english": "Horned Lark",
+  "scientific": "Eremophila alpestris",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Horned Lark has a black and yellow face and two tiny black feather 'horns'. It lives on open, stony ground high in the mountains. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0021",
+    "w": 1920,
+    "h": 1440,
+    "sharp": 2721.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Eremophila_alpestris_flava,_Blyth_3.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q207249 ('Eremophila alpestris'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0024",
+  "category": "bird",
+  "english": "House Sparrow",
+  "scientific": "Passer domesticus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The House Sparrow is the little brown bird that lives close to people. A 2010 survey in Shimshal counted well over a hundred of them. It eats seeds and grain, and insects too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0022",
+    "w": 1920,
+    "h": 1493,
+    "sharp": 922.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q14683 ('Passer domesticus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0025",
+  "category": "bird",
+  "english": "Rock Bunting",
+  "scientific": "Emberiza cia",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Rock Bunting has a grey head with neat black stripes and a warm brown body. It hops on bare, rocky slopes looking for seeds. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0023",
+    "w": 1920,
+    "h": 1254,
+    "sharp": 2140.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Rock_Bunting_(Cochem).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q205491 ('Emberiza cia'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0218",
+    "w": 1024,
+    "h": 683,
+    "sharp": 444.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/224575121",
+    "identification": "iNaturalist research-grade observation 224575121: community identification 'Emberiza cia' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0026",
+  "category": "bird",
+  "english": "Wallcreeper",
+  "scientific": "Tichodroma muraria",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Wallcreeper climbs up steep cliffs and flicks open its wings, which flash crimson red. It looks a little like a big butterfly on the rock. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0024",
+    "w": 1800,
+    "h": 1269,
+    "sharp": 1477.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Tichodrome_%C3%A9chelette_Tichodroma_muraria_aDSC_1009_(50997238804).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q167230 ('Tichodroma muraria'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0027",
+  "category": "bird",
+  "english": "Brown Accentor",
+  "scientific": "Prunella fulvescens",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Brown Accentor is a small brown bird with a pale stripe over its eye. It likes dry, bushy mountain slopes. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0025",
+    "w": 1920,
+    "h": 1440,
+    "sharp": 2243.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Brown_Accentor_(Prunella_fulvescens)_(15709212937).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q995751 ('Prunella fulvescens'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0028",
+  "category": "bird",
+  "english": "Long-tailed Shrike",
+  "scientific": "Lanius schach",
+  "alt": [
+   "Rufous-backed Shrike"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Long-tailed Shrike is a bold bird with a black mask and a long tail. It watches from a perch and pounces on insects and small animals. It has been seen in Shimshal by surveys and birdwatchers.",
+  "current_media": [
+   {
+    "id": "M-fauna-0026",
+    "w": 1920,
+    "h": 1440,
+    "sharp": 1624.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%A3%95%E8%83%8C%E4%BC%AF%E5%8B%9E_(25040252703)_crop.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q795567 ('Lanius schach'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0219",
+    "w": 1024,
+    "h": 683,
+    "sharp": 309.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/225267985",
+    "identification": "iNaturalist research-grade observation 225267985: community identification 'Lanius schach' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0029",
+  "category": "bird",
+  "english": "Himalayan Bulbul",
+  "scientific": "Pycnonotus leucogenys",
+  "alt": [
+   "White-cheeked Bulbul"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Himalayan Bulbul is a perky bird with a pointed crest and white cheeks. It chatters in bushes and gardens. Surveys in 2006 and 2010 listed it for Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0027",
+    "w": 1280,
+    "h": 942,
+    "sharp": 1241.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Bulbul_I2_IMG_3990.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q921954 ('Pycnonotus leucogenys'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0220",
+    "w": 1024,
+    "h": 768,
+    "sharp": 688.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935773",
+    "identification": "iNaturalist research-grade observation 191935773: community identification 'Pycnonotus leucogenys' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0030",
+  "category": "bird",
+  "english": "Bearded Vulture",
+  "scientific": "Gypaetus barbatus",
+  "alt": [
+   "Lammergeier"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "yirgot",
+   "claim": "SA-BRD-0030/C4"
+  },
+  "sensitive": true,
+  "zones": [],
+  "summary": "The Bearded Vulture is a huge bird with a feathered head and a black 'beard'. It eats mostly bones, dropping big bones onto rocks to break them. It has been seen in Shimshal, where people call it yirgot.",
+  "current_media": [
+   {
+    "id": "M-fauna-0028",
+    "w": 1280,
+    "h": 853,
+    "sharp": 2388.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Catalan_Pyrenees_-_Spain_(25098398432).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q126167 ('Gypaetus barbatus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0221",
+    "w": 1024,
+    "h": 1024,
+    "sharp": 267.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/26975118",
+    "identification": "iNaturalist research-grade observation 26975118: community identification 'Gypaetus barbatus barbatus' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0031",
+  "category": "bird",
+  "english": "Himalayan Vulture",
+  "scientific": "Gyps himalayensis",
+  "alt": [
+   "Himalayan Griffon"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "kirgus",
+   "claim": "SA-BRD-0031/C4"
+  },
+  "sensitive": true,
+  "zones": [],
+  "summary": "The Himalayan Vulture is one of the biggest birds in the mountains. It soars on rising air, looking for dead animals to eat. It has been recorded in Shimshal, where people call it kirgus.",
+  "current_media": [
+   {
+    "id": "M-fauna-0029",
+    "w": 999,
+    "h": 579,
+    "sharp": 4631.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayan_Vulture_(by_a_road)_(2926948182).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q643101 ('Gyps himalayensis'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0222",
+    "w": 568,
+    "h": 569,
+    "sharp": 711.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74416671",
+    "identification": "iNaturalist research-grade observation 74416671: community identification 'Gyps himalayensis' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0032",
+  "category": "bird",
+  "english": "Eurasian Sparrowhawk",
+  "scientific": "Accipiter nisus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Sparrowhawk is a small, fast hawk with yellow eyes. It hunts small birds by surprise. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0030",
+    "w": 1280,
+    "h": 1920,
+    "sharp": 717.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Accipiter_nisus_Meneer_Zjeroen.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25380 ('Accipiter nisus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0033",
+  "category": "bird",
+  "english": "Common Kestrel",
+  "scientific": "Falco tinnunculus",
+  "alt": [
+   "Eurasian Kestrel"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Kestrel is a small falcon that hovers in the air on fast-beating wings. Then it drops down onto mice and insects. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0031",
+    "w": 1212,
+    "h": 1709,
+    "sharp": 703.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26490 ('Falco tinnunculus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0034",
+  "category": "bird",
+  "english": "Chukar Partridge",
+  "scientific": "Alectoris chukar",
+  "alt": [
+   "Chukar",
+   "Chukor"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "chukar",
+   "claim": "SA-BRD-0034/C4"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Chukar is a plump partridge with a red bill and a black necklace. Groups run up rocky slopes calling 'chuk-chuk'. It lives in Shimshal, where people call it chukar too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0032",
+    "w": 1920,
+    "h": 1440,
+    "sharp": 1348.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Chukar_Partridge_(Alectoris_chukar)_(39660989151).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q194043 ('Alectoris chukar'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0035",
+  "category": "bird",
+  "english": "Himalayan Snowcock",
+  "scientific": "Tetraogallus himalayensis",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "khirz",
+   "claim": "SA-BRD-0035/C4"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Himalayan Snowcock is a big grey mountain bird with a loud, whistling call. It walks slowly uphill while it feeds on plants. It lives in Shimshal; people there may call it khirz.",
+  "current_media": [
+   {
+    "id": "M-fauna-0033",
+    "w": 1280,
+    "h": 986,
+    "sharp": 3330.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Tetraogallus_himalayensis_265472283.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q732340 ('Tetraogallus himalayensis'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0223",
+    "w": 1024,
+    "h": 683,
+    "sharp": 525.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/235356084",
+    "identification": "iNaturalist research-grade observation 235356084: community identification 'Tetraogallus himalayensis' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0036",
+  "category": "bird",
+  "english": "Snow Pigeon",
+  "scientific": "Columba leuconota",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Snow Pigeon is grey and white with a dark head. Flocks feed in fields by day and roost on cliffs at night. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0034",
+    "w": 1920,
+    "h": 1440,
+    "sharp": 1373.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_Pigeon_(Columba_leuconota)_(19589090133).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q841221 ('Columba leuconota'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0038",
+  "category": "bird",
+  "english": "Golden Eagle",
+  "scientific": "Aquila chrysaetos",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "bospur",
+   "claim": "SA-BRD-0038/C4"
+  },
+  "sensitive": true,
+  "zones": [],
+  "summary": "The Golden Eagle is a powerful eagle with golden feathers on the back of its head. It hunts marmots and hares across open mountains. It lives in Shimshal, where people call it bospur.",
+  "current_media": [
+   {
+    "id": "M-fauna-0035",
+    "w": 1920,
+    "h": 1403,
+    "sharp": 1514.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Maakotka_(Aquila_chrysaetos)_by_Jarkko_J%C3%A4rvinen.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q41181 ('Aquila chrysaetos'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0039",
+  "category": "bird",
+  "english": "Common Sandpiper",
+  "scientific": "Actitis hypoleucos",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Sandpiper is a small brown and white wader that bobs its tail all the time. It flies low over rivers on stiff, flickering wings. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0036",
+    "w": 1920,
+    "h": 1280,
+    "sharp": 981.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Actitis_hypoleucos_-_Laem_Pak_Bia.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q18850 ('Actitis hypoleucos'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0040",
+  "category": "bird",
+  "english": "Little Stint",
+  "scientific": "Calidris minuta",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Little Stint is a tiny wader that travels very far between the Arctic and the south. It was counted at Shimshal in a July survey, but some experts doubt this. It feeds busily on muddy shores.",
+  "current_media": [
+   {
+    "id": "M-fauna-0037",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1851.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Little_Stint_(Calidris_minuta)_(1).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q27232 ('Calidris minuta'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0041",
+  "category": "bird",
+  "english": "Common Cuckoo",
+  "scientific": "Cuculus canorus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Cuckoo lays its eggs in other birds' nests, and they raise its chick. Its 'cuck-oo' call tells people that spring has come. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0038",
+    "w": 911,
+    "h": 638,
+    "sharp": 1183.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_vogelartinfo_chris_romeiks_CHR0791_cropped.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q18845 ('Cuculus canorus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0224",
+    "w": 479,
+    "h": 311,
+    "sharp": 1165.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74408707",
+    "identification": "iNaturalist research-grade observation 74408707: community identification 'Cuculus canorus' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0042",
+  "category": "bird",
+  "english": "Common Hoopoe",
+  "scientific": "Upupa epops",
+  "alt": [
+   "Hoopoe"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "chilbobuk",
+   "claim": "SA-BRD-0042/C4"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Hoopoe has a big crest like a fan and black-and-white wings. It probes the ground with its long, curved bill. It visits Shimshal, where people call it chilbobuk.",
+  "current_media": [
+   {
+    "id": "M-fauna-0039",
+    "w": 803,
+    "h": 760,
+    "sharp": 923.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Hoopoe_Photograph_By_Shantanu_Kuveskar.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25247 ('Upupa epops'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0225",
+    "w": 1024,
+    "h": 730,
+    "sharp": 2095.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/242340491",
+    "identification": "iNaturalist research-grade observation 242340491: community identification 'Upupa epops' (4 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0043",
+  "category": "bird",
+  "english": "Common Moorhen",
+  "scientific": "Gallinula chloropus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z6"
+  ],
+  "summary": "The Common Moorhen is a dark water bird with a red and yellow bill. It lives among reeds in ponds and marshes. A 2010 survey listed it for Shimshal, but this record is uncertain.",
+  "current_media": [
+   {
+    "id": "M-fauna-0040",
+    "w": 1920,
+    "h": 1450,
+    "sharp": 1674.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Moorhen_(Gallinula_chloropus_pyrrhorrhoa),_Mauritius.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q18847 ('Gallinula chloropus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0044",
+  "category": "bird",
+  "english": "Eurasian Magpie",
+  "scientific": "Pica pica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "kirzhepch",
+   "claim": "SA-BRD-0044/C5"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Magpie is black and white with a very long tail. It is clever and noisy and lives near villages and trees. It is found in Shimshal, where people call it kirzhepch.",
+  "current_media": [
+   {
+    "id": "M-fauna-0041",
+    "w": 1920,
+    "h": 1280,
+    "sharp": 1998.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25307 ('Pica pica'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0045",
+  "category": "bird",
+  "english": "Bluethroat",
+  "scientific": "Luscinia svecica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Bluethroat is a shy little bird; the male has a bright blue throat. It hides in wet, bushy places. Surveys in 2006 and 2010 recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0042",
+    "w": 1280,
+    "h": 1280,
+    "sharp": 948.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Bl%C3%A5hake_-_bluethroat_(Luscinia_svecica)-5_-_Flickr_-_Ragnhild_%26_Neil_Crawford.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26578 ('Luscinia svecica'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0046",
+  "category": "bird",
+  "english": "Brandt's Mountain Finch",
+  "scientific": "Leucosticte brandti",
+  "alt": [
+   "Black-headed Mountain Finch"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Brandt's Mountain Finch is a finch that lives very high in the mountains. In winter it gathers in big flocks. It has been seen and photographed in Shimshal, even in December.",
+  "current_media": [
+   {
+    "id": "M-fauna-0104",
+    "w": 960,
+    "h": 720,
+    "sharp": 723.8,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandt%27s_Mountain_Finch_(Leucosticte_brandti)_(51339963128).jpg",
+    "identification": "Brandt's Mountain Finch (Leucosticte brandti), as identified by the photographer"
+   },
+   {
+    "id": "M-fauna-0043",
+    "w": 559,
+    "h": 380,
+    "sharp": 347.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Leucosticte_brandti.jpeg",
+    "identification": "Image designated (P18) for Wikidata item Q1030043 ('Leucosticte brandti'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0020",
+  "category": "bird",
+  "english": "Mountain Chiffchaff",
+  "scientific": "Phylloscopus sindianus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Mountain Chiffchaff is a tiny brown-green warbler that flicks its tail. It lives in bushes in the high valleys. A birdwatcher recorded it in the lower Shimshal valley in 2006.",
+  "current_media": [
+   {
+    "id": "M-fauna-0044",
+    "w": 1920,
+    "h": 2806,
+    "sharp": 4058.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Phylloscopus_sindianus_1889.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q3729103 ('Phylloscopus sindianus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0226",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1298.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935796",
+    "identification": "iNaturalist research-grade observation 191935796: community identification 'Phylloscopus sindianus sindianus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0048",
+  "category": "bird",
+  "english": "Eurasian Crag Martin",
+  "scientific": "Ptyonoprogne rupestris",
+  "alt": [
+   "Eurasian Crag-Martin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Crag Martin is a brown swallow that glides along cliff faces catching insects. It builds a mud nest under rock overhangs. Birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0045",
+    "w": 1280,
+    "h": 960,
+    "sharp": 4065.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Ptyonoprogne_rupestris_-Europe-8.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q213216 ('Ptyonoprogne rupestris'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0049",
+  "category": "bird",
+  "english": "Western House Martin",
+  "scientific": "Delichon urbicum",
+  "alt": [
+   "Common House Martin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Western House Martin is a little swallow with a bright white rump. It catches insects high in the air. Birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0046",
+    "w": 1280,
+    "h": 1056,
+    "sharp": 2737.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Delichon_urbica.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26055 ('Delichon urbicum'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0050",
+  "category": "bird",
+  "english": "Siberian Stonechat",
+  "scientific": "Saxicola maurus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Siberian Stonechat is a small bird; the male has a black head and an orange chest. It sits on top of bushes and flicks its tail. Birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0047",
+    "w": 1280,
+    "h": 997,
+    "sharp": 141.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Siberian_Stonechat_(Saxicola_maura)-_Male_at_Bharatpur_I_IMG_5768.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1589281 ('Saxicola maurus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0283",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1178.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935820",
+    "identification": "iNaturalist research-grade observation 191935820: community identification 'Saxicola maurus' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0051",
+  "category": "bird",
+  "english": "Spotted Flycatcher",
+  "scientific": "Muscicapa striata",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Spotted Flycatcher is a plain grey-brown bird that sits very upright. It flies out to snap up insects, then returns to the same perch. Birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0048",
+    "w": 1280,
+    "h": 1622,
+    "sharp": 385.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:SpottedFlycatcheronfence.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26607 ('Muscicapa striata'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0052",
+  "category": "bird",
+  "english": "Booted Warbler",
+  "scientific": "Iduna caligata",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Booted Warbler is a small, pale, plain warbler. It hides in bushes and is hard to see. Birdwatchers have recorded it in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0049",
+    "w": 1280,
+    "h": 1089,
+    "sharp": 289.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Booted_warbler_2.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q757116 ('Iduna caligata'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0053",
+  "category": "bird",
+  "english": "Oriental Turtle Dove",
+  "scientific": "Streptopelia orientalis",
+  "alt": [
+   "Oriental Turtle-Dove"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Oriental Turtle Dove is a brown dove with a black-and-white striped patch on its neck. It feeds on seeds on the ground. Birdwatchers recorded it in Shimshal in 2023 and 2025.",
+  "current_media": [
+   {
+    "id": "M-fauna-0050",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1356.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:2026-08-27_Streptopelia_orientalis_in_Chitose.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q704987 ('Streptopelia orientalis'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0054",
+  "category": "bird",
+  "english": "Snow Partridge",
+  "scientific": "Lerwa lerwa",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "qarting",
+   "claim": "SA-BRD-0054/C3"
+  },
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2"
+  ],
+  "summary": "The Snow Partridge is a striped partridge with a red bill and red legs. It lives in high pastures near the snow. It has been recorded in the Shimshal valley, where people call it qarting.",
+  "current_media": [
+   {
+    "id": "M-fauna-0051",
+    "w": 1280,
+    "h": 948,
+    "sharp": 4679.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Lerwa_lerwa.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q833453 ('Lerwa lerwa'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0055",
+  "category": "bird",
+  "english": "Osprey",
+  "scientific": "Pandion haliaetus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3",
+   "Z4",
+   "Z6",
+   "Z7"
+  ],
+  "summary": "The Osprey is a fish-eating hawk that dives feet-first into water. A tracked Osprey flew over the Shimshal area on its long migration. It is a visitor passing through, not a local resident.",
+  "current_media": [
+   {
+    "id": "M-fauna-0052",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1422.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Balbuzard_pecheur_Lac_de_Tunis.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25332 ('Pandion haliaetus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0284",
+    "w": 1024,
+    "h": 766,
+    "sharp": 1259.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/186128332",
+    "identification": "iNaturalist research-grade observation 186128332: community identification 'Pandion haliaetus' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0056",
+  "category": "bird",
+  "english": "Griffon Vulture",
+  "scientific": "Gyps fulvus",
+  "alt": [
+   "Eurasian Griffon"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "tazqara",
+   "claim": "SA-BRD-0056/C2"
+  },
+  "sensitive": true,
+  "zones": [],
+  "summary": "The Griffon Vulture is a big pale-brown vulture and a very good glider. People in Shimshal listed it in their own bird list as tazqara. Scientists have not yet confirmed it there.",
+  "current_media": [
+   {
+    "id": "M-fauna-0053",
+    "w": 1280,
+    "h": 1927,
+    "sharp": 2628.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_-Basque_Country-8.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q177856 ('Gyps fulvus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0057",
+  "category": "bird",
+  "english": "Grey Heron",
+  "scientific": "Ardea cinerea",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "dunglik",
+   "claim": "SA-BRD-0057/C4"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Grey Heron is a tall grey bird that stands very still in water to catch fish. People in Shimshal listed it in their bird list as dunglik. Scientists have not yet confirmed it there.",
+  "current_media": [
+   {
+    "id": "M-fauna-0054",
+    "w": 1280,
+    "h": 960,
+    "sharp": 6646.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_EM1A2714_(27349354381).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25273 ('Ardea cinerea'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0058",
+  "category": "bird",
+  "english": "Northern Shoveler",
+  "scientific": "Spatula clypeata",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Northern Shoveler is a duck with a huge, spoon-shaped bill. It has been seen at lakes near Passu and Borit, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0055",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1709.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Northern_Shoveler-Anas_clypeata_female.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q28106731 ('Spatula clypeata'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0059",
+  "category": "bird",
+  "english": "Eurasian Teal",
+  "scientific": "Anas crecca",
+  "alt": [
+   "Common Teal"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Teal is a small, fast-flying duck. It is seen on lakes near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0056",
+    "w": 1280,
+    "h": 812,
+    "sharp": 2227.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Teal_Male_(8602525826).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25700 ('Anas crecca'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0060",
+  "category": "bird",
+  "english": "Northern Pintail",
+  "scientific": "Anas acuta",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Northern Pintail is an elegant duck with a long, thin tail. It visits lakes near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0057",
+    "w": 1280,
+    "h": 800,
+    "sharp": 3200.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_northern_pintail_at_Llano_Seco.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25450 ('Anas acuta'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0061",
+  "category": "bird",
+  "english": "Mallard",
+  "scientific": "Anas platyrhynchos",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Mallard is a well-known duck; the male has a shiny green head. It is seen on lakes near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0058",
+    "w": 1280,
+    "h": 958,
+    "sharp": 4980.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(mixed_pair)_(32428014687).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25348 ('Anas platyrhynchos'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0062",
+  "category": "bird",
+  "english": "Eurasian Coot",
+  "scientific": "Fulica atra",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Coot is a black water bird with a white bill and forehead. It is seen on lakes near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0059",
+    "w": 1280,
+    "h": 853,
+    "sharp": 2735.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_Coot.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25376 ('Fulica atra'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0285",
+    "w": 1024,
+    "h": 768,
+    "sharp": 221.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247584847",
+    "identification": "iNaturalist research-grade observation 247584847: community identification 'Fulica atra' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0064",
+  "category": "bird",
+  "english": "Common Swift",
+  "scientific": "Apus apus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Swift spends almost its whole life flying, catching insects in the air. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0060",
+    "w": 1280,
+    "h": 1286,
+    "sharp": 938.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_(cropped).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25377 ('Apus apus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0065",
+  "category": "bird",
+  "english": "Plumbeous Water Redstart",
+  "scientific": "Phoenicurus fuliginosus",
+  "alt": [
+   "Plumbeous Redstart"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Plumbeous Water Redstart is a small blue-grey bird; the male has a rusty-red tail. It lives on rocks in streams. It has been seen nearby, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0061",
+    "w": 1280,
+    "h": 1600,
+    "sharp": 1488.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Rhyacornis_fuliginosus_-_Doi_Inthanon.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q27075686 ('Phoenicurus fuliginosus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0067",
+  "category": "bird",
+  "english": "Streaked Laughingthrush",
+  "scientific": "Trochalopteron lineatum",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Streaked Laughingthrush is a brown, streaky bird that lives in bushes. It has been seen near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0062",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3357.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Streaked_Laughingthrush1.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q879650 ('Trochalopteron lineatum'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0286",
+    "w": 1024,
+    "h": 768,
+    "sharp": 4318.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935803",
+    "identification": "iNaturalist research-grade observation 191935803: community identification 'Trochalopteron lineatum' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0068",
+  "category": "bird",
+  "english": "Carrion Crow",
+  "scientific": "Corvus corone",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Carrion Crow is an all-black crow that eats almost anything. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0063",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1766.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrion_crow_2022_04_05_05_02.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26198 ('Corvus corone'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0069",
+  "category": "bird",
+  "english": "Large-billed Crow",
+  "scientific": "Corvus macrorhynchos",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Large-billed Crow is a big black crow with a heavy bill. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0064",
+    "w": 1280,
+    "h": 853,
+    "sharp": 4172.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Large-billed_Crow_in_Bhigwan_August_2025_by_Tisha_Mukherjee_01.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q111674 ('Corvus macrorhynchos'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0071",
+  "category": "bird",
+  "english": "Twite",
+  "scientific": "Linaria flavirostris",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Twite is a small brown finch with a pinkish rump on the male. It feeds on small seeds in high grassland. It has been seen nearby, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0065",
+    "w": 1280,
+    "h": 1084,
+    "sharp": 1775.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Carduelis_flavirostris.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q10965357 ('Linaria flavirostris'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0287",
+    "w": 569,
+    "h": 569,
+    "sharp": 1297.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/319095465",
+    "identification": "iNaturalist research-grade observation 319095465: community identification 'Linaria flavirostris' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0072",
+  "category": "bird",
+  "english": "Rosy Starling",
+  "scientific": "Pastor roseus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Rosy Starling is pink and black and travels in big flocks. It eats lots of grasshoppers. It has been seen nearby, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0066",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1635.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Pastor_roseus_-_Rosenstar_(Jungvogel).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q20823352 ('Pastor roseus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0288",
+    "w": 793,
+    "h": 585,
+    "sharp": 633.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74418373",
+    "identification": "iNaturalist research-grade observation 74418373: community identification 'Pastor roseus' (4 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0073",
+  "category": "bird",
+  "english": "Baillon's Crake",
+  "scientific": "Zapornia pusilla",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Baillon's Crake is a tiny, secretive bird of reedy marshes. It has been seen near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0067",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1434.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Baillon%27s_Crake_in_Baruipur_February_2024_by_Tisha_Mukherjee_03.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q237670 ('Zapornia pusilla'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0075",
+  "category": "bird",
+  "english": "Western Yellow Wagtail",
+  "scientific": "Motacilla flava",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Western Yellow Wagtail is a slim yellow bird that runs among grazing animals. It has been seen near Passu, close to Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0068",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1528.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Schafstelze_-_Auenlandschaft_Hohenrode_HA_222_Landkreis_Schaumburg.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q25984 ('Motacilla flava'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0076",
+  "category": "bird",
+  "english": "Common Rock Thrush",
+  "scientific": "Monticola saxatilis",
+  "alt": [
+   "Rufous-tailed Rock-Thrush"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Rock Thrush is a colourful thrush; the male has a blue head and an orange belly. It likes open, stony hills. It has been seen nearby, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0069",
+    "w": 1280,
+    "h": 852,
+    "sharp": 1270.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Monsax.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q235057 ('Monticola saxatilis'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0077",
+  "category": "bird",
+  "english": "Common Greenshank",
+  "scientific": "Tringa nebularia",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Common Greenshank is a tall grey wader with long greenish legs. It passes through on migration. It has been seen near Passu, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0070",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1451.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Tringa_nebularia_-_Laem_Phak_Bia.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q18840 ('Tringa nebularia'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0078",
+  "category": "bird",
+  "english": "Temminck's Stint",
+  "scientific": "Calidris temminckii",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Temminck's Stint is a tiny grey-brown wader. It stops at wetlands while migrating. It has been seen near Passu, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0071",
+    "w": 1280,
+    "h": 829,
+    "sharp": 1705.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Temmincks_Stint.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q58921 ('Calidris temminckii'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0079",
+  "category": "bird",
+  "english": "Black-winged Stilt",
+  "scientific": "Himantopus himantopus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Black-winged Stilt is a black and white wader on very long pink legs. It wades in shallow water. It has been seen near Passu, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0072",
+    "w": 1280,
+    "h": 1159,
+    "sharp": 1538.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Himantopus_himantopus_MHNT.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q178821 ('Himantopus himantopus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0080",
+  "category": "bird",
+  "english": "Eurasian Woodcock",
+  "scientific": "Scolopax rusticola",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Woodcock is a round brown bird with a long bill, hidden by its leaf-like colours. It is mostly active at dusk. It has been reported only at an uncertain location near Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0073",
+    "w": 1280,
+    "h": 854,
+    "sharp": 1939.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Waldschnepfe_(scolopax_rusticola)_-_Spiekeroog,_Nationalpark_Nieders%C3%A4chsisches_Wattenmeer.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26114 ('Scolopax rusticola'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0082",
+  "category": "bird",
+  "english": "Ground Tit",
+  "scientific": "Pseudopodoces humilis",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Ground Tit is a small, sandy-brown bird of high, open steppe. It hops on the ground and turns over yak dung for food. It is known nearby, but not confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0074",
+    "w": 1280,
+    "h": 960,
+    "sharp": 2256.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Ground_Tit_(Pseudopodoces_humilis)_(53463185913).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1392005 ('Pseudopodoces humilis'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0084",
+  "category": "bird",
+  "english": "Tibetan Snowcock",
+  "scientific": "Tetraogallus tibetanus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Tibetan Snowcock is a big, pale mountain bird of high, stony slopes. It has been seen at the Khunjerab Pass, not far from Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0075",
+    "w": 1280,
+    "h": 960,
+    "sharp": 7369.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Tetraogallus_tibetanus.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q747124 ('Tetraogallus tibetanus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0023",
+  "category": "bird",
+  "english": "Tibetan Lark",
+  "scientific": "Melanocorypha maxima",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Tibetan Lark is a large lark of high Tibetan grasslands. A 2010 survey reported it in Shimshal, which would be the first record for Pakistan. Many details of that report do not fit, so it is uncertain.",
+  "current_media": [
+   {
+    "id": "M-fauna-0076",
+    "w": 1280,
+    "h": 953,
+    "sharp": 3032.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:BirdsAsiaJohnGoIVGoul_0296,_crop.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1591153 ('Melanocorypha maxima'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0037",
+  "category": "bird",
+  "english": "European Turtle Dove",
+  "scientific": "Streptopelia turtur",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The European Turtle Dove is a small, gentle dove that has become rare. A 2010 survey listed it for Shimshal, but it may have been the similar Oriental Turtle Dove. So this record is uncertain.",
+  "current_media": [
+   {
+    "id": "M-fauna-0077",
+    "w": 1280,
+    "h": 1920,
+    "sharp": 910.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:European_Turtle_Dove_(Streptopelia_turtur).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q168514 ('Streptopelia turtur'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0047",
+  "category": "bird",
+  "english": "Olive-backed Pipit",
+  "scientific": "Anthus hodgsoni",
+  "alt": [
+   "Indian Tree Pipit"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Olive-backed Pipit is a small streaky bird that walks on the ground and flies up into trees. A survey listed a pipit like this for Shimshal. The name used changed between reports, so it is uncertain.",
+  "current_media": [
+   {
+    "id": "M-fauna-0078",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1736.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Olive-backed_Pipit,_Doi_Ang_Khang,_Chiang_Mai,_Thailand.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q726873 ('Anthus hodgsoni'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0063",
+  "category": "bird",
+  "english": "Marbled Duck",
+  "scientific": "Marmaronetta angustirostris",
+  "alt": [
+   "Marbled Teal"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Marbled Duck is a pale, spotted duck that is now rare. One paper named it for the Shimshal Pamir lakes without giving any record. So there is no real evidence yet.",
+  "current_media": [
+   {
+    "id": "M-fauna-0079",
+    "w": 1280,
+    "h": 913,
+    "sharp": 537.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Marbled.teal.arp.600pix.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q331447 ('Marmaronetta angustirostris'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0066",
+  "category": "bird",
+  "english": "Red Crossbill",
+  "scientific": "Loxia curvirostra",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Red Crossbill has crossed bill tips for opening pine cones. Shimshal has very few conifers, so it would be unusual there. It has only been reported from an uncertain place.",
+  "current_media": [
+   {
+    "id": "M-fauna-0080",
+    "w": 1280,
+    "h": 891,
+    "sharp": 2731.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Cruza-bico_comum,_f%C3%AAmea,_Red_Crossbill,_female_(51692602998).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q26552 ('Loxia curvirostra'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0070",
+  "category": "bird",
+  "english": "White-throated Dipper",
+  "scientific": "Cinclus cinclus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The White-throated Dipper is a dark bird with a bright white chest that dives into icy streams. It has been reported only at an uncertain place near Shimshal. Scientists have not confirmed it there.",
+  "current_media": [
+   {
+    "id": "M-fauna-0081",
+    "w": 1280,
+    "h": 1247,
+    "sharp": 1230.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinclus_cinclus_bronwen_y_dwr.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q201831 ('Cinclus cinclus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0074",
+  "category": "bird",
+  "english": "Great Grey Shrike",
+  "scientific": "Lanius excubitor",
+  "alt": [
+   "Great Gray Shrike"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Great Grey Shrike is a grey, black and white hunter with a hooked bill. It has been reported only at an uncertain place near Shimshal. Scientists have not confirmed it there.",
+  "current_media": [
+   {
+    "id": "M-fauna-0082",
+    "w": 1280,
+    "h": 863,
+    "sharp": 1797.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Lanius_excubitor_1_(Marek_Szczepanek).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q184508 ('Lanius excubitor'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0289",
+    "w": 1024,
+    "h": 684,
+    "sharp": 2661.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/318401468",
+    "identification": "iNaturalist research-grade observation 318401468: community identification 'Lanius excubitor pallidirostris' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0081",
+  "category": "bird",
+  "english": "Rock Sparrow",
+  "scientific": "Petronia petronia",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Rock Sparrow is a pale, streaky sparrow of rocky hills. It has been reported only at an uncertain place near Shimshal. Scientists have not confirmed it there.",
+  "current_media": [
+   {
+    "id": "M-fauna-0083",
+    "w": 1280,
+    "h": 1280,
+    "sharp": 1539.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Petronia_petronia_-Ariege,_Midi-Pyrenee,_France-8-4c.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q736313 ('Petronia petronia'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0290",
+    "w": 1024,
+    "h": 683,
+    "sharp": 233.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/335598223",
+    "identification": "iNaturalist research-grade observation 335598223: community identification 'Petronia petronia' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0083",
+  "category": "bird",
+  "english": "Black-winged Snowfinch",
+  "scientific": "Montifringilla adamsi",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Black-winged Snowfinch is a sandy-brown bird with black and white wings. It lives on bare, high plateaus. It has been reported only at an uncertain place near Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0084",
+    "w": 1280,
+    "h": 1589,
+    "sharp": 2297.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:MontifringillaAdamsiGould.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q56888 ('Montifringilla adamsi'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0291",
+    "w": 576,
+    "h": 1024,
+    "sharp": 3120.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/32153924",
+    "identification": "iNaturalist research-grade observation 32153924: community identification 'Montifringilla adamsi' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0085",
+  "category": "bird",
+  "english": "Cinereous Vulture",
+  "scientific": "Aegypius monachus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": true,
+  "zones": [],
+  "summary": "The Cinereous Vulture is the biggest vulture of Europe and Asia, and nearly all dark brown. It has been seen near the Khunjerab Pass and in the lower Ghujerab area. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0227",
+    "w": 1024,
+    "h": 666,
+    "sharp": 924.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/233061670",
+    "identification": "iNaturalist research-grade observation 233061670: community identification 'Aegypius monachus' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0086",
+  "category": "bird",
+  "english": "Alpine Accentor",
+  "scientific": "Prunella collaris",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Alpine Accentor is a small grey-headed bird of bare, high mountain slopes. It has been seen near the Khunjerab Pass, not far from Shimshal. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0228",
+    "w": 1280,
+    "h": 853,
+    "sharp": 4148.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Alpine_Accentor_a_quiet_survivor_where_mountains_touch_the_clouds_and_only_the_fearless_endure_01.jpg",
+    "identification": "listed in Commons category 'Category:Prunella collaris'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0087",
+  "category": "bird",
+  "english": "Altai Accentor",
+  "scientific": "Prunella himalayana",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Altai Accentor is a sparrow-sized bird with a grey head and a white, spotted throat. It has been seen near the Khunjerab Pass in summer. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0229",
+    "w": 541,
+    "h": 352,
+    "sharp": 880.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/99249943",
+    "identification": "iNaturalist research-grade observation 99249943: community identification 'Prunella himalayana' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0088",
+  "category": "bird",
+  "english": "Rufous-breasted Accentor",
+  "scientific": "Prunella strophiata",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Rufous-breasted Accentor is a small streaky bird with an orange band across its chest. It was seen once in May 2000 in the lower Ghujerab area. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0230",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1851.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935766",
+    "identification": "iNaturalist research-grade observation 191935766: community identification 'Prunella strophiata' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0089",
+  "category": "bird",
+  "english": "Rosy Pipit",
+  "scientific": "Anthus roseatus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Rosy Pipit is a streaky brown bird whose throat turns rosy-pink in the breeding season. It lives on high, grassy slopes. It has been seen nearby, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0231",
+    "w": 414,
+    "h": 360,
+    "sharp": 905.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74416715",
+    "identification": "iNaturalist research-grade observation 74416715: community identification 'Anthus roseatus' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0090",
+  "category": "bird",
+  "english": "Tree Pipit",
+  "scientific": "Anthus trivialis",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Tree Pipit is a small streaky bird that sings while parachuting down from a tree. It passes through northern Pakistan on migration. It has been seen nearby, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0232",
+    "w": 1024,
+    "h": 683,
+    "sharp": 811.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/213267968",
+    "identification": "iNaturalist research-grade observation 213267968: community identification 'Anthus trivialis' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0091",
+  "category": "bird",
+  "english": "White-browed Tit-warbler",
+  "scientific": "Leptopoecile sophiae",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The White-browed Tit-warbler is a tiny, long-tailed bird; the male shines violet-blue. It lives in dry mountain bushes. It has been seen near Passu and in the lower Ghujerab area, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0233",
+    "w": 1280,
+    "h": 960,
+    "sharp": 4229.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:White-browed_Tit_Warbler_(Leptopoecile_sophiae)_(15709239017).jpg",
+    "identification": "listed in Commons category 'Category:Leptopoecile sophiae'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0092",
+  "category": "bird",
+  "english": "Pied Wheatear",
+  "scientific": "Oenanthe pleschanka",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Pied Wheatear is a smart black-and-white bird that perches on rocks and bobs its tail. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0234",
+    "w": 1024,
+    "h": 682,
+    "sharp": 193.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/223764868",
+    "identification": "iNaturalist research-grade observation 223764868: community identification 'Oenanthe pleschanka' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0093",
+  "category": "bird",
+  "english": "Northern Wheatear",
+  "scientific": "Oenanthe oenanthe",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Northern Wheatear is a small bird with a white rump that flies all the way to Africa each year. It passes through Khunjerab on migration. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0235",
+    "w": 1024,
+    "h": 683,
+    "sharp": 278.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/235486001",
+    "identification": "iNaturalist research-grade observation 235486001: community identification 'Oenanthe oenanthe' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0094",
+  "category": "bird",
+  "english": "Isabelline Wheatear",
+  "scientific": "Oenanthe isabellina",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Isabelline Wheatear is a pale, sandy bird that stands upright and bobs its tail. It has been seen near the Khunjerab Pass. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0236",
+    "w": 1024,
+    "h": 812,
+    "sharp": 772.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74408847",
+    "identification": "iNaturalist research-grade observation 74408847: community identification 'Oenanthe isabellina' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0095",
+  "category": "bird",
+  "english": "White-capped Bunting",
+  "scientific": "Emberiza stewarti",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The White-capped Bunting is a small bird; the male has a bold black-and-white face. It was seen once in May 2000 in the lower Ghujerab area. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0237",
+    "w": 1024,
+    "h": 768,
+    "sharp": 636.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/191935795",
+    "identification": "iNaturalist research-grade observation 191935795: community identification 'Emberiza stewarti' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0096",
+  "category": "bird",
+  "english": "Ruddy Shelduck",
+  "scientific": "Tadorna ferruginea",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Ruddy Shelduck is a large, orange-brown water bird with white wing patches. It can live on lakes very high in the mountains. It has been seen at the Khunjerab Pass, but not yet confirmed at Shimshal's lakes.",
+  "current_media": [
+   {
+    "id": "M-fauna-0238",
+    "w": 1024,
+    "h": 683,
+    "sharp": 289.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/235485971",
+    "identification": "iNaturalist research-grade observation 235485971: community identification 'Tadorna ferruginea' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0097",
+  "category": "bird",
+  "english": "White-winged Snowfinch",
+  "scientific": "Montifringilla nivalis",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The White-winged Snowfinch is a sturdy bird that flashes big white wing patches in flight. It lives on bare, rocky mountains. It has been recorded at the Khunjerab Pass, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0239",
+    "w": 889,
+    "h": 708,
+    "sharp": 1139.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74408820",
+    "identification": "iNaturalist research-grade observation 74408820: community identification 'Montifringilla nivalis' (4 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0098",
+  "category": "bird",
+  "english": "Hill Pigeon",
+  "scientific": "Columba rupestris",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Hill Pigeon looks like a town pigeon but has a white band across its tail. Flocks feed in mountain fields. It has been seen near Passu and Khunjerab, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0240",
+    "w": 913,
+    "h": 1024,
+    "sharp": 699.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74408842",
+    "identification": "iNaturalist research-grade observation 74408842: community identification 'Columba rupestris' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0099",
+  "category": "bird",
+  "english": "Mongolian Finch",
+  "scientific": "Bucanetes mongolicus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Mongolian Finch is a sandy finch with pink in its wings and face. It lives on stony mountain slopes. Flocks have been seen near Khunjerab, but it is not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0241",
+    "w": 1024,
+    "h": 683,
+    "sharp": 629.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/225268013",
+    "identification": "iNaturalist research-grade observation 225268013: community identification 'Bucanetes mongolicus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0100",
+  "category": "bird",
+  "english": "Eversmann's Redstart",
+  "scientific": "Phoenicurus erythronotus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Eversmann's Redstart is a colourful redstart with a black mask and a rusty-red back. It visits northern Pakistan in winter. It has been seen near Passu and Khunjerab, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0242",
+    "w": 1024,
+    "h": 683,
+    "sharp": 368.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/335329047",
+    "identification": "iNaturalist research-grade observation 335329047: community identification 'Phoenicurus erythronotus' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0101",
+  "category": "bird",
+  "english": "Hume's Leaf Warbler",
+  "scientific": "Phylloscopus humei",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Hume's Leaf Warbler is a tiny green bird with a pale stripe over its eye. It breeds in mountain woods and winters in India. It has been seen near Passu and Khunjerab, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0243",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1173.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Hume%27s_Warbler_(Phylloscopus_humei)_(16220548339).jpg",
+    "identification": "listed in Commons category 'Category:Phylloscopus humei'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0102",
+  "category": "bird",
+  "english": "Sulphur-bellied Warbler",
+  "scientific": "Phylloscopus griseolus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Sulphur-bellied Warbler is a small warbler of rocky hills and scrub. It picks insects from twigs and leaves. It has been seen near Passu and Khunjerab, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0244",
+    "w": 366,
+    "h": 318,
+    "sharp": 813.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/74416672",
+    "identification": "iNaturalist research-grade observation 74416672: community identification 'Phylloscopus griseolus' (5 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0103",
+  "category": "bird",
+  "english": "Red-breasted Flycatcher",
+  "scientific": "Ficedula parva",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Red-breasted Flycatcher is a tiny bird that flicks up its black-and-white tail. It passes through the mountains on migration. It has been seen in Khunjerab in autumn, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0245",
+    "w": 1024,
+    "h": 684,
+    "sharp": 721.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/57725794",
+    "identification": "iNaturalist research-grade observation 57725794: community identification 'Ficedula parva' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0104",
+  "category": "bird",
+  "english": "European Roller",
+  "scientific": "Coracias garrulus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The European Roller is a bright blue bird with an orange-brown back. It travels to Africa for the winter. Groups were seen passing the Khunjerab Pass in autumn, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0246",
+    "w": 498,
+    "h": 454,
+    "sharp": 547.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/308783658",
+    "identification": "iNaturalist research-grade observation 308783658: community identification 'Coracias garrulus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0105",
+  "category": "bird",
+  "english": "Booted Eagle",
+  "scientific": "Hieraaetus pennatus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Booted Eagle is a small, bold eagle that hunts small mammals and birds. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0247",
+    "w": 1024,
+    "h": 683,
+    "sharp": 279.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/238725755",
+    "identification": "iNaturalist research-grade observation 238725755: community identification 'Hieraaetus pennatus' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0106",
+  "category": "bird",
+  "english": "Peregrine Falcon",
+  "scientific": "Falco peregrinus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Peregrine Falcon is a large, powerful falcon that nests on cliffs. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0248",
+    "w": 1024,
+    "h": 683,
+    "sharp": 676.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/140692231",
+    "identification": "iNaturalist research-grade observation 140692231: community identification 'Falco peregrinus' (5 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0107",
+  "category": "bird",
+  "english": "Eurasian Skylark",
+  "scientific": "Alauda arvensis",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Skylark is a lark of open country that visits north-west India in winter. It has been seen near Passu and Khunjerab. It has not yet been confirmed in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0249",
+    "w": 1024,
+    "h": 683,
+    "sharp": 618.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/140521545",
+    "identification": "iNaturalist research-grade observation 140521545: community identification 'Alauda arvensis' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0108",
+  "category": "bird",
+  "english": "Barn Swallow",
+  "scientific": "Hirundo rustica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Barn Swallow is a common swallow that nests in the Himalaya and spends the winter on the plains to the south. It has been seen near Passu and Khunjerab, but not yet in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0250",
+    "w": 1024,
+    "h": 1020,
+    "sharp": 432.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/287477444",
+    "identification": "iNaturalist research-grade observation 287477444: community identification 'Hirundo rustica' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0109",
+  "category": "bird",
+  "english": "Eurasian Chaffinch",
+  "scientific": "Fringilla coelebs",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Eurasian Chaffinch is a colourful finch common in Europe but rare this far east. A few have been seen in Khunjerab in autumn. It has not yet been confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0251",
+    "w": 1024,
+    "h": 684,
+    "sharp": 535.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/254824538",
+    "identification": "iNaturalist research-grade observation 254824538: community identification 'Fringilla coelebs' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-BRD-0110",
+  "category": "bird",
+  "english": "Cinereous Tit",
+  "scientific": "Parus cinereus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Cinereous Tit is a lively, sociable little bird. It clambers and hangs upside down on twigs to find insects. It is common near Passu, but not yet confirmed in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0252",
+    "w": 1024,
+    "h": 768,
+    "sharp": 421.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247585589",
+    "identification": "iNaturalist research-grade observation 247585589: community identification 'Parus cinereus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ }
+]

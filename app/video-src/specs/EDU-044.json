@@ -1,0 +1,76 @@
+{
+ "id": "EDU-044",
+ "shots": [
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-flora-0398.webp",
+   "seconds": 3.5,
+   "move": [
+    [
+     0.5,
+     0.5,
+     1.0
+    ],
+    [
+     0.5,
+     0.5,
+     1.12
+    ]
+   ]
+  },
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-044-1.webm",
+   "from": 0.5,
+   "seconds": 4.0,
+   "crop": [
+    0.5,
+    0.5,
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-flora-0465.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.4,
+     0.55,
+     1.0
+    ],
+    [
+     0.4,
+     0.55,
+     1.14
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-flora-0052.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.45,
+     0.5,
+     1.0
+    ],
+    [
+     0.6,
+     0.55,
+     1.12
+    ]
+   ]
+  }
+ ],
+ "xfade": 1.0,
+ "grade": "warm",
+ "poster_at": 1.5,
+ "crf": [
+  27,
+  29,
+  31
+ ]
+}

@@ -112,6 +112,19 @@ export interface Topic {
   fun: { big: string; text: string; from: string; source: string; locator: string | null }[];
   minutes: number;
   kind: "story" | "compare" | "basics";
+  /** Looping lesson video with captions timed to it, when one has been made. */
+  video?: LessonVideo;
+}
+
+export interface LessonVideo {
+  src: string;
+  poster?: string;
+  /** 320x200 still for story lists. */
+  thumb?: string;
+  seconds: number;
+  steps: { t: number; text: string }[];
+  credits: { what: string; creator: string; license: string; license_url?: string; source_url?: string; attribution: string }[];
+  made_with: string | null;
 }
 
 export interface Sound {

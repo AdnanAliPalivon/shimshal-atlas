@@ -62,7 +62,7 @@ export function Places({ set }: { set?: string }) {
         <span className="grain" />
         <div className="topbar"><BackButton to={href.home} onPhoto /></div>
         <div style={{ position: "absolute", left: 20, bottom: 18 }}>
-          <div className="lab" style={{ color: "var(--places)" }}>{all.length} entries{met ? ` · ${met} visited` : ""}</div>
+          <div className="lab" style={{ color: "#fff", display: "flex", alignItems: "center", gap: 8, textShadow: "0 1px 8px rgba(0,0,0,.45)" }}><span className="dot" style={{ background: "var(--places)", boxShadow: "0 0 0 2px rgba(255,255,255,.7)" }} />{all.length} entries{met ? ` · ${met} visited` : ""}</div>
           <h1 className="d" style={{ fontSize: 44, lineHeight: 1, marginTop: 4 }}>{ps ? ps.label : "Places & ice"}</h1>
         </div>
       </div>
@@ -75,7 +75,7 @@ export function Places({ set }: { set?: string }) {
         <section key={r.label} style={{ marginTop: 22, animation: `up .8s ${E} ${0.06 * ri}s both` }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "0 20px" }}>
             <h2 className="d" style={{ fontSize: 22 }}>{r.label}</h2>
-            {!kind && <button className="link" style={{ fontSize: 13, background: "none", border: 0, cursor: "pointer" }} onClick={() => { setKind(r.label); scrollTo({ top: 250, behavior: "smooth" }); }}>All {r.list.length} ›</button>}
+            {!kind && <button className="link" style={{ fontSize: 13, background: "none", border: 0, cursor: "pointer", minHeight: 44, padding: "0 4px" }} onClick={() => { setKind(r.label); scrollTo({ top: 250, behavior: "smooth" }); }}>All {r.list.length} ›</button>}
           </div>
           {kind
             ? <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, padding: "12px 16px 0" }}>{r.list.map((e, i) => card(e, i, true))}</div>

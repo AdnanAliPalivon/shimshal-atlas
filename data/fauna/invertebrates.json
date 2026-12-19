@@ -113,7 +113,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-fauna-0089"
+        "M-fauna-0089",
+        "M-fauna-0292",
+        "M-fauna-0304"
       ],
       "missing": [
         "attributes.weight",
@@ -292,7 +294,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0305",
+        "M-fauna-0306",
+        "M-fauna-0253"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.size",
@@ -401,7 +407,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0254",
+        "M-fauna-0307",
+        "M-fauna-0308"
+      ],
       "missing": [
         "attributes.weight",
         "attributes.sex_differences",
@@ -497,7 +507,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0255",
+        "M-fauna-0309",
+        "M-fauna-0310"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -592,7 +606,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0256",
+        "M-fauna-0311",
+        "M-fauna-0312"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -686,7 +704,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0257",
+        "M-fauna-0313",
+        "M-fauna-0396"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -781,7 +803,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0315",
+        "M-fauna-0258",
+        "M-fauna-0316"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -877,7 +903,12 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0317",
+        "M-fauna-0318",
+        "M-fauna-0319",
+        "M-fauna-0259"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -987,7 +1018,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0260",
+        "M-fauna-0320",
+        "M-fauna-0321"
+      ],
       "missing": [
         "attributes.weight",
         "attributes.seasonality",
@@ -1078,7 +1113,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0261",
+        "M-fauna-0322",
+        "M-fauna-0323"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.size",
@@ -1187,7 +1226,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0262",
+        "M-fauna-0324",
+        "M-fauna-0325"
+      ],
       "missing": [
         "attributes.weight",
         "attributes.behaviour",
@@ -1279,7 +1322,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0326",
+        "M-fauna-0327",
+        "M-fauna-0397"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -1372,7 +1419,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0328",
+        "M-fauna-0329",
+        "M-fauna-0398"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1469,7 +1520,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0265",
+        "M-fauna-0330",
+        "M-fauna-0331"
+      ],
       "missing": [
         "attributes.description",
         "attributes.size",
@@ -1564,7 +1619,9 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0266"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1662,7 +1719,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0267",
+        "M-fauna-0332",
+        "M-fauna-0333"
+      ],
       "missing": [
         "attributes.weight",
         "attributes.behaviour",
@@ -1753,7 +1814,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0268",
+        "M-fauna-0334",
+        "M-fauna-0335"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -1850,7 +1915,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0336",
+        "M-fauna-0269",
+        "M-fauna-0337"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -2057,7 +2126,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0270",
+        "M-fauna-0338",
+        "M-fauna-0339"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -2245,7 +2318,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0340",
+        "M-fauna-0341",
+        "M-fauna-0342"
+      ],
       "missing": [
         "attributes.description",
         "attributes.size",
@@ -2341,7 +2418,10 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0343",
+        "M-fauna-0271"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -2439,7 +2519,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0272",
+        "M-fauna-0344",
+        "M-fauna-0345"
+      ],
       "missing": [
         "attributes.size",
         "attributes.weight",
@@ -2531,7 +2615,11 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0273",
+        "M-fauna-0346",
+        "M-fauna-0347"
+      ],
       "missing": [
         "attributes.description",
         "attributes.identification",
@@ -2633,7 +2721,10 @@
         "cites": null
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0348",
+        "M-fauna-0349"
+      ],
       "missing": [
         "attributes.description",
         "attributes.size",

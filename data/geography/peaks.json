@@ -61,7 +61,7 @@
               "locator": "row 'Disteghil Sar' (36 19'33\"N 075 11'18\"E)"
             }
           ],
-          "notes": ""
+          "notes": "Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Result: summit within 0.25 km of the Mulungutti, Hispar and Momhil outlines."
         },
         {
           "id": "SA-PEA-0001/C3",
@@ -233,7 +233,7 @@
           "claim": "SA-PEA-0001/C5"
         },
         "range": "Hispar Muztagh, Karakoram",
-        "location_description": "Highest peak of the Hispar Muztagh; north side drains to the Malangutti Glacier and the Shimshal valley, south side to the Kunyang/Hispar glaciers. Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Result: summit within 0.25 km of the Mulungutti, Hispar and Momhil outlines.",
+        "location_description": "Highest peak of the Hispar Muztagh; north side drains to the Malangutti Glacier and the Shimshal valley, south side to the Kunyang/Hispar glaciers.",
         "parent_features": [],
         "adjacent_features": [
           "SA-GLA-0004 Malangutti Glacier",
@@ -255,8 +255,9 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
-        "M-geography-0001",
-        "M-geography-0002"
+        "M-geography-0002",
+        "M-geography-0157",
+        "M-geography-0158"
       ],
       "missing": [
         "names.wakhi",
@@ -318,7 +319,7 @@
               "locator": "row 'Kunyang Chhish' (36 12'18\"N 075 12'27\"E)"
             }
           ],
-          "notes": ""
+          "notes": "Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Result: summit inside/at the edge of the Yazgil outline and 0.6 km from the Hispar outline."
         },
         {
           "id": "SA-PEA-0002/C3",
@@ -408,7 +409,7 @@
           "claim": "SA-PEA-0002/C4"
         },
         "range": "Hispar Muztagh, Karakoram",
-        "location_description": "On the Hispar-Shimshal watershed. Proximity check done for this catalogue (2026-12-14): distance from the summit coordinate to RGI 7.0 outlines retrieved from GLIMS WFS (planar approximation). This is a derived analysis, not a published statement. Result: summit inside/at the edge of the Yazgil outline and 0.6 km from the Hispar outline.",
+        "location_description": "On the Hispar-Shimshal watershed.",
         "parent_features": [],
         "adjacent_features": [
           "SA-GLA-0003 Yazghil Glacier",
@@ -553,6 +554,7 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
+        "M-geography-0159",
         "M-geography-0006"
       ],
       "missing": [
@@ -698,7 +700,8 @@
       "sensitive_location": false,
       "media": [
         "M-geography-0007",
-        "M-geography-0008"
+        "M-geography-0008",
+        "M-geography-0160"
       ],
       "missing": [
         "attributes.elevation_m (7492 m commonly quoted; no primary source read)",
@@ -1077,7 +1080,9 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
-        "M-geography-0009"
+        "M-geography-0009",
+        "M-geography-0161",
+        "M-geography-0162"
       ],
       "missing": [
         "names.wakhi",
@@ -1196,7 +1201,9 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
-        "M-geography-0010"
+        "M-geography-0010",
+        "M-geography-0163",
+        "M-geography-0164"
       ],
       "missing": [
         "prominence_m",
@@ -1354,6 +1361,7 @@
       "sensitive_location": false,
       "media": [
         "M-geography-0011",
+        "M-geography-0165",
         "M-geography-0012"
       ],
       "missing": [
@@ -1501,7 +1509,8 @@
       "sensitive_location": false,
       "media": [
         "M-geography-0013",
-        "M-geography-0014"
+        "M-geography-0014",
+        "M-geography-0166"
       ],
       "missing": [
         "prominence_m",
@@ -1643,6 +1652,7 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
+        "M-geography-0167",
         "M-geography-0015"
       ],
       "missing": [
@@ -1762,7 +1772,7 @@
       "sensitive_location": false,
       "media": [
         "M-geography-0016",
-        "M-geography-0017"
+        "M-geography-0168"
       ],
       "missing": [
         "prominence_m",
@@ -2068,7 +2078,8 @@
       "sensitive_location": false,
       "media": [
         "M-geography-0018",
-        "M-geography-0019"
+        "M-geography-0169",
+        "M-geography-0170"
       ],
       "missing": [
         "prominence_m",

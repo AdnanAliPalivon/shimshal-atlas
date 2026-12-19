@@ -1,0 +1,46 @@
+{
+ "id": "EDU-028",
+ "seconds": 14.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Old Wakhi houses have thick walls of stone and mud."
+  },
+  {
+   "t": 4.25,
+   "text": "Inside, a fireplace in the middle keeps everyone warm through winter."
+  },
+  {
+   "t": 9.0,
+   "text": "Many newer houses use cement, and can be very cold without a heater."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Shimshal village, stone houses beside flowering fields",
+   "creator": "Informerpakistan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shimshal_village-_Pakistan-_2013-12-15_18-43.jpg",
+   "attribution": "Informerpakistan, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal houses after snowfall",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snow_White_Shimshal.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: central Shimshal with a newer building",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Central_shimshal.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Gojal houses have thick stone-and-mud walls and a central fireplace; Shimshal residents say new cement houses are very cold without heating (key_facts). No interior photograph of a Wakhi house is in the catalogue, so only village exteriors are shown."
+}

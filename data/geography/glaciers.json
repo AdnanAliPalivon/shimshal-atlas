@@ -595,9 +595,10 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
+        "M-geography-0023",
         "M-geography-0021",
-        "M-geography-0022",
-        "M-geography-0023"
+        "M-geography-0053",
+        "M-geography-0022"
       ],
       "missing": [
         "names.wakhi",
@@ -874,6 +875,8 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
+        "M-geography-0143",
+        "M-geography-0144",
         "M-geography-0024"
       ],
       "missing": [
@@ -1189,9 +1192,9 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
+        "M-geography-0145",
         "M-geography-0025",
-        "M-geography-0026",
-        "M-geography-0027"
+        "M-geography-0026"
       ],
       "missing": [
         "names.wakhi",
@@ -1746,8 +1749,8 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
-        "M-geography-0031",
-        "M-geography-0032"
+        "M-geography-0032",
+        "M-geography-0146"
       ],
       "missing": [
         "names.wakhi",
@@ -1992,7 +1995,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0147",
+        "M-geography-0100"
+      ],
       "missing": [
         "attributes.coordinates",
         "attributes.measurements",
@@ -2787,7 +2793,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0148"
+      ],
       "missing": [
         "attributes.measurements",
         "attributes.coordinates",
@@ -3017,7 +3025,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0149"
+      ],
       "missing": [
         "attributes.measurements",
         "attributes.coordinates",

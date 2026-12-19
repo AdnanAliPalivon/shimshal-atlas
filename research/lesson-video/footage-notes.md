@@ -1,0 +1,55 @@
+# Lesson footage notes
+
+Per lesson: what real, openly licensed footage was found (fit and quality 1-5) or why none fits, so the builder knows where a Blender render or photo-motion is needed. Full metadata and attribution strings are in `footage.json`; files are in `.video-cache/src/`.
+
+- **EDU-001 How the Mountains Were Made**: Only establishing shots (ISS orbit view over Pakistan/Himalaya; Everest wall time-lapse), best fit 3. The story itself (India drifting north, collision) needs a Blender plate-tectonics render.
+- **EDU-002 Shimshal's Ancient Sea Floor**: Nothing suitable. Needs render or photo-motion (Shimshal gorge strata photos).
+- **EDU-003 The Lost Island Chain**: Nothing suitable found. Needs Blender render.
+- **EDU-004 The Great Sliding Crack**: Nothing suitable. Needs Blender render (two blocks sliding).
+- **EDU-005 Mountains Up, Mountains Down**: Partial: Ladakh cloud time-lapses over bare eroding ranges (720p) and the Landsat braided-river series (fit 3). The uplift-versus-erosion balance needs a render.
+- **EDU-006 Rivers Made of Ice**: Weak: only the Khumbu icefall in an HDR time-lapse and the Paul Landsat animation (fit 3). A Blender render of snow-firn-ice and flow along the Shimshal glaciers is recommended.
+- **EDU-007 Glaciers That Suddenly Rush**: Good scientific animations: Paul (2015) Landsat animation of Panmah surges and the Khurdopin 1972-2017 satellite sequence (fit 4, low frame count / low resolution). Pair with a render.
+- **EDU-008 The Glaciers That Didn't Shrink**: Paul (2015) Landsat animations of Shaksgam and Panmah glaciers (fit 4, only 10-15 frames: interpolate or cross-fade).
+- **EDU-009 Ice Dams and Floods**: Only the low-resolution Khurdopin satellite sequence (fit 4, quality 2). Ice-dam fill-and-burst needs a render; no open flood footage of a GLOF in the Karakoram was found.
+- **EDU-010 How Rivers Carve Valleys**: Good: NASA Landsat braided-river series from Tibet (fit 4) plus a portrait real-river clip from Lahaul (fit 3).
+- **EDU-011 How Crystals Grow**: Nothing suitable found. Needs render.
+- **EDU-012 Life Above the Trees**: Good: 360-degree pan of Himalayan alpine pastures in Lahaul (fit 4).
+- **EDU-013 Plants That Beat the Cold**: Weak: no close footage of cushion plants or rosettes was found; short Ladakh meadow time-lapse and a Langtang dwarf-shrub slope (fit 3). Use photo-motion of cushion plant photos.
+- **EDU-014 Animals of the Thin Air**: Partial: yak and snow leopard footage (fit 3); the oxygen story itself is a diagram/render.
+- **EDU-015 Birds on the Sky Road**: Nothing suitable found. Needs animated flyway map.
+- **EDU-016 Who Eats Whom**: Partial: food-web members on film (soaring griffon vultures, bearded vulture, snow leopards, captive ibex), each fit 3; food-web diagram needed.
+- **EDU-017 So Many Kinds of Life**: Partial: alpine pasture pan (fit 3). Biodiversity montage could reuse other lessons' clips.
+- **EDU-018 Warming Mountains**: Partial: NASA GISTEMP warming map and the SVS globe-to-Himalaya push-in (fit 3).
+- **EDU-019 Checking a Glacier's Health**: Weak: only the Landsat glacier animation (fit 3). Stakes/GPS fieldwork needs illustration.
+- **EDU-020 Living With Herds**: Good: Changthang (Ladakh) goat and sheep herd shot from the Pashmina film (fit 4, only ~5 s).
+- **EDU-021 Moving Herds With the Seasons**: Good: moving herd (fit 4) plus alpine summer pasture and summer huts in Lahaul/Sikkim (fit 3).
+- **EDU-022 Shimshal Cares for Its Land**: Partial: landscape and snow leopard b-roll (fit 3).
+- **EDU-023 The Big Pamir Journey**: Good: herd on high grassland (fit 4) and summer huts (fit 3).
+- **EDU-024 Butter Under the Stars**: Good subject, low quality: real butter churning in a Zanskar herders' hut (fit 4, portrait 720p) plus Ladakh Milky Way (fit 3).
+- **EDU-025 Pasture Festivals**: Nothing suitable. Needs illustration/photo-motion.
+- **EDU-026 The Road Built by Hand**: Nothing suitable found. Needs photo-motion (road photos) or render.
+- **EDU-027 Speaking Wakhi**: Nothing suitable. Animated map of the four countries.
+- **EDU-028 Inside a Wakhi House**: Nothing suitable found. Needs cut-away render or photo-motion.
+- **EDU-029 Born to Climb**: Partial: Everest-region time-lapses (base camp, icefall), fit 3; no Shimshal climbers on film. The only expedition film found (FFME 2012) carries a permanent logo watermark and was rejected.
+- **EDU-030 A Plan Made by Shimshal**: Partial: landscape b-roll only (fit 3).
+- **EDU-031 Building Together**: Nothing suitable found. Needs photo-motion or render.
+- **EDU-032 Glacier Water for Fields**: Partial: real glacier-fed river (portrait, fit 3). Irrigation channels and terraced fields need photo-motion or render.
+- **EDU-033 The Ghost Cat**: Excellent: wild snow leopards in Spiti (1080p, fit 5) and a camera-trap family sequence (fit 4).
+- **EDU-034 Sheep With Giant Horns**: Nothing found. Needs photo-motion of argali photos.
+- **EDU-035 The Cliff-Climbing Ibex**: Weak: only captive Siberian ibex in Berlin Zoo (CC0, fit 3). Use photo-motion of wild ibex photos if available.
+- **EDU-036 Blue Sheep on the Rocks**: Nothing found. Needs photo-motion.
+- **EDU-037 The Whistling Marmot**: Nothing of the right species. Needs photo-motion.
+- **EDU-038 The Bird That Eats Bones**: Good: wild bearded vulture eating bones (Catalonia, 1080p, fit 4). No bone-dropping footage found.
+- **EDU-039 Yaks of the High Pastures**: Partial: real yaks in Nepal (fit 4) but very short; photo-motion of Shimshal yak photos recommended alongside.
+- **EDU-040 Sharing Land With Hunters**: Partial: predator and livestock b-roll (fit 3); corral comparison needs illustration.
+- **EDU-041 Birds Passing Through**: Nothing suitable found. Needs animated flyway map.
+- **EDU-042 The Lake on the Roof**: Good: Pangong Tso panorama, Ladakh (fit 4; brackish lake, not glacier-fed like Shuwert).
+- **EDU-043 A Glacier Makes a Lake**: Real data but low resolution: Khurdopin satellite sequence 1972-2017 (fit 5, quality 2). Render of the lake filling recommended.
+- **EDU-044 Tiny Plants, Big Cold**: Partial: Langtang dwarf-shrub slope and Lahaul pasture (fit 3).
+- **EDU-045 Plants People Use**: Nothing suitable found. Needs photo-motion.
+- **EDU-046 Seashells in the Mountains**: Nothing suitable. Needs render/photo-motion.
+- **EDU-047 Red Gems in White Rock**: Nothing suitable. Needs render/photo-motion.
+- **EDU-048 A Sky Full of Stars**: Excellent: Milky Way time-lapses from 2,750 m in the Tien Shan (1620x1080) and from Ladakh (720p), both northern-hemisphere skies (fit 5).
+- **EDU-049 Shimshal's Year**: Good: NASA solstice tilt animation (1080p) and MODIS Asian snow-cover season (fit 4; 720x480).
+- **EDU-050 Learning Together**: Nothing suitable (privacy). Use illustration.
+- **EDU-051 Being a Kind Visitor**: Partial: landscape b-roll only (fit 3).

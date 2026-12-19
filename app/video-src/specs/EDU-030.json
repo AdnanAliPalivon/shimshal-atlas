@@ -1,0 +1,76 @@
+{
+ "id": "EDU-030",
+ "shots": [
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0049.webp",
+   "seconds": 3.5,
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0004.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.14
+    ],
+    [
+     0.5,
+     0.45,
+     1.0
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-fauna-0356.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.5,
+     0.42,
+     1.06
+    ],
+    [
+     0.6,
+     0.42,
+     1.14
+    ]
+   ]
+  },
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-012-1.webm",
+   "from": 13.0,
+   "seconds": 4.0,
+   "crop": [
+    0.5,
+    0.5,
+    1.0,
+    1.06
+   ]
+  }
+ ],
+ "xfade": 1.0,
+ "grade": "warm",
+ "poster_at": 1.5,
+ "crf": [
+  27,
+  29,
+  31
+ ]
+}

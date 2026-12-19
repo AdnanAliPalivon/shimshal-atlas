@@ -1,0 +1,58 @@
+{
+ "id": "EDU-012",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Above the place where trees can grow lies the alpine zone."
+  },
+  {
+   "t": 3.5,
+   "text": "Grassy meadows and tight cushion plants grow up here."
+  },
+  {
+   "t": 7.0,
+   "text": "Wild grazers like blue sheep and ibex feed on the meadows."
+  },
+  {
+   "t": 10.5,
+   "text": "In Shimshal's high pastures, wild animals and herders' yaks share the grass."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: alpine pastures and boulder fields above the tree line, Lahaul (Himalaya)",
+   "creator": "Highland.dogs",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+   "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: cushion plant Androsace muscoidea",
+   "creator": "Ghislain118 https://www.fleurs-des-montagnes.net",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Androsace_muscoidea_%27Breviscapa%27_1.JPG",
+   "attribution": "Ghislain118 https://www.fleurs-des-montagnes.net, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: domestic yak grazing beside the Shimshal Pass lake, Shimshal Pamir",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-012 story text. The pasture footage is from Lahaul (India), shown as a general alpine scene; only the yak photo (Shimshal Pass lake) is claimed as Shimshal."
+}

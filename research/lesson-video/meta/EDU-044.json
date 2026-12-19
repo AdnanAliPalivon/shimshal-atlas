@@ -1,0 +1,58 @@
+{
+ "id": "EDU-044",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Near Shimshal's river, willows and sea buckthorn grow."
+  },
+  {
+   "t": 3.0,
+   "text": "Higher up, trees disappear. Only low shrubs hug the ground."
+  },
+  {
+   "t": 7.0,
+   "text": "Just below the snowline, tough plants grow between stones."
+  },
+  {
+   "t": 10.75,
+   "text": "Where the ground stays wet, sedges grow close together."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: sea buckthorn with berries",
+   "creator": "Orzigul Anvarova",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/316226658",
+   "attribution": "Orzigul Anvarova, CC BY 4.0, via iNaturalist (observation 316226658)"
+  },
+  {
+   "what": "Footage: treeless slope of dwarf shrubs and patchy snow near 3,900 m, Langtang (Nepal)",
+   "creator": "Pustam.EGR",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snow-capped_mountains_Rasuwa.webm",
+   "attribution": "Pustam.EGR, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Saussurea simpsoniana among stones",
+   "creator": "connk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/77953899",
+   "attribution": "connk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: dark brown sedge (Carex atrofusca) above a mountain lake",
+   "creator": "Thomas Mathis",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Carex_atrofusca.JPG",
+   "attribution": "Thomas Mathis, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: no woody vegetation at the Pamir lakes except low shrubs; Feldmark below the snowline with Saussurea simpsoniana; Carex fen (key_facts). Slope footage from Langtang, Nepal; plant photos not claimed as Shimshal."
+}

@@ -1,0 +1,58 @@
+{
+ "id": "EDU-047",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Down the valley from Shimshal, white marble runs through Hunza's mountains."
+  },
+  {
+   "t": 3.25,
+   "text": "Marble starts as limestone, a rock made on an old sea floor."
+  },
+  {
+   "t": 6.75,
+   "text": "Deep heat and squeezing turn it into marble, and gem crystals can grow inside."
+  },
+  {
+   "t": 10.5,
+   "text": "Rubies and spinels grow in Hunza's marble. None are recorded in Shimshal."
+  }
+ ],
+ "credits": [
+  {
+   "creator": "Ghazi Ghulamraza",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_color_in_Hunza_Valley.jpg",
+   "attribution": "Ghazi Ghulamraza, CC BY-SA 3.0, via Wikimedia Commons",
+   "what": "Photograph: autumn in the Hunza valley"
+  },
+  {
+   "what": "Photograph: limestone cliff",
+   "creator": "Luthfibadr28",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Limestone_outcrop_in_Citatah.jpg",
+   "attribution": "Luthfibadr28, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "creator": "Jamain",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ruby_%26_marble_J1.jpg",
+   "attribution": "Jamain, CC BY-SA 4.0, via Wikimedia Commons",
+   "what": "Photograph: ruby crystals in white marble from the Hunza valley"
+  },
+  {
+   "creator": "Géry PARENT",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Rubis,_phlogopite,_pyrite,_calcite_300-4-2274.JPG",
+   "attribution": "Géry PARENT, CC BY-SA 3.0, via Wikimedia Commons",
+   "what": "Photograph: ruby with pyrite and calcite from Aliabad, Hunza"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: gem-bearing marble near Karimabad/Altit, visible from the valley floor; dolomitic limestone changed by heat; gems formed at about 600 C; none recorded in Shimshal (key_facts). The last two shots are real Hunza specimens: ruby in white marble, and ruby from Aliabad."
+}

@@ -1,0 +1,34 @@
+{
+ "id": "EDU-011",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "A crystal is a solid whose atoms line up in a neat, repeating pattern."
+  },
+  {
+   "t": 3.8,
+   "text": "Deep underground, heat and squeezing change rocks. Limestone turns into white marble."
+  },
+  {
+   "t": 6.8,
+   "text": "In the Hunza valley near Karimabad, red rubies grew in marble like this. None are recorded in Shimshal."
+  },
+  {
+   "t": 10.0,
+   "text": "Hot water flowing through cracks can also leave crystals growing on the crack walls."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-011): Hunza corundum and spinel occur in marble bands within gneiss and schist; gems formed at about 600 C and 7 kb; rubies are from near Karimabad, not Shimshal. Crystal sizes are exaggerated."
+}

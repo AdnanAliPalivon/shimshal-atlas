@@ -1,0 +1,768 @@
+[
+ {
+  "id": "SA-CUL-0001",
+  "category": "history",
+  "english": "The founding of Shimshal: Mamusing (Mamu Singh) and his family",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "People in Shimshal tell how their village began with one family. A man called Mamusing came here with his wife, and later their son Sher grew up strong. Different storytellers remember the details a little differently, and that is part of how oral history lives.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0002",
+  "category": "music_story",
+  "english": "The yak-polo match for the Pamir (story of Sher)",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This is one of Shimshal's favourite stories. Sher rode a yak against riders on horses, and hit the ball over the Shimshal Pass to win the high pastures. People still tell it with pride.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0003",
+  "category": "history",
+  "english": "Shimshal under the Mirs of Hunza: tribute and obligations",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "For a long time Shimshal was part of the kingdom of Hunza, ruled by a Mir. Families sent him sheep, butter, flour and woollen cloth, and some carried these loads over the mountains on foot. This ended in 1974.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0004",
+  "category": "history",
+  "english": "Isolation and the Shimshal road",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Before the road, reaching the market towns meant walking for days through deep gorges: about a week around 1970. In 1985 Shimshalis began building a road themselves, blasting and digging it out of the rock. After about 18 years of hard work it opened to jeeps in 2003. It brought new chances and new ",
+  "current_media": [
+   {
+    "id": "M-culture-0005",
+    "w": 1280,
+    "h": 850,
+    "sharp": 2867.5,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Malanguti_Bridge.jpg",
+    "identification": "Suspension bridge at Malangutti on the Shimshal road, as titled by the uploader"
+   },
+   {
+    "id": "M-culture-0006",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1521.4,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_Tangh.jpg",
+    "identification": "The Shimshal road in the gorge (tang), as titled by the uploader"
+   },
+   {
+    "id": "M-culture-0009",
+    "w": 1280,
+    "h": 1088,
+    "sharp": 2807.7,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_moeizaam_lopen_aan_de_rand_van_de_Shimsha,_Bestanddeelnr_29_03.jpg",
+    "identification": "Album page of four photographs from the 1925 Visser expedition; top left shows difficult walking along the edge of the Shimshal river, as captioned by the Nationaal Archief"
+   }
+  ]
+ },
+ {
+  "id": "SA-CUL-0005",
+  "category": "history",
+  "english": "Borders, raids and the Shimshal Pamir",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal sits right at the edge of Pakistan, next to China. Long ago raiders sometimes came over the passes, and later the border was drawn by two countries. Shimshal's old claim to its high pastures helped keep them on Pakistan's side.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0006",
+  "category": "place_use",
+  "english": "Hamlets of Shimshal and the 1964 flood",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal is not one tight village but four small villages spread along the valley, about 2,800 to 3,300 metres high. Long ago the houses stood close together, but a big flood in 1964 washed many away. Families rebuilt more spread out, among their fields.",
+  "current_media": [
+   {
+    "id": "M-culture-0004",
+    "w": 1280,
+    "h": 960,
+    "sharp": 5459.7,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Summer_in_Shimshal.JPG",
+    "identification": "Summer view of Shimshal fields and settlement, as titled by the uploader"
+   }
+  ]
+ },
+ {
+  "id": "SA-CUL-0007",
+  "category": "language",
+  "english": "Wakhi language in Shimshal",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "People in Shimshal speak Wakhi, a very old mountain language related to Persian. It is also spoken in Afghanistan, Tajikistan and China. Shimshali poets and teachers work to keep Wakhi words alive for children.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0008",
+  "category": "livelihood",
+  "english": "Farming the high terraces",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal's fields sit very high, about 3,000 metres up. The summer is short, so families grow one crop a year: wheat, barley, potatoes and peas. For a long time the village grew enough food to feed itself.",
+  "current_media": [
+   {
+    "id": "M-culture-0001",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1550.5,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_shimshal.jpg",
+    "identification": "Central Shimshal: green terraced fields with buildings, as titled by the uploader"
+   },
+   {
+    "id": "M-culture-0003",
+    "w": 1280,
+    "h": 1031,
+    "sharp": 4718.9,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_village-_Pakistan-_2013-12-15_18-43.jpg",
+    "identification": "Shimshal village with flowering fields and houses, as titled by the uploader"
+   }
+  ]
+ },
+ {
+  "id": "SA-CUL-0009",
+  "category": "livelihood",
+  "english": "Irrigation channels",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "woð",
+   "claim": "SA-CUL-0009/C2"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Without water, nothing grows in Shimshal. Long channels carry melting glacier water to every field. Families and neighbours have dug and repaired these channels together for generations.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0010",
+  "category": "livelihood",
+  "english": "Yak, sheep and goat herding",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "zugh",
+   "claim": "SA-CUL-0010/C2"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal families keep yaks, sheep and goats, and some cows. The animals spend much of the year on wide mountain pastures far from the village. Herding gives milk, butter, wool and meat, and money from selling yaks. Sometimes wolves and snow leopards take animals, which is a hard loss for a family; ",
+  "current_media": [
+   {
+    "id": "M-culture-0002",
+    "w": 1280,
+    "h": 854,
+    "sharp": 5861.6,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG",
+    "identification": "Sheep and goats under autumn poplars in Shimshal, as titled by the uploader"
+   }
+  ]
+ },
+ {
+  "id": "SA-CUL-0011",
+  "category": "practice",
+  "english": "Kooch: the seasonal migration to the Pamir",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [
+   "kooch",
+   "kuch"
+  ],
+  "wakhi": {
+   "value": "kuch",
+   "claim": "SA-CUL-0011/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Every spring, people and animals set off from the village for the high pastures called the Pamir. In autumn they come back, bringing butter and cheese. The journey is called kooch, and everyone helps.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0012",
+  "category": "practice",
+  "english": "Women as stewards of the summer pastures",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "khunedor",
+   "claim": "SA-CUL-0012/C5"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "For many years, women spent the whole summer in the high pastures with the animals. They milked yaks and made butter and dried cheese for the family. Today fewer women can go, and the work is shared in short turns.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0013",
+  "category": "practice",
+  "english": "Winter yak herders (shpun)",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "shpun",
+   "claim": "SA-CUL-0013/C3"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "In winter, a few brave herders stay with the yaks far away in the mountains. They spend about seven months there, in deep snow and cold. Families take turns to send someone, or help pay for a replacement.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0014",
+  "category": "institution",
+  "english": "The sur shift system and the Falahi Committee",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "sur",
+   "claim": "SA-CUL-0014/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Because fewer people can stay all summer in the pastures, Shimshal created a fair way to share the work. Each family takes a turn for a number of days, depending on how many animals it has. A village committee keeps the records.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0015",
+  "category": "food",
+  "english": "Butter and qurut: dairy work in the pastures",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "qurut",
+   "claim": "SA-CUL-0015/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Up in the pastures, milk from yaks, sheep and goats is churned into butter. What is left is boiled and dried into hard little cheeses called qurut. These keep all winter and are used in many dishes.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0016",
+  "category": "festival",
+  "english": "Kooch festival: welcoming the herds home",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "Kooch",
+   "claim": "SA-CUL-0016/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "When the herders come home from the Pamir in autumn, the whole village goes to the river to welcome them. They bring butter, cheese and fat, healthy animals. It is one of the happiest days of the year.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0017",
+  "category": "festival",
+  "english": "Shartwurza and Wulyo: the 'promised guests' in the Pamir",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "shartwurza",
+   "claim": "SA-CUL-0017/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Each summer, two men from the village used to visit the pasture camps as honoured guests. Every family in the Pamir fed them, and everyone rode yaks to a place called Wulyo for games and a picnic. The guests then carried fresh butter home for the village.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0018",
+  "category": "festival",
+  "english": "Taghm (Tagam): the sowing festival",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "taghm",
+   "claim": "SA-CUL-0018/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Taghm opens the farming year. A man dressed as a bull carries a bag of wheat to the field, juniper smoke fills an old house, and the first seeds are sown. People share special sweet food and hope for a good harvest.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0019",
+  "category": "festival",
+  "english": "Kethedith: the spring festival",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "Kethedith",
+   "claim": "SA-CUL-0019/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Kethedith says goodbye to winter. Families clean their houses with special mountain plants and carry manure out to the fields. They visit relatives and share fresh bread.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0020",
+  "category": "festival",
+  "english": "Vichhosh (Hoshigarm): the hot-soup festival when the sun returns",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "Vichhosh",
+   "claim": "SA-CUL-0020/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "In the middle of winter, parts of Shimshal stay in shadow for about forty days. When the sun finally shines on the whole village again, people celebrate with hot soup. Long ago they even cleared the snow to play polo.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0021",
+  "category": "festival",
+  "english": "Chaneer and the harvest festivals",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "Chaneer",
+   "claim": "SA-CUL-0021/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "As the wheat and barley ripen, Shimshal celebrates the harvest. Families bake fresh bread and share it with the eldest person nearby. The first new grain is carried to the round threshing floor with joy.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0022",
+  "category": "festival",
+  "english": "Nauroz (Shegd Saal): the new year",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "Shegd Saal",
+   "claim": "SA-CUL-0022/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Nauroz is the spring new year, celebrated across Central Asia on 21 March. In Shimshal it is called Shegd Saal. It welcomes spring and new life after the long winter.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0023",
+  "category": "practice",
+  "english": "The Shimshal sun calendar and the kongra tower",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "kongra",
+   "claim": "SA-CUL-0023/C3"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Long before printed calendars, Shimshalis watched where sunlight touched the mountains to know the date. Special knowledge-keepers learned this from their elders. The calendar told people when to hold festivals and start farm work.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0024",
+  "category": "practice",
+  "english": "Nomus: building for the community in a loved one's name",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "nomus",
+   "claim": "SA-CUL-0024/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "In Shimshal, a family can honour a loved one by giving food and materials for something everyone needs, like a bridge or a path. Neighbours give their work for free. The new path or bridge then carries that person's name, and travellers say a prayer for them.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0025",
+  "category": "institution",
+  "english": "Volunteer corps, scouts and girl guides",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal has a strong tradition of volunteering. Young people join the volunteer corps, scouts and girl guides. Together they have built trails, bridges and even helped build the road.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0026",
+  "category": "institution",
+  "english": "Clans, the village council and community leaders",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal families belong to three big family groups that go back to the founders. Big decisions are talked over by the heads of households until everyone agrees. This can take a long time, but it helps people feel the decision belongs to all.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0027",
+  "category": "institution",
+  "english": "Shimshal Nature Trust (SNT)",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "In 1997 Shimshalis created their own nature trust to look after their land, animals and culture. They wanted to show that they had cared for their mountains for centuries. The trust runs programmes for schools, culture, visitors, women and wildlife.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0028",
+  "category": "institution",
+  "english": "Environmental Education Programme",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal's schoolchildren became researchers of their own valley. They counted animals, recorded the weather and wrote down stories from elders. This helped the whole community understand and care for its home.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0029",
+  "category": "institution",
+  "english": "AKRSP Village Organisations and the Women's Organisation",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "In 1985 every family in Shimshal joined a village organisation supported by the Aga Khan Rural Support Programme. Together they planted trees, dug channels and built a small power station. Women have their own organisations too.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0030",
+  "category": "belief",
+  "english": "Ismaili faith and its institutions in Shimshal",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshalis are Ismaili Muslims, who follow the guidance of their living Imam, the Aga Khan. The Jamat khana is the place for prayer and for gathering. Faith encourages learning, caring for others and caring for nature.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0031",
+  "category": "belief",
+  "english": "Sacred places, offerings and blessings",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal has small customs that ask for blessing. People sprinkle flour at a doorway for good luck and burn juniper to make a home fresh and pure. In the Pamir, first-time visitors once brought an offering to a special place.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0032",
+  "category": "place_use",
+  "english": "Hunting customs and the community hunting ban",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "In the past some Shimshalis hunted ibex and blue sheep, but with strict rules. Hunters shared the meat with everyone and never shot mothers or babies. In the 1990s the community decided by itself to stop hunting to protect the animals. Today a few paid trophy hunts are allowed each year, and most of",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0033",
+  "category": "institution",
+  "english": "Shimshal and Khunjerab National Park",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "In 1975 a national park was created next to Shimshal, and its borders were drawn over much of Shimshal's grazing land. People feared they would lose their pastures and way of life. Instead of only protesting, they started their own nature trust.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0034",
+  "category": "livelihood",
+  "english": "Portering and guiding",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Many young Shimshali men have worked as porters, carrying loads for trekkers and climbers in summer. It is hard work, but it brought money for families and schools. Some became expert guides.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0035",
+  "category": "livelihood",
+  "english": "Shimshal's mountaineering tradition",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal is famous in Pakistan as a village of mountaineers. Climbers from here have stood on the world's highest peaks, and some received national awards. They also train young people from the valley.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0036",
+  "category": "livelihood",
+  "english": "Tourism and hospitality",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshalis are known for welcoming guests. Long ago, anyone who arrived after the long walk was invited to eat. Today visitors come by road, and the village works to share tourism in a fair and respectful way.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0037",
+  "category": "architecture",
+  "english": "The traditional Wakhi house",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "xun",
+   "claim": "SA-CUL-0037/C6"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "A traditional Wakhi house has one big main room held up by wooden pillars. A hole in the flat roof lets in light and lets out smoke from the hearth. Families sleep, cook, eat and dance in this warm shared space.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0038",
+  "category": "architecture",
+  "english": "Pasture huts and settlements",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "khun",
+   "claim": "SA-CUL-0038/C1"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "In the high pastures, families stay in small stone huts. Next to them are stone-walled pens where the animals sleep safely at night. The highest camp, Shuwert, is about 4,600 metres up.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0039",
+  "category": "food",
+  "english": "Traditional foods of Shimshal",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal food is simple and filling. Bread baked in a mud oven, soups, butter and dried cheese keep people warm in the cold. Special dishes like sweet sprouted-wheat semen are made for festivals.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0040",
+  "category": "craft",
+  "english": "Weaving: woollen cloth and yak-hair rugs",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": {
+   "value": "palos",
+   "claim": "SA-CUL-0040/C2"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshali weavers turn sheep wool into thick woollen cloth for warm coats. Yak and goat hair is woven into strong rugs. Women spin the thread, and the rugs were once traded and given as tribute.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0041",
+  "category": "music_story",
+  "english": "Songs, poetry and dance",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Music and dance are part of every happy gathering in Shimshal. Old songs tell of history, love and even of a baby ibex and its mother. When there is joy, the good dancers dance and the singers sing.",
+  "current_media": [
+   {
+    "id": "M-culture-0007",
+    "w": 1280,
+    "h": 960,
+    "sharp": 4796.7,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_Dance_of_Shimshal.jpg",
+    "identification": "Traditional dance at a public festival in Shimshal, as titled by the uploader"
+   },
+   {
+    "id": "M-culture-0008",
+    "w": 1280,
+    "h": 960,
+    "sharp": 3503.5,
+    "kind": "photograph",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Silk_Route_Caravan_of_Shimshal_Valley.jpg",
+    "identification": "A costumed 'Silk Route caravan' cultural performance in the Shimshal valley, as titled by the uploader"
+   }
+  ]
+ },
+ {
+  "id": "SA-CUL-0042",
+  "category": "music_story",
+  "english": "Folk tales and drama",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal's storytellers know long tales of kings, princesses and brave young men. One favourite tells of Tosh Baig, who set out to marry a fairy. In old plays, actors dressed as animals and danced.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0043",
+  "category": "festival",
+  "english": "Salgirah (Imamat Day)",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Every year on 11 July, Ismailis around the world celebrate the day their Imam began his leadership. In Shimshal this is a big community festival, with prayers, games, music and dancing. Families share festive food together.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0044",
+  "category": "practice",
+  "english": "Traditional games: polo, tuksori and more",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal children and grown-ups love games. Polo was once played on horseback and on cleared snow, and tuksori is a bit like cricket with a small curved stick. At the Pamir, people have dreamed of yak races and yak polo.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0045",
+  "category": "institution",
+  "english": "Schools and the value of education",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Shimshal families care deeply about education. Girls and boys go to school in the village, and many travel to cities for college. Learning is seen as a light that opens the path to a good future.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0046",
+  "category": "history",
+  "english": "Migration and change",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Over the last seventy years, many Shimshalis have left for a while to study or work in cities. They send money home and often come back. This has brought new skills, but also less help at home and in the pastures.",
+  "current_media": []
+ },
+ {
+  "id": "SA-CUL-0047",
+  "category": "craft",
+  "english": "Traditional clothing",
+  "scientific": null,
+  "alt": null,
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "In the past, Shimshalis made almost all their clothes from wool and animal skins. Long woollen coats kept them warm, even when sleeping outdoors. Women embroidered colourful caps.",
+  "current_media": []
+ }
+]

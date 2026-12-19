@@ -1,0 +1,46 @@
+{
+ "id": "EDU-037",
+ "seconds": 14.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Listen for a sharp whistle: it's a long-tailed marmot, a big ground squirrel."
+  },
+  {
+   "t": 4.25,
+   "text": "Marmot families dig burrows and sleep together through the long winter."
+  },
+  {
+   "t": 9.0,
+   "text": "When a fox, eagle or wolf comes near, they whistle an alarm."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: long-tailed marmot among rocks",
+   "creator": "Azan Khan",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/526048895",
+   "attribution": "Azan Khan, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: long-tailed marmot at its burrow",
+   "creator": "Amit kapil",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_marmot_(Marmota_caudata).jpg",
+   "attribution": "Amit kapil, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: red fox",
+   "creator": "Joanne Muis Redwood",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/6568074",
+   "attribution": "Joanne Muis Redwood, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: long-tailed (golden) marmot, alarm calls, group hibernation; red foxes hunt marmot pups (key_facts). Photos are of Marmota caudata from iNaturalist/Commons; not claimed as Shimshal."
+}

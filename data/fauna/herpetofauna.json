@@ -119,7 +119,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-fauna-0085"
+        "M-fauna-0085",
+        "M-fauna-0298",
+        "M-fauna-0299"
       ],
       "missing": [
         "attributes.weight",
@@ -236,7 +238,10 @@
         "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Laudakia pakistanica (Baig, 1989)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0202",
+        "M-fauna-0201"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.weight",
@@ -334,7 +339,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-fauna-0086"
+        "M-fauna-0086",
+        "M-fauna-0300",
+        "M-fauna-0301"
       ],
       "missing": [
         "attributes.weight",
@@ -568,7 +575,11 @@
         "iucn_note": "Global category via GBIF IUCN checklist (accessed 2026-12-14); taxon matched as 'Bufotes baturae (Stöck, Schmid, Steinlein & Grosse, 1999)'."
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-fauna-0203",
+        "M-fauna-0302",
+        "M-fauna-0303"
+      ],
       "missing": [
         "attributes.identification",
         "attributes.size",

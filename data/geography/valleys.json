@@ -139,9 +139,10 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
+        "M-geography-0045",
+        "M-geography-0138",
         "M-geography-0043",
-        "M-geography-0044",
-        "M-geography-0045"
+        "M-geography-0044"
       ],
       "missing": [
         "attributes.coordinates",
@@ -369,7 +370,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0174",
+        "M-geography-0173"
+      ],
       "missing": [
         "attributes.coordinates",
         "attributes.elevation_m"

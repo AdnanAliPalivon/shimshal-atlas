@@ -1,0 +1,34 @@
+{
+ "id": "EDU-003",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Before India reached Asia, a chain of volcanic islands, the Kohistan arc, stood in the ocean between them."
+  },
+  {
+   "t": 3.6,
+   "text": "As India moved north, the islands were trapped and squeezed, like the filling in a sandwich."
+  },
+  {
+   "t": 7.6,
+   "text": "Where they meet the Asian side is a giant break called the Main Karakoram Thrust."
+  },
+  {
+   "t": 10.4,
+   "text": "Tilted and worn down, Kohistan shows the whole island chain, from deep rock to old lava. Shimshal lies north, on the Asian side."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-003): Kohistan is an intra-oceanic island arc between the Indian and Asian plates exposing mantle to volcanic rocks; it lies south of the Karakoram along the MKT; Shimshal is north of it. Timing of arc-Asia joining is debated, so no date is shown. Schematic."
+}

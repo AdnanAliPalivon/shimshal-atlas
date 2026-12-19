@@ -1,0 +1,2642 @@
+[
+ {
+  "id": "SA-ECO-0001",
+  "category": "ecozone",
+  "english": "Shimshal irrigated village oasis",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1"
+  ],
+  "summary": "Around the village, people have turned a dry valley floor into green fields. Water from glacier streams runs along hand-dug channels to barley, wheat, potatoes and fodder. It is a small oasis at about 3,000 m, and it gives one harvest a year.",
+  "current_media": [
+   {
+    "id": "M-geography-0049",
+    "w": 1280,
+    "h": 960,
+    "sharp": 5459.7,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Summer_in_Shimshal.JPG",
+    "identification": "Commons description: 'The beauty of summer in Shimshal valley'; category 'Mustard fields in Pakistan'"
+   },
+   {
+    "id": "M-geography-0050",
+    "w": 1280,
+    "h": 656,
+    "sharp": 1269.3,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_vally_summers_hunza.jpg",
+    "identification": "Commons description: 'Summer Photograph of Shimshal Valley'"
+   },
+   {
+    "id": "M-geography-0051",
+    "w": 1280,
+    "h": 960,
+    "sharp": 3108.6,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Vibrant_Colours_of_Autumn_in_Shimshal%2C_Hunza_Pakistan.JPG",
+    "identification": "Commons description: 'October is the wedding season, Kutch (migration) season and the season of peerless colors in Shimshal village'"
+   }
+  ]
+ },
+ {
+  "id": "SA-ECO-0002",
+  "category": "ecozone",
+  "english": "Shimshal high-altitude pastures",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3",
+   "Z4"
+  ],
+  "summary": "Above the village lie wide high pastures, up to about 5,000 m. In summer, yaks, sheep and goats graze here on short grass and herbs. The community has cared for these pastures for many generations.",
+  "current_media": [
+   {
+    "id": "M-geography-0052",
+    "w": 1280,
+    "h": 1707,
+    "sharp": 1461.3,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+    "identification": "Commons category 'Shimshal Lake' and 'Yaks of Pakistan': yak grazing on alpine meadow beside the lake below a peak ('Sher peak')"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0001",
+  "category": "glacier",
+  "english": "Khurdopin Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Khurdopin is one of the great glaciers at the head of the Shimshal valley. Every so often it surges forward fast and blocks the river, making a lake. People downstream watch it closely.",
+  "current_media": [
+   {
+    "id": "M-geography-0021",
+    "w": 1280,
+    "h": 1428,
+    "sharp": 2906.0,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Khurdopin_Glacier%2C_Pakistan_%28ASTER%29.jpg",
+    "identification": "NASA/JPL description: first of a pair of ASTER images (20 Aug 2015) showing the Khurdopin Glacier before its 2016-2017 surge; the 2017 image is M-geography-0053"
+   },
+   {
+    "id": "M-geography-0022",
+    "w": 1280,
+    "h": 1103,
+    "sharp": 2993.2,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_de_bergpas_boven_kamp_54_met_W%C3%A4chte_op_de%2C_Bestanddeelnr_28_83.jpg",
+    "identification": "Nationaal Archief description: lower-left panel 'view from camp 54 of the eastern side glacier of the northern side glacier of the Khurdopin Glacier'"
+   },
+   {
+    "id": "M-geography-0023",
+    "w": 1280,
+    "h": 960,
+    "sharp": 2849.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Khurdopin_glacier.jpg",
+    "identification": "Commons description: 'Khurdopin glacier and the northeast face of the southeast ridge of Kanjut Sar'"
+   },
+   {
+    "id": "M-geography-0053",
+    "w": 1280,
+    "h": 1428,
+    "sharp": 2772.4,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Khurdopin2017_(ASTER).jpg",
+    "identification": "NASA/JPL description: second of a pair of ASTER images (21 May 2017) showing the surged Khurdopin Glacier and the lake it dammed in the Shimshal River"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0002",
+  "category": "glacier",
+  "english": "Virjerab Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Virjerab is a long glacier east of Khurdopin. Its meltwater feeds the Shimshal River. When Khurdopin surges, it can dam the Virjerab's river.",
+  "current_media": [
+   {
+    "id": "M-geography-0024",
+    "w": 1280,
+    "h": 1081,
+    "sharp": 2261.1,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_meer_aan_de_rand_van_de_Khurdopin-gletsje%2C_Bestanddeelnr_28_85.jpg",
+    "identification": "Nationaal Archief description: lower-right panel 'Jenny, a porter and Patiala on the left moraine of the Virjerab glacier'"
+   },
+   {
+    "id": "M-geography-0101",
+    "w": 720,
+    "h": 540,
+    "sharp": 2831.4,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://science.nasa.gov/earth/earth-observatory/when-glaciers-and-rivers-collide-90672",
+    "identification": "Labelled on the image by NASA Earth Observatory: 'Virjerab Glacier'"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0003",
+  "category": "glacier",
+  "english": "Yazghil Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yazghil Glacier flows down from the high peaks and ends close to Shimshal village. It is a surging glacier that speeds up every few years. Climbers walk up beside it to reach the big mountains.",
+  "current_media": [
+   {
+    "id": "M-geography-0025",
+    "w": 1280,
+    "h": 1107,
+    "sharp": 2458.8,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_zicht_over_het_laagste_gedeelte_van_de_Ya%2C_Bestanddeelnr_28_71.jpg",
+    "identification": "Nationaal Archief description: upper-left 'view over the lowest part of the Yazghil glacier'; upper-right 'the glacier tongue of the Yazghil glacier, camp 50 in front'"
+   },
+   {
+    "id": "M-geography-0026",
+    "w": 1280,
+    "h": 1094,
+    "sharp": 2492.2,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_zicht_over_de_Yazghil-gletsjer_met_een_zi%2C_Bestanddeelnr_28_91.jpg",
+    "identification": "Nationaal Archief description: all four panels show the Yazghil glacier (view with a side glacier; view over the glacier; porters at ice pyramids; glacier ice)"
+   },
+   {
+    "id": "M-geography-0027",
+    "w": 1280,
+    "h": 674,
+    "sharp": 2266.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG",
+    "identification": "Annotated ISS photograph: label C = Yazghil Glacier"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0004",
+  "category": "glacier",
+  "english": "Malangutti Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Malangutti Glacier comes down from Distaghil Sar, one of the highest peaks above Shimshal. Its icy snout reaches across the valley floor west of the village. Travellers have crossed it on the way to Shimshal.",
+  "current_media": [
+   {
+    "id": "M-geography-0028",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3228.2,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimhal_Glacier.jpg",
+    "identification": "Commons description: 'The best view of a glacier from the road of Shimshal'; Commons category 'Malangutti glacier' (debris-covered snout)"
+   },
+   {
+    "id": "M-geography-0029",
+    "w": 1280,
+    "h": 1094,
+    "sharp": 2945.5,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_een_aantal_expeditieleden_bij_de_afdaling%2C_Bestanddeelnr_28_99.jpg",
+    "identification": "Nationaal Archief description: expedition members descending the Malangutti glacier; camp 69 between moraine and valley wall of the Malangutti valley; tall shrubs below camp 69; the river cutting the great terminal moraine of the Malangutti glacier"
+   },
+   {
+    "id": "M-geography-0030",
+    "w": 1280,
+    "h": 1099,
+    "sharp": 3595.4,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_kamp_in_het_linker_ablatiedal_van_de_Mala%2C_Bestanddeelnr_28_95.jpg",
+    "identification": "Nationaal Archief description: camp in the left ablation valley of the Malangutti glacier; descent of the left moraine wall of the Malangutti glacier"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0005",
+  "category": "glacier",
+  "english": "Momhil Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Momhil Glacier flows north from high peaks into the lower Shimshal valley. Scientists list it as a surge-type glacier.",
+  "current_media": [
+   {
+    "id": "M-geography-0031",
+    "w": 1280,
+    "h": 674,
+    "sharp": 2266.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG",
+    "identification": "Annotated ISS photograph: label A = Momhil glacier"
+   },
+   {
+    "id": "M-geography-0032",
+    "w": 1280,
+    "h": 1571,
+    "sharp": 2482.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Momhil_trivor_ISS.png",
+    "identification": "Annotated ISS photograph of the western Hispar Muztagh; Wikidata P18 of Momhil Glacier (Q20190871)"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0006",
+  "category": "glacier",
+  "english": "Lupghar Yaz Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Lupghar Yaz is a glacier in the Lupghar area of the lower valley. It is known mainly from the world glacier inventory, so its details still need checking.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0007",
+  "category": "glacier",
+  "english": "Yukshin Gardan Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yukshin Gardan Glacier lies near the head of the valley. Scientists named it among glaciers that can block the Shimshal River.",
+  "current_media": [
+   {
+    "id": "M-geography-0100",
+    "w": 720,
+    "h": 540,
+    "sharp": 2831.4,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://science.nasa.gov/earth/earth-observatory/when-glaciers-and-rivers-collide-90672",
+    "identification": "Labelled on the image by NASA Earth Observatory: 'Yukshin Garden Glacier'"
+   }
+  ]
+ },
+ {
+  "id": "SA-GLA-0008",
+  "category": "glacier",
+  "english": "Shuwert Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Shuwert Glacier lies near the summer pasture of Shuwert in the Shimshal Pamir. It is listed in the world glacier inventory.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0009",
+  "category": "glacier",
+  "english": "Braldu Glacier (Shaksgam side)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z6"
+  ],
+  "summary": "The Braldu Glacier lies beyond Shimshal's valley, on the far side of the mountains. It feeds a river that flows towards Central Asia. It is shown here only for context.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0010",
+  "category": "glacier",
+  "english": "East Joi-Dur Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "East Joi-Dur Glacier is a small glacier near the Shimshal Pass. It is known from one expedition's report in 2002.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0011",
+  "category": "glacier",
+  "english": "West Joi-Dur Glacier",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "West Joi-Dur Glacier is a small glacier near the Shimshal Pass. It is known from one expedition's report in 2002.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0012",
+  "category": "glacier",
+  "english": "Shuijerab Glacier",
+  "scientific": null,
+  "alt": [
+   "Shuijerab Yaz"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "The Shuijerab Glacier lies in the mountains above the Shuijerab summer settlement. It is about 11 km long. Its meltwater flows down past the herders' huts towards the village.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0013",
+  "category": "glacier",
+  "english": "Mai Dur Yaz",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Mai Dur Yaz is a glacier at the head of the Mai Dur valley. 'Yaz' is the Wakhi word for glacier and ice. Its water feeds the Ghujerav pastures.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0014",
+  "category": "glacier",
+  "english": "Gunj-e Dur glaciers",
+  "scientific": null,
+  "alt": [
+   "First East Gunj-e Dur Glacier",
+   "Second East Gunj-e Dur Glacier"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Above the Ganj-i-dur pasture lie several glaciers. Climbers who visited in 2017 called them the First and Second East Gunj-e Dur glaciers. Their meltwater feeds the pasture below.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0015",
+  "category": "glacier",
+  "english": "Ghidims Glacier",
+  "scientific": null,
+  "alt": [
+   "West Ghidims glacier",
+   "Ghidin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "The Ghidims glaciers lie in the Ghujerab Mountains, beyond the Boesam Pass. Climbers camped beside their clear meltwater river in 2022.",
+  "current_media": []
+ },
+ {
+  "id": "SA-GLA-0016",
+  "category": "glacier",
+  "english": "West Virjerab glaciers",
+  "scientific": null,
+  "alt": [
+   "First West Virjerab Glacier",
+   "Second West Virjerab Glacier"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Two side glaciers join the Virjerab Glacier from the west. Climbers named them the First and Second West Virjerab glaciers. Peaks above 6,000 m rise around them.",
+  "current_media": []
+ },
+ {
+  "id": "SA-LAK-0001",
+  "category": "lake",
+  "english": "Shimshal Pass lakes (Shimshal Pamir lakes)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Near the top of the Shimshal Pass lie two bright lakes in a wide meadow. They freeze in early summer and turn deep blue later on. Herders and their animals pass them each year.",
+  "current_media": [
+   {
+    "id": "M-geography-0033",
+    "w": 1280,
+    "h": 960,
+    "sharp": 2065.5,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+    "identification": "Commons title 'Pamir lake', category 'Shimshal Lake' (subcategory of 'Shimshal Pass'); Wikidata P18 of 'Shimshal Pass Lake' (Q123692353)"
+   }
+  ]
+ },
+ {
+  "id": "SA-LAK-0002",
+  "category": "lake",
+  "english": "Khurdopin glacier-dammed lake",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "When Khurdopin Glacier surges, it can block the river and form a lake behind the ice. Later the lake can burst out suddenly. This happened in 2017, and people downstream prepared together.",
+  "current_media": [
+   {
+    "id": "M-geography-0034",
+    "w": 1280,
+    "h": 1081,
+    "sharp": 2261.1,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_meer_aan_de_rand_van_de_Khurdopin-gletsje%2C_Bestanddeelnr_28_85.jpg",
+    "identification": "Nationaal Archief description: upper-left 'lake at the edge of the Khurdopin glacier at the entrance of the Virjerab valley'; upper-right 'a porter with Patiala along the lake'"
+   },
+   {
+    "id": "M-geography-0035",
+    "w": 1280,
+    "h": 1428,
+    "sharp": 2906.0,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Khurdopin_Glacier%2C_Pakistan_%28ASTER%29.jpg",
+    "identification": "NASA/JPL description: 'By March, 2017, a large lake had formed in the Shimshal River, where the glacier had formed a dam'"
+   },
+   {
+    "id": "M-geography-0102",
+    "w": 720,
+    "h": 540,
+    "sharp": 2831.4,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://science.nasa.gov/earth/earth-observatory/when-glaciers-and-rivers-collide-90672",
+    "identification": "Labelled on the image by NASA Earth Observatory: 'Lake basin'"
+   }
+  ]
+ },
+ {
+  "id": "SA-LAK-0003",
+  "category": "lake",
+  "english": "Boesam Pass lake",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "A small, pretty lake lies on top of the Boesam Pass. A traveller described it in 1934. Its size today is not known.",
+  "current_media": []
+ },
+ {
+  "id": "SA-LAK-0004",
+  "category": "spring",
+  "english": "Malangutti hot spring (Cuk)",
+  "scientific": null,
+  "alt": [
+   "Cuk"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Near the end of the Malangutti Glacier, warm water flows out of the ground beside the Shimshal River. Travellers stop at a hut here and look up at Distaghil Sar. Local people call it Cuk, a word for spring.",
+  "current_media": []
+ },
+ {
+  "id": "SA-LAK-0005",
+  "category": "spring",
+  "english": "Pamir-i-Tang warm spring grotto",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Deep in the Pamir-i-Tang gorge, warm water drips from a rocky grotto. Ferns grow thickly around it, like a small green garden in a land of snow and stone. A traveller described it in 1934.",
+  "current_media": []
+ },
+ {
+  "id": "SA-LAK-0006",
+  "category": "spring",
+  "english": "Norisho Kook (Spring of Norisho)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Norisho Kook is a spring on the old path to the Pamir. Travellers stopped here for water before the climb to Paryen Sar. We know it from an elder's memories.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0001",
+  "category": "pass",
+  "english": "Shimshal Pass",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "The Shimshal Pass is a wide, grassy saddle high on the watershed. Water on one side flows to the Indian Ocean, and on the other side to the deserts of Central Asia. Its height is given differently by different sources.",
+  "current_media": [
+   {
+    "id": "M-geography-0036",
+    "w": 1280,
+    "h": 898,
+    "sharp": 3060.7,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_Pass_Hdr_Ib_%2862787607%29.jpeg",
+    "identification": "500px description (imported to Commons): 'first ever HDR image of Shimshal Pass 4,700m in winters'"
+   },
+   {
+    "id": "M-geography-0133",
+    "w": 1280,
+    "h": 854,
+    "sharp": 3813.1,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:YakRace.jpg",
+    "identification": "Commons description: 'Yak Race - Shimshal Pass, Gilgit-Baltistan'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PSS-0002",
+  "category": "pass",
+  "english": "Shuijerab-i-dest Pass",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Shuijerab-i-dest is a high pass near Shuijerab in the Shimshal Pamir. It is known from one explorer's book from the 1930s.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0003",
+  "category": "pass",
+  "english": "Zard-i-gar Pass (Zardgarben pass)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Zardgarben pass was part of the old, hard route from the village to the Pamir. Herders once crossed it with their animals before the easier gorge route was built.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0004",
+  "category": "pass",
+  "english": "Shach Mirk Pass (Shatchmerk; 'Dead Dog Pass')",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Shach Mirk means 'dead dog' in Wakhi. This steep pass was on the old route to the Pamir, and its name hints at how hard the climb was.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0005",
+  "category": "pass",
+  "english": "Boesam Pass",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "The Boesam Pass leads from Shimshal to the Ghujerav pastures. Herders, yaks and climbers still use it. A small lake has been seen on its top.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0006",
+  "category": "pass",
+  "english": "Karun Pir",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Karun Pir is a high pass on the rim of the lower valley. Before the road, people sometimes crossed it in summer to reach the Hunza valley. It is said to be named after a strong athlete who first crossed it.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0007",
+  "category": "pass",
+  "english": "Spodeen Pass (Ishpardin Pass)",
+  "scientific": null,
+  "alt": [
+   "Ishpardin Pass"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Spodeen Pass climbs out of the Ishpardin valley, the 'place of rhubarb'. At about 5,130 m it is high and rocky. An explorer crossed it in 1934 and found the rocks crumbling.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0008",
+  "category": "pass",
+  "english": "Mai Dur Pass",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Mai Dur Pass is a very high pass, about 5,525 m, linking the Pamir route with the Ghujerav pastures. It is shown on a researcher's map as a track.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PSS-0009",
+  "category": "pass",
+  "english": "Khurdopin Pass",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "The Khurdopin Pass is a high, icy saddle at about 5,750 m at the head of the Khurdopin Glacier. On its far side lies Snow Lake, a vast field of ice. It is a serious mountaineering route, first crossed in the 1980s with help from Shimshali porters.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0001",
+  "category": "pasture",
+  "english": "Shimshal Pamir",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "The Shimshal Pamir is the community's most important summer pasture. Herds walk up in late spring and stay until autumn. For generations, women herders have looked after the animals and made butter and cheese here.",
+  "current_media": [
+   {
+    "id": "M-geography-0132",
+    "w": 1280,
+    "h": 854,
+    "sharp": 3813.1,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:YakRace.jpg",
+    "identification": "Commons description: 'Yak Race - Shimshal Pass, Gilgit-Baltistan'. Shows riders on yaks crossing a shallow stream, with more yaks behind"
+   },
+   {
+    "id": "M-geography-0134",
+    "w": 960,
+    "h": 1280,
+    "sharp": 1695.6,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+    "identification": "Domestic yak grazing beside the Shimshal Pass lake; Commons categories 'Shimshal Lake' and 'Yaks of Pakistan'"
+   },
+   {
+    "id": "M-geography-0135",
+    "w": 1280,
+    "h": 898,
+    "sharp": 3060.7,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_Pass_Hdr_Ib_%2862787607%29.jpeg",
+    "identification": "500px description: 'first ever HDR image of Shimshal Pass 4,700m in winters'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PAS-0002",
+  "category": "pasture",
+  "english": "Ghujerav (Ghujerab)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Ghujerav is a pasture valley reached over the Boesam Pass. Shimshal herders have used it for a long time, and its use is now disputed in court with neighbouring villages.",
+  "current_media": [
+   {
+    "id": "M-geography-0131",
+    "w": 1280,
+    "h": 1086,
+    "sharp": 2560.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_Jenny_Visser-Hooft_met_Patiala_en_enkele_,_Bestanddeelnr_28_45.jpg",
+    "identification": "Nationaal Archief description: lower-left 'the Gujirab valley looking upstream between camps 44 and 45'; lower-right 'southern side valley seen from the Gujirab valley towards a pass to Shingshal'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PAS-0003",
+  "category": "pasture",
+  "english": "Lupghar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Lupghar is a pasture valley in the lower Shimshal valley. In summer, a few herders take turns looking after the village's animals in camps high in the valley.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0004",
+  "category": "pasture",
+  "english": "Zardgarben",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Zardgarben is a pasture valley close to the village. Its name means 'yellow valley'. The old route to the Pamir once climbed through it.",
+  "current_media": [
+   {
+    "id": "M-geography-0037",
+    "w": 1280,
+    "h": 811,
+    "sharp": 821.6,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Standing_at_Zardgarben.jpg",
+    "identification": "Commons description: 'My friend Ali Hasan standing at Zardgarben campsite 4100m'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PAS-0005",
+  "category": "pasture",
+  "english": "Malangutti",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Malangutti is a pasture valley beside the Malangutti Glacier, west of the village. It appears often in Shimshal's stories and history.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0006",
+  "category": "pasture",
+  "english": "Momhel",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Momhel is a pasture valley named by researchers among Shimshal's grazing lands. An old explanation of the name is 'summer pasture of the old woman'.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0007",
+  "category": "pasture",
+  "english": "Yazghil",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Yazghil is a pasture valley beside the Yazghil Glacier, south of the village. Herders keep seasonal camps along it.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0008",
+  "category": "pasture",
+  "english": "Ganj-i-dur (Ganjdoor)",
+  "scientific": null,
+  "alt": [
+   "Gunjidur",
+   "Gunj-e Dur"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Ganj-i-dur means 'valley of wealth'. People say it got the name because animals grazing there gave lots of milk. Yaks spend part of the winter here.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0009",
+  "category": "pasture",
+  "english": "Shuraghel",
+  "scientific": null,
+  "alt": [
+   "Shuragh Ghel",
+   "Suraghel"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Shuraghel is a pasture where yaks graze in winter. A recent map places it just beyond Shuwert, on the far side of the Shimshal Pass.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0010",
+  "category": "pasture",
+  "english": "Sherelik",
+  "scientific": null,
+  "alt": [
+   "Sher-a Lik",
+   "Shirinlokh"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Sherelik is a winter pasture far out towards the Chinese border, where the big male yaks spend the cold months. It sits beside the Shaksgam River.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0011",
+  "category": "pasture",
+  "english": "Quz (Kuz)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Quz, also spelled Kuz, is a pasture kept for winter grazing. A small army post once stood there and is now abandoned.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PAS-0012",
+  "category": "pasture",
+  "english": "Zarsunik",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Zarsunik is a pasture saved for winter, so animals do not graze it in summer. It is known from the words of Shimshal herders.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0001",
+  "category": "peak",
+  "english": "Distaghil Sar",
+  "scientific": null,
+  "alt": [
+   "Disteghil Sar",
+   "Dastagir",
+   "Dastoghil"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Distaghil Sar is the highest mountain above Shimshal, at about 7,885 m. Its north face looks down on the Malangutti Glacier. It was first climbed in 1960.",
+  "current_media": [
+   {
+    "id": "M-geography-0001",
+    "w": 1280,
+    "h": 674,
+    "sharp": 2266.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG",
+    "identification": "Annotated ISS photograph: label 1 = Distaghil Sar (West, Central, East summits)"
+   },
+   {
+    "id": "M-geography-0002",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3228.2,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimhal_Glacier.jpg",
+    "identification": "Commons description: 'The best view of a glacier from the road of Shimshal'; categorised Malangutti glacier and Distaghil Sar (annotated image: Distaghil Sar in the background)"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0002",
+  "category": "peak",
+  "english": "Kunyang Chhish",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Kunyang Chhish is a giant peak of about 7,852 m on the southern rim of Shimshal's glaciers. Its north side drops towards the Yazghil Glacier.",
+  "current_media": [
+   {
+    "id": "M-geography-0003",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3152.3,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Khunyang_Chhish_and_Pumari_Chhish.jpg",
+    "identification": "Commons description: 'Khunyang Chhish (centre background) and Pumari Chhish (left background) as seen from Yazghil Sar's western slopes'"
+   },
+   {
+    "id": "M-geography-0004",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1090.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Se9_C2A_%282%29.jpg",
+    "identification": "Commons description: 'Kunyang Chhish from the northeast (January 2019)'; Wikidata P18 of Q1480438"
+   },
+   {
+    "id": "M-geography-0005",
+    "w": 1280,
+    "h": 920,
+    "sharp": 2439.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunyang_Pumari_Chhish.JPG",
+    "identification": "ISS photograph crop: 'Hispar glacier (below) and Kunyang Chhish (centre left) Pumari Chhish (above)'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0003",
+  "category": "peak",
+  "english": "Kunyang Chhish North",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Kunyang Chhish North is a high side summit of Kunyang Chhish. It stands above the upper Yazghil Glacier.",
+  "current_media": [
+   {
+    "id": "M-geography-0006",
+    "w": 1280,
+    "h": 674,
+    "sharp": 2266.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG",
+    "identification": "Annotated ISS photograph: label 4 = Kunyang Chhish North (7108 m)"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0004",
+  "category": "peak",
+  "english": "Pumari Chhish",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Pumari Chhish is a tall, remote peak at the head of the Yazghil Glacier. Climbers have tried its north ridge from the Shimshal side.",
+  "current_media": [
+   {
+    "id": "M-geography-0007",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3152.3,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Khunyang_Chhish_and_Pumari_Chhish.jpg",
+    "identification": "Commons description: 'Pumari Chhish (left background)' seen from Yazghil Sar's western slopes"
+   },
+   {
+    "id": "M-geography-0008",
+    "w": 1280,
+    "h": 920,
+    "sharp": 2439.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunyang_Pumari_Chhish.JPG",
+    "identification": "ISS photograph crop: 'Pumari Chhish (above)'; Wikidata P18 of Q1857756"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0005",
+  "category": "peak",
+  "english": "Yazghil Dome South",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yazghil Dome South is a broad snowy summit at the head of the glaciers above Shimshal. Its height is given as about 7,300 to 7,400 m.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0006",
+  "category": "peak",
+  "english": "Yazghil Dome North",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yazghil Dome North is a snowy dome next to Yazghil Dome South. It was named in a climber's account from 1984.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0007",
+  "category": "peak",
+  "english": "Kanjut Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Kanjut Sar is a huge mountain of about 7,760 m on the ridge between Shimshal and Hispar. Climbers have mostly approached it from the Hispar side.",
+  "current_media": [
+   {
+    "id": "M-geography-0009",
+    "w": 1280,
+    "h": 1707,
+    "sharp": 3643.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Kanjut_Sar.jpg",
+    "identification": "Commons description: 'Aerial view of the Karakorams: Yukshin Gardan Sar (left) and Kanjut Sar (centre)'; Wikidata P18 of Q1552100"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0008",
+  "category": "peak",
+  "english": "Yukshin Gardan Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yukshin Gardan Sar is a high peak of about 7,530 m. Climbers have reached it from Shimshal by walking up the Yazghil Glacier.",
+  "current_media": [
+   {
+    "id": "M-geography-0010",
+    "w": 1280,
+    "h": 854,
+    "sharp": 3547.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Yukshin_Gardan_Sar_-_Yutmaru_Sar.jpg",
+    "identification": "Commons description: 'Yukshin Gardan Sar (left) and Kanjut Sar (right), Yutmaru Sar is directly in front of Yuksin Gardan Sar'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0009",
+  "category": "peak",
+  "english": "Momhil Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Momhil Sar is a peak of about 7,343 m above the Momhil valley. Climbers have tried it from the Shimshal side.",
+  "current_media": [
+   {
+    "id": "M-geography-0011",
+    "w": 1280,
+    "h": 828,
+    "sharp": 1088.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Momhil_Sar_%287343m%29_%2825871754125%29.jpg",
+    "identification": "Commons description: 'Momhil Sar (7343 m) in the background, viewed from Aliabad'"
+   },
+   {
+    "id": "M-geography-0012",
+    "w": 1280,
+    "h": 1571,
+    "sharp": 2482.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Momhil_trivor_ISS.png",
+    "identification": "Annotated ISS photograph of the western Hispar Muztagh; Wikidata P18 of Momhil Sar (Q685488)"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0010",
+  "category": "peak",
+  "english": "Trivor",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Trivor is a big peak whose north side rises above the Momhil Glacier. It was first climbed in 1960.",
+  "current_media": [
+   {
+    "id": "M-geography-0013",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1132.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Trivor_%287577m%29_%2825571147500%29.jpg",
+    "identification": "Commons description: 'Trivor (7577 m) in the background, viewed from Aliabad'"
+   },
+   {
+    "id": "M-geography-0014",
+    "w": 1280,
+    "h": 1571,
+    "sharp": 2482.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Momhil_trivor_ISS.png",
+    "identification": "Annotated ISS photograph of the western Hispar Muztagh; Wikidata P18 of Trivor (Q2344946)"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0011",
+  "category": "peak",
+  "english": "Malangutti Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Malangutti Sar rises at the head of the Malangutti Glacier. Its height is given as about 7,025 m by one report.",
+  "current_media": [
+   {
+    "id": "M-geography-0015",
+    "w": 1280,
+    "h": 674,
+    "sharp": 2266.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG",
+    "identification": "Annotated ISS photograph: label 2 = Malangutti Sar (7207 m)"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0012",
+  "category": "peak",
+  "english": "Bularung Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Bularung Sar is a peak on the way to Distaghil Sar from the Shimshal side. Its north face looks over the Malangutti area.",
+  "current_media": [
+   {
+    "id": "M-geography-0016",
+    "w": 1280,
+    "h": 643,
+    "sharp": 2591.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Bularung_Sar.jpg",
+    "identification": "Commons description: 'The small hill to the right of the center is the Bularung Sar'"
+   },
+   {
+    "id": "M-geography-0017",
+    "w": 1280,
+    "h": 674,
+    "sharp": 2266.1,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Distaghil_ISS.JPG",
+    "identification": "Annotated ISS photograph: label 3 = Bularung Sar (7134 m)"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0013",
+  "category": "peak",
+  "english": "Shimshal Whitehorn",
+  "scientific": null,
+  "alt": [
+   "Odversal",
+   "Ardver Sar"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Shimshal Whitehorn is a sharp white peak above the Malangutti Glacier. It was first climbed in 1986. A Shimshal name for it, Odversal or Adver Sar, appears on maps but still needs checking.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0014",
+  "category": "peak",
+  "english": "Lupghar Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Lupghar Sar is a high, jagged mountain in the Lupghar area. Whether it truly belongs to Shimshal's side of the ridge is not yet confirmed.",
+  "current_media": [
+   {
+    "id": "M-geography-0018",
+    "w": 1280,
+    "h": 1882,
+    "sharp": 2320.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Lupghar_Sar_%287200m%29_Moonrise_%2825845264036%29.jpg",
+    "identification": "Commons description: 'An almost full moon rising above Lupghar Sar (7200 m) viewed from Aliabad, Hunza Valley'"
+   },
+   {
+    "id": "M-geography-0019",
+    "w": 1280,
+    "h": 850,
+    "sharp": 347.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountains_of_hunza.jpg",
+    "identification": "Commons description: 'south-west faces of Lupghar Sar, Momhil Sar and Trivor ... On the right there is Kunyang Chhish'"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0015",
+  "category": "peak",
+  "english": "Yazghil Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yazghil Sar is a peak of about 5,964 m near the Yazghil Glacier. It is shown on a researcher's map of Shimshal's pastures.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0016",
+  "category": "peak",
+  "english": "Mingligh Sar",
+  "scientific": null,
+  "alt": [
+   "Mungalig Sar"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Mingligh Sar is a peak near the Shimshal Pass. Young Shimshali climbers, including girls, have trained on it and made a winter ascent in 2011.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0017",
+  "category": "peak",
+  "english": "Virjerab Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Virjerab Sar stands at the head of the Virjerab Glacier. Climbers walked in from Shimshal and made its first ascent in 2024.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0018",
+  "category": "peak",
+  "english": "Khurdopin Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Khurdopin Sar rises above the Khurdopin Glacier. It was first climbed in 2025 by a team that started from Shimshal.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0019",
+  "category": "peak",
+  "english": "Karun Koh",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5",
+   "Z6"
+  ],
+  "summary": "Karun Koh is a big, lonely peak of about 6,977 m on the northern side of the lower valley. Climbers have reached its glacier from Ziarat in the Shimshal valley.",
+  "current_media": [
+   {
+    "id": "M-geography-0020",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3502.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Passu_Glacier_and_Village_%2827921380362%29.jpg",
+    "identification": "Commons categories: 'Karun Koh', 'Passu Glacier', 'Passu' (description only: 'Passu, Gojal, Gilgit-Baltistan, Pakistan')"
+   }
+  ]
+ },
+ {
+  "id": "SA-PEA-0020",
+  "category": "peak",
+  "english": "Putput (Put Put)",
+  "scientific": null,
+  "alt": [
+   "Put Put"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Putput is a tall rock peak beside the Zardgarben valley, close to the village. Its name comes from a sweet-smelling plant. It rises to about 5,029 m.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0021",
+  "category": "peak",
+  "english": "Ghim Ghim",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Ghim Ghim is a steep rock pinnacle near the Zardgarben valley. Its name means 'slippery', a place where people slip. It was described by an explorer in 1934.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0022",
+  "category": "peak",
+  "english": "Showertsar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Showertsar is the peak above the summer settlement of Shuwert. Its name means 'peak of the black millstone'. Which summit it is on a modern map still needs checking.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0023",
+  "category": "peak",
+  "english": "Yad Sar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Yad Sar means 'Remembrance Peak'. It rises to about 6,015 m above the Gunj-e Dur glaciers, north of the Shimshal Pamir. It was first climbed in 2017.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0024",
+  "category": "peak",
+  "english": "Halshamas Sar (Peak 5,855 m)",
+  "scientific": null,
+  "alt": [
+   "Peak 5,855m"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "This 5,855 m peak stands between two glacier valleys north of Shuijerab. A Japanese team nearly reached its top in 2002 and called it Halshamas Sar. Climbers reached the summit in 2017.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0025",
+  "category": "peak",
+  "english": "Harjoldur Sar (Peak 6104)",
+  "scientific": null,
+  "alt": [
+   "Peak 6104"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Harjoldur Sar is a peak of about 6,104 m above the Virjerab Glacier. A small team walked in from Shimshal and made its first ascent in 2015.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0026",
+  "category": "peak",
+  "english": "Tumladen Sar (Peak 48)",
+  "scientific": null,
+  "alt": [
+   "Peak 48"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Tumladen Sar is a 6,232 m peak above a side glacier of the Virjerab. Climbers who started from Shimshal reached its top for the first time in 2025.",
+  "current_media": []
+ },
+ {
+  "id": "SA-PEA-0027",
+  "category": "peak",
+  "english": "Koh-e-Brobar",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "Koh-e-Brobar is a 6,008 m peak near the Boesam Pass. Shimshali climbers were the first to reach its top. Sources disagree on whether that was in 2001 or 2011.",
+  "current_media": []
+ },
+ {
+  "id": "SA-RIV-0001",
+  "category": "river",
+  "english": "Shimshal River",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Shimshal River carries meltwater from the great glaciers down to the Hunza River. Its flow rises in summer. Sometimes glaciers block it and make lakes that can burst.",
+  "current_media": [
+   {
+    "id": "M-geography-0038",
+    "w": 1280,
+    "h": 1088,
+    "sharp": 2807.7,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_moeizaam_lopen_aan_de_rand_van_de_Shimsha%2C_Bestanddeelnr_29_03.jpg",
+    "identification": "Nationaal Archief description: all four panels along the Shimshal River, incl. 'incision of the Shimshal river into moraine material'"
+   },
+   {
+    "id": "M-geography-0039",
+    "w": 1280,
+    "h": 960,
+    "sharp": 2779.3,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Glaciers_of_Shimsal_Valley_from_space.jpg",
+    "identification": "NASA Earth Observatory: Landsat 8 image of the Shimshal valley and river with the Khurdopin, Yukshin Gardan, Yazghil and Malungutti glaciers that flow into it"
+   }
+  ]
+ },
+ {
+  "id": "SA-RIV-0002",
+  "category": "river",
+  "english": "Pamir-i-Tang",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "'Tang' means narrow, and the Pamir-i-Tang is a narrow gorge leading to the Pamir. Its stream runs through a deep gorge from the high pastures down to the village. Since 1996 the community's path to the Pamir has followed it.",
+  "current_media": []
+ },
+ {
+  "id": "SA-RIV-0003",
+  "category": "river",
+  "english": "Shimshal Braldu River",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3",
+   "Z4",
+   "Z6"
+  ],
+  "summary": "Beyond the Shimshal Pass, the Shimshal Braldu River flows away from India towards the deserts of Central Asia. Along it lie old grazing grounds with huts and sheepfolds.",
+  "current_media": []
+ },
+ {
+  "id": "SA-RIV-0004",
+  "category": "river",
+  "english": "Ghujerab River",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4",
+   "Z6"
+  ],
+  "summary": "The Ghujerab River drains the Ghujerav pastures and flows to the Khunjerab River. Shimshal herders use its upper valley.",
+  "current_media": [
+   {
+    "id": "M-geography-0129",
+    "w": 1280,
+    "h": 1175,
+    "sharp": 2561.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_de_expeditie_in_het_Chapchingal-dal,_het_,_Bestanddeelnr_28_41.jpg",
+    "identification": "Nationaal Archief description: upper-right and lower-left 'dragers doorwaden de Gujirab-rivier' (porters fording the Gujirab river)"
+   },
+   {
+    "id": "M-geography-0130",
+    "w": 1280,
+    "h": 1086,
+    "sharp": 2560.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_Jenny_Visser-Hooft_met_Patiala_en_enkele_,_Bestanddeelnr_28_45.jpg",
+    "identification": "Nationaal Archief description: lower-left 'het Gujirab-dal stroomopwaarts gezien tussen kamp 44 en 45' (the Gujirab valley looking upstream between camps 44 and 45): braided river on a wide gravel floor"
+   }
+  ]
+ },
+ {
+  "id": "SA-RIV-0005",
+  "category": "river",
+  "english": "Lupghar stream",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Lupghar stream is a side stream that joins the Shimshal River in the lower valley. Its water was once described as dark and full of silt.",
+  "current_media": []
+ },
+ {
+  "id": "SA-ROU-0001",
+  "category": "route",
+  "english": "Shimshal Valley Road (Passu-Shimshal road)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "For centuries Shimshal could be reached only on foot. Villagers built this road themselves over many years, and it was finished in 2003.",
+  "current_media": [
+   {
+    "id": "M-geography-0046",
+    "w": 1280,
+    "h": 850,
+    "sharp": 2867.5,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Malanguti_Bridge.jpg",
+    "identification": "Commons description: 'Long exposure shot of the bridge on Shimshal Road'; title 'Malanguti Bridge'"
+   },
+   {
+    "id": "M-geography-0047",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3336.2,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Purk_Zhirekh_%28Mouse_stuck%29.jpg",
+    "identification": "Commons description: 'A road block in Shimshal Valley ... water coming from a nearby glacier' (place name 'Purk Zhirekh')"
+   },
+   {
+    "id": "M-geography-0048",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1521.4,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_Tangh.jpg",
+    "identification": "Commons description: 'this road takes us to Shimshal valley. People say the sun has never hit this place.'"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROU-0002",
+  "category": "route",
+  "english": "Old Passu-Shimshal footpath",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Before the road, people walked a long, risky footpath from Passu to Shimshal. It took several days and crossed cliffs and fast rivers.",
+  "current_media": []
+ },
+ {
+  "id": "SA-ROU-0003",
+  "category": "route",
+  "english": "Old Pamir route via Zardgarben and Shach Mirk passes",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "Long ago, herders reached the Pamir by climbing over two high passes with their animals. It took three or four days and there was little grass on the way.",
+  "current_media": []
+ },
+ {
+  "id": "SA-ROU-0004",
+  "category": "route",
+  "english": "Pamir-e Tang route / Okhar sar route",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "Since 1996, herders reach the Pamir through the Pamir-i-Tang gorge on a path the community built together. It is easier than the old route over the passes.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0001",
+  "category": "settlement",
+  "english": "Shimshal",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1"
+  ],
+  "summary": "Shimshal is a Wakhi-speaking village of several hamlets at about 3,000 m. Families farm small fields and keep yaks, sheep and goats. A long mountain road, built by the villagers, now links it to the Hunza valley.",
+  "current_media": [
+   {
+    "id": "M-geography-0040",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1550.5,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Central_shimshal.jpg",
+    "identification": "Commons title 'Central shimshal'; category 'Shimshal, Hunza'"
+   },
+   {
+    "id": "M-geography-0041",
+    "w": 1280,
+    "h": 854,
+    "sharp": 5861.6,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG",
+    "identification": "Commons description 'Shimshal'; category 'Shimshal, Hunza'"
+   },
+   {
+    "id": "M-geography-0042",
+    "w": 1280,
+    "h": 745,
+    "sharp": 4451.7,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Snow_White_Shimshal.jpg",
+    "identification": "Commons description: 'After snow falling Shimshal is look like Snowwhite'; categories 'Houses in Gilgit-Baltistan', 'Shimshal Valley in Winter'"
+   },
+   {
+    "id": "M-geography-0128",
+    "w": 1280,
+    "h": 1083,
+    "sharp": 2186.4,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Albumblad_met_vier_fotos._Linksboven_opname_van_enkele_expeditieleden_met_de_d,_Bestanddeelnr_28_67.jpg",
+    "identification": "Nationaal Archief description: lower-right 'het dorp Shingshal' (the village of Shingshal); upper-right 'a house with its inhabitants in front, in the village of Shingshal'"
+   },
+   {
+    "id": "M-geography-0136",
+    "w": 1280,
+    "h": 833,
+    "sharp": 1014.4,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:After_rain_in_Shimshal.jpg",
+    "identification": "Commons: category 'Shimshal, Hunza'; description 'the magical view after rain'. Green fields and houses of the village below dark mountains"
+   },
+   {
+    "id": "M-geography-0137",
+    "w": 1280,
+    "h": 798,
+    "sharp": 4867.2,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Landscape_in_Shashal.jpg",
+    "identification": "Commons description: 'this photo was taken in Shamshal valley'. Ripening fields, poplar rows and houses on the valley floor"
+   }
+  ]
+ },
+ {
+  "id": "SA-SET-0002",
+  "category": "settlement",
+  "english": "Shuijerab",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Shuijerab is a summer settlement of stone huts in the Shimshal Pamir. Its name means 'black valley'. Herders stay here before and after their time at the highest pastures.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0003",
+  "category": "settlement",
+  "english": "Shuwert",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Shuwert is the highest summer settlement of Shimshal, at about 4,600 m. About fifty stone huts shelter the herders, and yaks rest in walled pens. It lies just beyond the Shimshal Pass.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0004",
+  "category": "settlement",
+  "english": "Raskam (former Shimshali fields)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z6"
+  ],
+  "summary": "Raskam is a valley where people from Shimshal once grew crops. After the border with China was agreed in 1963, these fields were no longer theirs.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0005",
+  "category": "settlement",
+  "english": "Ferok-i-deor",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Ferok-i-deor means 'the home of Ferok'. In the 1930s a traveller found ruined houses and old fields here in the Braldu valley. People in Shimshal still remember it in their stories.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0006",
+  "category": "settlement",
+  "english": "Chikor (Chikar)",
+  "scientific": null,
+  "alt": [
+   "Chikar",
+   "Chikhor"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Chikor is a green, sheltered stop beside the Braldu River, with springs and willow trees. Herders bring yaks here in winter. Long ago families even kept a small dairy here.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0007",
+  "category": "settlement",
+  "english": "Gozkhun (Ghoskhun)",
+  "scientific": null,
+  "alt": [
+   "Ghoskhun",
+   "Goz Khoon"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Gozkhun means 'house in the grass'. It is a grazing place in the Braldu valley, with tamarisk bushes and a warmer climate. Herders keep it in reserve for hard winters and for the time young yaks are born.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0008",
+  "category": "settlement",
+  "english": "Sherkhun",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Sherkhun is a herders' camp in the Braldu valley beyond the Shimshal Pass. It appears on a researcher's map of Shimshal's pastures. Local people may know it as Shev Khon.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0009",
+  "category": "settlement",
+  "english": "Qomush (Qamish)",
+  "scientific": null,
+  "alt": [
+   "Qamish"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Qomush is a herders' camp near Kuz in the Braldu valley. Its name may describe a place where water bubbles up from the ground. That meaning still needs checking with local people.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0010",
+  "category": "settlement",
+  "english": "Shtür Qomush",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Shtür Qomush is a small herders' camp next to Qomush in the Braldu valley. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0011",
+  "category": "settlement",
+  "english": "Sar-i Laksh",
+  "scientific": null,
+  "alt": [
+   "Sar-i-laksh",
+   "Sar-i-Laksh"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Sar-i Laksh means 'top of the plain'. It is a herders' camp in the lower Braldu valley, at about 3,660 m. Herders may call it Sher Lakhash and keep it for hard winters.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0012",
+  "category": "settlement",
+  "english": "Darband (Jangi Dur)",
+  "scientific": null,
+  "alt": [
+   "Darwaza",
+   "Jangi Dur",
+   "Jang-i-dur",
+   "Durband"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Darband is an old stone wall with two watch-towers high above the Braldu River. Long ago, guards from Hunza watched for travellers here. Today herders still use the place, called Jangi Dur, as a camp.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0013",
+  "category": "settlement",
+  "english": "Chindrikin",
+  "scientific": null,
+  "alt": [
+   "Chindrikit",
+   "Chinderikin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Chindrikin is named after wild clematis, a climbing plant with yellow flowers. It is a low winter camp near where the Braldu meets the Shaksgam River. Here yaks find shelter at about 3,400 m.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0014",
+  "category": "settlement",
+  "english": "Lamars Keshk",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Lamars Keshk is a herders' camp near the place where the Braldu River meets the Shaksgam. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0015",
+  "category": "settlement",
+  "english": "Furzin-e Dasht (Phurzin-i-dasht)",
+  "scientific": null,
+  "alt": [
+   "Phurzin-i-dasht",
+   "Shingshal Aghzi"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Furzin-e Dasht means 'birch trees in the desert'. It lies where the Braldu River flows into the Shaksgam, at the far edge of Shimshal's grazing lands. It is one of the lowest winter camps.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0016",
+  "category": "settlement",
+  "english": "Ghorjerav (Ghorjerab)",
+  "scientific": null,
+  "alt": [
+   "Ghorjerab",
+   "Gorjerav"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Ghorjerav means 'stony valley'. Its camp by the Shaksgam River is one of the lowest places Shimshal's yaks reach in late winter, at about 3,300 m.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0017",
+  "category": "settlement",
+  "english": "Sher Bulak (Sherbuloq)",
+  "scientific": null,
+  "alt": [
+   "Sherbuloq"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Sher Bulak is a wide, bare plain beside the Shaksgam River. When deep snow falls, yaks come here for shelter. Herders hope that new water channels could one day make grass grow here.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0018",
+  "category": "settlement",
+  "english": "Khor-e Sar",
+  "scientific": null,
+  "alt": [
+   "Kor-i-sar"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Khor-e Sar is a winter camp on the Shaksgam River near the Chinese border. Its name probably means 'top of the cliff'. It appears on a researcher's map of Shimshal's pastures.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0019",
+  "category": "settlement",
+  "english": "Abdullah Khan Maidan",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Abdullah Khan Maidan is an open, flat place just below the Shimshal Pass. 'Maidan' means a level field. Herders pass it on the way between Shuijerab and Shuwert.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0020",
+  "category": "settlement",
+  "english": "Wuljo",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Wuljo is a small herders' camp next to Shuwert, just beyond the Shimshal Pass. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0021",
+  "category": "settlement",
+  "english": "Buch Pol",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Buch Pol is a herders' camp below Shuwert, on the path the yaks follow down the Braldu valley. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0022",
+  "category": "settlement",
+  "english": "Bichboi",
+  "scientific": null,
+  "alt": [
+   "Bochboya sar"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3"
+  ],
+  "summary": "Bichboi is a herders' camp below Shuwert. Women herders may graze summer flocks near here. The name still needs checking with local people.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0023",
+  "category": "settlement",
+  "english": "Arbab Parien",
+  "scientific": null,
+  "alt": [
+   "Arbab-i-purien"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Arbab Parien means 'the headman's ladder', after a steep slope on the old path. It is a camp in the upper Pamir-i-Tang, at about 3,850 m, on the way to Shuijerab.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0024",
+  "category": "settlement",
+  "english": "Parieniben and Parienisar (Peryen)",
+  "scientific": null,
+  "alt": [
+   "Peryen",
+   "Peryen sar",
+   "Paryen",
+   "Purien e ben"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Parien means 'ladder' or 'steps' in Wakhi. These two camps sit at the bottom and top of a steep climb on the path to the Pamir. Herders have rested here for generations.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0025",
+  "category": "settlement",
+  "english": "Targeen (Targeen Dur)",
+  "scientific": null,
+  "alt": [
+   "Targeen Dur"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Targeen is named after the tamarisk, a hardy shrub. It was the overnight stop on the old route to the Pamir, below the steep Shatchmerk Pass. Villagers built a safer path here for their animals.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0026",
+  "category": "settlement",
+  "english": "Chashkin",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Chashkin is a herders' camp near the Shatchmerk Pass on the old route to the Pamir. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0027",
+  "category": "settlement",
+  "english": "Pamir Maidan",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Pamir Maidan is a high pasture camp at about 4,350 m. 'Maidan' means a flat open field. From here a path leads north towards the Ghujerav pastures.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0028",
+  "category": "settlement",
+  "english": "Bipardapert",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Bipardapert is a herders' camp north of Pamir Maidan. Its name may end in 'pert', a Wakhi word for a grassy slope. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0029",
+  "category": "settlement",
+  "english": "Past Furzeen",
+  "scientific": null,
+  "alt": [
+   "pasth furzin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Furzeen means 'place of birch trees'. Past Furzeen, the lower of two Furzeen camps, sits in the Pamir-i-Tang gorge at about 3,550 m. Villagers have built a shared summer hut in Furzeen.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0030",
+  "category": "settlement",
+  "english": "Wuch Furzeen",
+  "scientific": null,
+  "alt": [
+   "wouch furzin"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Wuch Furzeen is the upper of two birch-grove camps in the Pamir-i-Tang gorge. A small bridge nearby carries its name.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0031",
+  "category": "settlement",
+  "english": "Garesar (Gare Sar)",
+  "scientific": null,
+  "alt": [
+   "Gare Sar",
+   "Garsar"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Garesar is the first camp on the way from the village to the Pamir, at about 3,170 m. Villagers built the path here bit by bit, as gifts to the community.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0032",
+  "category": "settlement",
+  "english": "Yazben",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Yazben means a place 'beneath the glacier'. It lies near the end of the Yazghil Glacier, where herders start up the Yazghil valley. Elders remember a forest here before a great flood.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0033",
+  "category": "settlement",
+  "english": "Yazian",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Yazian is a herders' camp in the Yazghil valley, on the way to the summer pastures beside the glacier. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0035",
+  "category": "settlement",
+  "english": "Baruchit Gaz",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Baruchit Gaz is a herders' camp between the Yazghil and Khurdopin glaciers. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0036",
+  "category": "settlement",
+  "english": "Cheng Cheng",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Cheng Cheng is a herders' camp near the Khurdopin Glacier. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0037",
+  "category": "settlement",
+  "english": "Past Jilga",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Past Jilga is a camp near the meeting of the Khurdopin and Virjerab glaciers. We know it only from a researcher's map so far.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0034",
+  "category": "settlement",
+  "english": "Parigoz",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Parigoz is a meadow with a herders' camp high beside the Yazghil Glacier. Climbers pass it on the way to the big peaks.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0038",
+  "category": "settlement",
+  "english": "Rech",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Rech is a camp near the Virjerab Glacier on a researcher's map. In local stories, Rech is also a barren plain that villagers watered with a new channel. These may be two different places.",
+  "current_media": []
+ },
+ {
+  "id": "SA-SET-0039",
+  "category": "settlement",
+  "english": "Mandiqshlaq (Mandikshlakh)",
+  "scientific": null,
+  "alt": [
+   "Mandikshlakh"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Mandiqshlaq is the main herders' settlement in the Ghujerav pastures, at about 4,100 m. Shepherds walk two days over the Boesam Pass to reach it. They take turns to look after the village's animals here in summer.",
+  "current_media": []
+ },
+ {
+  "id": "SA-VAL-0001",
+  "category": "valley",
+  "english": "Shimshal Valley",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Shimshal valley runs from the Hunza River up to the great glaciers. Together with its side valleys and high pastures, Shimshal's land covers about 2,700 square kilometres.",
+  "current_media": [
+   {
+    "id": "M-geography-0043",
+    "w": 1280,
+    "h": 960,
+    "sharp": 2779.3,
+    "kind": "satellite_image",
+    "role": "satellite",
+    "source": "https://commons.wikimedia.org/wiki/File:Glaciers_of_Shimsal_Valley_from_space.jpg",
+    "identification": "NASA Earth Observatory: 'Glaciers of Shimshal Valley' - Landsat 8 view of the valley and its surge-type glaciers"
+   },
+   {
+    "id": "M-geography-0045",
+    "w": 1280,
+    "h": 890,
+    "sharp": 3619.9,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+    "identification": "Commons description: 'Shimshal valley in July'"
+   },
+   {
+    "id": "M-geography-0138",
+    "w": 1280,
+    "h": 960,
+    "sharp": 3970.0,
+    "kind": "photograph",
+    "role": "local_evidence",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimshal_Winter.jpg",
+    "identification": "Commons description: 'Picture taken in Shimshal valley on 12 December 2008 during snow'; categories 'Shimshal Valley in Winter', 'South Ghujerab Mountains'"
+   }
+  ]
+ },
+ {
+  "id": "SA-VAL-0002",
+  "category": "valley",
+  "english": "Ishpardin (Shipodin)",
+  "scientific": null,
+  "alt": [
+   "Spodeen"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Ishpardin means 'place of rhubarb'. It is a wide, sheltered side valley on the way to the Boesam Pass.",
+  "current_media": []
+ },
+ {
+  "id": "SA-VAL-0003",
+  "category": "valley",
+  "english": "Mai Dur (Valley of Ewes)",
+  "scientific": null,
+  "alt": [
+   "Maidur",
+   "South Mai Dur"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z4"
+  ],
+  "summary": "Mai Dur means 'valley of the ewes', after wild sheep. It is a side valley of the Ghujerav pastures. Its stream joins the main valley at the herders' settlement of Mandiqshlaq.",
+  "current_media": []
+ }
+]

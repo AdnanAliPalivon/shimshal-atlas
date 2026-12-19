@@ -1,0 +1,1074 @@
+[
+ {
+  "id": "SA-MIN-0001",
+  "category": "ore",
+  "english": "Gold (placer gold)",
+  "scientific": "Au",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Tiny grains of gold are found in the sand and gravel of the Shimshal River. Gold washers visited in the 1930s, but found little. Where the gold first came from is still unknown.",
+  "current_media": [
+   {
+    "id": "M-minerals-0001",
+    "w": 1280,
+    "h": 829,
+    "sharp": 3436.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q897 ('gold'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0002",
+  "category": "mineral",
+  "english": "Pyrite (detrital, auriferous)",
+  "scientific": "FeS2",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Pyrite is a shiny, brassy mineral often called fool's gold. In Shimshal's river sands, some pyrite grains carry real gold inside them.",
+  "current_media": [
+   {
+    "id": "M-minerals-0002",
+    "w": 1280,
+    "h": 1629,
+    "sharp": 2233.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyrite_-_Huanzala_mine,_Huallanca,_Bolognesi,_Ancash,_Peru.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q50769 ('pyrite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0003",
+  "category": "mineral",
+  "english": "Chloritoid",
+  "scientific": "(Fe,Mg,Mn)2Al4Si2O10(OH)4",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Chloritoid is a dark green mineral that grows when muddy rocks are gently heated and squeezed. It is found in the slates of the lower valley.",
+  "current_media": [
+   {
+    "id": "M-minerals-0003",
+    "w": 1280,
+    "h": 1184,
+    "sharp": 1430.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Chloritoid-bem-12b.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q531280 ('chloritoid'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0004",
+  "category": "mineral",
+  "english": "Epidote",
+  "scientific": "Ca2(Fe,Al)Al2(SiO4)(Si2O7)O(OH)",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Epidote is a pistachio-green mineral. It forms when rocks are changed by heat and pressure, and it occurs in the slates of the lower valley.",
+  "current_media": [
+   {
+    "id": "M-minerals-0004",
+    "w": 1280,
+    "h": 960,
+    "sharp": 3465.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Epidote_-_Canta,_Lima,_Peru.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q272844 ('epidote'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0005",
+  "category": "mineral",
+  "english": "Muscovite (including sericite)",
+  "scientific": "KAl2(Si3Al)O10(OH,F)2",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3",
+   "Z5"
+  ],
+  "summary": "Muscovite is a mica that splits into thin, shiny sheets. Tiny flakes of it make Shimshal's slates and phyllites glint in the sun.",
+  "current_media": [
+   {
+    "id": "M-minerals-0005",
+    "w": 1280,
+    "h": 753,
+    "sharp": 1863.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Mineraly.sk_-_muskovit.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q106532 ('muscovite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0006",
+  "category": "mineral",
+  "english": "Biotite",
+  "scientific": "K(Mg,Fe)3AlSi3O10(OH,F)2",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3",
+   "Z5"
+  ],
+  "summary": "Biotite is a dark mica that forms thin, flexible flakes. It occurs in the changed rocks of the valley and near the Shimshal Pass.",
+  "current_media": [
+   {
+    "id": "M-minerals-0100",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1033.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Biotite_aggregate_-_Ochtendung,_Eifel,_Germany.jpg",
+    "identification": "Commons description: 'Biotite aggregate (Image width: 2,5 mm)'; Wikidata image of biotite (Q105794)"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0007",
+  "category": "mineral",
+  "english": "Andalusite",
+  "scientific": "Al2SiO5",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3",
+   "Z5"
+  ],
+  "summary": "Andalusite is a mineral that grows when hot molten rock bakes the rocks around it. Geologists found it near the Shimshal Pass.",
+  "current_media": [
+   {
+    "id": "M-minerals-0006",
+    "w": 1280,
+    "h": 1920,
+    "sharp": 2334.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Andalusite_-_Malacheta,_Minas_Gerais,_Brazil.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q192637 ('andalusite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0008",
+  "category": "mineral",
+  "english": "Garnet (species not specified)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3",
+   "Z5"
+  ],
+  "summary": "Garnets are small, often red crystals that grow in rocks under heat and pressure. Geologists report them near the Shimshal Pass, but not as gems.",
+  "current_media": [
+   {
+    "id": "M-minerals-0101",
+    "w": 1280,
+    "h": 1280,
+    "sharp": 841.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:GarnetCrystalUSGOV.jpg",
+    "identification": "Commons description: 'Garnet. Jeffery Mine, Quebec, Canada. Bureau of Mines, Mineral Specimens'; Wikidata image of the garnet group (Q105368)"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0009",
+  "category": "mineral",
+  "english": "Zircon (detrital)",
+  "scientific": "ZrSiO4",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Zircon is a tough little crystal that survives for billions of years. Grains of it are found in Shimshal's slates and river sands.",
+  "current_media": [
+   {
+    "id": "M-minerals-0007",
+    "w": 1280,
+    "h": 1174,
+    "sharp": 1032.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Zircon-t09zirc-06c.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q178928 ('zircon'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0010",
+  "category": "mineral",
+  "english": "Tourmaline (species not specified)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Tourmaline forms long, striped crystals. In Shimshal it is known only as tiny grains in the slates.",
+  "current_media": [
+   {
+    "id": "M-minerals-0102",
+    "w": 1280,
+    "h": 864,
+    "sharp": 736.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:TourmalineUSGOV.jpg",
+    "identification": "Wikidata image of tourmaline (Q179911); Commons category 'Schorl' (black iron tourmaline)"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0011",
+  "category": "mineral",
+  "english": "Chlorite (group)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Chlorite is a soft green mineral that forms when other minerals are changed by warm water. It is common in the altered dykes of the valley.",
+  "current_media": [
+   {
+    "id": "M-minerals-0103",
+    "w": 1280,
+    "h": 909,
+    "sharp": 3102.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Clinocloro._Oj%C3%A9n_(M%C3%A1laga).jpg",
+    "identification": "Commons description: 'Clinochlore. Aggregate of stacked flatened crystals. Peñoncillo mine, Ojén (Málaga) Spain. 6,5 cm'"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0012",
+  "category": "mineral",
+  "english": "Dolomite (mineral)",
+  "scientific": "CaMg(CO3)2",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Dolomite is a mineral much like calcite but with magnesium in it. It builds the pale rocks of the lower Shimshal gorge.",
+  "current_media": [
+   {
+    "id": "M-minerals-0008",
+    "w": 1280,
+    "h": 995,
+    "sharp": 801.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolomite-Magn%C3%A9site-_Navarre.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q167741 ('dolomite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0013",
+  "category": "mineral",
+  "english": "Calcite",
+  "scientific": "CaCO3",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Calcite is a common, soft mineral that fizzes in weak acid. In Shimshal it fills thin white veins in the slates.",
+  "current_media": [
+   {
+    "id": "M-minerals-0009",
+    "w": 1280,
+    "h": 1927,
+    "sharp": 1616.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Calcite_(Mexique)_.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q171917 ('calcite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0014",
+  "category": "mineral",
+  "english": "Quartz",
+  "scientific": "SiO2",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Quartz is one of the hardest common minerals and comes in clear or white grains. It is found in the sandy layers of Shimshal's slates.",
+  "current_media": [
+   {
+    "id": "M-minerals-0010",
+    "w": 1280,
+    "h": 1090,
+    "sharp": 1144.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Quartz_Br%C3%A9sil.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q43010 ('quartz'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MIN-0015",
+  "category": "mineral",
+  "english": "Plagioclase (sodic, 'acid plagioclase')",
+  "scientific": "plagioclase",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2"
+  ],
+  "summary": "Plagioclase is a common rock-forming mineral, usually white or grey. In Shimshal, tiny grains of it are found in the sandy layers of the slates. They were washed in from older granite rocks long ago.",
+  "current_media": [
+   {
+    "id": "M-minerals-0104",
+    "w": 1280,
+    "h": 1048,
+    "sharp": 2842.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Plagioklas1.jpg",
+    "identification": "Commons description: grain of plagioclase seen in thin section under crossed polarisers (100x), with biotite above and amphibole below; Wikidata image of plagioclase (Q714830)"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0001",
+  "category": "rock",
+  "english": "Slate",
+  "scientific": "slate",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Slate is a dark rock that splits into flat sheets. It began as mud on an ancient sea floor. Much of the lower valley is made of it.",
+  "current_media": [
+   {
+    "id": "M-minerals-0011",
+    "w": 1280,
+    "h": 1124,
+    "sharp": 814.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:SlateUSGOV.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q207079 ('slate'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0002",
+  "category": "rock",
+  "english": "Dolostone (dolomite rock)",
+  "scientific": "dolostone",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Dolostone is a pale, hard rock made mostly of the mineral dolomite. It forms the walls of the narrow lower gorge.",
+  "current_media": [
+   {
+    "id": "M-minerals-0012",
+    "w": 1280,
+    "h": 960,
+    "sharp": 295.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolomite_Morocco.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1134814 ('dolostone'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0003",
+  "category": "rock",
+  "english": "Marble (dolomitic)",
+  "scientific": "dolomitic marble",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Marble is limestone or dolostone changed by heat and pressure. Dolomitic marble is found at the lowest end of the Shimshal valley.",
+  "current_media": [
+   {
+    "id": "M-minerals-0013",
+    "w": 1280,
+    "h": 853,
+    "sharp": 5153.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Cararra-Steinbruch_retouched.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q40861 ('marble'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0004",
+  "category": "rock",
+  "english": "Limestone",
+  "scientific": "limestone",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z5"
+  ],
+  "summary": "Limestone near Shimshal holds the shells of animals that lived in a warm sea about 290 million years ago. Today it lies high in the mountains.",
+  "current_media": [
+   {
+    "id": "M-minerals-0014",
+    "w": 1280,
+    "h": 960,
+    "sharp": 6756.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Limestone_outcrop_in_Citatah.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q23757 ('limestone'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0005",
+  "category": "rock",
+  "english": "Sandstone (quartzarenite / subarkose)",
+  "scientific": "sandstone",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2"
+  ],
+  "summary": "Sandstone is rock made of sand grains pressed together. It forms layers between the slates and in old rock beds near the village.",
+  "current_media": [
+   {
+    "id": "M-minerals-0015",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1772.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:SmallCrater06_ST_08.JPG",
+    "identification": "Image designated (P18) for Wikidata item Q13085 ('sandstone'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0006",
+  "category": "rock",
+  "english": "Conglomerate",
+  "scientific": "conglomerate",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Conglomerate is a rock full of rounded pebbles cemented together. The pebbles were once rolled by ancient rivers or sea currents.",
+  "current_media": [
+   {
+    "id": "M-minerals-0105",
+    "w": 1280,
+    "h": 824,
+    "sharp": 3363.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Lehigh_conglom.jpg",
+    "identification": "Commons description: 'Boulder of conglomerate with cobble-sized clasts. Rock hammer for scale. Probably from the Shawangunk Formation'"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0007",
+  "category": "rock",
+  "english": "Granodiorite (Karakorum Axial Batholith)",
+  "scientific": "granodiorite",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z5"
+  ],
+  "summary": "Granodiorite is a speckled rock like granite that cooled slowly underground. It builds the great wall of peaks on the south side of the valley.",
+  "current_media": [
+   {
+    "id": "M-minerals-0106",
+    "w": 1280,
+    "h": 960,
+    "sharp": 7810.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Granodiorite_fine-grained.jpg",
+    "identification": "Commons description: 'Fine-grained facies of Piégut-Pluviers granodiorite, northwestern Massif Central, France'"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0008",
+  "category": "rock",
+  "english": "Granite (Shimshal Pass granitic bodies)",
+  "scientific": "granite",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z3",
+   "Z5"
+  ],
+  "summary": "Granite is a speckled rock that formed from cooled magma. Large granite bodies are reported near the Shimshal Pass.",
+  "current_media": [
+   {
+    "id": "M-minerals-0016",
+    "w": 1280,
+    "h": 853,
+    "sharp": 3501.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Calangianus,_cava_di_granito_dismessa_(02).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q41177 ('granite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0009",
+  "category": "rock",
+  "english": "Phyllite (contact and low-grade metapelite)",
+  "scientific": "phyllite",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3",
+   "Z5"
+  ],
+  "summary": "Phyllite is a shiny, wavy rock, a little more changed than slate. It occurs in the lower valley and near the Shimshal Pass.",
+  "current_media": [
+   {
+    "id": "M-minerals-0017",
+    "w": 1280,
+    "h": 1049,
+    "sharp": 1659.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:PhylliteUSGOV.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q731880 ('phyllite'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0010",
+  "category": "rock",
+  "english": "Altered mafic/ultrabasic dyke rock",
+  "scientific": "altered dyke rock",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Thin walls of once-molten rock, called dykes, cut through the slates and dolomites. Hot water later changed their minerals, so their first make-up is hard to tell.",
+  "current_media": [
+   {
+    "id": "M-minerals-0107",
+    "w": 1280,
+    "h": 1271,
+    "sharp": 2997.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Polished_Diabase.jpg",
+    "identification": "Commons description: 'A sample of diabase with a polished surface on one side; the white minerals are plagioclase feldspar and the black are clinopyroxene'; Wikidata image of diabase (Q753016)"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0011",
+  "category": "rock",
+  "english": "Siltstone",
+  "scientific": "siltstone",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Siltstone is a rock made of very fine grains, finer than sand. In Shimshal it forms thin layers in the dark slates. These layers were laid down by underwater mudflows long ago.",
+  "current_media": [
+   {
+    "id": "M-minerals-0108",
+    "w": 1280,
+    "h": 1067,
+    "sharp": 418.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:SiltstoneUSGOV.jpg",
+    "identification": "Commons description: 'Siltstone'; Wikidata image of siltstone (Q565731)"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0012",
+  "category": "rock",
+  "english": "Marl",
+  "scientific": "marl",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Marl is a soft rock made of clay mixed with lime. Green marl layers are found between the pale dolomites of the lower gorge. They formed in a shallow ancient sea.",
+  "current_media": [
+   {
+    "id": "M-minerals-0109",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1859.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Piece_of_marl.JPG",
+    "identification": "Commons description: 'Piece of marl'; Wikidata image of marl (Q184053)"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0013",
+  "category": "rock",
+  "english": "Dolomitic breccia",
+  "scientific": "dolomitic breccia",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Breccia is a rock made of sharp, broken pieces stuck together. In the lower Shimshal gorge, pieces of dolomite form such a breccia. Scientists photographed it next to a dark dyke.",
+  "current_media": []
+ },
+ {
+  "id": "SA-ROC-0014",
+  "category": "rock",
+  "english": "Stromatolitic dolomite (stromatolites)",
+  "scientific": "stromatolitic dolomite",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Stromatolites are rock layers built up by tiny microbes in warm, shallow water. They are among the oldest kinds of fossil life on Earth. Some are found in the dolomite cliffs of the lower Shimshal gorge.",
+  "current_media": [
+   {
+    "id": "M-minerals-0110",
+    "w": 1280,
+    "h": 851,
+    "sharp": 947.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Stromatolitic_dolostone_(Lykins_Formation,_Permian-Triassic;_Front_Range,_Colorado,_USA)_1_(8362704271).jpg",
+    "identification": "Commons title/description: stromatolitic dolostone of the Lykins Formation (Permian-Triassic), Front Range, Colorado"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0015",
+  "category": "rock",
+  "english": "Quartzite",
+  "scientific": "quartzite",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Quartzite is a very hard rock made almost entirely of quartz. In Shimshal it forms thin bands inside the slates near the mouth of the valley. Some bands have been stretched into sausage-like pieces.",
+  "current_media": [
+   {
+    "id": "M-minerals-0111",
+    "w": 1280,
+    "h": 854,
+    "sharp": 1832.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Quartzite_Solli%C3%A8res.jpg",
+    "identification": "Commons description: bluish quartzite with phyllitic layers (phengite, chlorite), Dent Parrachée slopes, Sollières, Haute Maurienne, France"
+   }
+  ]
+ },
+ {
+  "id": "SA-ROC-0016",
+  "category": "rock",
+  "english": "Gneiss (as pebbles)",
+  "scientific": "gneiss",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Gneiss is a striped rock formed deep in the Earth under great heat and pressure. In Shimshal it is found only as rounded pebbles inside an old conglomerate. Rivers carried these pebbles from older mountains long ago.",
+  "current_media": [
+   {
+    "id": "M-minerals-0112",
+    "w": 1280,
+    "h": 770,
+    "sharp": 1470.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Gneiss.jpg",
+    "identification": "Wikipedia lead image for 'Gneiss'; Commons: 'This rock is a property of museum of geology of University of Tartu'"
+   }
+  ]
+ },
+ {
+  "id": "SA-TEC-0001",
+  "category": "terrane",
+  "english": "Karakoram (Karakorum) Block / North Karakorum Terrain",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3",
+   "Z4",
+   "Z5"
+  ],
+  "summary": "Shimshal sits on a huge slab of Earth's crust called the Karakoram Block. Long ago it was pushed and folded as India pressed into Asia. Its rocks tell a story hundreds of millions of years long.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0002",
+  "category": "batholith",
+  "english": "Karakorum Axial Batholith (Hunza Plutonic Unit)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z5"
+  ],
+  "summary": "South of the valley runs a long belt of granite-like rock, formed from melted rock that cooled deep underground. Geologists call it the Karakorum Axial Batholith. Many of the highest peaks above Shimshal are made of it.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0003",
+  "category": "terrane",
+  "english": "Sost Unit",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Sost Unit is a pile of rock layers that were folded and stacked like a crumpled rug. Geologists traced it from Upper Hunza into the lower Shimshal valley.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0004",
+  "category": "terrane",
+  "english": "Guhjal Unit",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Guhjal Unit is a band of marble and dolomite rocks. Its eastern end is found in the lowest part of the Shimshal valley, near the Hunza River.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0005",
+  "category": "terrane",
+  "english": "Misgar Unit",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z5"
+  ],
+  "summary": "The Misgar Unit is made mostly of dark slate. Geologists think it continues into the upper Shimshal valley, though this is not fully mapped.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0006",
+  "category": "fault",
+  "english": "Upper Hunza Fault",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Upper Hunza Fault is a crack in the Earth's crust where rocks have moved. Scientists think it might reach into the lower Shimshal valley, but nobody has shown this for sure.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0007",
+  "category": "fault",
+  "english": "N-S fault terminating the Guhjal marbles (unnamed)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "A fault running north to south cuts off the Guhjal marbles in the lowest part of the valley. It has no name yet.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0008",
+  "category": "structure",
+  "english": "Shimshal valley folds and strike-slip fault system",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The rocks of the Shimshal valley are bent into folds and cut by faults. These formed as the mountains were squeezed in the last tens of millions of years.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0009",
+  "category": "structure",
+  "english": "Sost Anticline (alternative interpretation)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "Not all geologists read the rocks the same way. One team thought Shimshal lies on the side of a giant upward fold, while others disagree. Both ideas are kept here.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0010",
+  "category": "formation",
+  "english": "Gircha Formation",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Gircha Formation is a layer of old sandstone and shale, about 290 million years old. It can be seen in the lower Shimshal valley.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0011",
+  "category": "formation",
+  "english": "Lupghar Formation",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2"
+  ],
+  "summary": "The Lupghar Formation is named after the Lupghar valley near Shimshal. Its layers hold shells of ancient sea creatures from about 290 million years ago.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0012",
+  "category": "formation",
+  "english": "Panjshah Formation",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2"
+  ],
+  "summary": "The Panjshah Formation is a set of limestones and sandy layers from an ancient sea. Geologists studied it in the Zardgar Bin gully above the village.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0013",
+  "category": "formation",
+  "english": "Kundil Formation",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Kundil Formation is a limestone with bands of flinty chert, from late in the Permian period. It is reported to reach into the Shimshal valley.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0014",
+  "category": "formation",
+  "english": "Shimshal Slates (informal)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Shimshal Slates are thick dark rocks that line much of the lower valley. They began as mud on a deep sea floor. Their exact age is still uncertain.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0015",
+  "category": "formation",
+  "english": "Karum Kush Dolomites (informal)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z5"
+  ],
+  "summary": "The Karum Kush Dolomites form the narrow rocky gorge of the lower valley. Geologists gave them this informal name in the 1980s, and how they link to other rock units is still debated.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0016",
+  "category": "formation",
+  "english": "Pasu Slates",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z6"
+  ],
+  "summary": "The Pasu Slates are dark layered rocks named after nearby Passu. They reach the mouth of the Shimshal valley.",
+  "current_media": []
+ },
+ {
+  "id": "SA-TEC-0017",
+  "category": "formation",
+  "english": "Guhjal Formation (Gujhal Dolomite)",
+  "scientific": null,
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2"
+  ],
+  "summary": "The Guhjal Formation is a dolomite rock that has been slightly changed by heat and pressure into marble. It reaches the lowest part of the Shimshal valley.",
+  "current_media": []
+ }
+]

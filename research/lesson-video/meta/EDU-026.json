@@ -1,0 +1,58 @@
+{
+ "id": "EDU-026",
+ "seconds": 14.5,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Not long ago, there was no road, and people walked for days to reach Shimshal."
+  },
+  {
+   "t": 3.25,
+   "text": "Villagers cut a road into the rocky cliffs themselves, starting around 1985."
+  },
+  {
+   "t": 7.0,
+   "text": "The road opened in 2003. Now a jeep trip takes just a few hours."
+  },
+  {
+   "t": 10.5,
+   "text": "But floods and landslides can still block the way."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Malangutti Glacier seen from the Shimshal road",
+   "creator": "Fayeem Avzl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shimhal_Glacier.jpg",
+   "attribution": "Fayeem Avzl, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: the Shimshal road in the gorge",
+   "creator": "Fayeem Avzl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shimshal_Tangh.jpg",
+   "attribution": "Fayeem Avzl, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Malangutti bridge on the Shimshal road",
+   "creator": "Maaz Kamal",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Malanguti_Bridge.jpg",
+   "attribution": "Maaz Kamal, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: glacier meltwater blocking the Shimshal road at Purk Zhirekh",
+   "creator": "Fayeem Avzl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Purk_Zhirekh_%28Mouse_stuck%29.jpg",
+   "attribution": "Fayeem Avzl, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: work began 1985, opened 2003 after about 18 years; journey from days to hours; 2017 Khurdopin drainage washed away parts of the road (key_facts). All photos are of the Shimshal road."
+}

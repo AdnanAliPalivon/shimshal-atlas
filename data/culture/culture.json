@@ -250,7 +250,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0010",
+        "M-culture-0011",
+        "M-culture-0012"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -388,7 +392,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0013",
+        "M-culture-0014",
+        "M-culture-0015"
+      ],
       "missing": [
         "attributes.how",
         "attributes.meaning",
@@ -766,7 +774,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0016",
+        "M-culture-0017",
+        "M-culture-0018"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -988,7 +1000,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-culture-0004"
+        "M-culture-0004",
+        "M-culture-0019",
+        "M-culture-0020"
       ],
       "missing": [
         "attributes.when",
@@ -1144,7 +1158,10 @@
         ]
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0021",
+        "M-culture-0022"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -1270,7 +1287,8 @@
       "sensitive_location": false,
       "media": [
         "M-culture-0001",
-        "M-culture-0003"
+        "M-culture-0003",
+        "M-culture-0023"
       ],
       "missing": [
         "attributes.meaning",
@@ -1407,7 +1425,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0024",
+        "M-culture-0025"
+      ],
       "missing": [
         "attributes.change"
       ],
@@ -1645,7 +1666,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-culture-0002"
+        "M-culture-0002",
+        "M-culture-0026",
+        "M-culture-0027"
       ],
       "missing": [
         "attributes.meaning"
@@ -1797,7 +1820,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0028",
+        "M-culture-0029",
+        "M-culture-0030"
+      ],
       "missing": [
         "attributes.meaning"
       ],
@@ -1957,7 +1984,9 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0031"
+      ],
       "missing": [
         "attributes.how",
         "attributes.meaning"
@@ -2117,7 +2146,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0032",
+        "M-culture-0033",
+        "M-culture-0034"
+      ],
       "missing": [],
       "needs_local_confirmation": [
         "Wakhi spellings as printed by the source; standard spelling to be confirmed by a Wakhi speaker from Shimshal (shpun/shpoon/shapoon)",
@@ -2384,7 +2417,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0035",
+        "M-culture-0036",
+        "M-culture-0037"
+      ],
       "missing": [
         "attributes.meaning",
         "attributes.change"
@@ -2476,7 +2513,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0038",
+        "M-culture-0039"
+      ],
       "missing": [
         "attributes.how",
         "attributes.change"
@@ -2611,7 +2651,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0040",
+        "M-culture-0041"
+      ],
       "missing": [
         "attributes.how"
       ],
@@ -3043,7 +3086,9 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0042"
+      ],
       "missing": [
         "attributes.how",
         "attributes.change"
@@ -3164,7 +3209,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0043",
+        "M-culture-0044"
+      ],
       "missing": [
         "attributes.how",
         "attributes.meaning",
@@ -3392,7 +3440,9 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0045"
+      ],
       "missing": [
         "attributes.when"
       ],
@@ -4036,7 +4086,9 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0046"
+      ],
       "missing": [
         "attributes.how",
         "attributes.meaning",
@@ -4294,7 +4346,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0047",
+        "M-culture-0048"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -4546,7 +4601,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0049",
+        "M-culture-0050"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -4645,7 +4703,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0051",
+        "M-culture-0052",
+        "M-culture-0053"
+      ],
       "missing": [
         "attributes.how",
         "names.wakhi"
@@ -4877,7 +4939,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0054",
+        "M-culture-0056",
+        "M-culture-0081"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -4987,7 +5053,9 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0057"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -5138,7 +5206,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0058",
+        "M-culture-0059",
+        "M-culture-0060"
+      ],
       "missing": [
         "attributes.when",
         "attributes.meaning"
@@ -5254,7 +5326,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0061",
+        "M-culture-0062"
+      ],
       "missing": [
         "attributes.how",
         "attributes.meaning"
@@ -5375,7 +5450,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0063",
+        "M-culture-0064"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -5536,7 +5614,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0065",
+        "M-culture-0066"
+      ],
       "missing": [
         "attributes.when",
         "attributes.meaning",
@@ -5675,7 +5756,8 @@
       "sensitive_location": false,
       "media": [
         "M-culture-0007",
-        "M-culture-0008"
+        "M-culture-0008",
+        "M-culture-0067"
       ],
       "missing": [
         "attributes.when",
@@ -5779,7 +5861,9 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0068"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -5864,7 +5948,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0069",
+        "M-culture-0070",
+        "M-culture-0071"
+      ],
       "missing": [
         "attributes.how",
         "attributes.meaning",
@@ -5998,7 +6086,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0072",
+        "M-culture-0073",
+        "M-culture-0074"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -6119,7 +6211,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0075",
+        "M-culture-0076",
+        "M-culture-0077"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",
@@ -6343,7 +6439,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-culture-0078",
+        "M-culture-0080",
+        "M-culture-0079"
+      ],
       "missing": [
         "attributes.when",
         "attributes.how",

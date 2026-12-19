@@ -35,7 +35,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
   const pair = photos.find((m) => m.pair);
   const after = pair?.pairWith ? media[pair.pairWith] : undefined;
   const old = photos.find((m) => /\b(18\d\d|19[0-4]\d)\b/.test(m.taken || "") && m.kind === "photograph");
-  const hero = after ? pair : photos.find((m) => !m.pair && m.kind !== "map" && m !== old) || photos.find((m) => !m.pair && m.kind !== "map") || photos[0];
+  const hero = after ? pair : photos.find((m) => !m.pair && m.kind === "photograph" && m !== old) || photos.find((m) => !m.pair && m.kind !== "map" && m !== old) || photos.find((m) => !m.pair && m.kind !== "map") || photos[0];
   const surge = hasSurge(e.id);
   const claims = Object.fromEntries(e.claims.map((c) => [c.id, c]));
   const a = e.attributes;
@@ -59,12 +59,12 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
   const referenced = new Set(JSON.stringify(Object.fromEntries(Object.entries(a).filter(([k]) => !storyKeys.has(k)))).match(/SA-[A-Z]{3}-\d{4}\/C\d+/g) || []);
   const stories = e.claims.filter((c) => isStory(c) && !referenced.has(c.id));
   const beacons = stories.some((c) => /beacon|bonfire/i.test(c.statement));
-  const dark = document.documentElement.classList.contains("dark");
+  const dark = p.dark ?? (typeof matchMedia !== "undefined" && matchMedia("(prefers-color-scheme: dark)").matches);
 
   return (
     <article>
       <div className="hero" style={{ height: hero ? heroHeight(hero) : 300 }}>
-        {after && pair ? <Wipe a={pair} b={after} /> : hero ? <Photo m={hero} alt={`${name}${hero.inShimshal ? ", photographed in Shimshal" : ""}`} priority position="50% 42%" style={{ animation: `settle 3s ${E} both` }} />
+        {after && pair ? <Wipe a={pair} b={after} /> : hero ? <HeroGallery hero={hero} photos={photos} name={name} />
           : <span className="contour" style={{ position: "absolute", inset: 0 }} />}
         {hero && <span className="shade" style={after ? { pointerEvents: "none" } : undefined} />}
         {hero && <span className="grain" />}
@@ -118,7 +118,7 @@ function EntryView({ e, index, media, sources }: { e: Entry; index: IndexEntry[]
               <span style={{ fontSize: 15, lineHeight: 1.45, animation: `up .6s ${E} .3s both` }}>
                 <span className="d" style={{ fontSize: 20 }}>{e.sensitive ? "Lucky you!" : "Added to your finds."}</span><br />
                 {e.sensitive ? "Keep the place to yourself: it helps keep this animal safe." : "It stays on this phone only."}{" "}
-                <button className="link" style={{ background: "none", border: 0, padding: 0, cursor: "pointer", fontSize: 14 }} onClick={() => toggle("met", e.id)}>Undo</button>
+                <button className="link" style={{ background: "none", border: 0, padding: "12px 10px", margin: "-12px -10px", minHeight: 44, cursor: "pointer", fontSize: 14 }} onClick={() => toggle("met", e.id)}>Undo</button>
               </span>
             </div>
           )}
@@ -332,7 +332,7 @@ function Points({ text }: { text: string }) {
   return (
     <>
       <ul className="points">{shown.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>
-      {pts.length > 2 && <button className="link" style={{ marginTop: 6, fontSize: 13, background: "none", border: 0, padding: 0, cursor: "pointer" }} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Less" : `${pts.length - 2} more`}</button>}
+      {pts.length > 2 && <button className="link" style={{ marginTop: 0, fontSize: 13, background: "none", border: 0, padding: "0 2px", minHeight: 44, cursor: "pointer" }} onClick={() => setOpen(!open)} aria-expanded={open}>{open ? "Less" : `${pts.length - 2} more`}</button>}
     </>
   );
 }
@@ -343,6 +343,27 @@ export function Rich({ text, raw }: { text: string; raw?: boolean }) {
   const bits = text.split(CITE);
   return <>{bits.map((b, i) => (i % 2 ? <span key={i} className="ref">{b}</span> : <Fragment key={i}>{b}</Fragment>))}</>;
 }
+/** The entry's photographs as a swipeable hero: the best picture first, the rest a swipe away. */
+function HeroGallery({ hero, photos, name }: { hero: Media; photos: Media[]; name: string }) {
+  const list = [hero, ...photos.filter((m) => m !== hero && !m.pair && m.kind === "photograph")].slice(0, 6);
+  const [at, setAt] = useState(0);
+  const alt = (m: Media) => `${name}${m.inShimshal ? ", photographed in Shimshal" : ""}`;
+  if (list.length < 2) return <Photo m={hero} alt={alt(hero)} priority position="50% 42%" style={{ animation: `settle 3s ${E} both` }} />;
+  return (
+    <>
+      <div className="herogal" data-noswipe aria-roledescription="carousel" aria-label={`Pictures of ${name}`}
+        onScroll={(ev) => { const el = ev.currentTarget; const k = Math.round(el.scrollLeft / el.clientWidth); if (k !== at) setAt(k); }}>
+        {list.map((m, k) => (
+          <div key={m.id} className="herogal-slide" aria-roledescription="slide" aria-label={`${k + 1} of ${list.length}`}>
+            <Photo m={m} alt={alt(m)} priority={k === 0} position="50% 42%" style={k === 0 ? { animation: `settle 3s ${E} both` } : undefined} />
+          </div>
+        ))}
+      </div>
+      <div className="herogal-dots" aria-hidden="true">{list.map((m, k) => <i key={m.id} className={k === at ? "on" : ""} />)}</div>
+    </>
+  );
+}
+
 const heroHeight = (m: Media) => {
   const r = m.h / m.w; // photo's own proportions
   return `clamp(340px, calc(min(100vw, 560px) * ${Math.min(Math.max(r, 0.6), 1.3).toFixed(3)}), 560px)`;
@@ -413,7 +434,7 @@ function Evidence({ e, sources, photos, sounds }: { e: Entry; sources: Record<st
   const claims = [...e.claims].sort((x, y) => x.level - y.level);
   return (
     <section className="quietcard" style={{ marginTop: 28, overflow: "hidden" }}>
-      <button onClick={() => setOpen(!open)} aria-expanded={open} style={{ all: "unset", boxSizing: "border-box", width: "100%", padding: "12px 16px", display: "flex", alignItems: "center", gap: 12, cursor: "pointer" }}>
+      <button className="foldrow" onClick={() => setOpen(!open)} aria-expanded={open} style={{ padding: "12px 16px" }}>
         <span aria-hidden="true" style={{ width: 30, height: 30, borderRadius: 15, display: "grid", placeItems: "center", color: "var(--soft)" }}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4h12l4 4v12H4zM8 10h8M8 14h8M8 18h5" /></svg>
         </span>

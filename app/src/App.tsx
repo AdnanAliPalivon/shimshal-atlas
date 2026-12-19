@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type TouchEvent } from "r
 import { href } from "@/lib/router";
 import { useRoute } from "@/lib/router";
 import { recordVisit, usePersonal } from "@/lib/store";
-import { TabBar } from "@/ui/parts";
+import { ScreenBoundary, TabBar } from "@/ui/parts";
 import { Home } from "@/screens/Home";
 import { Welcome } from "@/screens/Welcome";
 import { Search } from "@/screens/Search";
@@ -60,7 +60,17 @@ export function App() {
 
   // each new page starts at the top
   const key = JSON.stringify(r);
+  const mainRef = useRef<HTMLElement>(null);
   useLayoutEffect(() => { window.scrollTo(0, 0); }, [key]);
+  // move focus to the new page so screen readers and keyboards start there (not on the first page load)
+  const firstPage = useRef(true);
+  useEffect(() => { if (firstPage.current) { firstPage.current = false; return; } mainRef.current?.focus({ preventScroll: true }); }, [key]);
+  useEffect(() => {
+    // floating buttons get a soft backdrop once the page has scrolled past its photo
+    const on = () => document.documentElement.classList.toggle("scrolled", window.scrollY > 180);
+    on(); window.addEventListener("scroll", on, { passive: true });
+    return () => window.removeEventListener("scroll", on);
+  }, [key]);
   useEffect(() => { slide = null; }, [key]);
 
   if (!p.welcomed && r.name !== "welcome" && r.name !== "entry") return <div className="app"><Welcome /></div>;
@@ -90,8 +100,8 @@ export function App() {
   const tabIndex = TABS.indexOf(r.name as (typeof TABS)[number]);
   return (
     <div className="app">
-      <main key={key} className={noTabs ? "screen full" : "screen"} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
-        style={slide && tabIndex >= 0 ? { animation: `${slide} .45s cubic-bezier(.2,.8,.2,1) both` } : undefined}>{screen}</main>
+      <main key={key} ref={mainRef} tabIndex={-1} className={noTabs ? "screen full" : "screen"} onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
+        style={{ outline: "none", ...(slide && tabIndex >= 0 ? { animation: `${slide} .45s cubic-bezier(.2,.8,.2,1) both` } : {}) }}><ScreenBoundary key={key}>{screen}</ScreenBoundary></main>
       {!noTabs && <TabBar />}
     </div>
   );

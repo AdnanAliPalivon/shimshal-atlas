@@ -1,0 +1,34 @@
+{
+ "id": "EDU-005",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Mountains grow and wear away at the same time, like a tug of war."
+  },
+  {
+   "t": 3.0,
+   "text": "India's push makes the land thicker and lifts the mountains up."
+  },
+  {
+   "t": 6.8,
+   "text": "Frost, ice, landslides and rivers wear them down. Most mud is carried away in summer, when snow and ice melt."
+  },
+  {
+   "t": 10.6,
+   "text": "So much rock has gone that stones once buried kilometres deep now lie at the surface."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-005): uplift by crustal thickening; deep crust (30-55 km) exhumed; 80-85% of Hunza-type annual sediment load moves in July-August. The river turns grey twice per loop to suggest repeated summers. Schematic."
+}

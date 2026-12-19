@@ -1,0 +1,798 @@
+[
+ {
+  "id": "SA-HER-0001",
+  "category": "reptile",
+  "english": "Himalayan agama",
+  "scientific": "Paralaudakia himalayana",
+  "alt": [
+   "Himalayan rock agama"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The Himalayan agama is a rock lizard that basks on warm stones by day. Scientists found many near Shimshal village and up to about 4,000 metres. Its young hatch in summer.",
+  "current_media": [
+   {
+    "id": "M-fauna-0085",
+    "w": 1280,
+    "h": 1271,
+    "sharp": 3938.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Laudakia_himalayana.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q2707045 ('Paralaudakia himalayana'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-HER-0002",
+  "category": "reptile",
+  "english": "Pakistani agama",
+  "scientific": "Laudakia pakistanica",
+  "alt": [
+   "Pakistan rock agama"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The Pakistani agama is a rock lizard found only in Pakistan. Scientists collected it on the way from Shimshal to the Pamir. It suns itself on rocks along streams.",
+  "current_media": [
+   {
+    "id": "M-fauna-0201",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1713.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "http://id.zfmk.de/collection_ZFMK/224442391/1517915/849263",
+    "identification": "Preserved specimen ZFMK ZFMK-HERP-054468, determined as 'Laudakia pakistanica khani Baig & Böhme, 1996'; identification as recorded by the holding herbarium/museum and published on GBIF, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0202",
+    "w": 1280,
+    "h": 854,
+    "sharp": 2034.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/240346785",
+    "identification": "Observation published on GBIF (iNaturalist research-grade observations), identified as 'Laudakia pakistanica (Baig, 1989)'; for iNaturalist records GBIF publishes only research-grade observations; not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-HER-0003",
+  "category": "reptile",
+  "english": "Kashmir rock agama",
+  "scientific": "Laudakia tuberculata",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The Kashmir rock agama is a spiny lizard of rocky slopes. Scientists reported it from Shimshal at about 4,000 metres, higher than ever before. Experts would like to check those specimens again.",
+  "current_media": [
+   {
+    "id": "M-fauna-0086",
+    "w": 1280,
+    "h": 887,
+    "sharp": 1226.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Kashmiri_Rock_Agama_Im_IMG_6469.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1037118 ('Laudakia tuberculata'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-HER-0004",
+  "category": "reptile",
+  "english": "Badakhshan rock agama",
+  "scientific": "Paralaudakia badakhshana",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The Badakhshan rock agama is a hardy lizard of high mountains. Scientists found one near Shujerab, on the way to the Shimshal Pamir, at about 4,240 metres. It was a new record for Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0087",
+    "w": 1280,
+    "h": 1384,
+    "sharp": 2577.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Paralaudakia_badakhshana_(10.3897-zookeys.843.29420)_Figure_1.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q3012662 ('Paralaudakia badakhshana'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-HER-0005",
+  "category": "amphibian",
+  "english": "Batura toad",
+  "scientific": "Bufotes baturae",
+  "alt": [
+   "Hunza green toad"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Batura toad is a toad of the high Karakoram. It lives near Passu, at the mouth of the Shimshal valley. Nobody has yet looked for it inside Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0203",
+    "w": 1024,
+    "h": 846,
+    "sharp": 3496.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/181546675",
+    "identification": "iNaturalist research-grade observation 181546675: community identification 'Bufotes baturae' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-HER-0006",
+  "category": "reptile",
+  "english": "Batura bent-toed gecko",
+  "scientific": "Altiphylax baturensis",
+  "alt": [
+   "Batura gecko"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The Batura bent-toed gecko is a small, flat lizard of high mountains. It has been found near Dih in the Khunjerab valley, close to Shimshal. It may live in Shimshal too, but no one has checked.",
+  "current_media": [
+   {
+    "id": "M-fauna-0088",
+    "w": 1280,
+    "h": 1700,
+    "sharp": 3818.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Tenuidactylus_baturensis.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q3009432 ('Altiphylax baturensis'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0001",
+  "category": "butterfly",
+  "english": "Painted lady",
+  "scientific": "Vanessa cardui",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The painted lady is an orange, black and white butterfly that travels huge distances. In the Hunza region it flies from February to November, even over high passes. It has been seen at Passu, right next to Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0089",
+    "w": 1280,
+    "h": 1222,
+    "sharp": 750.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Close_wing_position_of_Vanessa_cardui,_Linnaeus,_1758_%E2%80%93_Painted_Lady_WLB.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q158603 ('Vanessa cardui'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0292",
+    "w": 768,
+    "h": 1024,
+    "sharp": 1110.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/24502426",
+    "identification": "iNaturalist research-grade observation 24502426: community identification 'Vanessa cardui' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0002",
+  "category": "invertebrate",
+  "english": "Khunjerab pupa snail (no established English name)",
+  "scientific": "Pupilla khunjerabica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This is a tiny land snail that was first described from the Khunjerab Pass. Its name comes from that place. Nobody has searched for it in Shimshal yet.",
+  "current_media": []
+ },
+ {
+  "id": "SA-INV-0003",
+  "category": "butterfly",
+  "english": "Alpine grizzled skipper",
+  "scientific": "Pyrgus alpinus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This little skipper is a butterfly of the highest meadows. Scientists found it common on the Khunjerab Plateau, close to Shimshal. It may well fly on the Shimshal Pamir too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0253",
+    "w": 1280,
+    "h": 780,
+    "sharp": 932.8,
+    "kind": "illustration",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Pyrgus_alpinus2.JPG",
+    "identification": "listed in Commons category 'Category:Pyrgus alpinus'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0004",
+  "category": "butterfly",
+  "english": "Old World swallowtail",
+  "scientific": "Papilio machaon",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The swallowtail is a big yellow-and-black butterfly with little tails on its back wings. In the Hunza region it flies from the low valleys up to about 4,400 metres. It is likely to visit Shimshal's valleys and pastures too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0254",
+    "w": 1024,
+    "h": 683,
+    "sharp": 369.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/186261136",
+    "identification": "iNaturalist research-grade observation 186261136: community identification 'Papilio machaon' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0005",
+  "category": "butterfly",
+  "english": "Karakoram banded Apollo (subspecies hunza)",
+  "scientific": "Parnassius staudingeri",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This Apollo is a white butterfly with small red eyespots, found high in the Karakoram. Its local form is named hunza after the region. Scientists found it in Khunjerab, so it may also fly in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0255",
+    "w": 1024,
+    "h": 697,
+    "sharp": 8594.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/381727252",
+    "identification": "iNaturalist research-grade observation 381727252: community identification 'Parnassius staudingeri infernalis' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0006",
+  "category": "butterfly",
+  "english": "Common red Apollo",
+  "scientific": "Parnassius epaphus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The common red Apollo is a white butterfly with red spots that lives high in the mountains. It was the most common Apollo on the Khunjerab Plateau. The Shimshal Pamir has similar meadows, so it may fly there too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0256",
+    "w": 1024,
+    "h": 683,
+    "sharp": 2952.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/416554587",
+    "identification": "iNaturalist research-grade observation 416554587: community identification 'Parnassius epaphus' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0007",
+  "category": "butterfly",
+  "english": "Black-edged Apollo",
+  "scientific": "Parnassius simo",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The black-edged Apollo lives higher than almost any other butterfly, close to the snow. It rests flat on warm stones and hides between rocks when it is cold. It was found above the Khunjerab Plateau and could live on Shimshal's highest slopes.",
+  "current_media": [
+   {
+    "id": "M-fauna-0257",
+    "w": 1280,
+    "h": 826,
+    "sharp": 1844.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Parnassius_simo_-_james_qiii_-_363577595.jpeg",
+    "identification": "listed in Commons category 'Category:Parnassius simo'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0008",
+  "category": "butterfly",
+  "english": "Scarce red Apollo",
+  "scientific": "Parnassius actius",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The scarce red Apollo is a white butterfly of high scree slopes. Near Shimshal it was found only above the Khunjerab Plateau, among tiny flowers growing between the rocks. It is thought to be rare and declining.",
+  "current_media": [
+   {
+    "id": "M-fauna-0258",
+    "w": 1024,
+    "h": 678,
+    "sharp": 1014.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/339477186",
+    "identification": "iNaturalist research-grade observation 339477186: community identification 'Parnassius actius cato' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0009",
+  "category": "butterfly",
+  "english": "Lofty Bath white",
+  "scientific": "Pontia callidice",
+  "alt": [
+   "Peak white"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The lofty Bath white is a small white butterfly with a green-patterned underside. It lives high in the mountains and was found all the way up to the Khunjerab Plateau. It is likely to fly over Shimshal's pastures in summer.",
+  "current_media": [
+   {
+    "id": "M-fauna-0259",
+    "w": 1024,
+    "h": 577,
+    "sharp": 1330.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/381727201",
+    "identification": "iNaturalist research-grade observation 381727201: community identification 'Pontia callidice' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0010",
+  "category": "butterfly",
+  "english": "Large white",
+  "scientific": "Pieris brassicae",
+  "alt": [
+   "Cabbage white"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The large white is a big white butterfly with black wing tips. It is common around villages and fields across the Hunza region. It probably visits Shimshal's fields as well, where its caterpillars may nibble cabbages.",
+  "current_media": [
+   {
+    "id": "M-fauna-0260",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1059.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247580258",
+    "identification": "iNaturalist research-grade observation 247580258: community identification 'Pieris brassicae' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0011",
+  "category": "butterfly",
+  "english": "Kashmir white",
+  "scientific": "Pieris deota",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This white butterfly looks almost exactly like the large white. In the Khunjerab valley the two fly side by side over dry, stony hillsides. Shimshal has the same kind of slopes, so it may live here too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0261",
+    "w": 1280,
+    "h": 926,
+    "sharp": 1092.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Pieris_deota_male_underside.png",
+    "identification": "listed in Commons category 'Category:Pieris deota'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0012",
+  "category": "butterfly",
+  "english": "Eastern pale clouded yellow",
+  "scientific": "Colias erate",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This clouded yellow is a lemon-yellow butterfly with black edges to its wings. It loves fields of alfalfa and clover, which its caterpillars eat. It is common around villages in Hunza and probably in Shimshal too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0262",
+    "w": 1024,
+    "h": 768,
+    "sharp": 484.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247580302",
+    "identification": "iNaturalist research-grade observation 247580302: community identification 'Colias erate' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0013",
+  "category": "butterfly",
+  "english": "Pamir clouded yellow",
+  "scientific": "Colias cocandica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This greenish-yellow butterfly is a specialist of very high, windy plateaus. It was one of the commonest butterflies on the Khunjerab Plateau, and a local form was even named after Khunjerab. The Shimshal Pamir lies at the same height.",
+  "current_media": [
+   {
+    "id": "M-fauna-0263",
+    "w": 1280,
+    "h": 1814,
+    "sharp": 2341.3,
+    "kind": "illustration",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Macrolepidoptera01seitz_0057.jpg",
+    "identification": "listed in Commons category 'Category:Colias cocandica'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0014",
+  "category": "butterfly",
+  "english": "Fiery clouded yellow",
+  "scientific": "Colias eogene",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This clouded yellow is a bright butterfly of high mountain passes. Near Shimshal it was found on the Khunjerab Plateau, though less often than its greenish cousin. It may also fly over the Shimshal Pamir.",
+  "current_media": [
+   {
+    "id": "M-fauna-0264",
+    "w": 1280,
+    "h": 1814,
+    "sharp": 2913.2,
+    "kind": "illustration",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Seitz1FaunaPalaearcticaPlate026.jpg",
+    "identification": "listed in Commons category 'Category:Colias eogene'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0015",
+  "category": "butterfly",
+  "english": "A meadowbrown (no established English name found)",
+  "scientific": "Hyponephele brevistigma",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This brown butterfly belongs to a group called meadowbrowns. In the dry Khunjerab gorge it was sometimes the commonest butterfly, feeding on globe-thistle flowers. The lower Shimshal gorge is similar, so it may live there.",
+  "current_media": [
+   {
+    "id": "M-fauna-0265",
+    "w": 1280,
+    "h": 1037,
+    "sharp": 450.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyponephele_brevistigma_underside.png",
+    "identification": "listed in Commons category 'Category:Hyponephele brevistigma'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0016",
+  "category": "butterfly",
+  "english": "Leech's satyr (no established English name confirmed)",
+  "scientific": "Karanasa leechi",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This brown butterfly lives only very high up, on plateaus and slopes near glaciers. It was found in Khunjerab, close to Shimshal. Few people have ever looked for it, so there is still much to learn.",
+  "current_media": [
+   {
+    "id": "M-fauna-0266",
+    "w": 1280,
+    "h": 982,
+    "sharp": 612.1,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:KaranasaLeechii101_4a.jpg",
+    "identification": "listed in Commons category 'Category:Karanasa leechi'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0017",
+  "category": "butterfly",
+  "english": "Spotted fritillary",
+  "scientific": "Melitaea didyma",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The spotted fritillary is an orange butterfly covered in small dark spots. In Pakistan it was first found on the Khunjerab Plateau, flying among high-mountain flowers. It could also live on the flowery meadows of the Shimshal Pamir.",
+  "current_media": [
+   {
+    "id": "M-fauna-0267",
+    "w": 1280,
+    "h": 720,
+    "sharp": 1331.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Benekli_%C4%B0parhan_Melitaea_didyma.jpg",
+    "identification": "listed in Commons category 'Category:Melitaea didyma'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0018",
+  "category": "butterfly",
+  "english": "Fergana fritillary (provisional)",
+  "scientific": "Melitaea fergana",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This fritillary is an orange-and-black butterfly of high, dry valleys. It was found in Khunjerab's Chapchingal valley, just over the ridge from Shimshal. It may fly in Shimshal's side valleys too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0268",
+    "w": 1024,
+    "h": 685,
+    "sharp": 1748.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/34091364",
+    "identification": "iNaturalist research-grade observation 34091364: community identification 'Melitaea fergana' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0019",
+  "category": "butterfly",
+  "english": "A mountain fritillary (no established English name found)",
+  "scientific": "Boloria sipora",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This small fritillary is an orange butterfly of high mountain meadows. Its local form is named hunzaica, after Hunza. It was common in Khunjerab and may live on the Shimshal Pamir too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0269",
+    "w": 1280,
+    "h": 906,
+    "sharp": 2152.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Boloria_sipora_375_2.png",
+    "identification": "listed in Commons category 'Category:Boloria sipora'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0020",
+  "category": "butterfly",
+  "english": "Asian mountain blue (provisional)",
+  "scientific": "Albulina asiatica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This little blue butterfly is a common sight on the Khunjerab Plateau in summer. It belongs to a group of blues that live high in Central Asian mountains. It is very likely on the Shimshal Pamir too.",
+  "current_media": []
+ },
+ {
+  "id": "SA-INV-0021",
+  "category": "butterfly",
+  "english": "A blue (no established English name found)",
+  "scientific": "Plebejus samudra",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This little blue butterfly follows one plant everywhere: a grey, sweet-smelling shrub called Perovskia. Where Perovskia grows on the dry slopes near Passu, these butterflies swarm on its flowers. If Perovskia grows in the lower Shimshal gorge, the butterfly may be there too.",
+  "current_media": [
+   {
+    "id": "M-fauna-0270",
+    "w": 1280,
+    "h": 1021,
+    "sharp": 356.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Plebejus_samudra_underside.png",
+    "identification": "listed in Commons category 'Category:Plebejus samudra'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0022",
+  "category": "butterfly",
+  "english": "A blue (no established English name found)",
+  "scientific": "Plebejus bellona",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This small blue butterfly likes damp mud beside mountain rivers. In Khunjerab, crowds of males were seen sipping water from wet mud. Shimshal's river banks could offer the same.",
+  "current_media": []
+ },
+ {
+  "id": "SA-INV-0023",
+  "category": "butterfly",
+  "english": "Stoliczka's blue (provisional)",
+  "scientific": "Polyommatus stoliczkana",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This blue butterfly lives in dry, stony mountain valleys. It was found in the Chapchingal valley of Khunjerab, next to Shimshal. Its pale underside may help it cope with the harsh climate.",
+  "current_media": []
+ },
+ {
+  "id": "SA-INV-0024",
+  "category": "butterfly",
+  "english": "A blue (no established English name found)",
+  "scientific": "Polyommatus erigone",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This rare blue butterfly was first found in Pakistan on the slopes of Khunjerab's Chapchingal valley. It lives very high, around 4,500 metres. It might also live on Shimshal's high slopes.",
+  "current_media": [
+   {
+    "id": "M-fauna-0271",
+    "w": 1280,
+    "h": 1814,
+    "sharp": 2629.4,
+    "kind": "illustration",
+    "role": "illustration",
+    "source": "https://commons.wikimedia.org/wiki/File:Macrolepidoptera01seitz_0167.jpg",
+    "identification": "listed in Commons category 'Category:Polyommatus erigone'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0025",
+  "category": "butterfly",
+  "english": "Small copper",
+  "scientific": "Lycaena phlaeas",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The small copper is a tiny, bright orange butterfly with black spots. Near Shimshal it was found from the Hunza valley up to Khunjerab's Chapchingal valley. Its caterpillars eat sorrel and dock leaves.",
+  "current_media": [
+   {
+    "id": "M-fauna-0272",
+    "w": 1024,
+    "h": 768,
+    "sharp": 718.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247580273",
+    "identification": "iNaturalist research-grade observation 247580273: community identification 'Lycaena phlaeas' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0026",
+  "category": "butterfly",
+  "english": "A giant blue (no established English name found)",
+  "scientific": "Iolana gigantea",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This is a large blue butterfly, big for its family. It was photographed near Borith, at the mouth of the Shimshal valley. Nobody has looked for it further up the valley yet.",
+  "current_media": [
+   {
+    "id": "M-fauna-0273",
+    "w": 1280,
+    "h": 1280,
+    "sharp": 1314.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Iolana_gigantea_-_Name_-_199255808.jpeg",
+    "identification": "listed in Commons category 'Category:Iolana gigantea'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-INV-0027",
+  "category": "butterfly",
+  "english": "Astor blue (provisional)",
+  "scientific": "Eumedonia astorica",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "This small blue butterfly was first described from the Astor valley in Pakistan. It is rarely common and darts quickly around low bushes. It has been photographed near Borith, at the mouth of the Shimshal valley.",
+  "current_media": [
+   {
+    "id": "M-fauna-0274",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1194.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:013376587_Polyommatus_astorica_hunzaensis_Charmeaux_%26_Desse_2006_PT_1.jpg",
+    "identification": "listed in Commons category 'Category:Eumedonia astorica'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+{
+ "id": "EDU-039",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Yaks are the giants of Shimshal's pastures."
+  },
+  {
+   "t": 3.25,
+   "text": "Long outer hair covers a thick layer of soft, warm wool."
+  },
+  {
+   "t": 6.75,
+   "text": "Large lungs and hearts help them breathe and move high up."
+  },
+  {
+   "t": 10.5,
+   "text": "Yaks give milk, butter, cheese, meat and hair for tough rugs."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: domestic yak grazing beside the Shimshal Pass lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: domestic yaks with long shaggy hair",
+   "creator": "rubenbc",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/253802785",
+   "attribution": "rubenbc, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: yak walking across a high valley floor, Nepal (slowed)",
+   "creator": "Pustam.EGR",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yak_in_Langtang_Valley.webm",
+   "attribution": "Pustam.EGR, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: yaks crossing a stream at Shimshal Pass",
+   "creator": "Pm.pfeiffer",
+   "license": "Public domain",
+   "license_url": null,
+   "source_url": "https://commons.wikimedia.org/wiki/File:YakRace.jpg",
+   "attribution": "Pm.pfeiffer, Public domain, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: long hair over dense down, larger lungs and hearts, products incl. rugs (key_facts). The first photo is from the Shimshal Pass lake; the walking-yak clip (Nepal, 2.8 s) is slowed with motion interpolation."
+}

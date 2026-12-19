@@ -1,0 +1,58 @@
+{
+ "id": "EDU-023",
+ "seconds": 15.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Every spring, Shimshal gets ready to move its herds to the Pamir."
+  },
+  {
+   "t": 3.0,
+   "text": "From about mid-May, yaks, sheep and goats set off. This move is called kuch."
+  },
+  {
+   "t": 7.25,
+   "text": "The Pamir is a wide, high grassland, one to three days' walk away."
+  },
+  {
+   "t": 11.0,
+   "text": "The herds spend the whole summer there and come home in autumn."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Shimshal valley in July",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Footage: herd of goats and sheep on the move across high steppe, Changthang (Ladakh)",
+   "creator": "Florenz (floren-z.com)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+   "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: domestic yak beside the Shimshal Pass lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: flocks leave from mid-May; kuch = shifting the herds; Pamir 1-3 days' walk (key_facts). Herd footage from Changthang (Ladakh), used as a general herd-on-the-move image."
+}

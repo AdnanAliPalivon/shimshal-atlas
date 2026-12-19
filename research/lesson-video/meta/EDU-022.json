@@ -1,0 +1,58 @@
+{
+ "id": "EDU-022",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Shimshal's people have cared for their pastures and wild animals for generations."
+  },
+  {
+   "t": 3.25,
+   "text": "In 1997 they set up the Shimshal Nature Trust and wrote their own plan."
+  },
+  {
+   "t": 7.0,
+   "text": "People help count wild animals like blue sheep and ibex."
+  },
+  {
+   "t": 10.5,
+   "text": "Shimshal shows that local people can be strong guardians of nature."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: central Shimshal",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Central_shimshal.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: two wild snow leopards on a cliff ledge, Spiti (India)",
+   "creator": "Tanzin Thinley, NCF India, Snow Leopard Trust",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_New_Year's_Snow_Leopard_Encounter_in_India.webm",
+   "attribution": "Tanzin Thinley / NCF India / Snow Leopard Trust, CC BY 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: SNT grew out of guidelines drafted in 1997 (key_facts); blue sheep counts in Shimshal CCHA. Snow leopard footage is from Spiti, illustrating wildlife, not claimed as Shimshal."
+}

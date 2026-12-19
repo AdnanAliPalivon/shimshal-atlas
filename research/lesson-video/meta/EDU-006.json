@@ -1,0 +1,58 @@
+{
+ "id": "EDU-006",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "A glacier is a river of ice. High up, more snow falls each year than melts."
+  },
+  {
+   "t": 3.5,
+   "text": "The snow piles up and is pressed into grainy firn, then into hard glacier ice."
+  },
+  {
+   "t": 7.0,
+   "text": "Under its own weight, the ice slowly flows downhill toward the valley."
+  },
+  {
+   "t": 10.4,
+   "text": "Low down, the ice melts. The line between gaining and losing ice is the equilibrium line."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Elevation model of the Shimshal region (3D terrain)",
+   "creator": "Mapzen Terrain Tiles (AWS Open Data)",
+   "license": "Public domain / open data (SRTM, GMTED2010, ETOPO1); see attribution",
+   "license_url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+   "source_url": "https://registry.opendata.aws/terrain-tiles/",
+   "attribution": "Mapzen Terrain Tiles (AWS Open Data) from SRTM (NASA), GMTED2010 (USGS) and ETOPO1 (NOAA)"
+  },
+  {
+   "what": "Satellite imagery draped on the terrain",
+   "creator": "EOX IT Services GmbH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://s2maps.eu/",
+   "attribution": "Sentinel-2 cloudless 2016 by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)"
+  },
+  {
+   "what": "Glacier outlines and river lines used to place the overlays",
+   "creator": "Shimshal Atlas map layers",
+   "license": "See data/geojson sources",
+   "license_url": "",
+   "source_url": "data/geojson/map-layers.geojson",
+   "attribution": "Shimshal Atlas map layers (data/geojson/map-layers.geojson)"
+  },
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender render of real Shimshal terrain (SRTM elevation, Sentinel-2 cloudless 2016 imagery) with stylised overlays",
+ "notes": "Facts checked against topics.json key_facts (EDU-006): mass gain high, transfer by flow, loss low; equilibrium line drawn at ~5,360 m, the Himalaya-Karakoram mean glacier elevation used as a rough proxy for it. Shown on Yazghil Glacier, Shimshal valley. Snowfall, tints and flow dashes are stylised."
+}

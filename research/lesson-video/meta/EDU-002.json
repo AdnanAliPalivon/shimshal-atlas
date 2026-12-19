@@ -1,0 +1,34 @@
+{
+ "id": "EDU-002",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "250 to 300 million years ago, Shimshal's rocks lay at the edge of a continent, next to a sea."
+  },
+  {
+   "t": 3.4,
+   "text": "Mud, sand and shells settled on the sea floor, layer by layer, and slowly turned into rock."
+  },
+  {
+   "t": 7.2,
+   "text": "Much later, India pushed into Asia. The push folded the old sea-floor layers and lifted them high."
+  },
+  {
+   "t": 10.6,
+   "text": "Then rivers and glaciers cut deep gorges through them, like the gorges in Shimshal today."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-002): Permian passive-margin sediments with brachiopods (Lupghar Fm.) in the Shimshal section; no marine sedimentation after the Jurassic/Cretaceous; folding and uplift from the later India-Asia collision. Diagram is schematic."
+}

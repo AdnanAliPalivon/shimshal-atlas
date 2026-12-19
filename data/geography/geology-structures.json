@@ -56,7 +56,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0141",
+        "M-geography-0142"
+      ],
       "missing": [
         "attributes.coordinates",
         "names.wakhi",

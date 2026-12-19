@@ -1,0 +1,58 @@
+{
+ "id": "EDU-024",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Summer on the Pamir: green grass, and animals giving lots of milk."
+  },
+  {
+   "t": 3.25,
+   "text": "Yoghurt is churned in a wooden churn until butter forms."
+  },
+  {
+   "t": 7.25,
+   "text": "Women often churned for hours, late into the night."
+  },
+  {
+   "t": 11.0,
+   "text": "Butter and qurut were carried home to help families through winter."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: domestic yak grazing beside the Shimshal Pass lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Footage: wooden butter churn in a herders' stone hut, Zanskar (Ladakh)",
+   "creator": "Tseringangchuk502",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Ladakh_Traditional_Buttermilk_,_Zanskar.webm",
+   "attribution": "Tseringangchuk502, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Footage: Milky Way rising over a snow peak, Ladakh (time-lapse)",
+   "creator": "pani (Vimeo user, via YouTube CC import)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+   "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal in autumn",
+   "creator": "Goharanwar14",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG",
+   "attribution": "Goharanwar14, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: churning curd into butter for 5-6 hours after dinner, often until 1 a.m.; butter and qurut carried back to the village (key_facts). The churn footage is from Zanskar, Ladakh, showing the same kind of work, not Shimshal."
+}

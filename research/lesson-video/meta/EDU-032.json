@@ -1,0 +1,58 @@
+{
+ "id": "EDU-032",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Very little rain falls in Shimshal. Its water comes from snow and glaciers."
+  },
+  {
+   "t": 3.25,
+   "text": "In spring and summer, the sun melts snow and ice into cold streams."
+  },
+  {
+   "t": 7.0,
+   "text": "Channels carry the water gently across the slopes to the fields."
+  },
+  {
+   "t": 10.5,
+   "text": "Every green field in Shimshal is a gift of ice."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Khurdopin Glacier and Kanjut Sar",
+   "creator": "Loïc Perrin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khurdopin_glacier.jpg",
+   "attribution": "Loïc Perrin, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Footage: snow- and glacier-fed river below snowy peaks, Himalaya (India)",
+   "creator": "Simrank0599",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Chandra_river_flowing_in_Sissu_Valley.webm",
+   "attribution": "Simrank0599, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: stream beside a path in Shimshal village",
+   "creator": "Spiture",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vibrant_Colours_of_Autumn_in_Shimshal%2C_Hunza_Pakistan.JPG",
+   "attribution": "Spiture, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal valley in July",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: about 85% of the Shimshal River's flow is meltwater; channels carry it to fields (key_facts). River footage is from India (portrait clip, cropped to 16:10), a general meltwater scene."
+}

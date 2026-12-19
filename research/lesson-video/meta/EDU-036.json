@@ -1,0 +1,58 @@
+{
+ "id": "EDU-036",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Blue sheep are not really blue, and not quite sheep."
+  },
+  {
+   "t": 3.25,
+   "text": "Their thick coat is grey-blue to reddish-brown."
+  },
+  {
+   "t": 6.75,
+   "text": "In late 2023, 1,251 blue sheep were counted in Shimshal."
+  },
+  {
+   "t": 10.5,
+   "text": "Blue sheep are an important food for snow leopards."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: blue sheep head and coat",
+   "creator": "Ramit Singal",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://www.inaturalist.org/observations/376884810",
+   "attribution": "Ramit Singal, CC BY 4.0, via iNaturalist (observation 376884810)"
+  },
+  {
+   "what": "Photograph: Shimshal valley in December snow",
+   "creator": "Shujaat Aly",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shimshal_Winter.jpg",
+   "attribution": "Shujaat Aly, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: snow leopard on rocks",
+   "creator": "Bishwarup Paul",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/59672908",
+   "attribution": "Bishwarup Paul, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: coat colour, 1,251 counted in Shimshal CCHA in Nov 2023 (key_facts). The blue sheep photos are not from Shimshal; the winter valley photo is."
+}

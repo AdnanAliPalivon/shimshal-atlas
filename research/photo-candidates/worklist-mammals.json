@@ -1,0 +1,850 @@
+[
+ {
+  "id": "SA-MAM-0001",
+  "category": "mammal",
+  "english": "Snow leopard",
+  "scientific": "Panthera uncia",
+  "alt": [
+   "Ounce"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "pes",
+   "claim": "SA-MAM-0001/C7"
+  },
+  "sensitive": true,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3",
+   "Z4",
+   "Z5"
+  ],
+  "summary": "The snow leopard is a pale, spotted big cat with thick fur and a very long tail. Cameras and scientists have found it in Shimshal, where people call it pes. It is rare and shy, so the places where it lives are kept secret to protect it. Around the world it is listed as Vulnerable, and its numbers ar",
+  "current_media": [
+   {
+    "id": "M-fauna-0090",
+    "w": 1280,
+    "h": 1921,
+    "sharp": 910.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q30197 ('Panthera uncia'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0002",
+  "category": "mammal",
+  "english": "Grey wolf",
+  "scientific": "Canis lupus",
+  "alt": [
+   "Himalayan wolf",
+   "Tibetan wolf",
+   "Indian wolf (as in S-FAU-0500)"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "shapt",
+   "claim": "SA-MAM-0002/C4"
+  },
+  "sensitive": true,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The wolf is a wild dog that lives and hunts in family packs. Scientists found its droppings on the way to the Shimshal Pamir, and people here call it shapt. Wolves sometimes kill livestock, which makes life hard for herding families.",
+  "current_media": [
+   {
+    "id": "M-fauna-0091",
+    "w": 1280,
+    "h": 991,
+    "sharp": 1278.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q18498 ('Canis lupus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0003",
+  "category": "mammal",
+  "english": "Red fox",
+  "scientific": "Vulpes vulpes",
+  "alt": [
+   "Common red fox"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "nakchir",
+   "claim": "SA-MAM-0003/C4"
+  },
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The red fox is a clever hunter with a bushy tail. It is common around Shimshal, where people call it nakchir. Foxes eat mice, hares, insects and fruit, and catch mice with a high, pouncing leap.",
+  "current_media": [
+   {
+    "id": "M-fauna-0092",
+    "w": 1280,
+    "h": 960,
+    "sharp": 1589.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_(4%C3%973).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q8332 ('Vulpes vulpes'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0293",
+    "w": 1024,
+    "h": 683,
+    "sharp": 1221.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/184441443",
+    "identification": "iNaturalist research-grade observation 184441443: community identification 'Vulpes vulpes' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0004",
+  "category": "mammal",
+  "english": "Siberian ibex",
+  "scientific": "Capra sibirica",
+  "alt": [
+   "Himalayan ibex",
+   "Asiatic ibex"
+  ],
+  "local_alt": [
+   "merg (Wakhi, female ibex; per S-FAU-0004)"
+  ],
+  "wakhi": {
+   "value": "yuksh",
+   "claim": "SA-MAM-0004/C5"
+  },
+  "sensitive": true,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3",
+   "Z4",
+   "Z5"
+  ],
+  "summary": "The ibex is a wild mountain goat with big, curved horns. It climbs the steepest cliffs around Shimshal. People here call the male yuksh and the female merg.",
+  "current_media": [
+   {
+    "id": "M-fauna-0093",
+    "w": 1280,
+    "h": 857,
+    "sharp": 4024.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Siberian_Ibex.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q754947 ('Capra sibirica'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0005",
+  "category": "mammal",
+  "english": "Blue sheep",
+  "scientific": "Pseudois nayaur",
+  "alt": [
+   "Bharal"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "ramapoi",
+   "claim": "SA-MAM-0005/C9"
+  },
+  "sensitive": true,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The blue sheep has a slate-grey coat that blends in with the rocks, and horns that sweep up, out and back. Herds graze the grassy slopes of the Shimshal Pamir, close to cliffs where they can escape. People here call it ramapoi. Shimshal is the blue sheep's main stronghold in Pakistan; one 2014 count",
+  "current_media": [
+   {
+    "id": "M-fauna-0094",
+    "w": 1280,
+    "h": 1291,
+    "sharp": 2735.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Rook_goat.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q465019 ('Pseudois nayaur'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0294",
+    "w": 1024,
+    "h": 683,
+    "sharp": 1226.5,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/376884810",
+    "identification": "iNaturalist research-grade observation 376884810: community identification 'Pseudois nayaur nayaur' (4 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0006",
+  "category": "mammal",
+  "english": "Kiang",
+  "scientific": "Equus kiang",
+  "alt": [
+   "Tibetan wild ass"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "kulan",
+   "claim": "SA-MAM-0006/C5"
+  },
+  "sensitive": true,
+  "zones": [
+   "Z4",
+   "Z6"
+  ],
+  "summary": "The kiang is a wild ass, a cousin of the horse, from the Tibetan plateau. People in Shimshal have long said it sometimes wanders in from the Chinese side, and they call it kulan. No scientist has confirmed it here yet.",
+  "current_media": [
+   {
+    "id": "M-fauna-0095",
+    "w": 1280,
+    "h": 960,
+    "sharp": 2212.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Equus_kiang_holdereri02.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q221380 ('Equus kiang'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0295",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1251.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/216720917",
+    "identification": "iNaturalist research-grade observation 216720917: community identification 'Equus kiang' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0007",
+  "category": "mammal",
+  "english": "Marco Polo sheep",
+  "scientific": "Ovis ammon polii",
+  "alt": [
+   "Pamir argali",
+   "Marco Polo argali"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": true,
+  "zones": [],
+  "summary": "The Marco Polo sheep is a wild sheep with huge, spiralling horns. It lives on the high plateaus across the border and visits the Khunjerab area. Recent surveys did not find it in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0096",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1522.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Marco_Polo_sheep_pair_by_F%C3%A1bio_Olmos_(cropped).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q2555464 ('Ovis ammon polii'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0296",
+    "w": 1024,
+    "h": 683,
+    "sharp": 952.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/75887477",
+    "identification": "iNaturalist research-grade observation 75887477: community identification 'Ovis ammon polii' (7 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0008",
+  "category": "mammal",
+  "english": "Brown bear",
+  "scientific": "Ursus arctos",
+  "alt": [
+   "Himalayan brown bear (U. a. isabellinus)"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "nogordum",
+   "claim": "SA-MAM-0008/C5"
+  },
+  "sensitive": true,
+  "zones": [],
+  "summary": "The brown bear is a big, strong bear that eats plants, roots and small animals. People in Shimshal say bears sometimes come over from the Chinese side, and call the bear nogordum. Scientists have not yet confirmed it here.",
+  "current_media": [
+   {
+    "id": "M-fauna-0097",
+    "w": 1280,
+    "h": 960,
+    "sharp": 4349.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q36341 ('Ursus arctos'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0009",
+  "category": "mammal",
+  "english": "Eurasian lynx",
+  "scientific": "Lynx lynx",
+  "alt": [
+   "Himalayan lynx"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": true,
+  "zones": [],
+  "summary": "The lynx is a wild cat with tufted ears and a short tail. It lives in the mountains near Shimshal, such as Khunjerab. No one has yet confirmed it inside Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0098",
+    "w": 1280,
+    "h": 1894,
+    "sharp": 1668.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_2_(Martin_Mecnarowski)_(cropped).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q43375 ('Lynx lynx'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0010",
+  "category": "mammal",
+  "english": "Long-tailed marmot",
+  "scientific": "Marmota caudata",
+  "alt": [
+   "Golden marmot",
+   "Kashmir marmot"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The long-tailed marmot is a big, chubby rodent that lives in burrows. Scientists found it common on the Shimshal Pamir pastures in 2010. Marmots sleep underground through the long winter, often for six months or more.",
+  "current_media": [
+   {
+    "id": "M-fauna-0099",
+    "w": 1280,
+    "h": 960,
+    "sharp": 3870.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayan_marmot_(Marmota_caudata).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q1470628 ('Marmota caudata'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0011",
+  "category": "mammal",
+  "english": "Royle's pika",
+  "scientific": "Ochotona roylei",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "shashk",
+   "claim": "SA-MAM-0011/C3"
+  },
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "Pikas are small, round, tailless cousins of rabbits that live among rocks. Scientists and Shimshal students saw pikas here, and people call them shashk. Experts still need to check which kind of pika lives in Shimshal.",
+  "current_media": [
+   {
+    "id": "M-fauna-0204",
+    "w": 1024,
+    "h": 768,
+    "sharp": 5318.4,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/216741498",
+    "identification": "iNaturalist research-grade observation 216741498: community identification 'Ochotona roylii' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name (entry name: Ochotona roylei); not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0012",
+  "category": "mammal",
+  "english": "Hare (reported as Cape hare)",
+  "scientific": "Lepus",
+  "alt": [
+   "Cape hare (as reported)"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "sui",
+   "claim": "SA-MAM-0012/C4"
+  },
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "Hares are long-eared, fast runners that live in the open. People in Shimshal say hares are very common and call them sui. They sometimes nibble crops and young trees.",
+  "current_media": [
+   {
+    "id": "M-fauna-0205",
+    "w": 1280,
+    "h": 853,
+    "sharp": 1243.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Lepus_tolai_-_James_Eaton_-_339650737.jpeg",
+    "identification": "listed in Commons category 'Category:Lepus tolai' (a synonym of the entry name); identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0013",
+  "category": "mammal",
+  "english": "Chinese birch mouse",
+  "scientific": "Sicista concolor",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The Chinese birch mouse is a small mouse. Scientists saw it and its burrows on the way to the Shimshal Pamir in 2010. Little is known about how it lives here.",
+  "current_media": [
+   {
+    "id": "M-fauna-0206",
+    "w": 1280,
+    "h": 1920,
+    "sharp": 220.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Sicista_concolor.jpg",
+    "identification": "listed in Commons category 'Category:Sicista concolor'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0014",
+  "category": "mammal",
+  "english": "House mouse",
+  "scientific": "Mus musculus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z1",
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The house mouse is a small mouse with a long, almost hairless tail. It lives close to people, in houses and grain stores. Scientists found it common in Shimshal in 2010.",
+  "current_media": [
+   {
+    "id": "M-fauna-0100",
+    "w": 1280,
+    "h": 959,
+    "sharp": 2744.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Maus_au%C3%9Fer_Haus.JPG",
+    "identification": "Image designated (P18) for Wikidata item Q83310 ('Mus musculus'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0015",
+  "category": "mammal",
+  "english": "Royle's mountain vole",
+  "scientific": "Alticola roylei",
+  "alt": [
+   "High mountain vole (as in S-FAU-0500)"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "purk",
+   "claim": "SA-MAM-0015/C3"
+  },
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "This small mountain vole lives among rocks and stones. Shimshal students wrote that it lives in houses and shepherds' huts, and call it purk. Scientists still need to check exactly which vole it is.",
+  "current_media": []
+ },
+ {
+  "id": "SA-MAM-0016",
+  "category": "mammal",
+  "english": "Juldaschi's vole",
+  "scientific": "Microtus juldaschi",
+  "alt": [
+   "Pamir vole"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "This vole is a small rodent of the mountains of Afghanistan, China, Pakistan and Tajikistan. Scientists recorded it on the way to the Shimshal Pamir in 2010. Very little is known about its life here.",
+  "current_media": []
+ },
+ {
+  "id": "SA-MAM-0017",
+  "category": "mammal",
+  "english": "Grey dwarf hamster",
+  "scientific": "Nothocricetulus migratorius",
+  "alt": [
+   "Migratory hamster",
+   "Grey hamster"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [
+   "Z2",
+   "Z3"
+  ],
+  "summary": "The grey dwarf hamster is a small, grey hamster with large ears. Scientists recorded it in the Shimshal area in 2010. It lives in deep burrows with food stores and comes out at dusk and at night.",
+  "current_media": [
+   {
+    "id": "M-fauna-0101",
+    "w": 1280,
+    "h": 853,
+    "sharp": 628.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_Dwarf_Hamster_in_habitat.jpg",
+    "identification": "Image designated (P18) for Wikidata item Q788391 ('Cricetulus migratorius'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0018",
+  "category": "mammal",
+  "english": "Silver mountain vole",
+  "scientific": "Alticola argentatus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The silver mountain vole is a small rodent of rocky mountain slopes. It has been found in Khunjerab, close to Shimshal. Experts think the vole seen in Shimshal may be this kind.",
+  "current_media": [
+   {
+    "id": "M-fauna-0207",
+    "w": 1279,
+    "h": 912,
+    "sharp": 2406.7,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/379121383",
+    "identification": "Observation published on GBIF (iNaturalist research-grade observations), identified as 'Alticola argentatus (Severtzov, 1879)'; for iNaturalist records GBIF publishes only research-grade observations; not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0019",
+  "category": "mammal",
+  "english": "Mountain weasel",
+  "scientific": "Mustela altaica",
+  "alt": [
+   "Altai weasel",
+   "Pale weasel"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The mountain weasel is a small, slim hunter of mice and voles. It has been recorded in Khunjerab, next to Shimshal. A weasel lives in Shimshal too, but its exact kind is not yet known.",
+  "current_media": [
+   {
+    "id": "M-fauna-0102",
+    "w": 1280,
+    "h": 926,
+    "sharp": 3223.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Mountain_Weasel_(Mustela_altaica).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q434197 ('Mustela altaica'); identification as given by Wikidata/Commons, not verified by the atlas"
+   },
+   {
+    "id": "M-fauna-0297",
+    "w": 1024,
+    "h": 683,
+    "sharp": 1933.2,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/47322033",
+    "identification": "iNaturalist research-grade observation 47322033: community identification 'Mustela altaica' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0020",
+  "category": "mammal",
+  "english": "Ward's field mouse",
+  "scientific": "Apodemus pallipes",
+  "alt": [
+   "Pale-footed field mouse"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Ward's field mouse is a small mouse. It has been collected at Passu and in Khunjerab, close to Shimshal, but not yet inside it. Little is known about its life in this area.",
+  "current_media": [
+   {
+    "id": "M-fauna-0103",
+    "w": 1280,
+    "h": 720,
+    "sharp": 3010.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Apodemus_pallipes_29682869_(cropped).jpg",
+    "identification": "Image designated (P18) for Wikidata item Q302529 ('Apodemus pallipes'); identification as given by Wikidata/Commons, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0021",
+  "category": "mammal",
+  "english": "Stone marten",
+  "scientific": "Martes foina",
+  "alt": [
+   "Beech marten"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "The stone marten is a slim, bushy-tailed hunter with a pale patch on its throat. It climbs very well and mostly comes out at night. Cameras in the Hunza mountains have photographed it, but no one has yet shown that it lives in Shimshal itself.",
+  "current_media": [
+   {
+    "id": "M-fauna-0275",
+    "w": 1280,
+    "h": 853,
+    "sharp": 4048.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Stone_marten_(Martes_foina)_Drenthe_2.jpg",
+    "identification": "listed in Commons category 'Category:Martes foina'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0022",
+  "category": "mammal",
+  "english": "Dhole",
+  "scientific": "Cuon alpinus",
+  "alt": [
+   "Asian wild dog",
+   "Red dog"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "kitk",
+   "claim": "SA-MAM-0022/C3"
+  },
+  "sensitive": true,
+  "zones": [],
+  "summary": "The dhole is a red wild dog that lives and hunts in a family pack. Shimshal students wrote in 1995 that people knew it as kitk, but that no one had seen one for about 15 years. Nobody has confirmed it since, so it may no longer come here.",
+  "current_media": [
+   {
+    "id": "M-fauna-0276",
+    "w": 1280,
+    "h": 853,
+    "sharp": 2705.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://commons.wikimedia.org/wiki/File:Dhole_in_India.jpg",
+    "identification": "listed in Commons category 'Category:Cuon alpinus'; identification as given by the uploader/Commons curators, not verified by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0023",
+  "category": "mammal",
+  "english": "Stoat",
+  "scientific": "Mustela erminea",
+  "alt": [
+   "Ermine"
+  ],
+  "local_alt": [
+   "mergitch peritch (Wakhi, per S-FAU-0004)"
+  ],
+  "wakhi": {
+   "value": "mol frinj",
+   "claim": "SA-MAM-0023/C3"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "This tiny hunter has a long body and a black tip on its tail. Shimshal students wrote in 1995 that it turns white in winter and catches voles and small birds. Experts still need to check whether it is a stoat or a mountain weasel.",
+  "current_media": [
+   {
+    "id": "M-fauna-0277",
+    "w": 1024,
+    "h": 689,
+    "sharp": 1845.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/69811960",
+    "identification": "iNaturalist research-grade observation 69811960: community identification 'Mustela erminea' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0024",
+  "category": "mammal",
+  "english": "Domestic yak",
+  "scientific": "Bos grunniens",
+  "alt": [
+   "Yak"
+  ],
+  "local_alt": [],
+  "wakhi": {
+   "value": "zugh",
+   "claim": "SA-MAM-0024/C4"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Yaks are big, shaggy cattle built for cold, thin mountain air. In Shimshal they are called zugh. Families graze them on the high pastures and use them to carry loads, and they give milk, butter and meat.",
+  "current_media": [
+   {
+    "id": "M-fauna-0278",
+    "w": 1024,
+    "h": 686,
+    "sharp": 739.0,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/38677582",
+    "identification": "iNaturalist research-grade observation 38677582: community identification 'Bos grunniens' (3 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0025",
+  "category": "mammal",
+  "english": "Domestic sheep",
+  "scientific": "Ovis aries",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "kla",
+   "claim": "SA-MAM-0025/C3"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Sheep are woolly grazers that like to stay close together in a flock. In Shimshal, sheep and goats share one Wakhi word, kla. Families keep them mostly for their own food and take them up to the summer pastures.",
+  "current_media": [
+   {
+    "id": "M-fauna-0279",
+    "w": 1024,
+    "h": 683,
+    "sharp": 1402.3,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/209436146",
+    "identification": "iNaturalist research-grade observation 209436146: community identification 'Ovis aries' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0026",
+  "category": "mammal",
+  "english": "Domestic goat",
+  "scientific": "Capra hircus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": {
+   "value": "kla",
+   "claim": "SA-MAM-0026/C3"
+  },
+  "sensitive": false,
+  "zones": [],
+  "summary": "Goats are nimble, curious grazers that can live on thin, dry pasture. In 1995 Shimshal families kept more goats than any other animal. Goats give milk and hair, and they share the Wakhi word kla with sheep.",
+  "current_media": [
+   {
+    "id": "M-fauna-0280",
+    "w": 1024,
+    "h": 576,
+    "sharp": 3007.6,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/221491878",
+    "identification": "iNaturalist research-grade observation 221491878: community identification 'Capra hircus' (2 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0027",
+  "category": "mammal",
+  "english": "Domestic cattle",
+  "scientific": "Bos taurus",
+  "alt": [
+   "Cow"
+  ],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Cattle in Shimshal are kept mostly close to the village. They are fed on crop leftovers and alfalfa and give milk every day. In the past some also went up to the high pastures in summer.",
+  "current_media": [
+   {
+    "id": "M-fauna-0281",
+    "w": 1024,
+    "h": 768,
+    "sharp": 1961.8,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/247584883",
+    "identification": "iNaturalist research-grade observation 247584883: community identification 'Bos taurus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ },
+ {
+  "id": "SA-MAM-0028",
+  "category": "mammal",
+  "english": "Donkey",
+  "scientific": "Equus asinus",
+  "alt": [],
+  "local_alt": [],
+  "wakhi": null,
+  "sensitive": false,
+  "zones": [],
+  "summary": "Donkeys are strong, patient pack animals with long ears and a very loud bray. Shimshal families bought donkeys from nearby villages to carry loads between the village and the pasture camps. Only about 30 lived here in 1995.",
+  "current_media": [
+   {
+    "id": "M-fauna-0282",
+    "w": 771,
+    "h": 1024,
+    "sharp": 2973.9,
+    "kind": "photograph",
+    "role": "identification_reference",
+    "source": "https://www.inaturalist.org/observations/250650076",
+    "identification": "iNaturalist research-grade observation 250650076: community identification 'Equus asinus' (1 identification(s) on the observation); checked by the atlas that the community taxon matches the entry name; not expert-reviewed by the atlas"
+   }
+  ]
+ }
+]

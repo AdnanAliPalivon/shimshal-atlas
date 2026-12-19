@@ -1,0 +1,58 @@
+{
+ "id": "EDU-030",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "In 1997, Shimshal's own Nature Trust shared its land into zones."
+  },
+  {
+   "t": 3.0,
+   "text": "The highest zone is wilderness: glaciers and snow, the most sacred places."
+  },
+  {
+   "t": 6.75,
+   "text": "Below it is the wildlife zone, with no hunting and few visitors."
+  },
+  {
+   "t": 10.5,
+   "text": "Lower down are pastures for the herds, and fields around the village."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: summer fields in Shimshal valley",
+   "creator": "Shujaat Aly",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Summer_in_Shimshal.JPG",
+   "attribution": "Shujaat Aly, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Kunyang Chhish from the northeast",
+   "creator": "Theprotrekker",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Se9_C2A_%282%29.jpg",
+   "attribution": "Theprotrekker, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: male Siberian (Himalayan) ibex in snow",
+   "creator": "Chriest",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/96020595",
+   "attribution": "Chriest, CC BY-NC-SA 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: alpine pasture slopes, Lahaul (Himalaya)",
+   "creator": "Highland.dogs",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Himalayan_alpine_pastures.webm",
+   "attribution": "Highland.dogs, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: SNT zones Wilderness (>6,000 m, 'most sacred places'), Wildlife core (no hunting), Pasture, Agricultural (key_facts). Pasture footage is from Lahaul, a general pasture scene."
+}

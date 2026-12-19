@@ -1,0 +1,58 @@
+{
+ "id": "EDU-017",
+ "seconds": 14.5,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Mountains pack many homes for life into a small space."
+  },
+  {
+   "t": 3.25,
+   "text": "Shimshal has fields, river banks, meadows, lakes and glaciers."
+  },
+  {
+   "t": 7.0,
+   "text": "Blue sheep, ibex and snow leopards have all been studied here."
+  },
+  {
+   "t": 10.5,
+   "text": "But many insects, mosses and plants here are still a mystery."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Shimshal valley in July",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Khurdopin Glacier and Kanjut Sar",
+   "creator": "Loïc Perrin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khurdopin_glacier.jpg",
+   "attribution": "Loïc Perrin, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: alpine grizzled skipper butterfly",
+   "creator": "Simon Plat",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/325568637",
+   "attribution": "Simon Plat, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-017 story. Khurdopin Glacier is in the Shimshal valley. The butterfly (Pyrgus alpinus) is an atlas species; the photo is not claimed as Shimshal."
+}

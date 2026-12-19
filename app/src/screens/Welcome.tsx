@@ -3,9 +3,10 @@ import { useIndex, useMedia } from "@/lib/data";
 import { href } from "@/lib/router";
 import { update } from "@/lib/store";
 import type { Media } from "@/lib/types";
-import { E, Photo } from "@/ui/parts";
+import { E, Photo, useReducedMotion } from "@/ui/parts";
 
 export function Welcome() {
+  const rm = useReducedMotion();
   const idx = useIndex(), med = useMedia();
   const [i, setI] = useState(0);
   const media = med.data || {};
@@ -23,7 +24,7 @@ export function Welcome() {
   return (
     <div style={{ position: "relative", height: "100dvh", minHeight: 600, overflow: "hidden", background: "#0C100F" }}>
       {slides.map((s, k) => s.img && (
-        <div key={k} style={{ position: "absolute", inset: 0, transition: `opacity 1.2s ${E}, transform 6s ease-out`, opacity: k === i ? 1 : 0, transform: `scale(${k === i ? 1 : 1.1})` }} aria-hidden={k !== i}>
+        <div key={k} style={{ position: "absolute", inset: 0, transition: rm ? `opacity 1.2s ${E}` : `opacity 1.2s ${E}, transform 6s ease-out`, opacity: k === i ? 1 : 0, transform: rm ? "none" : `scale(${k === i ? 1 : 1.1})` }} aria-hidden={k !== i}>
           <Photo m={s.img} alt="" priority={k === 0} />
         </div>
       ))}

@@ -28,3 +28,4 @@ research/_downloads/
 *.pdf
 .claude/settings.local.json
 .media-cache
+.video-cache

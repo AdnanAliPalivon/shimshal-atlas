@@ -1,0 +1,58 @@
+{
+ "id": "EDU-048",
+ "seconds": 15.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "On a clear mountain night, you may see the Milky Way."
+  },
+  {
+   "t": 3.75,
+   "text": "It is a pale band made of billions of distant stars."
+  },
+  {
+   "t": 7.5,
+   "text": "High, dry air and few lights make mountain skies so starry."
+  },
+  {
+   "t": 11.0,
+   "text": "Clear nights are cold nights, so wear warm clothes!"
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: Milky Way time-lapse over a 2,750 m plateau, Tien Shan (Kazakhstan)",
+   "creator": "Astrobond",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:A_timelapse_of_the_Milky_Way%27s_movement_against_the_backdrop_of_the_Assy-Turgen_Observatory_at_an_altitude_of_2%2C750_m._Kazakhstan.webm",
+   "attribution": "Astrobond, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Footage: Milky Way over a dark ridge, Ladakh (time-lapse)",
+   "creator": "pani (Vimeo user, via YouTube CC import)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Made_in_Ladakh_1.webm",
+   "attribution": "pani, \"Made in Ladakh\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: moonrise over Lupghar Sar, seen from Aliabad, Hunza",
+   "creator": "Imran Shah from Islamabad, Pakistan",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Lupghar_Sar_%287200m%29_Moonrise_%2825845264036%29.jpg",
+   "attribution": "Imran Shah from Islamabad, Pakistan, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Footage: stars over Himalayan peaks, Nepal (time-lapse)",
+   "creator": "Amit Haware",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+   "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Milky Way hidden from >1/3 of humanity; high dry sites; clear nights are cold (key_facts). Time-lapses are from the Tien Shan, Ladakh and Nepal (northern skies); the Tien Shan clip is cropped to remove an observatory tower."
+}

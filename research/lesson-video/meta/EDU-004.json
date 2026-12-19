@@ -1,0 +1,34 @@
+{
+ "id": "EDU-004",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "The Karakoram Fault is a giant crack where two huge blocks of rock meet."
+  },
+  {
+   "t": 3.0,
+   "text": "As India pushes north, the two sides slowly slide sideways past each other."
+  },
+  {
+   "t": 7.0,
+   "text": "Look across the crack: the far side has moved to your right, cutting the road and the river."
+  },
+  {
+   "t": 10.6,
+   "text": "Scientists disagree on how far it has slid: from about 20 to about 120 kilometres."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-004): right-lateral (dextral) Karakoram Fault; max offset c. 120 km on the central fault, minimum 17-25 km; GPS shows convergence continues. Camera looks north, so the far (north) block moves right. Block, road and river are illustrative, not to scale."
+}

@@ -1,0 +1,58 @@
+{
+ "id": "EDU-015",
+ "seconds": 14.5,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Every year, many birds fly long journeys over the high mountains."
+  },
+  {
+   "t": 3.25,
+   "text": "At the high Shimshal Pamir lakes, scientists counted birds passing through."
+  },
+  {
+   "t": 7.0,
+   "text": "Waders like the little stint stop to rest on their way."
+  },
+  {
+   "t": 10.5,
+   "text": "Birds do not see borders, so countries along the route share their care."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: aerial view of the Karakoram (Yukshin Gardan Sar and Kanjut Sar)",
+   "creator": "*_* (Flickr user); crop by Rupert Pupkin",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yukshin_Gardan_Sar_-_Yutmaru_Sar.jpg",
+   "attribution": "*_* (Flickr user); crop by Rupert Pupkin, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake (Shimshal Pass lake)",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: little stint",
+   "creator": "Imran Shah",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/61212026",
+   "attribution": "Imran Shah, CC BY-SA 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: ruddy shelduck",
+   "creator": "kory_andr",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/479966429",
+   "attribution": "kory_andr, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Central Asian Flyway crosses the Himalaya/Pamir/Karakoram; July 2010 Shimshal Pamir survey recorded passage migrants incl. Little Stint; Pakistan is a range state. No footage or photo of bar-headed geese exists in the catalogue, so the geese are mentioned only in the story, not on screen."
+}

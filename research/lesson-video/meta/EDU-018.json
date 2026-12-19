@@ -1,0 +1,58 @@
+{
+ "id": "EDU-018",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "The world is getting warmer."
+  },
+  {
+   "t": 3.25,
+   "text": "High mountains are warming too, often faster than the world as a whole."
+  },
+  {
+   "t": 7.25,
+   "text": "Many Karakoram glaciers have stayed about the same size, for now."
+  },
+  {
+   "t": 10.75,
+   "text": "Choices made everywhere shape the future of mountains like these."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: NASA GISTEMP world temperature-change map, 1880-2023",
+   "creator": "NASA Scientific Visualization Studio; data NASA GISS (GISTEMP)",
+   "license": "Public domain (NASA)",
+   "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "source_url": "https://svs.gsfc.nasa.gov/5207/",
+   "attribution": "NASA Scientific Visualization Studio / NASA GISS, public domain, via NASA SVS"
+  },
+  {
+   "what": "Footage: NASA globe zoom from Asia to the snowy Himalaya",
+   "creator": "NASA Goddard Space Flight Center Scientific Visualization Studio (Greg Shirah, Helen-Nicole Kostis)",
+   "license": "Public domain (NASA)",
+   "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "source_url": "https://svs.gsfc.nasa.gov/4834/",
+   "attribution": "NASA Goddard Space Flight Center Scientific Visualization Studio, public domain, via NASA SVS"
+  },
+  {
+   "what": "Photograph: Khurdopin Glacier and Kanjut Sar",
+   "creator": "Loïc Perrin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khurdopin_glacier.jpg",
+   "attribution": "Loïc Perrin, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal village after snowfall",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Snow_White_Shimshal.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: mountains warmed ~0.3 C/decade vs 0.2 C/decade globally; Karakoram anomaly per story. The NASA map shows temperature change, not mountain-specific data. Map labels (years, colour bar) are part of the NASA visualisation."
+}

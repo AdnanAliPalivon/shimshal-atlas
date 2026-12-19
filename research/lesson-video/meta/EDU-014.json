@@ -1,0 +1,58 @@
+{
+ "id": "EDU-014",
+ "seconds": 14.5,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "High in the mountains, each breath holds less oxygen than at the seaside."
+  },
+  {
+   "t": 3.25,
+   "text": "Animals that live up high have blood that grabs oxygen strongly."
+  },
+  {
+   "t": 6.75,
+   "text": "Thick fur traps heat, so they can stay warm in deep cold."
+  },
+  {
+   "t": 10.25,
+   "text": "Around Shimshal, snow leopards, ibex, blue sheep and yaks all live this way."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: aerial view of Yukshin Gardan Sar and Kanjut Sar, Karakoram",
+   "creator": "*_* (Flickr user); crop by Rupert Pupkin",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yukshin_Gardan_Sar_-_Yutmaru_Sar.jpg",
+   "attribution": "*_* (Flickr user); crop by Rupert Pupkin, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: domestic yak",
+   "creator": "rubenbc",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/253802998",
+   "attribution": "rubenbc, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: snow leopard walking in snow",
+   "creator": "Bernard Landgraf",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Uncia_uncia.jpg",
+   "attribution": "Bernard Landgraf, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Siberian ibex in falling snow",
+   "creator": "Chriest",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/96020595",
+   "attribution": "Chriest, CC BY-NC-SA 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: at 5,000-6,000 m oxygen is about half the sea-level value; high-altitude animals have high haemoglobin-oxygen affinity (key_facts). Only the last caption refers to Shimshal, as the story does."
+}

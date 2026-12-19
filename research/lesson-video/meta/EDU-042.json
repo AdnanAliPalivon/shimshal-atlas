@@ -1,0 +1,58 @@
+{
+ "id": "EDU-042",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "High on the Shimshal Pamir, at about 4,755 metres, lies a wide lake that people call Shuvorth."
+  },
+  {
+   "t": 3.5,
+   "text": "Its water comes from glaciers: meltwater runs in through streams and springs."
+  },
+  {
+   "t": 7.2,
+   "text": "The water is cold, only about 10 degrees even in July, and scientists found no fish in it."
+  },
+  {
+   "t": 10.6,
+   "text": "Ducks, herons, grasses, yaks, ibex and snow leopards share this harsh, high place."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Elevation model of the Shimshal region (3D terrain)",
+   "creator": "Mapzen Terrain Tiles (AWS Open Data)",
+   "license": "Public domain / open data (SRTM, GMTED2010, ETOPO1); see attribution",
+   "license_url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+   "source_url": "https://registry.opendata.aws/terrain-tiles/",
+   "attribution": "Mapzen Terrain Tiles (AWS Open Data) from SRTM (NASA), GMTED2010 (USGS) and ETOPO1 (NOAA)"
+  },
+  {
+   "what": "Satellite imagery draped on the terrain",
+   "creator": "EOX IT Services GmbH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://s2maps.eu/",
+   "attribution": "Sentinel-2 cloudless 2016 by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)"
+  },
+  {
+   "what": "Glacier outlines and river lines used to place the overlays",
+   "creator": "Shimshal Atlas map layers",
+   "license": "See data/geojson sources",
+   "license_url": "",
+   "source_url": "data/geojson/map-layers.geojson",
+   "attribution": "Shimshal Atlas map layers (data/geojson/map-layers.geojson)"
+  },
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender render of real Shimshal terrain (SRTM elevation, Sentinel-2 cloudless 2016 imagery) with stylised overlays",
+ "notes": "Facts checked against topics.json key_facts (EDU-042): Shimshal Pamir Lake (Shuvorth) at ~4,755 m, glacier-fed via streams and springs; surface water 10.2-10.3 C in July 2010, no fish; 48 bird species and large mammals recorded. The meltwater path is traced downhill on the DEM from the Shuwert Glacier snout and is illustrative; the international border is not drawn."
+}

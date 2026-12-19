@@ -53,7 +53,7 @@ export function Group({ k }: { k: string }) {
         <span className="grain" />
         <div className="topbar"><BackButton to={href.home} onPhoto label="Back to Explore" /><Ring value={met} total={g.total} size={44} label={`${met} of ${g.total} met`} /></div>
         <div style={{ position: "absolute", left: 24, right: 24, bottom: 22 }}>
-          <div className="lab" style={{ color: groupVar(k) }}>{g.label} · {g.confirmed} confirmed</div>
+          <div className="lab" style={{ color: "#fff", display: "flex", alignItems: "center", gap: 8, textShadow: "0 1px 8px rgba(0,0,0,.45)" }}><span className="dot" style={{ background: groupVar(k), boxShadow: "0 0 0 2px rgba(255,255,255,.7)" }} />{g.label} · {g.confirmed} confirmed</div>
           <h1 className="d" style={{ fontSize: 40, lineHeight: 1, marginTop: 6 }}>{met ? <>You've met <span className="di">{met}</span> of {g.total}</> : <>{g.total} {g.label.toLowerCase()}</>}</h1>
         </div>
       </div>

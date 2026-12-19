@@ -1,0 +1,58 @@
+{
+ "id": "EDU-045",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "There are no forests around Shimshal, so wood is saved for the long winter."
+  },
+  {
+   "t": 3.25,
+   "text": "Juniper leaves are burned as incense to purify the home."
+  },
+  {
+   "t": 6.75,
+   "text": "Sea buckthorn's orange berries are a traditional remedy."
+  },
+  {
+   "t": 10.5,
+   "text": "Thyme makes a warm tea. Never try wild plants without an adult who knows."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Shimshal valley in December snow",
+   "creator": "Shujaat Aly",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shimshal_Winter.jpg",
+   "attribution": "Shujaat Aly, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: juniper (Juniperus excelsa) with berries",
+   "creator": "Zeynel Cebeci",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Juniper_berries_-_Ard%C4%B1%C3%A7_tohumlar%C4%B1_01.jpg",
+   "attribution": "Zeynel Cebeci, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: sea buckthorn berries",
+   "creator": "ryatova_natalya",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/358631916",
+   "attribution": "ryatova_natalya, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: wild thyme (Thymus linearis)",
+   "creator": "Dinesh Valke from Thane, India",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Thymus_linearis_(7814657498).jpg",
+   "attribution": "Dinesh Valke from Thane, India, CC BY-SA 2.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: no forest; juniper incense; sea buckthorn berries and thyme tea as reported traditional uses (key_facts). These are traditional uses, not proven medicine, as the story says."
+}

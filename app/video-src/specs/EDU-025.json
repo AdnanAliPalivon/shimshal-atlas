@@ -1,0 +1,82 @@
+{
+ "id": "EDU-025",
+ "shots": [
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-culture-0007.webp",
+   "seconds": 3.5,
+   "move": [
+    [
+     0.5,
+     0.45,
+     1.0
+    ],
+    [
+     0.5,
+     0.45,
+     1.1
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0033.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.44,
+     0.58,
+     1.1
+    ],
+    [
+     0.56,
+     0.58,
+     1.1
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0132.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.46,
+     0.5,
+     1.0
+    ],
+    [
+     0.54,
+     0.5,
+     1.04
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-geography-0051.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.12
+    ]
+   ],
+   "sat": 0.8
+  }
+ ],
+ "xfade": 1.0,
+ "grade": "warm",
+ "poster_at": 1.5,
+ "crf": [
+  27,
+  29,
+  31
+ ]
+}

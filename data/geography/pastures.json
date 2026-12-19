@@ -258,7 +258,11 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0132",
+        "M-geography-0134",
+        "M-geography-0135"
+      ],
       "missing": [
         "attributes.coordinates",
         "attributes.elevation_m"
@@ -454,7 +458,10 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0156",
+        "M-geography-0131"
+      ],
       "missing": [
         "attributes.coordinates",
         "attributes.elevation_m"

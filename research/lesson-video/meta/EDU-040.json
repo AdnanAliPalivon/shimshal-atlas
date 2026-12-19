@@ -1,0 +1,58 @@
+{
+ "id": "EDU-040",
+ "seconds": 15.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Herders' animals share the pastures with wild hunters."
+  },
+  {
+   "t": 3.75,
+   "text": "Wolves and snow leopards mostly eat wild animals."
+  },
+  {
+   "t": 7.25,
+   "text": "But sometimes they attack sheep, goats or yaks, a real loss for families."
+  },
+  {
+   "t": 11.0,
+   "text": "Stronger pens with roofs, and watching the herds, can help."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: herd of goats and sheep on high steppe, Changthang (Ladakh)",
+   "creator": "Florenz (floren-z.com)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+   "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: grey wolf",
+   "creator": "Zhuofei Lu",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/246190631",
+   "attribution": "Zhuofei Lu, CC BY-NC-SA 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: snow leopard on rocks",
+   "creator": "Bishwarup Paul",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/59672908",
+   "attribution": "Bishwarup Paul, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: sheep and goats under autumn poplars in Shimshal",
+   "creator": "Goharanwar14",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG",
+   "attribution": "Goharanwar14, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: 2018 survey losses in Shimshal; roofed corrals reduced wolf predation in Misgar; careful herding recommended (key_facts). Herd footage from Ladakh; the last photo is from Shimshal."
+}

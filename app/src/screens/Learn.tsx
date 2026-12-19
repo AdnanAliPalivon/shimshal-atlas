@@ -7,7 +7,8 @@ import { clean, mohsRange } from "@/lib/format";
 import { t } from "@/strings/en";
 import { ThemeArt } from "@/screens/LearnArt";
 import { StoryScene, sceneId } from "@/screens/StoryScenes";
-import { BackButton, E, Failed, Loading, Photo, Section, Thumb, Trust } from "@/ui/parts";
+import { LessonVideo, VideoCredits } from "@/screens/LessonVideo";
+import { BackButton, E, Failed, useReducedMotion, Loading, Photo, Section, Thumb, Trust } from "@/ui/parts";
 
 const THEME_LABEL: Record<string, string> = { biology: "Animals and plants", geology: "Rocks and mountains", glaciers: "Ice", glaciology: "Ice", ecology: "Living things", climate: "Weather and climate", hydrology: "Water", culture: "People and land", biogeography: "Where things live" };
 
@@ -17,6 +18,7 @@ export function Learn() {
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [shelf, setShelf] = useState("all");
+  const rm = useReducedMotion();
   const err = idx.error || med.error || top.error;
   if (err) return <Failed error={err} />;
   if (!idx.data || !med.data || !top.data) return <Loading />;
@@ -71,7 +73,7 @@ export function Learn() {
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", padding: "0 4px" }}><h2 className="d" style={{ fontSize: 24 }}>Wakhi words</h2><span className="lab soft">{(i % words.length) + 1} of {words.length}</span></div>
           <button onClick={() => setFlipped(!flipped)} aria-label={flipped ? `${nameText(w.w)} means ${w.n}. Tap to turn back.` : `Wakhi word ${nameText(w.w)}. Tap to see what it means.`}
             style={{ display: "block", width: "100%", marginTop: 12, height: 230, border: 0, padding: 0, background: "transparent", cursor: "pointer", perspective: 1200 }}>
-            <span style={{ position: "relative", display: "block", width: "100%", height: "100%", transformStyle: "preserve-3d", transition: `transform .9s ${E}`, transform: `rotateY(${flipped ? 180 : 0}deg)` }}>
+            <span style={{ position: "relative", display: "block", width: "100%", height: "100%", transformStyle: "preserve-3d", transition: rm ? "none" : `transform .9s ${E}`, transform: `rotateY(${flipped ? 180 : 0}deg)` }}>
               <span style={{ position: "absolute", inset: 0, borderRadius: 28, background: "#131819", color: "#F4F1EA", backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", boxShadow: "var(--sh)", overflow: "hidden" }}>
                 <span className="grain" /><span className="lab" style={{ color: "#E3B98C" }}>Wakhi · as recorded</span>
                 <span className="d" style={{ fontSize: 60, marginTop: 10 }}>{nameText(w.w)}</span>
@@ -88,9 +90,9 @@ export function Learn() {
             </span>
           </button>
           <div style={{ display: "flex", justifyContent: "center", gap: 10, marginTop: 12 }}>
-            <button className="iconbtn" style={{ border: "1px solid var(--hair)", background: "transparent" }} aria-label="Previous word" onClick={() => { setI((i + words.length - 1) % words.length); setFlipped(false); }}>‹</button>
+            <button className="iconbtn" style={{ border: "1px solid var(--hair)", background: "transparent" }} aria-label="Previous word" onClick={() => { setI((i + words.length - 1) % words.length); setFlipped(false); }}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
             <a className="secondary" href={href.entry(w.id)} style={{ display: "inline-flex", alignItems: "center", textDecoration: "none", height: 44 }}>Open entry</a>
-            <button className="iconbtn" style={{ border: "1px solid var(--hair)", background: "transparent" }} aria-label="Next word" onClick={() => { setI((i + 1) % words.length); setFlipped(false); }}>›</button>
+            <button className="iconbtn" style={{ border: "1px solid var(--hair)", background: "transparent" }} aria-label="Next word" onClick={() => { setI((i + 1) % words.length); setFlipped(false); }}><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
           </div>
           <p className="tiny soft" style={{ marginTop: 10, textAlign: "center" }}>Only names found in written records are shown. Many more are still to be collected.</p>
         </section>
@@ -114,8 +116,8 @@ export function Learn() {
         <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 12 }}>
           {top.data.filter(SHELVES.find(([k]) => k === shelf)![2]).map((tp, k) => (
             <a key={tp.id} href={href.topic(tp.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: 10, textDecoration: "none", animation: `up .7s ${E} ${(Math.min(k, 10) * 0.04).toFixed(2)}s both` }}>
-              <span style={{ position: "relative", width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}>{(() => { const ph = storyPhoto(tp, idx.data!.entries, media); return ph ? <Thumb m={ph} /> : <ThemeArt theme={tp.theme} />; })()}
-                {sceneId(tp.id) && <span aria-label="animated" style={{ position: "absolute", right: 4, bottom: 4, width: 18, height: 18, borderRadius: 9, background: "rgba(0,0,0,.55)", color: "#fff", display: "grid", placeItems: "center" }}><svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z" /></svg></span>}</span>
+              <span style={{ position: "relative", width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}>{tp.video?.poster ? <img src={tp.video.thumb || tp.video.poster} alt="" loading="lazy" decoding="async" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : (() => { const ph = storyPhoto(tp, idx.data!.entries, media); return ph ? <Thumb m={ph} /> : <ThemeArt theme={tp.theme} />; })()}
+                {(tp.video || sceneId(tp.id)) && <span aria-label="animated" style={{ position: "absolute", right: 4, bottom: 4, width: 18, height: 18, borderRadius: 9, background: "rgba(0,0,0,.55)", color: "#fff", display: "grid", placeItems: "center" }}><svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z" /></svg></span>}</span>
               <span style={{ flex: 1, minWidth: 0 }}><span className="d" style={{ display: "block", fontSize: 18, lineHeight: 1.15 }}>{titleOf(tp)}</span><span className="tiny soft">{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</span></span>
               <span className="soft" aria-hidden="true">›</span>
             </a>
@@ -169,7 +171,12 @@ function Story({ id }: { id: string }) {
   const next = top.data[(top.data.indexOf(tp) + 1) % top.data.length];
   return (
     <article>
-      {sceneId(tp.id) ? (
+      {tp.video ? (
+        <div style={{ padding: "calc(64px + var(--safe-top)) 16px 0" }}>
+          <div className="topbar"><BackButton to={href.learn} /></div>
+          <LessonVideo key={tp.id} v={tp.video} title={titleOf(tp)} />
+        </div>
+      ) : sceneId(tp.id) ? (
         <div style={{ padding: "calc(64px + var(--safe-top)) 16px 0" }}>
           <div className="topbar"><BackButton to={href.learn} /></div>
           <StoryScene id={sceneId(tp.id)} />
@@ -181,7 +188,7 @@ function Story({ id }: { id: string }) {
           <div className="topbar"><BackButton to={href.learn} onPhoto /></div>
         </div>
       )}
-      <header style={{ padding: "0 20px", marginTop: sceneId(tp.id) ? 18 : -30, position: "relative" }}>
+      <header style={{ padding: "0 20px", marginTop: tp.video || sceneId(tp.id) ? 18 : -30, position: "relative" }}>
         <div className="lab" style={{ color: "var(--goldText)" }}>{tp.minutes} min · {THEME_LABEL[tp.theme] || tp.theme}</div>
         <h1 className="d" style={{ fontSize: 36, lineHeight: 1.02, marginTop: 8, animation: `up .9s ${E} both` }}>{titleOf(tp)}</h1>
         {tp.title_plain && <p className="small soft" style={{ marginTop: 6 }}>{short(tp.title)}</p>}
@@ -225,8 +232,9 @@ function Story({ id }: { id: string }) {
             {tp.sources.map((sid) => <li key={sid} style={{ marginTop: 6 }}><SourceLine s={sources[sid]} id={sid} /></li>)}
           </ol>
         </details>
+        {tp.video && <VideoCredits v={tp.video} />}
         <a href={href.topic(next.id)} className="card tap" style={{ display: "flex", alignItems: "center", gap: 14, padding: 10, marginTop: 20, textDecoration: "none" }}>
-          <span style={{ width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}><ThemeArt theme={next.theme} /></span>
+          <span style={{ position: "relative", width: 72, height: 56, borderRadius: 14, overflow: "hidden", flexShrink: 0 }}>{next.video?.poster ? <img src={next.video.thumb || next.video.poster} alt="" loading="lazy" decoding="async" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : <ThemeArt theme={next.theme} />}</span>
           <span style={{ flex: 1 }}><span className="lab soft" style={{ fontSize: 10 }}>Next story</span><span className="d" style={{ display: "block", fontSize: 18 }}>{titleOf(next)}</span></span>
           <span className="soft" aria-hidden="true">›</span>
         </a>

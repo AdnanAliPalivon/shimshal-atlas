@@ -1,0 +1,34 @@
+{
+ "id": "EDU-046",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "About 290 to 260 million years ago, small shelled sea animals called brachiopods lived on a sea floor here."
+  },
+  {
+   "t": 3.6,
+   "text": "When they died, mud and sand buried their shells. Slowly the layers hardened into rock."
+  },
+  {
+   "t": 7.6,
+   "text": "Much later, India pushed into Asia. The old sea floor folded and rose high into the sky."
+  },
+  {
+   "t": 11.2,
+   "text": "So today, fossil shells sit high in Shimshal's mountains, messages from an ancient sea."
+  }
+ ],
+ "credits": [
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender 3D concept diagram (stylised cut-away block, not to scale)",
+ "notes": "Facts checked against topics.json key_facts (EDU-046): Permian brachiopod-rich layers (Lupghar Fm.) in the Shimshal section; India-Kohistan-Asia collision c. 50 Ma, long after the Permian. Shell size and mountain shape are schematic."
+}

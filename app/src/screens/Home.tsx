@@ -18,7 +18,8 @@ export function Home({ away }: { away: number | null }) {
   const media = med.data;
 
   const now = new Date();
-  const localPhotos = Object.values(media).filter((m) => m.inShimshal && m.kind === "photograph" && m.w >= m.h);
+  const archival = (m: Media) => /\b(18\d\d|19[0-4]\d)\b/.test(`${m.taken || ""} ${m.identification || ""}`) || /album|scan|archive|negative|plate\b/i.test(m.identification || "");
+  const localPhotos = Object.values(media).filter((m) => m.inShimshal && m.kind === "photograph" && m.w >= m.h * 1.2 && m.w >= 1200 && !archival(m));
   const hero = dayPick(localPhotos, 1);
   const withPhoto = entries.filter((e) => e.img && media[e.img] && e.L <= 2);
   const animals = withPhoto.filter((e) => e.g === "birds" || e.g === "mammals");
@@ -65,7 +66,7 @@ export function Home({ away }: { away: number | null }) {
               <span className="lab" style={{ display: "block", color: "var(--goldText)" }}>{pick.kicker}</span>
               <span className="d" style={{ display: "block", fontSize: 20, lineHeight: 1.12, marginTop: 4 }}>{pick.title}</span>
             </span>
-            <span style={{ width: 44, height: 44, borderRadius: 22, background: "var(--ink)", color: "var(--bg)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, animation: "pulse 2.4s ease-out infinite" }} aria-hidden="true"><Icon name="next" size={16} stroke={2} /></span>
+            <span style={{ width: 44, height: 44, borderRadius: 22, background: "var(--ink)", color: "var(--bg)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, animation: "pulse 2.4s ease-out 1.2s 2" }} aria-hidden="true"><Icon name="next" size={16} stroke={2} /></span>
           </a>
         </div>
 

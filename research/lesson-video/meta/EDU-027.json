@@ -1,0 +1,58 @@
+{
+ "id": "EDU-027",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "The people of Shimshal speak Wakhi at home."
+  },
+  {
+   "t": 3.25,
+   "text": "Wakhi is spoken in high mountain lands of four countries."
+  },
+  {
+   "t": 7.0,
+   "text": "For a long time, stories, songs and knowledge were passed on by talking."
+  },
+  {
+   "t": 10.5,
+   "text": "In Wakhi, pamer means high pasture."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Shimshal valley in July",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: aerial view of the Karakoram",
+   "creator": "*_* (Flickr user); crop by Rupert Pupkin",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Yukshin_Gardan_Sar_-_Yutmaru_Sar.jpg",
+   "attribution": "*_* (Flickr user); crop by Rupert Pupkin, CC BY-SA 2.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: traditional dance at a public festival in Shimshal",
+   "creator": "Spiture",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Traditional_Dance_of_Shimshal.jpg",
+   "attribution": "Spiture, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: yak on the Shimshal Pamir beside the lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Wakhi spoken in Afghanistan, China, Pakistan, Tajikistan; traditionally unwritten; 'pamer' = high pasture (key_facts). A language has no direct picture; an animated map of the four countries would teach this better."
+}

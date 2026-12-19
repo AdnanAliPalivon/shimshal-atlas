@@ -1,10 +1,17 @@
-import { useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import { Component, useEffect, useState, type CSSProperties, type ReactNode } from "react";
 import { t } from "@/strings/en";
 import { back, href, useRoute } from "@/lib/router";
 import { full, thumb } from "@/lib/data";
 import type { GroupKey, Level, Media } from "@/lib/types";
 
 export const E = "cubic-bezier(.2,.8,.2,1)";
+/** True while the reader has asked the system to reduce motion; follows the setting live. */
+export function useReducedMotion() {
+  const q = typeof matchMedia !== "undefined" ? matchMedia("(prefers-reduced-motion: reduce)") : null;
+  const [rm, setRm] = useState(!!q?.matches);
+  useEffect(() => { if (!q) return; const on = () => setRm(q.matches); q.addEventListener("change", on); return () => q.removeEventListener("change", on); }, []);
+  return rm;
+}
 export const upAt = (i: number, base = 0): CSSProperties => ({ animation: `up .9s ${E} ${(base + 0.07 * i).toFixed(2)}s both` });
 export const groupVar = (g: GroupKey | string) => `var(--${g})`;
 
@@ -122,14 +129,16 @@ export function Photo({ m, alt, style, className, priority, position }: { m: Med
   const s: CSSProperties = { objectPosition: position || "50% 50%", ...style };
   return (
     <>
-      <img src={thumb(m.id)} alt="" aria-hidden="true" className={className || "cover"} style={{ ...s, filter: "blur(6px)", transform: "scale(1.04)" }} />
+      <img src={thumb(m.id)} alt="" aria-hidden="true" loading={priority ? "eager" : "lazy"} decoding="async" className={className || "cover"} style={{ ...s, filter: "blur(6px)", transform: "scale(1.04)" }} />
       <img src={full(m.id)} alt={alt} className={className || "cover"} loading={priority ? "eager" : "lazy"} decoding="async" onLoad={() => setLoaded(true)}
         style={{ ...s, opacity: loaded ? 1 : 0, transition: "opacity .6s ease" }} />
     </>
   );
 }
 export function Thumb({ m, alt = "", style }: { m: Media; alt?: string; style?: CSSProperties }) {
-  return <img src={thumb(m.id)} alt={alt} loading="lazy" decoding="async" className="cover" style={style} />;
+  const [on, setOn] = useState(false);
+  return <img src={thumb(m.id)} alt={alt} loading="lazy" decoding="async" className={`cover thumbfade${on ? " in" : ""}`} style={style}
+    ref={(el) => { if (el?.complete && el.naturalWidth && !on) setOn(true); }} onLoad={() => setOn(true)} onError={() => setOn(true)} />;
 }
 export function credit(m: Media) {
   return `${m.creator} · ${m.license}${m.inShimshal ? "" : " · not from Shimshal"}`;
@@ -146,16 +155,47 @@ export function Section({ title, children, kicker, style }: { title?: ReactNode;
 }
 
 export function Loading({ label = "Opening the atlas" }: { label?: string }) {
-  return <div className="pad24" style={{ paddingTop: 120, textAlign: "center" }} role="status"><div className="d soft" style={{ fontSize: 22 }}>{label}…</div></div>;
-}
-export function Failed({ error }: { error: Error }) {
+  // a page-shaped placeholder: photo, title, a few lines, so the layout doesn't jump when content arrives
   return (
-    <div className="pad24" style={{ paddingTop: 120 }} role="alert">
-      <div className="d" style={{ fontSize: 26 }}>This page didn't load.</div>
-      <p className="soft" style={{ marginTop: 8 }}>If you are offline, pages you have opened before still work. ({error.message})</p>
-      <a className="link" href={href.home} style={{ display: "inline-block", marginTop: 16 }}>Go to Explore</a>
+    <div role="status" aria-label={`${label}…`}>
+      <div className="skel" style={{ height: 300, borderRadius: 0 }} />
+      <div className="pad24" style={{ marginTop: -36, position: "relative" }}>
+        <div className="skel" style={{ height: 12, width: 110, borderRadius: 6 }} />
+        <div className="skel" style={{ height: 34, width: "72%", marginTop: 14, borderRadius: 10 }} />
+        <div className="skel" style={{ height: 120, marginTop: 22, borderRadius: 24 }} />
+        <div className="skel" style={{ height: 14, width: "92%", marginTop: 18, borderRadius: 7 }} />
+        <div className="skel" style={{ height: 14, width: "80%", marginTop: 10, borderRadius: 7 }} />
+      </div>
     </div>
   );
+}
+/** Plain words for what went wrong; the technical message goes to the console only. */
+function why(error: Error) {
+  if (/not found|no such|^no entry|unknown group|404/i.test(error.message)) return { title: "We couldn't find that page.", text: "It may have moved. Try Search, or start again from Explore." };
+  if (typeof navigator !== "undefined" && !navigator.onLine || /fetch|network|load failed/i.test(error.message)) return { title: "You seem to be offline.", text: "Pages you have opened before still work. This one needs a connection the first time." };
+  return { title: "This page didn't load.", text: "Something went wrong on our side. Trying again usually helps." };
+}
+export function Failed({ error }: { error: Error }) {
+  useEffect(() => { console.error(error); }, [error]);
+  const w = why(error);
+  return (
+    <div className="pad24" style={{ paddingTop: 120 }} role="alert">
+      <div className="d" style={{ fontSize: 26 }}>{w.title}</div>
+      <p className="soft" style={{ marginTop: 8 }}>{w.text}</p>
+      <div style={{ display: "flex", gap: 10, marginTop: 18, flexWrap: "wrap" }}>
+        <button className="primary" style={{ height: 48 }} onClick={() => location.reload()}>Try again</button>
+        <a className="secondary" href={href.search()} style={{ display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Search</a>
+      </div>
+      <a className="link" href={href.home} style={{ display: "inline-flex", alignItems: "center", minHeight: 44, marginTop: 6 }}>Go to Explore</a>
+    </div>
+  );
+}
+
+/** Keeps one broken screen from blanking the whole app: the tab bar stays, and moving to another page resets it. */
+export class ScreenBoundary extends Component<{ children: ReactNode }, { error: Error | null }> {
+  state = { error: null as Error | null };
+  static getDerivedStateFromError(error: Error) { return { error }; }
+  render() { return this.state.error ? <Failed error={this.state.error} /> : this.props.children; }
 }
 
 export function Burst() {

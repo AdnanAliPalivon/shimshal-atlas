@@ -1,0 +1,58 @@
+{
+ "id": "EDU-016",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "A food web starts with plants, which use sunlight to grow."
+  },
+  {
+   "t": 3.0,
+   "text": "Plant-eaters like blue sheep and ibex nibble the grass."
+  },
+  {
+   "t": 6.75,
+   "text": "Hunters like snow leopards and wolves eat the plant-eaters."
+  },
+  {
+   "t": 10.5,
+   "text": "Vultures clean up what is left."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Oxytropis chionobia, an alpine legume",
+   "creator": "Ilya Ishchenko",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/503350928",
+   "attribution": "Ilya Ishchenko, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: snow leopard on rocks",
+   "creator": "Bishwarup Paul",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/59672908",
+   "attribution": "Bishwarup Paul, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: bearded vulture and griffon vultures at a feeding site, Catalonia (Spain)",
+   "creator": "Scarabinol",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bearded_vulture_(Gypaetus_barbatus)_swallowing_goat_bones_I.webm",
+   "attribution": "Scarabinol, CC BY 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-016 story text (producers, plant-eaters, hunters, scavengers). Vulture footage is from Catalonia; it illustrates the role, not a Shimshal scene."
+}

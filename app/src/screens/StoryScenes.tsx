@@ -652,7 +652,7 @@ export function StoryScene({ id }: { id: string }) {
   const [auto, setAuto] = useState(!still);
   useEffect(() => {
     if (!auto) return;
-    const t = setInterval(() => setS((x) => (x + 1) % sc.steps.length), 3600);
+    const t = setInterval(() => setS((x) => (x + 1) % sc.steps.length), Math.max(5000, Math.max(...sc.steps.map((x) => x.length)) * 60));
     return () => clearInterval(t);
   }, [auto, sc.steps.length]);
   return (

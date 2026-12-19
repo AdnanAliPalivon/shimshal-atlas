@@ -1,0 +1,50 @@
+{
+ "id": "EDU-035",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "The Himalayan ibex is a wild goat that lives on steep, rocky cliffs."
+  },
+  {
+   "t": 3.25,
+   "text": "It can pick its way across ledges where few other animals go."
+  },
+  {
+   "t": 7.0,
+   "text": "Males have long horns that curve back over their backs."
+  },
+  {
+   "t": 10.5,
+   "text": "In the winter of 2023 to 2024, 269 ibex were counted in Shimshal."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: male Siberian ibex in falling snow",
+   "creator": "Chriest",
+   "license": "CC BY-NC-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/96020595",
+   "attribution": "Chriest, CC BY-NC-SA 4.0, via iNaturalist"
+  },
+  {
+   "what": "Footage: young Siberian ibex climbing ledges of an artificial rock face, Berlin Zoo (captive)",
+   "creator": "LarsMueller",
+   "license": "CC0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_zoologisk_hage_2026-04-07_mov10.webm",
+   "attribution": "LarsMueller, CC0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: male Siberian ibex with long curved horns",
+   "creator": "Maret Hosemann",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/66499482",
+   "attribution": "Maret Hosemann, CC BY-NC 4.0, via iNaturalist"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: males up to 130 kg with backward-curving horns; 269 ibex counted in Shimshal CCHA 2023-24 (key_facts). Climbing footage is of captive ibex (Berlin Zoo, CC0), cropped to remove the zoo hut; same species (Capra sibirica)."
+}

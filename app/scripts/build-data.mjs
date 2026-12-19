@@ -232,7 +232,16 @@ writeFileSync(join(OUT, "sources.json"), JSON.stringify(sources));
 {
   // Fun facts: short plain restatements of each topic's facts; each names the source it rests on.
   const fun = read("education/fun-facts.json");
-  const topics = read("education/topics.json").topics.map((tp) => ({ ...tp, fun: fun.topics[tp.id] || [], minutes: fun.meta[tp.id]?.minutes ?? 1, kind: fun.meta[tp.id]?.kind || "story" }));
+  // Lesson videos: data/education/lesson-videos.json holds captions, timing and credits; a video is attached only
+  // when its file exists in public/video/, so a missing render never leaves a broken player.
+  const vids = existsSync(join(DATA, "education", "lesson-videos.json")) ? read("education/lesson-videos.json").videos : {};
+  const VID = join(here, "..", "public", "video");
+  const video = (id) => {
+    const v = vids[id];
+    if (!v || !existsSync(join(VID, `${id}.mp4`))) return undefined;
+    return { src: `./video/${id}.mp4`, poster: existsSync(join(VID, `${id}.webp`)) ? `./video/${id}.webp` : undefined, thumb: existsSync(join(VID, `${id}-s.webp`)) ? `./video/${id}-s.webp` : undefined, seconds: v.seconds, steps: v.steps, credits: v.credits || [], made_with: v.made_with || null };
+  };
+  const topics = read("education/topics.json").topics.map((tp) => ({ ...tp, fun: fun.topics[tp.id] || [], minutes: fun.meta[tp.id]?.minutes ?? 1, kind: fun.meta[tp.id]?.kind || "story", video: video(tp.id) }));
   writeFileSync(join(OUT, "topics.json"), JSON.stringify(topics));
 }
 // Map: catalogue points (never for sensitive entries) plus sourced outlines from data/geojson/map-layers.geojson.

@@ -1,0 +1,58 @@
+{
+ "id": "EDU-007",
+ "seconds": 14.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "For years, Khurdopin Glacier creeps along slowly, and ice piles up high on it."
+  },
+  {
+   "t": 4.5,
+   "text": "Then it surges: the stored ice races downhill, 10 to 100 times faster than before."
+  },
+  {
+   "t": 8.5,
+   "text": "The front of the glacier pushes out across the valley and blocks the river."
+  },
+  {
+   "t": 11.5,
+   "text": "Khurdopin has surged like this in 1979, 1999 and 2017."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Elevation model of the Shimshal region (3D terrain)",
+   "creator": "Mapzen Terrain Tiles (AWS Open Data)",
+   "license": "Public domain / open data (SRTM, GMTED2010, ETOPO1); see attribution",
+   "license_url": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+   "source_url": "https://registry.opendata.aws/terrain-tiles/",
+   "attribution": "Mapzen Terrain Tiles (AWS Open Data) from SRTM (NASA), GMTED2010 (USGS) and ETOPO1 (NOAA)"
+  },
+  {
+   "what": "Satellite imagery draped on the terrain",
+   "creator": "EOX IT Services GmbH",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "source_url": "https://s2maps.eu/",
+   "attribution": "Sentinel-2 cloudless 2016 by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016)"
+  },
+  {
+   "what": "Glacier outlines and river lines used to place the overlays",
+   "creator": "Shimshal Atlas map layers",
+   "license": "See data/geojson sources",
+   "license_url": "",
+   "source_url": "data/geojson/map-layers.geojson",
+   "attribution": "Shimshal Atlas map layers (data/geojson/map-layers.geojson)"
+  },
+  {
+   "what": "3D animation (Blender render, made for the Shimshal Atlas)",
+   "creator": "Shimshal Atlas",
+   "license": "Made for this project",
+   "license_url": "",
+   "source_url": "app/video-src/blender/",
+   "attribution": "Shimshal Atlas, rendered in Blender from app/video-src/blender/"
+  }
+ ],
+ "made_with": "Blender render of real Shimshal terrain (SRTM elevation, Sentinel-2 cloudless 2016 imagery) with stylised overlays",
+ "notes": "Facts checked against topics.json key_facts (EDU-007): surge = quiet build-up then 10-100x faster flow and snout advance; Khurdopin surged 1979, 1999, 2017 and blocked the Virjerab River. Ice bulge height, wave and the extent of the advance are stylised; terrain and imagery are real (imagery shows 2016, before the surge)."
+}

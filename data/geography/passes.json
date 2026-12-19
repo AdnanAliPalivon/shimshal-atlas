@@ -134,7 +134,9 @@
       "conservation": null,
       "sensitive_location": false,
       "media": [
-        "M-geography-0036"
+        "M-geography-0036",
+        "M-geography-0133",
+        "M-geography-0152"
       ],
       "missing": [
         "attributes.elevation_m.value"
@@ -846,7 +848,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0153"
+      ],
       "missing": [
         "attributes.coordinates"
       ],
@@ -928,7 +932,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0154"
+      ],
       "missing": [
         "attributes.coordinates"
       ],
@@ -1046,7 +1052,9 @@
       },
       "conservation": null,
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-geography-0155"
+      ],
       "missing": [],
       "needs_local_confirmation": [],
       "merged_ids": [],

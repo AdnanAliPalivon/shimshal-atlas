@@ -30,7 +30,13 @@ export function Finds() {
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   };
-  const restore = async (f: File) => setMsg(importBackup(await f.text()) ? "Your finds are back." : "That file isn't an atlas backup.");
+  const restore = async (f: File) => {
+    const text = await f.text();
+    let n = 0;
+    try { n = Object.keys(JSON.parse(text).met || {}).length; } catch { /* checked by importBackup */ }
+    if (met.length && !confirm(`Replace your ${met.length} stamps on this phone with the ${n} in this backup?`)) return;
+    setMsg(importBackup(text) ? "Your finds are back." : "That file isn't an atlas backup.");
+  };
 
   return (
     <>
@@ -48,8 +54,11 @@ export function Finds() {
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", margin: "26px 4px 0" }}><h2 className="d" style={{ fontSize: 24 }}>Stamps</h2>{met.length > 0 && <span className="small soft">Latest first</span>}</div>
         {met.length === 0 ? (
           <p className="soft" style={{ margin: "10px 4px 0", lineHeight: 1.5 }}>When you see a bird, animal, plant or place from the atlas, open its page and tap “I've met one”. It earns a stamp here.</p>
+        ) : null}
+        {met.length === 0 ? (
+          <a className="secondary" href={href.home} style={{ display: "inline-flex", alignItems: "center", textDecoration: "none", margin: "14px 4px 0" }}>Find something to meet</a>
         ) : (
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: "14px 8px", marginTop: 14 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(76px, 1fr))", gap: "14px 8px", marginTop: 14 }}>
             {met.map((e, i) => (
               <a key={e.id} href={href.entry(e.id)} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 8, textDecoration: "none", ...upAt(Math.min(i, 12), 0.1) }}>
                 <span style={{ position: "relative", width: 74, height: 74, borderRadius: 37, padding: 3, background: "conic-gradient(from 200deg,var(--gold),#F2D9B5,var(--gold),#8C5A23,var(--gold))", boxShadow: "0 6px 16px -6px rgba(0,0,0,.35)" }}>
@@ -106,7 +115,7 @@ export function Finds() {
               <button key={l} role="radio" aria-checked={p.dark === v} className="pill" style={{ height: 36, fontSize: 13 }} onClick={() => update((s) => ({ ...s, dark: v }))}>{l}</button>
             ))}
           </div>
-          <button className="link" style={{ background: "none", border: 0, padding: 0, marginTop: 16, cursor: "pointer", color: "var(--rocks)", fontSize: 14 }}
+          <button className="link" style={{ background: "none", border: 0, padding: "0 2px", minHeight: 44, marginTop: 6, cursor: "pointer", color: "var(--rocks)", fontSize: 14 }}
             onClick={() => { if (confirm("Remove all your stamps, saved pages and quiz history from this phone? This cannot be undone.")) clearAll(); }}>Clear my finds</button>
         </Section>
 
@@ -114,7 +123,7 @@ export function Finds() {
           <div className="lab soft">Coming later</div>
           <p className="small" style={{ marginTop: 6, lineHeight: 1.5 }}>Sharing your sightings, photos and Wakhi names with the atlas, checked by reviewers before anything is added.</p>
         </div>
-        <a href={href.about} className="link" style={{ display: "inline-block", margin: "18px 4px 0" }}>About the atlas and its sources ›</a>
+        <a href={href.about} className="link" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, margin: "10px 4px 0" }}>About the atlas and its sources ›</a>
       </section>
     </>
   );

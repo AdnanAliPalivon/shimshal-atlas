@@ -1,0 +1,76 @@
+{
+ "id": "EDU-016",
+ "shots": [
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-flora-0652.webp",
+   "seconds": 3.5,
+   "move": [
+    [
+     0.5,
+     0.55,
+     1.0
+    ],
+    [
+     0.5,
+     0.55,
+     1.14
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-fauna-0357.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.45,
+     0.45,
+     1.0
+    ],
+    [
+     0.45,
+     0.45,
+     1.14
+    ]
+   ]
+  },
+  {
+   "type": "photo",
+   "file": "app/public/media/full/M-fauna-0351.webp",
+   "seconds": 3.75,
+   "move": [
+    [
+     0.52,
+     0.55,
+     1.12
+    ],
+    [
+     0.6,
+     0.55,
+     1.12
+    ]
+   ]
+  },
+  {
+   "type": "footage",
+   "file": ".video-cache/src/EDU-038-1.webm",
+   "from": 18.0,
+   "seconds": 4.0,
+   "crop": [
+    0.5,
+    0.55,
+    1.0,
+    1.08
+   ]
+  }
+ ],
+ "xfade": 1.0,
+ "grade": "warm",
+ "poster_at": 1.5,
+ "crf": [
+  27,
+  29,
+  31
+ ]
+}

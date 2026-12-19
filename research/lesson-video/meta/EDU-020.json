@@ -1,0 +1,58 @@
+{
+ "id": "EDU-020",
+ "seconds": 15.25,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Pastoralism means living by raising animals on natural grassland."
+  },
+  {
+   "t": 3.75,
+   "text": "In Shimshal, families also farm fields near the village."
+  },
+  {
+   "t": 7.25,
+   "text": "So they are farmers and herders at the same time."
+  },
+  {
+   "t": 11.0,
+   "text": "In spring the herds go up to the high grass, and in autumn they come back down."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: mixed herd of pashmina goats and sheep crossing high steppe, Changthang (Ladakh)",
+   "creator": "Florenz (floren-z.com)",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pashmina,_The_Gold_of_Kashmir_%26_The_Himalaya.webm",
+   "attribution": "Florenz, \"Pashmina, The Gold of Kashmir & The Himalaya\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal village with flowering fields and houses",
+   "creator": "Informerpakistan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Shimshal_village-_Pakistan-_2013-12-15_18-43.jpg",
+   "attribution": "Informerpakistan, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: sheep and goats under autumn poplars in Shimshal",
+   "creator": "Goharanwar14",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Colours_of_autumn_Shimshal.JPG",
+   "attribution": "Goharanwar14, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: domestic yak beside the Shimshal Pass lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Sher_peak.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-020 story. The herd footage is from Changthang, Ladakh (general pastoralism); the three photos are from Shimshal (media.json inShimshal)."
+}

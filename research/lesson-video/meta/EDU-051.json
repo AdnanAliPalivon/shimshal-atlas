@@ -1,0 +1,58 @@
+{
+ "id": "EDU-051",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "In Shimshal, you are a guest in people's home valley. Ask before taking photos."
+  },
+  {
+   "t": 3.25,
+   "text": "Stay on paths, and take all your rubbish home with you."
+  },
+  {
+   "t": 7.0,
+   "text": "Watch wildlife quietly from far away."
+  },
+  {
+   "t": 10.5,
+   "text": "A kind visitor leaves with new friends, and leaves no trace behind."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: Shimshal valley in July",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: trekker at Zardgarben campsite (4,100 m), Shimshal",
+   "creator": "Sikander Ali Khan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Standing_at_Zardgarben.jpg",
+   "attribution": "Sikander Ali Khan, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: Shimshal Pamir lake",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Pamir_lake.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Captions follow the EDU-051 story text and Leave No Trace principles in key_facts."
+}

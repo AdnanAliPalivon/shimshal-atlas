@@ -64,7 +64,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0011"
+        "M-minerals-0146",
+        "M-minerals-0147",
+        "M-minerals-0148"
       ],
       "missing": [
         "names.wakhi",
@@ -123,7 +125,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0012"
+        "M-minerals-0149",
+        "M-minerals-0150",
+        "M-minerals-0151"
       ],
       "missing": [
         "names.wakhi",
@@ -182,7 +186,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0013"
+        "M-minerals-0013",
+        "M-minerals-0152",
+        "M-minerals-0153"
       ],
       "missing": [
         "names.wakhi",
@@ -268,7 +274,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0014"
+        "M-minerals-0014",
+        "M-minerals-0154",
+        "M-minerals-0155"
       ],
       "missing": [
         "names.wakhi",
@@ -341,7 +349,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0015"
+        "M-minerals-0015",
+        "M-minerals-0156",
+        "M-minerals-0157"
       ],
       "missing": [
         "names.wakhi",
@@ -412,7 +422,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0105",
+        "M-minerals-0158",
+        "M-minerals-0159"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -482,7 +496,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0106",
+        "M-minerals-0160",
+        "M-minerals-0161"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -539,7 +557,8 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0016"
+        "M-minerals-0162",
+        "M-minerals-0163"
       ],
       "missing": [
         "names.wakhi",
@@ -616,7 +635,9 @@
       },
       "sensitive_location": false,
       "media": [
-        "M-minerals-0017"
+        "M-minerals-0017",
+        "M-minerals-0164",
+        "M-minerals-0165"
       ],
       "missing": [
         "names.wakhi",
@@ -687,7 +708,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0107",
+        "M-minerals-0166",
+        "M-minerals-0167"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -759,7 +784,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0168",
+        "M-minerals-0169"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -830,7 +858,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0109",
+        "M-minerals-0170",
+        "M-minerals-0171"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -886,7 +918,10 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0172",
+        "M-minerals-0173"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -943,7 +978,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0110",
+        "M-minerals-0174",
+        "M-minerals-0175"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -1013,7 +1052,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0111",
+        "M-minerals-0176",
+        "M-minerals-0177"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",
@@ -1070,7 +1113,11 @@
         "general_sources": []
       },
       "sensitive_location": false,
-      "media": [],
+      "media": [
+        "M-minerals-0112",
+        "M-minerals-0178",
+        "M-minerals-0179"
+      ],
       "missing": [
         "names.wakhi",
         "names.urdu",

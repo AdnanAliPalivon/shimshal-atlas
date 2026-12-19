@@ -1,0 +1,58 @@
+{
+ "id": "EDU-050",
+ "seconds": 14.75,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "In Shimshal, school children help study their own village."
+  },
+  {
+   "t": 3.25,
+   "text": "They keep records about nature, animals, weather and farming."
+  },
+  {
+   "t": 6.75,
+   "text": "People in the valley have watched the glaciers for generations."
+  },
+  {
+   "t": 10.5,
+   "text": "The best knowledge comes when science and local experience meet."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Photograph: central Shimshal",
+   "creator": "Parvaiz Amin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Central_shimshal.jpg",
+   "attribution": "Parvaiz Amin, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: blue sheep",
+   "creator": "Rinzy Wangchuk",
+   "license": "CC BY-NC 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "source_url": "https://www.inaturalist.org/photos/20818077",
+   "attribution": "Rinzy Wangchuk, CC BY-NC 4.0, via iNaturalist"
+  },
+  {
+   "what": "Photograph: Khurdopin Glacier and Kanjut Sar",
+   "creator": "Loïc Perrin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khurdopin_glacier.jpg",
+   "attribution": "Loïc Perrin, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Shimshal valley in July",
+   "creator": "Shimshalee",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Green_Shimshal_Valley.jpg",
+   "attribution": "Shimshalee, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Photographs with slow camera moves, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: Shimshal Environmental Education Programme since 1993; bonfire flood warnings; participatory research (key_facts). No pictures of children are used (privacy)."
+}

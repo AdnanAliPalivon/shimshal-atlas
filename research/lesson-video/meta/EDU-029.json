@@ -1,0 +1,50 @@
+{
+ "id": "EDU-029",
+ "seconds": 15.0,
+ "steps": [
+  {
+   "t": 0.0,
+   "text": "Shimshal is famous for its mountaineers."
+  },
+  {
+   "t": 3.5,
+   "text": "Growing up, young people learn to cross passes, glaciers and rivers."
+  },
+  {
+   "t": 7.25,
+   "text": "Many worked as porters, and some became expedition climbers."
+  },
+  {
+   "t": 11.0,
+   "text": "Shimshal's climbers ask everyone to keep camps clean."
+  }
+ ],
+ "credits": [
+  {
+   "what": "Footage: clouds pouring over the Nuptse face and Khumbu icefall, Nepal (time-lapse)",
+   "creator": "Amit Haware",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:The_Himalayan_-_Mt.Everest_Base_Camp_trek_HD_Time_Lapse.webm",
+   "attribution": "Amit Haware, \"The Himalayan\", CC BY 3.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: trekker at Zardgarben campsite (4,100 m), Shimshal",
+   "creator": "Sikander Ali Khan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Standing_at_Zardgarben.jpg",
+   "attribution": "Sikander Ali Khan, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "what": "Photograph: Kunyang Chhish and Pumari Chhish from Yazghil Sar, Shimshal",
+   "creator": "Theprotrekker",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Khunyang_Chhish_and_Pumari_Chhish.jpg",
+   "attribution": "Theprotrekker, CC BY-SA 4.0, via Wikimedia Commons"
+  }
+ ],
+ "made_with": "Real footage and photographs, edited for the atlas",
+ "notes": "Facts checked against lessons.json story text and key_facts. Facts: portering, path from herder to expedition member, keep camps clean (key_facts). The time-lapses are from the Everest region (Nepal), standing in for big-mountain expeditions; no Shimshali climbers are shown."
+}
